@@ -1,0 +1,95 @@
+{
+ "run": "2026-12-27 13:36 UTC",
+ "commissions": {
+  "merc": {
+   "mode": "deep",
+   "pages_ok": 1,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [
+    "https://merc.gov.in (robots)"
+   ],
+   "flags": [
+    "all pages failed (robots\u00d71)",
+    "1 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "mserc": {
+   "mode": "deep",
+   "pages_ok": 34,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 539,
+   "new": 0,
+   "processed": 223,
+   "ocr": 10,
+   "failed": 101,
+   "errors": {
+    "fetch:timeout": 100,
+    "fetch:http_404": 1
+   },
+   "archive": {
+    "done": 240,
+    "pending": 183,
+    "failed": 112,
+    "skipped_old": 1
+   },
+   "queue": 283,
+   "latest_order": "2026-12-11",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 91,
+    "with_petition": 35,
+    "with_text": 100
+   },
+   "lag_days_median": 182,
+   "listing_gaps": []
+  },
+  "sserc": {
+   "mode": "deep",
+   "pages_ok": 61,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 133,
+   "new": 133,
+   "processed": 86,
+   "ocr": 21,
+   "failed": 4,
+   "errors": {
+    "crash": 2,
+    "fetch:http_404": 2
+   },
+   "archive": {
+    "duplicate": 43,
+    "pending": 86,
+    "failed": 4
+   },
+   "queue": 88,
+   "latest_order": null,
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  }
+ }
+}

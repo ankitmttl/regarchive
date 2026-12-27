@@ -1,0 +1,1469 @@
+{
+ "last_crawl": "2026-12-27T13:37:04.878154+00:00",
+ "last_deep": "2026-12-27T13:37:04.878154+00:00",
+ "productive": {
+  "http://mperc.in/old_website/": {
+   "docs": 42,
+   "last": "2026-12-23"
+  },
+  "http://mperc.in/page/e-filing": {
+   "docs": 6,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/": {
+   "docs": 29,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/eo_orders": {
+   "docs": 51,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/old_website/Orderpassed-eo-2023.htm": {
+   "docs": 351,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/old_website/Tariff-order-page.htm": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/old_website/TariffPages/Tariff-Small-Biogas.htm": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/old_website/TariffPages/Tariff-Wind.htm": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=1&petition_year=2023": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=1&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=1&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=1&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=10&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=10&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=10&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=11&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=11&petition_year=2024": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=11&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=11&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=114&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=115&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=116&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=117&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=119&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=12&petition_year=2023": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=12&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=12&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=12&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=121&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=122&petition_year=2025": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=123&petition_year=2025": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=124&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=126&petition_year=2025": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=127&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=128%20and%20129&petition_year=2025": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=13&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=13&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=13&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=13&petition_year=2026": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=130&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=131&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=132&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=133&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=134&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=135&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=136&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=137&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=138&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=139&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=14&petition_year=2025": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=14&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=140&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=141&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=142&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=143&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=144&petition_year=2025": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=145&petition_year=2025": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=146&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=147&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=15&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=15&petition_year=2025": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=15&petition_year=2026": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=16&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=16&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=16&petition_year=2025": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=16&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=17&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=17&petition_year=2024": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=17&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=17&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=18&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=18&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=18&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=19&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=19&petition_year=2024": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=19&petition_year=2025": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=19&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=2&petition_year=2023": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=2&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=2&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=2&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=20&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=20&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=20&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=21&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=21&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=21&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=21&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=22&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=22&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=22&petition_year=2025": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=22&petition_year=2026": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=23&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=23&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=23&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=23&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=24&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=24&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=24&petition_year=2025": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=24&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=25&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=25&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=25&petition_year=2025": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=25&petition_year=2026": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=26&petition_year=2023": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=26&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=26&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=26&petition_year=2026": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=27&petition_year=2023": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=27&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=27&petition_year=2026": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=27,%2028%20and%2029&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=28&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=28&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=28&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=29&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=29&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=29&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=3&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=3&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=30&petition_year=2023": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=30&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=30&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=30&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=31&petition_year=2023": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=31&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=31&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=31&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=32&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=32&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=32&petition_year=2025": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=32&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=33&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=33&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=33&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=33&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=34&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=34&petition_year=2024": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=34&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=34&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=35&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=35&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=35&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=35&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=36&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=36&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=36&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=36&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=37&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=37&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=37&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=37&petition_year=2026": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=38&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=38&petition_year=2024": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=38&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=38&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=39&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=39&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=39&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=39&petition_year=2026": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=4&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=4&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=4&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=40&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=40&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=40&petition_year=2025": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=40&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=41&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=41&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=41&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=41&petition_year=2026": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=42&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=42&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=42&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=42&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=43&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=43&petition_year=2025": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=43&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=44&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=44&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=44&petition_year=2025": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=44&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=45&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=45&petition_year=2025": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=45&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=46&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=46&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=46&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=46&petition_year=2026": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=47&petition_year=2023": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=47&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=47&petition_year=2025": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=47&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=48&petition_year=2023": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=48&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=48&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=49&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=49&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=49&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=5&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=5&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=5&petition_year=2025": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=5&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=50&petition_year=2023": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=50&petition_year=2024": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=50&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=51&petition_year=2023": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=51&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=51&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=52&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=52&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=52&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=53&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=53&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=53&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=54&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=54&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=54&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=55&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=55&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=55&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=56&petition_year=2023": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=56&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=56&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=57&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=57&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=57&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=58&petition_year=2023": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=58&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=58&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=59&petition_year=2023": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=59&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=59&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=6&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=6&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=6&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=6,%2024%20and%2025&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=60&petition_year=2023": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=60&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=60&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=61&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=61&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=62&petition_year=2024": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=62&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=63&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=63&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=64&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=64&petition_year=2026": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=65&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=65&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=66&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=66&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=67&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=67&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=68&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=68&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=69&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=69&petition_year=2026": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=7&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=7&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=7&petition_year=2026": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=7,%2015%20and%2016&petition_year=2025": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=70&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=70&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=71&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=71&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=72&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=72&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=72/15,%2041/17,%205/19,7&petition_year=2019": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=73&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=73&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=74&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=74&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=75&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=75&petition_year=2026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=76&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=77&petition_year=2024": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=78&petition_year=2024": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=79&petition_year=2024": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=8&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=8&petition_year=2025": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=8&petition_year=2026": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=80&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=81&petition_year=2024": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=9&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=9&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=9&petition_year=2026": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=SMP%20113&petition_year=2025": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/orders?type=Daily&petition_code=SMP%2045&petition_year=2024": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/about-mp-power-sector-2": {
+   "docs": 1,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/acts-and-rules-2": {
+   "docs": 21,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/annual-reports": {
+   "docs": 25,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/archive-of-other-orders-issued-by-mperc": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/archive-of-publication-of-achievements-of-distribution-performance-standards": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/bagasse-tariff-orders": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/bidding-guidelines-under-section-63": {
+   "docs": 9,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/biogas-tariff-orders": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/biomass-tariff-orders": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/consumer-literacy-advocacy-2": {
+   "docs": 7,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/daily-orders-issued-by-electricity-ombudsman": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/distribution-tariff-orders": {
+   "docs": 40,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/electricity-ombudsman-hearing-schedule-2": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/format-for-representation-before-electricity-ombudsman": {
+   "docs": 2,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/formation-2": {
+   "docs": 2,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/generation-tariff-orders-2": {
+   "docs": 45,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/grievances-redressal-forum": {
+   "docs": 3,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/guidelines-issued-by-the-commission": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/manual-of-procedure-for-handling-consumers-complaints": {
+   "docs": 1,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/mp-electricity-supply-code-2021": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/mpidc-mohasa-babai-tariff-orders-2": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/mpidc-pithampur-tariff-orders": {
+   "docs": 26,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/municipal-solid-waste-tariff-orders": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/orders-in-smpno-45-2024": {
+   "docs": 78,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/organizational-structure-2": {
+   "docs": 1,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/other-orders-issued-by-the-commission": {
+   "docs": 36,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/policies-2": {
+   "docs": 4,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/practice-directions-issued-by-the-commission": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/publication-of-achievements-of-distribution-performance-standards": {
+   "docs": 5,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/small-hydro-power-tariff-orders": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/solar-tariff-orders": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/page/state-advisory-committee": {
+   "docs": 10,
+   "last": "2026-12-23"
+  },
+  "https://mperc.in/page/transmission-tariff-orders-2": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?status=Disposed": {
+   "docs": 49,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?status=Pending": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2002&status=Disposed": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2004&status=Disposed": {
+   "docs": 64,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2005&status=Disposed": {
+   "docs": 62,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2006&status=Disposed": {
+   "docs": 59,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2007&status=Disposed": {
+   "docs": 57,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2008&status=Disposed": {
+   "docs": 40,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2009&status=Disposed": {
+   "docs": 51,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2010&status=Disposed": {
+   "docs": 75,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2011&status=Disposed": {
+   "docs": 63,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2012&status=Disposed": {
+   "docs": 74,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2013&status=Disposed": {
+   "docs": 46,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2014&status=Disposed": {
+   "docs": 29,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2015&status=Disposed": {
+   "docs": 57,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2016&status=Disposed": {
+   "docs": 70,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2017&status=Disposed": {
+   "docs": 59,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2018&status=Disposed": {
+   "docs": 55,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2019&status=Disposed": {
+   "docs": 36,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2020&status=Disposed": {
+   "docs": 24,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2021&status=Disposed": {
+   "docs": 70,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2022&status=Disposed": {
+   "docs": 78,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2023&status=Disposed": {
+   "docs": 83,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2024&status=Disposed": {
+   "docs": 84,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/petition?year=2025&status=Disposed": {
+   "docs": 100,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/regulation?type=current": {
+   "docs": 269,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/regulation?type=repealed": {
+   "docs": 301,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/18ee7f74dca40294cdbcf24f2aedd590.12": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/1bacdcc2f1f42f6d0c837bdf048583a1.05ver1": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/1c014fd380d25700c3b2cc637b107693.doc%20832%20english": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/2f2e854afca6e0d8a288037b7ff45534.doc%20(2000)%20hindi": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/48aee5e054ca51f4b15f602733bf5301.11": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/54ded632203222dc20e449c32c216d0e.3%203328": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/6ec90eea97a5e9151e7d5fde674fdb91.%20regulations,%202020%20(300)%20hindi": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/735419199fe30bfe34d0844e08ab127d.doc(2000)%20english": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/7e15fcd4460b5b04b40fa57c20c28e0c.12": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/ad5d921e6e11c1a417fc2eed9a9c21c2.doc%20hindi%20832": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/b1f8ca7f82c8fbf24d072dae8ab35c8e.doc%20(260)": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/b557878f006af9842437a7c6599529ca.%20regulations,%202020%20(300)%20english": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/bf79dc4ee5f3f9b84255278af85ba3d3.11": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/c040a7d8ef2092113cb13b15eaaaa23f.doc%20(260)%20hindi": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/ccaa5754bd2e88101ea39839ee1f44ff.doc%20(1044)%20hindi": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://mperc.in/uploads/regulation_document/e72e5c2a6adbe1860f29c91e772a2496.doc%20(1044)%20english": {
+   "docs": 1,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://mperc.in": 0
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "last_crawl": "2026-12-27T13:36:42.745440+00:00",
+ "last_deep": "2026-12-27T13:36:42.745440+00:00",
+ "productive": {
+  "https://www.uperc.org/Default2.aspx": {
+   "docs": 2,
+   "last": "2026-12-23"
+  },
+  "https://www.uperc.org/Order_Users.aspx": {
+   "docs": 50,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://www.uperc.org": 0,
+  "https://www.uperc.org/Order_Users.aspx": 0,
+  "https://www.uperc.org/Tariff_Order_Users.aspx": 0,
+  "https://www.uperc.org/WhatNew.aspx": 0
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "run": "2026-12-27 13:36 UTC",
+ "commissions": {
+  "jserc": {
+   "mode": "deep",
+   "pages_ok": 72,
+   "pages_failed": 25,
+   "rendered": 0,
+   "found_this_run": 3585,
+   "new": 4,
+   "processed": 881,
+   "ocr": 79,
+   "failed": 33,
+   "errors": {
+    "fetch:http_404": 33
+   },
+   "archive": {
+    "done": 2038,
+    "pending": 1099,
+    "failed": 92,
+    "duplicate": 277,
+    "not_a_document": 88
+   },
+   "queue": 1099,
+   "latest_order": "2026-12-11",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 43 rows, 0 links captured",
+    "listing shows 43 rows, 0 links captured",
+    "listing shows 18 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 80,
+    "with_text": 99
+   },
+   "lag_days_median": 148,
+   "listing_gaps": [
+    {
+     "page": "https://jserc.org/hearing.aspx",
+     "expected": 43,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 01</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style64\" width=\"177\"> <strong>Case No.20 of 2025</strong><br/> Jharkhand Renewable Energy Development Agency (JREDA)<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited (JBVNL)</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style65\"> Approval of Feed -in Tariff for Ground Mounted, Canal-top and Floating solar projects having capacity less than 10 MW</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style66\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"c",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 02</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> Execution Case No 01 of 2026 arising out of Suo-moto Case No. 23 of 2025<br/> The Commission on its motion<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited through its Executive Director (C&amp;R), JBVNL</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Hearing on Execution Case No. 01 of 2026 arising out of Suo-motu Case No.23 of 2025</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 03</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> <strong>Execution Case No. 02 of 2026 </strong> <br/> M/s Shah Sponge &amp; Power Limited Versus Jharkhand Bijli Vitran Nigam Limited (JBVNL) &amp; Ors. </td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Implementation of order dated 02.04.2026 passed by Learned Electricity Ombudsman Case No. EOJ/11 of 2024</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"center\" bgcolor"
+     ]
+    },
+    {
+     "page": "https://www.jserc.org/hearing.aspx",
+     "expected": 43,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 01</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style64\" width=\"177\"> <strong>Case No.20 of 2025</strong><br/> Jharkhand Renewable Energy Development Agency (JREDA)<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited (JBVNL)</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style65\"> Approval of Feed -in Tariff for Ground Mounted, Canal-top and Floating solar projects having capacity less than 10 MW</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style66\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"c",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 02</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> Execution Case No 01 of 2026 arising out of Suo-moto Case No. 23 of 2025<br/> The Commission on its motion<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited through its Executive Director (C&amp;R), JBVNL</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Hearing on Execution Case No. 01 of 2026 arising out of Suo-motu Case No.23 of 2025</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 03</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> <strong>Execution Case No. 02 of 2026 </strong> <br/> M/s Shah Sponge &amp; Power Limited Versus Jharkhand Bijli Vitran Nigam Limited (JBVNL) &amp; Ors. </td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Implementation of order dated 02.04.2026 passed by Learned Electricity Ombudsman Case No. EOJ/11 of 2024</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"center\" bgcolor"
+     ]
+    },
+    {
+     "page": "https://jserc.org/links.aspx",
+     "expected": 18,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td align=\"center\" height=\"1\" valign=\"top\" width=\"10%\"> <font face=\"Verdana\" size=\"2\">1.</font></td> <td align=\"center\" valign=\"top\" width=\"65%\"> <font face=\"Verdana\" size=\"2\" style=\"text-align: center\">Central Electricity Regulatory Commission</font></td> <td align=\"center\" valign=\"top\" width=\"25%\"> <a href=\"http://www.cercind.gov.in\" style=\"text-decoration: none\"> cercind.gov.in</a></td> </tr>",
+      "<tr> <td align=\"center\" height=\"1\" valign=\"top\" width=\"10%\"> <font face=\"Verdana\" size=\"2\">2.</font></td> <td align=\"center\" valign=\"top\" width=\"65%\"> Assam Electricity Regulatory Commission</td> <td align=\"center\" valign=\"top\" width=\"25%\"> <a href=\"http://aerc.nic.in/\" style=\"TEXT-DECORATION: none\"> aerc.nic.in</a></td> </tr>",
+      "<tr> <td align=\"center\" height=\"18\" valign=\"top\" width=\"10%\"> <font face=\"Verdana\" size=\"2\">3.</font></td> <td align=\"left\" valign=\"top\" width=\"65%\"> <font face=\"Verdana\" size=\"2\">Andhra Pradesh Electricity Regulatory Commission</font></td> <td align=\"center\" valign=\"top\" width=\"25%\"> <a href=\"http://www.ercap.org/\" style=\"TEXT-DECORATION: none\"> ercap.org</a></td> </tr>"
+     ]
+    }
+   ]
+  },
+  "nerc": {
+   "mode": "deep",
+   "pages_ok": 1,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 83,
+   "errors": {
+    "fetch:robots": 83
+   },
+   "archive": {
+    "done": 44,
+    "failed": 89,
+    "duplicate": 1
+   },
+   "queue": 0,
+   "latest_order": "2026-09-17",
+   "seeds_failed": [
+    "https://www.nerc.org.in (robots)"
+   ],
+   "flags": [
+    "all pages failed (robots\u00d71)",
+    "1 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
+    "seeds unverified",
+    "only 66% have an order date \u2013 improve date parsing",
+    "TLS fallback used 1\u00d7"
+   ],
+   "quality": {
+    "with_date": 66,
+    "with_petition": 0,
+    "with_text": 86
+   },
+   "lag_days_median": 136,
+   "listing_gaps": []
+  },
+  "jercjk": {
+   "mode": "deep",
+   "pages_ok": 1,
+   "pages_failed": 2,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [
+    "https://jercjkl.jk.gov.in/notifications.html (connect)",
+    "https://jercjkl.jk.gov.in (connect)"
+   ],
+   "flags": [
+    "site unreachable (connect\u00d72) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "2 seed(s) failed",
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  }
+ }
+}

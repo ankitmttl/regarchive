@@ -1,0 +1,149 @@
+{
+ "run": "2026-12-27 13:37 UTC",
+ "commissions": {
+  "mperc": {
+   "mode": "deep",
+   "pages_ok": 400,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 3523,
+   "new": 16,
+   "processed": 1791,
+   "ocr": 57,
+   "failed": 13,
+   "errors": {
+    "fetch:http_404": 13
+   },
+   "archive": {
+    "done": 2783,
+    "failed": 23,
+    "duplicate": 183,
+    "pending": 672,
+    "skipped_old": 13
+   },
+   "queue": 672,
+   "latest_order": "2026-12-24",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 31 rows, 1 links captured",
+    "listing shows 31 rows, 1 links captured",
+    "listing shows 69 rows, 65 links captured",
+    "listing shows 62 rows, 23 links captured",
+    "listing shows 56 rows, 34 links captured",
+    "listing shows 59 rows, 55 links captured",
+    "listing shows 30 rows, 28 links captured",
+    "listing shows 81 rows, 74 links captured",
+    "listing shows 69 rows, 62 links captured",
+    "listing shows 74 rows, 64 links captured"
+   ],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 65,
+    "with_text": 100
+   },
+   "lag_days_median": 160,
+   "listing_gaps": [
+    {
+     "page": "https://mperc.in/petition?status=Pending",
+     "expected": 31,
+     "found": 1,
+     "rows_without_link": [
+      "<tr> <td> 1 </td> <td> 37/2026 <p style=\"margin-top: 20px;font-size: 10px;color: #777;\"> [Tariff] </p> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/> </td> <td> 1) M/s Jaiprakash Power Venture Ltd<br/>2) PFC Consulting Ltd.<br/>3) The Chief Engineer, SLDC<br/>4) Western Regional Load Dispatch Centre, Mumbai<br/> </td> <td> Petition for adjudication of disputes under section 86(1)(f) of the Electricity Act, 2003, arising out of the material breach of the PPA dated 5.1.2011 committed by the respondent no. 1 by the unilateral surrender of the Amelia (north) coal mine. <",
+      "<tr> <td> 2 </td> <td> 39/2026 <p style=\"margin-top: 20px;font-size: 10px;color: #777;\"> [Tariff] </p> </td> <td> 1) M/s Jaiprakash Power Venture Ltd<br/> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/> </td> <td> Petition under Section 86(1) (f) read with Sections 86(1)(b) and 94 of the Electricity Act, 2003 and Regulations 9 and 45 of the Madhya Pradesh Electricity Regulatory Commission (Conduct of Business) Regulations, 2016 for approval of and issuance of necessary direction to the Respondent for payment of energy charges for supply of energy using coal under SHAK",
+      "<tr> <td> 3 </td> <td> 40/2026 <p style=\"margin-top: 20px;font-size: 10px;color: #777;\"> [Licensing &amp; Regulation ] </p> </td> <td> 1) M/s. Adani Green Energy Limited<br/> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/>2) MP Poorv Kshetra Vidyut Vitran Company Limited<br/>3) MP Madhya Khsetra Vidyut Vitran Compnay Limited<br/>4) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> Petition under Section 86(1)(e) and 86(1) (f) of the Electricity Act, 2003, read with Regulations 45 and 47 of the Madhya Pradesh Electricity Regulatory Commission (Conduct o"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2026&status=Pending",
+     "expected": 31,
+     "found": 1,
+     "rows_without_link": [
+      "<tr> <td> 1 </td> <td> 37/2026 <p style=\"margin-top: 20px;font-size: 10px;color: #777;\"> [Tariff] </p> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/> </td> <td> 1) M/s Jaiprakash Power Venture Ltd<br/>2) PFC Consulting Ltd.<br/>3) The Chief Engineer, SLDC<br/>4) Western Regional Load Dispatch Centre, Mumbai<br/> </td> <td> Petition for adjudication of disputes under section 86(1)(f) of the Electricity Act, 2003, arising out of the material breach of the PPA dated 5.1.2011 committed by the respondent no. 1 by the unilateral surrender of the Amelia (north) coal mine. <",
+      "<tr> <td> 2 </td> <td> 39/2026 <p style=\"margin-top: 20px;font-size: 10px;color: #777;\"> [Tariff] </p> </td> <td> 1) M/s Jaiprakash Power Venture Ltd<br/> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/> </td> <td> Petition under Section 86(1) (f) read with Sections 86(1)(b) and 94 of the Electricity Act, 2003 and Regulations 9 and 45 of the Madhya Pradesh Electricity Regulatory Commission (Conduct of Business) Regulations, 2016 for approval of and issuance of necessary direction to the Respondent for payment of energy charges for supply of energy using coal under SHAK",
+      "<tr> <td> 3 </td> <td> 40/2026 <p style=\"margin-top: 20px;font-size: 10px;color: #777;\"> [Licensing &amp; Regulation ] </p> </td> <td> 1) M/s. Adani Green Energy Limited<br/> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/>2) MP Poorv Kshetra Vidyut Vitran Company Limited<br/>3) MP Madhya Khsetra Vidyut Vitran Compnay Limited<br/>4) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> Petition under Section 86(1)(e) and 86(1) (f) of the Electricity Act, 2003, read with Regulations 45 and 47 of the Madhya Pradesh Electricity Regulatory Commission (Conduct o"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2021&status=Disposed",
+     "expected": 69,
+     "found": 65,
+     "rows_without_link": [
+      "<tr> <td> 3 </td> <td> 3/2021 </td> <td> 1) Managing Director, MP Power Management Company Limited<br/> </td> <td> 1) M P Power Generating Company Limited<br/>2) MP Poorv Kshetra Vidyut Vitran Company Limited<br/>3) MP Madhya Khsetra Vidyut Vitran Compnay Limited<br/>4) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> In the matter of Petition under Regulation 61.5 of the MPERC (Terms and Conditions for determination of Generation Tariff) Regulations, 2020 </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=3&petition_year=2021\" target=\"\"> 23-02-2",
+      "<tr> <td> 6 </td> <td> 6/2021 </td> <td> 1) M.P. Urja Vikas Nigam Limited<br/>2) Managing Director, MP Power Management Company Limited<br/> </td> <td> </td> <td> In the matter of petition under clause (b) of proviso 1 of Section 86 of the Electricity Act 2003, seeking certain deviations from Model Power Purchase Agreement (PPA) for procurement of power from decentralized Solar Power Plants having capacity of five hundred (500) kW to two (2) MW to be set up under Component-A of Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan Scheme (PM KUSUM) Scheme introduced by Government of India ",
+      "<tr> <td> 9 </td> <td> 9/2021 </td> <td> 1) SLDC State Load Dispatch Center<br/> </td> <td> </td> <td> Petition u/s 181 read with section 81(1) (c) &amp; (h) of Electricity Act \u20192003 and clause 7(13) of MP Electricity Balancing &amp; Settlement Code, 2009 and clause 15.6 of approved procedure for revision of Transmission and/or Distribution capacity to Short Term Open Access customers as per MPERC (Terms &amp; conditions of Open Access in MP) Regulations 2005, for seeking orders/ directions for not claiming interest on delay in payment of Open Access charges by Open Access consumers and delay "
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2020&status=Disposed",
+     "expected": 62,
+     "found": 23,
+     "rows_without_link": [
+      "<tr> <td> 1 </td> <td> 1/2020 </td> <td> 1) Hindalco Industries Limited<br/> </td> <td> 1) M.P. Urja Vikas Nigam Limited<br/> </td> <td> In the matter of petition seeking permission to purchase additional non-solar Renewable Energy Certificate (RECs) due to non-availability of solar RECs in the State of M.P. in particular at factory/ unit \u2013 Mahan Aluminum, Bargawan District Singrauli for the purpose of fulfillment of renewable purchase obligation norms for solar RECs </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=1&petition_year=2020\" target=\"\"> 01-01-2020 </",
+      "<tr> <td> 2 </td> <td> 2/2020 </td> <td> 1) M P Power Generating Company Limited<br/> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/>2) M P Power Transmission Company Limited<br/>3) Rajasthan Rajya Vidyut Prasaran Nigam Ltd., Jaipur<br/>4) Uttar Pradesh Power Corporation Ltd., Lucknow<br/> </td> <td> True-up of Generation Tariff of MPPGCL\u2019s Thermal and Hydro Power Stations for FY 2018-19 determined by MP Electricity Regulatory Commission vide Multi-Year Tariff order dated 14th July\u2019 2016 in Petition No. 08 of 2016. </td> <td> Section 62 of the Electricity Act, 2003,Se",
+      "<tr> <td> 3 </td> <td> 3/2020 </td> <td> 1) Pithampur Audhyogik Sangathan<br/> </td> <td> 1) M.P. Industrial Development Corporation Ltd. (MPIDC)<br/>2) The Energy Department of MP<br/> </td> <td> In the matter of tariff petition for ARR &amp; Tariff determination for FY 2019-20 filed by SEZ. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=3&petition_year=2020\" target=\"\"> 25-01-2020 </a> </td> <td>Disposed On 07-02-2020<br> <a href=\"orders?type=Daily&petition_code=3&petition_year=2020\" target=\"\"> View All Order </a> </td>--> <td> 07-Feb-2020 </td> <!-- <td></t"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2019&status=Disposed",
+     "expected": 56,
+     "found": 34,
+     "rows_without_link": [
+      "<tr> <td> 9 </td> <td> 9/2019 </td> <td> 1) M.P. Industrial Development Corporation Ltd. (MPIDC)<br/> </td> <td> 1) M P Power Transmission Company Limited<br/> </td> <td> In the matter of submission of petition for approval of capital expenditure towards the construction of 132/33 kV, 63 MVA sub-station at SEZ area, Pithampur. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=9&petition_year=2019\" target=\"\"> 01-01-2019 </a> </td> <td>Disposed On 16-03-2020<br> <a href=\"orders?type=Daily&petition_code=9&petition_year=2019\" target=\"\"> View All Order </a> </td>--> ",
+      "<tr> <td> 10 </td> <td> 10/2019 </td> <td> 1) M.P. Industrial Development Corporation Ltd. (MPIDC)<br/> </td> <td> </td> <td> Determination of Aggregate Revenue Requirement and Tariff for the Financial Year 2019-20 based on application filed by the Madhya Pradesh Industrial Development Corporation (MPIDC), erstwhile MPAKVN(I)L, for Special Economic Zone (SEZ) at Pithampur Area, District Dhar, Madhya Pradesh </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=10&petition_year=2019\" target=\"\"> 01-01-2019 </a> </td> <td>Disposed On 17-10-2019<br> <a href=\"orders?type",
+      "<tr> <td> 14 </td> <td> 14/2019 </td> <td> 1) Managing Director, MP Power Management Company Limited<br/>2) MP Poorv Kshetra Vidyut Vitran Company Limited<br/>3) MP Madhya Khsetra Vidyut Vitran Compnay Limited<br/>4) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> </td> <td> Review Petition against the True Up Order for FY 2013-14 dated November 30, 2018 of MPPMCL,East, West and Central Discoms (Petition No. 14 of 2019) </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=14&petition_year=2019\" target=\"\"> 01-01-2019 </a> </td> <td>Disposed On 21-0"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2018&status=Disposed",
+     "expected": 59,
+     "found": 55,
+     "rows_without_link": [
+      "<tr> <td> 8 </td> <td> 8/2018 </td> <td> 1) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> </td> <td> In the matter of filing petition by West Discom for approval of investment plan of Rs 3951.40 Crore for FY2016-17 to FY2019-20. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=8&petition_year=2018\" target=\"\"> 01-01-2018 </a> </td> <td>Disposed On 16-04-2021<br> <a href=\"orders?type=Daily&petition_code=8&petition_year=2018\" target=\"\"> View All Order </a> </td>--> <td> 16-Apr-2021 </td> <!-- <td></td> --> <td> <div style=\"text-align: center;\">",
+      "<tr> <td> 13 </td> <td> 13/2018 </td> <td> 1) MP Vidyut Mandal Abhiyanta Sangh, (MPVMAS<br/>2) MP Vidyut Mandal Pensioners Association<br/> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/>2) MP Poorv Kshetra Vidyut Vitran Company Limited<br/>3) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/>4) MP Madhya Khsetra Vidyut Vitran Compnay Limited<br/>5) M P Power Transmission Company Limited<br/> </td> <td> In the matter of filing of petition seeking appropriate orders of the Commission for non-compliance of directions issued by MPERC in Regulation 7.10 of (Transfer o",
+      "<tr> <td> 35 </td> <td> 35/2018 </td> <td> 1) M/s Arya Energy Limited, Raipur<br/>2) M/s. Orient Green Power Co. Ltd.<br/> </td> <td> 1) Managing Director, MP Power Management Company Limited<br/>2) SLDC State Load Dispatch Center<br/> </td> <td> In the matter of petition under section 86(1)(f) of the Electricity Act, 2003 for adjudication of disputes between the generator and the procurer of electricity regarding the arrears/ interest bills raised by the petitioner in terms of the liberty given by the Hon\u2019ble Appellate Tribunal for Electricity in the judgment dated 29.05.2018 in EP No. 2 of 2"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2014&status=Disposed",
+     "expected": 30,
+     "found": 28,
+     "rows_without_link": [
+      "<tr> <td> 14 </td> <td> 15/2014 </td> <td> 1) M/s Nahar Spinning Mills Ltd<br/> </td> <td> 1) MP Madhya Khsetra Vidyut Vitran Compnay Limited<br/> </td> <td> In the matter of charging supply affording charges in the same premises where adequate system capacities existed </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=15&petition_year=2014\" target=\"\"> 01-01-2014 </a> </td> <td>Disposed On 30-08-2014<br> <a href=\"orders?type=Daily&petition_code=15&petition_year=2014\" target=\"\"> View All Order </a> </td>--> <td> 30-Aug-2014 </td> <!-- <td></td> --> <td> <div styl",
+      "<tr> <td> 21 </td> <td> 22/2014 </td> <td> 1) M/s Padmaprabhu Infrastructure &amp; Reality Pvt. Ltd.,<br/> </td> <td> 1) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> In the matter of power supply to Silver Star City colony from existing sub-station of Silicon City colony in village Nihalpur Mundi Teh. &amp; Distt. Indore. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=22&petition_year=2014\" target=\"\"> 01-01-2014 </a> </td> <td>Disposed On 29-01-2015<br> <a href=\"orders?type=Daily&petition_code=22&petition_year=2014\" target=\"\"> View All Or"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2012&status=Disposed",
+     "expected": 81,
+     "found": 74,
+     "rows_without_link": [
+      "<tr> <td> 4 </td> <td> 4/2012 </td> <td> 1) MP Poorv Kshetra Vidyut Vitran Company Limited<br/> </td> <td> </td> <td> Filing of Petition for approval of investment plant against SCADA Project under RAPDRP Scheme launched by MoP Govt. of India </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=4&petition_year=2012\" target=\"\"> 01-01-2012 </a> </td> <td>Disposed On 23-02-2012<br> <a href=\"orders?type=Daily&petition_code=4&petition_year=2012\" target=\"\"> View All Order </a> </td>--> <td> 23-Feb-2012 </td> <!-- <td></td> --> <td> <div style=\"text-align: center;\"> <p>Fi",
+      "<tr> <td> 9 </td> <td> 14/2012 </td> <td> 1) MP Madhya Khsetra Vidyut Vitran Compnay Limited<br/>2) MP Poorv Kshetra Vidyut Vitran Company Limited<br/>3) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> </td> <td> In the matter of filing of application for necessary amendment in MP Electricity Supply Code, 2004 as amended till date and MPERC (Recovery of expenses and other charges for providing electric line or plant used for the purpose of giving supply) (Revision-I) Regulations, 2009 dated 2nd September, 2009. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Dai",
+      "<tr> <td> 61 </td> <td> 70/2012 </td> <td> 1) M/s Wearit Global Ltd;<br/> </td> <td> 1) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> In the matter of availing open access permission for purchase of power through IEX by M/s Wearit Global Ltd. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=70&petition_year=2012\" target=\"\"> 01-01-2012 </a> </td> <td>Disposed On 09-10-2012<br> <a href=\"orders?type=Daily&petition_code=70&petition_year=2012\" target=\"\"> View All Order </a> </td>--> <td> 09-Oct-2012 </td> <!-- <td></td> --> <td> </td> </tr>"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2005&status=Disposed",
+     "expected": 69,
+     "found": 62,
+     "rows_without_link": [
+      "<tr> <td> 12 </td> <td> 23/2005 </td> <td> 1) Shri Jagdamba Casting (P) Ltd.<br/> </td> <td> 1) M.P. State Electricity Board,<br/> </td> <td> Review in the matter of calculation of initial security deposit in respect of HT Consumers </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=23&petition_year=2005\" target=\"\"> 30-11-0000 </a> </td> <td>Disposed On 30-11-0000<br> <a href=\"orders?type=Daily&petition_code=23&petition_year=2005\" target=\"\"> View All Order </a> </td>--> <td> 30-Nov-0000 </td> <!-- <td></td> --> <td> </td> </tr>",
+      "<tr> <td> 23 </td> <td> 52/2005 </td> <td> 1) SUO MOTO PETITON by MPERC<br/> </td> <td> </td> <td> Suo- Motu Petition in the matter of implementation of delayed payment surcharge to domestic/non-domestic consumers. </td> <td> - </td> <!--<td> <a href=\"orders?type=Daily&petition_code=52&petition_year=2005\" target=\"\"> 25-05-2005 </a> </td> <td>Disposed On 25-05-2005<br> <a href=\"orders?type=Daily&petition_code=52&petition_year=2005\" target=\"\"> View All Order </a> </td>--> <td> 25-May-2005 </td> <!-- <td></td> --> <td> </td> </tr>",
+      "<tr> <td> 26 </td> <td> 59/2005 </td> <td> 1) M P Power Transmission Company Limited<br/> </td> <td> 1) MP Poorv Kshetra Vidyut Vitran Company Limited<br/>2) MP Pashchim Kshetra Vidyut Vitran Company Limited<br/> </td> <td> In the matter Status of Grid Connectivity provided to Wind Generators. </td> <td> - </td> <!--<td> <a href=\"orders?type=Daily&petition_code=59&petition_year=2005\" target=\"\"> 04-07-2006 </a> </td> <td>Disposed On 04-07-2006<br> <a href=\"orders?type=Daily&petition_code=59&petition_year=2005\" target=\"\"> View All Order </a> </td>--> <td> 04-Jul-2006 </td> <!-- <td></td> --> <td"
+     ]
+    },
+    {
+     "page": "https://mperc.in/petition?year=2004&status=Disposed",
+     "expected": 74,
+     "found": 64,
+     "rows_without_link": [
+      "<tr> <td> 11 </td> <td> 29/2004 </td> <td> 1) M/s Prism Cement Ltd.<br/> </td> <td> 1) M.P. State Electricity Board,<br/> </td> <td> In the matter of review u/s 10(1) of MPVSA of order dated 16.12.2003 passed in P-31/02 </td> <td> Section 10 of the Electricity Act, 2003 </td> <!--<td> <a href=\"orders?type=Daily&petition_code=29&petition_year=2004\" target=\"\"> 24-08-2004 </a> </td> <td>Disposed On 24-08-2004<br> <a href=\"orders?type=Daily&petition_code=29&petition_year=2004\" target=\"\"> View All Order </a> </td>--> <td> 24-Aug-2004 </td> <!-- <td></td> --> <td> </td> </tr>",
+      "<tr> <td> 13 </td> <td> 31/2004 </td> <td> 1) SUO MOTO PETITON by MPERC<br/> </td> <td> </td> <td> In the matter of uninterrupted power supply at Railway Station from West Central Railways during Simhastha Mela period at Ujjain. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=31&petition_year=2004\" target=\"\"> 23-03-2004 </a> </td> <td>Disposed On 23-03-2004<br> <a href=\"orders?type=Daily&petition_code=31&petition_year=2004\" target=\"\"> View All Order </a> </td>--> <td> 23-Mar-2004 </td> <!-- <td></td> --> <td> </td> </tr>",
+      "<tr> <td> 14 </td> <td> 32/2004 </td> <td> 1) J.B. Mangharam Foods Pvt. Ltd<br/> </td> <td> 1) M.P. State Electricity Board,<br/> </td> <td> In the matter of reduction in CD from 1200 KVA to 600 KVA. </td> <td> Not Applicable </td> <!--<td> <a href=\"orders?type=Daily&petition_code=32&petition_year=2004\" target=\"\"> 19-05-2004 </a> </td> <td>Disposed On 19-05-2004<br> <a href=\"orders?type=Daily&petition_code=32&petition_year=2004\" target=\"\"> View All Order </a> </td>--> <td> 19-May-2004 </td> <!-- <td></td> --> <td> </td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "last_crawl": "2026-12-27T13:36:51.622712+00:00",
+ "last_deep": "2026-12-27T13:36:51.622712+00:00",
+ "productive": {
+  "https://jercuts.gov.in/": {
+   "docs": 44,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/acts_category/electricity-act-2003/": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/acts_category/electricity-rules-2005-and-amendements/": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/acts_category/tariff-policy-2016/": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/annual-reports/": {
+   "docs": 18,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/cause-list/": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/cgrf-progress-reports/": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/current-regulation/": {
+   "docs": 58,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/electricity-consumer-rights/": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/electricity-ombudsman/": {
+   "docs": 232,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/electricity-supply-code/": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/interim-order/": {
+   "docs": 89,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/jerc-rules-by-govt-of-india/": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category/andaman_nicobar/": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category/chandigarh/": {
+   "docs": 25,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category/dadra_nagar_haveli/": {
+   "docs": 37,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category/daman_diu/": {
+   "docs": 18,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category/goa/": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category/lakshadweep/": {
+   "docs": 18,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category/puducherry/": {
+   "docs": 40,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_andaman_nico/": {
+   "docs": 85,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_chandigarh/": {
+   "docs": 50,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_dadra_haveli/": {
+   "docs": 85,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_daman_diu/": {
+   "docs": 22,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_goa/": {
+   "docs": 44,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_lakshadweep/": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_puducheery/": {
+   "docs": 49,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_chandigarh/": {
+   "docs": 26,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_dadra_haveli/": {
+   "docs": 35,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_daman_diu/": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_goa/": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_lakshadweep/": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_puducherry/": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/order_category_ppa/order_ppa_andaman_nico/": {
+   "docs": 52,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/petitions_category/aptel-petitions/": {
+   "docs": 99,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/petitions_category/jerc_petitions/": {
+   "docs": 204,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/public_notice_category/general/": {
+   "docs": 29,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/regulations_catagory/consolidated_regulations/": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/regulations_catagory/draft_regulations/": {
+   "docs": 26,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/regulations_catagory/repealed/": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/standard-of-performance/": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/state_advisory_category/minutes-of-meeting/": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/state_advisory_category/sac/": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/suo-moto/": {
+   "docs": 63,
+   "last": "2026-12-27"
+  },
+  "https://jercuts.gov.in/territory-wise-brief/": {
+   "docs": 7,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://jercuts.gov.in": 0
+ }
+}

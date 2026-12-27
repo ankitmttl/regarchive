@@ -1,0 +1,137 @@
+{
+ "last_crawl": "2026-12-27T13:36:54.823919+00:00",
+ "last_deep": "2026-12-27T13:36:54.823919+00:00",
+ "productive": {
+  "https://hperc.org/": {
+   "docs": 36,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/annual-reports/": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/archives/": {
+   "docs": 51,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/cc_category/hearing-list/": {
+   "docs": 93,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/cc_category/judgement-order/": {
+   "docs": 483,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/consumers-corner/": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/current-year-daily/": {
+   "docs": 152,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/daily-orders-2/": {
+   "docs": 1854,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/disposed-petition-status/": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/filing-procedure/": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/nabl-accredited-laboratories/": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/national-electricity-policy/": {
+   "docs": 5,
+   "last": "2026-12-23"
+  },
+  "https://hperc.org/order_type/distribution/": {
+   "docs": 38,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/order_type/generation/": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/order_type/renewable-energy/": {
+   "docs": 34,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/order_type/sldc/": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/order_type/transmission/": {
+   "docs": 32,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/petition-status/": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/previous-year-daily/": {
+   "docs": 932,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/public-hearing/": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/public-notices/": {
+   "docs": 177,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/rpo-category/compliance-order/": {
+   "docs": 17,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/rule_regulationtype/current/": {
+   "docs": 227,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/rule_regulationtype/draft/": {
+   "docs": 96,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/rule_regulationtype/mop/": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/rule_regulationtype/repealed/": {
+   "docs": 135,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/schedule-of-hearing-2024-25/": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/schedule-of-hearing-2025-26/": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/schedule-of-hearing-2026-27/": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/whats-new/": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/wp-content/uploads/file/20230508020558-2023.1": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://hperc.org/wp-content/uploads/file/20250121100111-2025.B%20Tools": {
+   "docs": 1,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://hperc.org": 0
+ }
+}

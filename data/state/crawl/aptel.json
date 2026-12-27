@@ -1,0 +1,457 @@
+{
+ "last_crawl": "2026-12-27T13:36:51.622712+00:00",
+ "last_deep": "2026-12-27T13:36:51.622712+00:00",
+ "productive": {
+  "http://aptel.gov.in/en/archive-circulars": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/archive-circulars?page=1": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/archive-circulars?page=2": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/archive-judges-s-rosters": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/archive-judges-s-rosters?page=1": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/archive-judges-s-rosters?page=2": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/archive-statistics": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/calendars": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=1": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=10": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=11": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=12": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=2": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=3": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=4": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/circulars?page=9": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/downloads": {
+   "docs": 29,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/judges-s-rosters": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=1": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=10": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=11": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=12": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=2": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=3": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=4": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=5": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=6": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=7": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=8": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=9": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=1": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=10": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=2": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=3": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=4": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=5": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=6": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=7": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=8": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/new-updates?page=9": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/old-judgement-data": {
+   "docs": 177,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/page/committees": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/page/daily-orders-06112019-30102019": {
+   "docs": 121,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/page/daily-orders-21102019-17102019": {
+   "docs": 105,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/page/daily-orders-25102019-22102019": {
+   "docs": 154,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/en/statistics": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Dailyorder.html": {
+   "docs": 3776,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Dailyorder19.html": {
+   "docs": 3162,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Dailyorder2015.html": {
+   "docs": 3091,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Dailyorder2016.html": {
+   "docs": 3882,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Dailyorder2017.html": {
+   "docs": 4833,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Dailyorder2018.html": {
+   "docs": 6076,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Freshcase2016.html": {
+   "docs": 51,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Freshcase2019.html": {
+   "docs": 22,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/Judgesroster2017.html": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/d_panda1.html": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgementnew.html": {
+   "docs": 630,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgementnew1.html": {
+   "docs": 308,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgementnew2.html": {
+   "docs": 348,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgementnew4.html": {
+   "docs": 189,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgementnew5.html": {
+   "docs": 88,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgementnew6.html": {
+   "docs": 161,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgementnew7.html": {
+   "docs": 80,
+   "last": "2026-12-27"
+  },
+  "http://aptel.gov.in/old_website/judgements.html": {
+   "docs": 218,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/archive-judges-s-rosters": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/archive-judges-s-rosters?page=1": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/archive-judges-s-rosters?page=2": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/judges-s-rosters": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=1": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=12": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=2": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=3": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=4": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=5": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=6": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=7": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates-archive?page=8": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=1": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=10": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=2": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=3": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=4": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=5": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=6": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=7": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=8": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/new-updates?page=9": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/upload-documents/list-finals-court-i-21122026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/upload-documents/list-finals-court-ii-21122026-1": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/upload-documents/short-matters-court-i-21122026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "http://www.aptel.gov.in/en/upload-documents/short-matters-court-ii-21122026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/acts": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/page/daily-orders-01082019-20082019": {
+   "docs": 367,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/page/daily-orders-16072019-22072019": {
+   "docs": 169,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/page/daily-orders-21082019-31082019": {
+   "docs": 273,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/page/daily-orders-23072019-31072019": {
+   "docs": 263,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/page/daily-orders-26062019-15072019": {
+   "docs": 326,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/upload-documents/list-finals-court-i-08122026": {
+   "docs": 1,
+   "last": "2026-12-20"
+  },
+  "https://aptel.gov.in/en/upload-documents/list-finals-court-i-21122026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/upload-documents/list-finals-court-ii-08122026": {
+   "docs": 1,
+   "last": "2026-12-20"
+  },
+  "https://aptel.gov.in/en/upload-documents/list-finals-court-ii-21122026-1": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/upload-documents/reconstitute-internal-complaint-committee-sexual-harassment-women-workplace": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/upload-documents/short-matters-court-i-08122026": {
+   "docs": 1,
+   "last": "2026-12-20"
+  },
+  "https://aptel.gov.in/en/upload-documents/short-matters-court-i-21122026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aptel.gov.in/en/upload-documents/short-matters-court-ii-08122026": {
+   "docs": 1,
+   "last": "2026-12-20"
+  },
+  "https://aptel.gov.in/en/upload-documents/short-matters-court-ii-21122026": {
+   "docs": 1,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://aptel.gov.in/en": 0
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "last_crawl": "2026-12-27T13:36:54.673873+00:00",
+ "last_deep": "2026-12-27T13:36:54.673873+00:00",
+ "productive": {
+  "https://erckerala.org/": {
+   "docs": 1157,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/acts": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/archives": {
+   "docs": 320,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/faqpage": {
+   "docs": 2,
+   "last": "2026-12-23"
+  },
+  "https://erckerala.org/internship": {
+   "docs": 9,
+   "last": "2026-12-23"
+  },
+  "https://erckerala.org/orderpage": {
+   "docs": 62,
+   "last": "2026-12-23"
+  },
+  "https://erckerala.org/other_documents": {
+   "docs": 49,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/petitionpage": {
+   "docs": 168,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/policies": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/pressrelease": {
+   "docs": 63,
+   "last": "2026-12-23"
+  },
+  "https://erckerala.org/quotations": {
+   "docs": 29,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/regulationspage": {
+   "docs": 239,
+   "last": "2026-12-23"
+  },
+  "https://erckerala.org/reports": {
+   "docs": 40,
+   "last": "2026-12-20"
+  },
+  "https://erckerala.org/scheduleofhearing": {
+   "docs": 37,
+   "last": "2026-12-23"
+  },
+  "https://erckerala.org/state_coordination": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://erckerala.org/stateadvisory": {
+   "docs": 4,
+   "last": "2026-12-27"
+  }
+ },
+ "render": "always",
+ "seed_fails": {
+  "https://www.erckerala.org": 0,
+  "https://www.erckerala.org/orderpage": 0
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "run": "2026-12-27 13:36 UTC",
+ "commissions": {
+  "cerc": {
+   "mode": "deep",
+   "pages_ok": 368,
+   "pages_failed": 32,
+   "rendered": 0,
+   "found_this_run": 28993,
+   "new": 128,
+   "processed": 1935,
+   "ocr": 97,
+   "failed": 62,
+   "errors": {
+    "fetch:http_404": 1,
+    "fetch:timeout": 61
+   },
+   "archive": {
+    "done": 5411,
+    "pending": 23918,
+    "duplicate": 13,
+    "failed": 67,
+    "skipped_old": 219
+   },
+   "queue": 23979,
+   "latest_order": "2026-12-24",
+   "seeds_failed": [],
+   "flags": [
+    "listing shows 16 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 99,
+    "with_petition": 91,
+    "with_text": 100
+   },
+   "lag_days_median": 185,
+   "listing_gaps": [
+    {
+     "page": "https://cercind.gov.in/Profile.html",
+     "expected": 16,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td style=\"text-align:center\">1 </td> <td>Shri A.R. Ramanathan </td> <td>August, 1998 - December, 2000 </td> </tr>",
+      "<tr> <td style=\"text-align:center\">2</td> <td>Shri D.P. Sinha </td> <td>August, 1998 - November, 2002 </td> </tr>",
+      "<tr> <td style=\"text-align:center\">3</td> <td>Shri G.S. Rajamani </td> <td>August, 1998 - July, 2003 </td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

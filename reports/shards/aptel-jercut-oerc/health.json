@@ -1,0 +1,171 @@
+{
+ "run": "2026-12-27 13:36 UTC",
+ "commissions": {
+  "aptel": {
+   "mode": "deep",
+   "pages_ok": 191,
+   "pages_failed": 6,
+   "rendered": 0,
+   "found_this_run": 29827,
+   "new": 14,
+   "processed": 408,
+   "ocr": 46,
+   "failed": 11,
+   "errors": {
+    "fetch:http_404": 2,
+    "crash": 9
+   },
+   "archive": {
+    "done": 936,
+    "pending": 28511,
+    "duplicate": 338,
+    "failed": 56
+   },
+   "queue": 28520,
+   "latest_order": "2026-12-21",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 12 rows, 0 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "TLS fallback used 893\u00d7"
+   ],
+   "quality": {
+    "with_date": 96,
+    "with_petition": 59,
+    "with_text": 99
+   },
+   "lag_days_median": 163,
+   "listing_gaps": [
+    {
+     "page": "http://aptel.gov.in/en/new-updates?page=5",
+     "expected": 15,
+     "found": 14,
+     "rows_without_link": [
+      "<tr> <td class=\"views-field views-field-counter\" headers=\"view-counter-table-column\">78 </td> <td class=\"views-field views-field-title\" headers=\"view-title-table-column\">Calendar 2023 </td> <td class=\"views-field views-field-field-upload-doc-date\" headers=\"view-field-upload-doc-date-table-column\">07/12/2022 </td> <td class=\"views-field views-field-nothing\" headers=\"view-nothing-table-column\"><div class=\"notification-view\"> <div class=\"tab-date\"> </div> </div> </td> </tr>"
+     ]
+    },
+    {
+     "page": "https://aptel.gov.in/en/page/previous-chairpersons-members-and-officers",
+     "expected": 12,
+     "found": 0,
+     "rows_without_link": [
+      "<tr><td>1</td><td>Shri Justice Anil Dev Singh</td><td>13.05.2005</td><td>12.05.2008</td></tr>",
+      "<tr><td>2</td><td>Shri Justice M. Karpaga Vinayagam</td><td>14.11.2008</td><td>13.11.2011</td></tr>",
+      "<tr><td>3</td><td>Shri Justice M. Karpaga Vinayagam</td><td>01.12.2011</td><td>30.11.2014</td></tr>"
+     ]
+    },
+    {
+     "page": "http://aptel.gov.in/en/circulars?page=11",
+     "expected": 15,
+     "found": 14,
+     "rows_without_link": [
+      "<tr> <td class=\"views-field views-field-counter\" headers=\"view-counter-table-column\">168 </td> <td class=\"views-field views-field-title\" headers=\"view-title-table-column\"> Registry Misc-2012 </td> <td class=\"views-field views-field-field-upload-doc-date\" headers=\"view-field-upload-doc-date-table-column\">01/01/1970 </td> <td class=\"views-field views-field-nothing\" headers=\"view-nothing-table-column\"><div class=\"notification-view\"> <div class=\"tab-date\"> </div> </div> </td> </tr>"
+     ]
+    },
+    {
+     "page": "http://www.aptel.gov.in/en/new-updates?page=5",
+     "expected": 15,
+     "found": 14,
+     "rows_without_link": [
+      "<tr> <td class=\"views-field views-field-counter\" headers=\"view-counter-table-column\">78 </td> <td class=\"views-field views-field-title\" headers=\"view-title-table-column\">Calendar 2023 </td> <td class=\"views-field views-field-field-upload-doc-date\" headers=\"view-field-upload-doc-date-table-column\">07/12/2022 </td> <td class=\"views-field views-field-nothing\" headers=\"view-nothing-table-column\"><div class=\"notification-view\"> <div class=\"tab-date\"> </div> </div> </td> </tr>"
+     ]
+    }
+   ]
+  },
+  "oerc": {
+   "mode": "deep",
+   "pages_ok": 53,
+   "pages_failed": 56,
+   "rendered": 0,
+   "found_this_run": 971,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 496,
+   "errors": {
+    "fetch:timeout": 496
+   },
+   "archive": {
+    "done": 633,
+    "failed": 530,
+    "duplicate": 209,
+    "skipped_old": 2,
+    "pending": 16
+   },
+   "queue": 512,
+   "latest_order": "2026-12-15",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 15 rows, 12 links captured"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 58,
+    "with_text": 98
+   },
+   "lag_days_median": 268,
+   "listing_gaps": [
+    {
+     "page": "https://orierc.org/ProceduralRegulations.aspx",
+     "expected": 15,
+     "found": 12,
+     "rows_without_link": [
+      "<tr> <td>10.</td> <td>Regulation for imposing fines and charge for non-compliance or isolation on part of generating companies, licensees, or other persons</td> <td><a href=\"http://www.orierc.org/Orders/regulations/fines.htm\" target=\"_blank\">Download</a></td> </tr>",
+      "<tr> <td>13.</td> <td>Commission's Grievance Handling Procedure</td> <td><a href=\"http://www.orierc.org/Orders/procedures/grievance.htm\" target=\"_blank\">Download</a></td> </tr>",
+      "<tr> <td>15.</td> <td>OERC (Method of Recruitment and Conditions of service of Officers and Staff) Regulations, 1997</td> <td><a href=\"http://www.orierc.org/Orders/regulations/service.htm\" target=\"_blank\">Download</a></td> </tr>"
+     ]
+    }
+   ]
+  },
+  "jercut": {
+   "mode": "deep",
+   "pages_ok": 90,
+   "pages_failed": 3,
+   "rendered": 0,
+   "found_this_run": 1609,
+   "new": 6,
+   "processed": 359,
+   "ocr": 114,
+   "failed": 4,
+   "errors": {
+    "crash": 2,
+    "fetch:http_404": 2
+   },
+   "archive": {
+    "done": 808,
+    "duplicate": 67,
+    "failed": 6,
+    "pending": 728
+   },
+   "queue": 730,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 21 rows, 15 links captured"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 79,
+    "with_text": 100
+   },
+   "lag_days_median": 211,
+   "listing_gaps": [
+    {
+     "page": "https://jercuts.gov.in/state_advisory_category/minutes-of-meeting/",
+     "expected": 21,
+     "found": 15,
+     "rows_without_link": [
+      "<tr> <td>9</td> <td>Minutes of the 13th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>",
+      "<tr> <td>10</td> <td>Minutes of the 12th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>",
+      "<tr> <td>11</td> <td>Minutes of the 11th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "run": "2026-12-27 13:36 UTC",
+ "commissions": {
+  "kserc": {
+   "mode": "deep",
+   "pages_ok": 43,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1732,
+   "new": 0,
+   "processed": 1610,
+   "ocr": 111,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1190,
+    "pending": 574,
+    "duplicate": 359
+   },
+   "queue": 574,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 21 rows, 4 links captured",
+    "listing shows 27 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 64,
+    "with_text": 100
+   },
+   "lag_days_median": 179,
+   "listing_gaps": [
+    {
+     "page": "https://erckerala.org/stateadvisory",
+     "expected": 21,
+     "found": 4,
+     "rows_without_link": [
+      "<tr><td>1</td><td>Chairman</td><td>Kerala State Electricity Regulatory Commmission</td><td>Ex officio Chairperson</td></tr>",
+      "<tr><td>2</td><td>Member</td><td>Kerala State Electricity Regulatory Commmission</td><td>Ex officio Member</td></tr>",
+      "<tr><td>3</td><td>Member</td><td>Kerala State Electricity Regulatory Commmission</td><td>Ex officio Member</td></tr>"
+     ]
+    },
+    {
+     "page": "https://erckerala.org/other-ercs",
+     "expected": 27,
+     "found": 0,
+     "rows_without_link": [
+      "<tr><td style=\"text-align: center;\">1</td><td><a href=\"https://cercind.gov.in/index.html\">Central Electricity Regulatory Commission</a></td></tr>",
+      "<tr><td style=\"text-align: center;\">2</td><td><a href=\"https://aperc.gov.in/\">Andhra Pradesh Electricity Regulatory Commission (APERC)</a></td></tr>",
+      "<tr><td style=\"text-align: center;\">3</td><td><a href=\"https://aerc.gov.in/\">Assam Electricity Regulatory Commission (AERC)</a></td></tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

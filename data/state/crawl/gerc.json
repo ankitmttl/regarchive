@@ -1,0 +1,599 @@
+{
+ "last_crawl": "2026-12-27T13:36:59.974256+00:00",
+ "last_deep": "2026-12-27T13:36:59.974256+00:00",
+ "productive": {
+  "https://gercin.org/about_us/annual_accounts": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/about_us/annual_accounts?page=2": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/about_us/annual_accounts?page=3": {
+   "docs": 12,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/about_us/annual_reports": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/about_us/annual_reports?page=2": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/about_us/annual_reports?page=3": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/about_us/regulation": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/act_rules/electricity": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ahmedabad/about_us_ombudsman": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/category/eyJpdiI6IjE4NTk5UkhJTFdLUlFPeFJnZWQ4M2c9PSIsInZhbHVlIjoiSTlPU2ZUWHpJY0EwT0dDek1MNFErUT09IiwibWFjIjoiMzlkMjg3YzcxYmRkOTg5MDlmNjFiYTlhNDYxYTBiZmE2YjEzMzhmMGQ1ZWZlMjIxNGVmOGU5MGMxZWQxNWEzNyIsInRhZyI6IiJ9": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/category/eyJpdiI6Ijd2ZEt5ME5USWZveHp5VmpwM2ZINXc9PSIsInZhbHVlIjoiL1VDd21OdVdTMURCQjNhaVF6OUJDQT09IiwibWFjIjoiNzhmMzUwNTRiYzk3OGFlMzNlMGUyMzNhMjEzMzNhMDJkNzdjMDhjOTllYjVhNTI0ZGNhNjc1ZDQxOTU3NjM0OSIsInRhZyI6IiJ9": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/category/eyJpdiI6IjhaV3p1VFp1bFRmY1g0Rjd3UFZJRFE9PSIsInZhbHVlIjoiSnpSOHVRZVFKYy91SVdEUlBBaGcydz09IiwibWFjIjoiYTM0ODM0NTY1MmM4YjhlM2IzY2Q5OWEwOGU3ZjUzZTcxZDFiOWJkN2IxZWVmY2UyZmM0Nzg4MWI5NjBjNTNkMiIsInRhZyI6IiJ9": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/category/eyJpdiI6Ik5iYWlEWUR6bDlzUXdpNVRxL3R5UHc9PSIsInZhbHVlIjoiVWRKOVEyU0JjK3pxWTZZejc1b2puQT09IiwibWFjIjoiODE5YTNkNDgzNDI2YmQ3NTg0NThiOTU2YjdlM2U4NWM0OWIxODcyYzU5ODQ1NjA3NjY3ZjMxYzlmZTRhYzA5MyIsInRhZyI6IiJ9": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/category/eyJpdiI6IlF5Y1BQL2dYRVl1R3lNYkVhVG0rZ1E9PSIsInZhbHVlIjoiSkhyNHRvQ092VTBHRjU2RHQ2N1V5UT09IiwibWFjIjoiZjVhNDRkYmZiNTg3NDY3YzdhN2I1OGE0N2FlZWY0ZTk5ZjMwMGM0ZmVhYTZiOGE1NmNjMTliODdlN2ZhYjI3ZSIsInRhZyI6IiJ9": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/category/eyJpdiI6IlVyWlJ2S0FzOXpMQ3pFV0YxU3dvZ3c9PSIsInZhbHVlIjoiV1lZQ3puS2pWRWpzZUk5c3NYdW8vQT09IiwibWFjIjoiYmE3Yzc3ODAzMzAyZTQwMjZlOWVkYWJkODBmNzE2YTI3MjcyYzljOTUxNmZjZjhhN2Y3NzEwZTA4N2RlMjRkNSIsInRhZyI6IiJ9": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/cgrf-ombudsman-reports": {
+   "docs": 38,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/electricity-ombudsman-reports-ahmedabad": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/electricity-ombudsman-reports-rajkot": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/electricityact-2003": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/ahmedabad": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/ahmedabad?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/ahmedabad?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/ahmedabad?page=4": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/rajkot": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/rajkot?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/rajkot?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/rajkot?page=4": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/rajkot?page=5": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/rajkot?page=6": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/ombudsman/rajkot?page=7": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=134": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=135": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=136": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=137": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=138": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=139": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=140": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=141": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=4": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=5": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=6": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=7": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=8": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_petition/judgement_orders?page=9": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_renewable_energy": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_renewable_energy?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_renewable_energy?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/orders_renewable_energy?page=4": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/other_orders": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/other_orders?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/other_orders?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/other_orders?page=4": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/other_orders?page=5": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/other_orders?page=6": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=25": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=26": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=27": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=28": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=29": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=30": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=31": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=32": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=4": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=5": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=6": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=7": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=8": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders/tariff_orders?page=9": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=376": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=377": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=378": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=379": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=380": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=381": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=382": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=383": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=384": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=385": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=386": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=387": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=4": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=5": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=6": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=7": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=8": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/orders_petition/daily_orders?page=9": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/rajkot/about_us_ombudsman_rj": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/codes_technical_regulations": {
+   "docs": 25,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/consumer_regulations": {
+   "docs": 35,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/discussion_papers": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/discussion_papers?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/discussion_papers?page=3": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/draft_regulations": {
+   "docs": 18,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/draft_regulations?page=2": {
+   "docs": 17,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/draft_regulations?page=3": {
+   "docs": 18,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/draft_regulations?page=4": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/draft_regulations?page=5": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/draft_regulations?page=6": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/draft_regulations?page=7": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/general_regulations": {
+   "docs": 12,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/licensing_regulations": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/market_development_regulations": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/re_regulations": {
+   "docs": 38,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/repealed_regulations": {
+   "docs": 23,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/repealed_regulations?page=2": {
+   "docs": 12,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulations/tariff_regulations": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_agenda": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_agenda?page=2": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_agenda?page=3": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_minutes": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_minutes?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_minutes?page=3": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_agenda": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_agenda?page=2": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_agenda?page=3": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_minutes": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_minutes?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_minutes?page=3": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_notification": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_agenda": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_agenda?page=2": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_minutes": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_minutes?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_minutes?page=3": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_notification": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/rims": {
+   "docs": 28,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/reliability_indices_state_owned_discoms": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/reliability_indices_state_owned_discoms?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/reliability_indices_state_owned_discoms?page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/reliability_indices_state_owned_discoms?page=4": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/reliability_indices_state_owned_discoms?page=5": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/reliability_indices_state_owned_discoms?page=6": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/reliability_indices_state_owned_discoms?page=7": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/sop/standard_of_performance": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/tariff_schedule": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://gercin.org/tariff_schedule?page=2": {
+   "docs": 5,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://gercin.org/news-category": 0,
+  "https://gercin.org/orders/orders_petition/judgement_orders": 0,
+  "https://gercin.org/orders/orders_renewable_energy": 0,
+  "https://gercin.org/orders/other_orders": 0,
+  "https://gercin.org/orders/tariff_orders": 0,
+  "https://gercin.org/orders_petition/daily_orders": 0,
+  "https://gercin.org/regulations/discussion_papers": 0,
+  "https://gercin.org/regulations/draft_regulations": 0,
+  "https://gercin.org/regulations/general_regulations": 0,
+  "https://gercin.org/regulations/market_development_regulations": 0,
+  "https://gercin.org/regulations/tariff_regulations": 0
+ }
+}

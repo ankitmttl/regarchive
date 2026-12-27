@@ -1,0 +1,128 @@
+{
+ "run": "2026-12-27 13:36 UTC",
+ "commissions": {
+  "uperc": {
+   "mode": "deep",
+   "pages_ok": 8,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 153,
+   "new": 50,
+   "processed": 16,
+   "ocr": 16,
+   "failed": 97,
+   "errors": {
+    "fetch:timeout": 97
+   },
+   "archive": {
+    "done": 14,
+    "failed": 100,
+    "pending": 42
+   },
+   "queue": 139,
+   "latest_order": "2026-12-24",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 64,
+    "with_text": 100
+   },
+   "lag_days_median": 24,
+   "listing_gaps": []
+  },
+  "berc": {
+   "mode": "deep",
+   "pages_ok": 399,
+   "pages_failed": 1,
+   "rendered": 30,
+   "found_this_run": 383,
+   "new": 380,
+   "processed": 87,
+   "ocr": 6,
+   "failed": 1,
+   "errors": {
+    "crash": 1
+   },
+   "archive": {
+    "done": 24,
+    "pending": 369,
+    "skipped_old": 1,
+    "failed": 1
+   },
+   "queue": 370,
+   "latest_order": "2026-12-09",
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=BERC (timeout)"
+   ],
+   "flags": [
+    "1 seed(s) failed",
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 88,
+    "with_petition": 50,
+    "with_text": 100
+   },
+   "lag_days_median": 55,
+   "listing_gaps": []
+  },
+  "apserc": {
+   "mode": "deep",
+   "pages_ok": 68,
+   "pages_failed": 0,
+   "rendered": 46,
+   "found_this_run": 485,
+   "new": 483,
+   "processed": 17,
+   "ocr": 13,
+   "failed": 1,
+   "errors": {
+    "crash": 1
+   },
+   "archive": {
+    "done": 7,
+    "pending": 475,
+    "failed": 1,
+    "skipped_old": 2
+   },
+   "queue": 476,
+   "latest_order": "2026-10-05",
+   "seeds_failed": [],
+   "flags": [
+    "listing shows 11 rows, 0 links captured",
+    "listing shows 12 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 0,
+    "with_text": 100
+   },
+   "lag_days_median": 332,
+   "listing_gaps": [
+    {
+     "page": "https://apserc.nic.in/sac.html",
+     "expected": 11,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Chairperson, APSERC</td> <td>Chairperson (Ex-Officio)</td> </tr>",
+      "<tr> <td>2</td> <td>Member (Law), APSERC</td> <td>Member (Ex-Officio)</td> </tr>",
+      "<tr> <td>3</td> <td>Secretary (Legal Metrology &amp; Consumer Affairs, Food &amp; Civil Supplies), Government of Arunachal Pradesh</td> <td>Member (Ex-Officio)</td> </tr>"
+     ]
+    },
+    {
+     "page": "https://apserc.nic.in/important_link.html",
+     "expected": 12,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td>1</td> <td><a class=\"clr\" href=\"http://www.forumofregulators.gov.in/\">Forum of Regulators(FOR)</a></td> </tr>",
+      "<tr> <td>2</td> <td><a class=\"clr\" href=\"http://www.cercind.gov.in/serc.html\">State Electricity Regulatory Commissions - Links</a></td> </tr>",
+      "<tr> <td>3</td> <td><a class=\"clr\" href=\"http://mnre.gov.in/\">Ministry of New and Renewable Energy</a></td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

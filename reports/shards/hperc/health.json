@@ -1,0 +1,82 @@
+{
+ "run": "2026-12-27 13:36 UTC",
+ "commissions": {
+  "hperc": {
+   "mode": "deep",
+   "pages_ok": 49,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 4571,
+   "new": 3,
+   "processed": 994,
+   "ocr": 292,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 2640,
+    "pending": 1798,
+    "duplicate": 15,
+    "skipped_old": 19,
+    "not_a_document": 97
+   },
+   "queue": 1798,
+   "latest_order": "2026-12-23",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 1218 rows, 902 links captured",
+    "listing shows 13 rows, 0 links captured",
+    "listing shows 13 rows, 0 links captured",
+    "listing shows 27 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 99,
+    "with_petition": 89,
+    "with_text": 100
+   },
+   "lag_days_median": 167,
+   "listing_gaps": [
+    {
+     "page": "https://hperc.org/hperc-all-orders/",
+     "expected": 1218,
+     "found": 902,
+     "rows_without_link": [
+      "<tr><td data-label=\"S No.\">1</td><td data-label=\"Case No.\"><a href=\"\">226/2026</a></td><td data-label=\"Description\"><a href=\"\">Before Hon\u2019ble HPERC in the Matter of HPSEB Ltd. and The Rajinder Singh Solar Power Project</a></td><td data-label=\"Date of Order\">17-12-2026</td></tr>",
+      "<tr><td data-label=\"S No.\">2</td><td data-label=\"Case No.\"><a href=\"\">225/2026</a></td><td data-label=\"Description\"><a href=\"\">Before Hon\u2019ble HPERC in the Matter of HPSEB Ltd. and The Narinder Singh Solar Power Project</a></td><td data-label=\"Date of Order\">17-12-2026</td></tr>",
+      "<tr><td data-label=\"S No.\">3</td><td data-label=\"Case No.\"><a href=\"\">224/2026</a></td><td data-label=\"Description\"><a href=\"\">Before Hon\u2019ble HPERC in the Matter of HPSEB Ltd. and The Sharda Solar Power Project</a></td><td data-label=\"Date of Order\">17-12-2026</td></tr>"
+     ]
+    },
+    {
+     "page": "https://hperc.org/list-of-key-staff/",
+     "expected": 13,
+     "found": 0,
+     "rows_without_link": [
+      "<tr class=\"row-2\"> <td class=\"column-1\">1</td><td class=\"column-2\">Sh. Pankaj Rai (IAS Rtd.), Chairman</td><td class=\"column-3\">+91-177-2627262<br/> +91-177-2622175</td><td class=\"column-4\">+91-9418039800</td> </tr>",
+      "<tr class=\"row-3\"> <td class=\"column-1\">2</td><td class=\"column-2\">Sh. Shashi Kant Joshi, Member</td><td class=\"column-3\">+91-177-2627262<br/> +91-177-2622175</td><td class=\"column-4\">+91-9418059846</td> </tr>",
+      "<tr class=\"row-4\"> <td class=\"column-1\">3</td><td class=\"column-2\">Sh. B.S.Kanwar, Spl. PS to Chairman</td><td class=\"column-3\">+91-177-2627262</td><td class=\"column-4\">+91-9418069569</td> </tr>"
+     ]
+    },
+    {
+     "page": "https://hperc.org/contact-us/",
+     "expected": 13,
+     "found": 0,
+     "rows_without_link": [
+      "<tr class=\"row-2\"> <td class=\"column-1\">1</td><td class=\"column-2\">Sh. Pankaj Rai (IAS Rtd.), Chairman</td><td class=\"column-3\">+91-177-2627262<br/> +91-177-2622175</td><td class=\"column-4\">+91-9418039800</td> </tr>",
+      "<tr class=\"row-3\"> <td class=\"column-1\">2</td><td class=\"column-2\">Sh. Shashi Kant Joshi, Member</td><td class=\"column-3\">+91-177-2627262<br/> +91-177-2622175</td><td class=\"column-4\">+91-9418059846</td> </tr>",
+      "<tr class=\"row-4\"> <td class=\"column-1\">3</td><td class=\"column-2\">Sh. B.S.Kanwar, Spl. PS to Chairman</td><td class=\"column-3\">+91-177-2627262</td><td class=\"column-4\">+91-9418069569</td> </tr>"
+     ]
+    },
+    {
+     "page": "https://hperc.org/other-links/",
+     "expected": 27,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td valign=\"top\">1.</td> <td valign=\"top\"><a href=\"http://www.cercind.gov.in/\" rel=\"noopener\" role=\"link\" target=\"_blank\">Central Electricity Regulatory Commission</a></td> </tr>",
+      "<tr> <td valign=\"top\">2.</td> <td valign=\"top\"><a href=\"http://www.aperc.gov.in/\" rel=\"noopener\" role=\"link\" target=\"_blank\">Andhra Pradesh Electricity Regulatory Commission</a></td> </tr>",
+      "<tr> <td valign=\"top\">3.</td> <td valign=\"top\"><a href=\"http://www.karnataka.gov.in/kerc/Pages/home.aspx\" rel=\"noopener\" role=\"link\" target=\"_blank\">Karnataka Electricity Regulatory Commission</a></td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

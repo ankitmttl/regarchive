@@ -1,0 +1,6 @@
+# Scraper health – 2026-12-27 13:36 UTC
+
+| Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | Parsed % date/petition/text | Lag days | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| gerc | deep | 220/0 | 1132 | 644 (10 OCR) | 724 | 660 | 2026-12-29 | 100/52/98 | 141 | listing shows 15 rows, 0 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 8 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 9 links captured; listing shows 18 rows, 0 links captured; listing shows 13 rows, 0 links captured; listing shows 10 rows, 9 links captured; listing shows 10 rows, 9 links captured; listing shows 10 rows, 8 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 9 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 8 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 0 links captured; TLS fallback used 1027× |
+| jercmm | deep | 37/1 | 2 | 2 (1 OCR) | 92 | 0 | 2026-12-18 | 96/3/100 | 217 | seeds unverified; listing shows 47 rows, 0 links captured |
