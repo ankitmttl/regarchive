@@ -1,0 +1,9 @@
+# MPERC – upcoming
+
+| Date | Time | Body | What | Source |
+|---|---|---|---|---|
+| 2027-01-19 |  | MPERC | MPERC hearing PETITION 66/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_66_2026_DO_01_12_2026.pdf) |
+| 2027-01-19 |  | MPERC | MPERC hearing PETITION 49/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_49_2026_DO_26_11_2026.pdf) |
+| 2027-03-31 |  | MPERC | MPERC: Tariff order expected |  |
+| 2027-04-01 |  | MPERC | MPERC: New tariff year begins |  |
+| 2027-11-30 |  | MPERC | MPERC: ARR / tariff petitions due |  |

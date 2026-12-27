@@ -1,0 +1,1257 @@
+{
+ "run": "2026-12-23 09:57 UTC",
+ "commissions": {
+  "cerc": {
+   "mode": "shallow",
+   "pages_ok": 77,
+   "pages_failed": 3,
+   "rendered": 0,
+   "found_this_run": 15309,
+   "new": 6,
+   "processed": 95,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 3946,
+    "pending": 5873,
+    "skipped_old": 19666,
+    "duplicate": 10,
+    "failed": 5
+   },
+   "queue": 5873,
+   "latest_order": "2026-12-21",
+   "seeds_failed": [],
+   "flags": [],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 92,
+    "with_text": 100
+   },
+   "lag_days_median": 198,
+   "listing_gaps": []
+  },
+  "aptel": {
+   "mode": "shallow",
+   "pages_ok": 72,
+   "pages_failed": 8,
+   "rendered": 0,
+   "found_this_run": 10340,
+   "new": 8,
+   "processed": 4,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 598,
+    "skipped_old": 28921,
+    "duplicate": 263,
+    "failed": 45
+   },
+   "queue": 0,
+   "latest_order": "2026-12-21",
+   "seeds_failed": [
+    "https://aptel.gov.in/en/upload-documents/list-finals-court-i-08122026 (http_404)",
+    "https://aptel.gov.in/en/upload-documents/list-finals-court-ii-08122026 (http_404)",
+    "https://aptel.gov.in/en/upload-documents/short-matters-court-i-08122026 (http_404)",
+    "https://aptel.gov.in/en/upload-documents/short-matters-court-ii-08122026 (http_404)"
+   ],
+   "flags": [
+    "4 seed(s) failed",
+    "seeds unverified",
+    "listing shows 31 rows, 29 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 15 rows, 13 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 15 rows, 13 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 15 rows, 14 links captured",
+    "listing shows 15 rows, 13 links captured",
+    "TLS fallback used 13\u00d7"
+   ],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 47,
+    "with_text": 99
+   },
+   "lag_days_median": 163,
+   "listing_gaps": [
+    {
+     "page": "http://aptel.gov.in/en/downloads",
+     "expected": 31,
+     "found": 29
+    },
+    {
+     "page": "http://aptel.gov.in/en/archive-judges-s-rosters",
+     "expected": 15,
+     "found": 14
+    },
+    {
+     "page": "http://aptel.gov.in/en/circulars?page=1",
+     "expected": 15,
+     "found": 14
+    },
+    {
+     "page": "http://aptel.gov.in/en/new-updates?page=4",
+     "expected": 15,
+     "found": 13
+    },
+    {
+     "page": "http://aptel.gov.in/en/new-updates?page=5",
+     "expected": 15,
+     "found": 14
+    },
+    {
+     "page": "http://aptel.gov.in/en/circulars?page=3",
+     "expected": 15,
+     "found": 13
+    },
+    {
+     "page": "http://aptel.gov.in/en/new-updates-archive?page=4",
+     "expected": 15,
+     "found": 14
+    },
+    {
+     "page": "http://aptel.gov.in/en/new-updates-archive?page=8",
+     "expected": 15,
+     "found": 14
+    },
+    {
+     "page": "http://aptel.gov.in/en/archive-circulars?page=1",
+     "expected": 15,
+     "found": 14
+    },
+    {
+     "page": "http://aptel.gov.in/en/circulars?page=11",
+     "expected": 15,
+     "found": 13
+    }
+   ]
+  },
+  "derc": {
+   "mode": "shallow",
+   "pages_ok": 79,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 1231,
+   "new": 5,
+   "processed": 6,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1288,
+    "skipped_old": 1738,
+    "duplicate": 59,
+    "failed": 8,
+    "not_a_document": 10,
+    "pending": 537
+   },
+   "queue": 537,
+   "latest_order": "2026-12-19",
+   "seeds_failed": [],
+   "flags": [
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured"
+   ],
+   "quality": {
+    "with_date": 95,
+    "with_petition": 66,
+    "with_text": 100
+   },
+   "lag_days_median": 213,
+   "listing_gaps": [
+    {
+     "page": "https://www.derc.gov.in/tarriff-orders?page=2",
+     "expected": 10,
+     "found": 9
+    },
+    {
+     "page": "https://www.derc.gov.in/tarriff-orders?page=5",
+     "expected": 10,
+     "found": 9
+    },
+    {
+     "page": "https://www.derc.gov.in/tarriff-orders?page=6",
+     "expected": 10,
+     "found": 9
+    }
+   ]
+  },
+  "gerc": {
+   "mode": "shallow",
+   "pages_ok": 24,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 365,
+   "new": 81,
+   "processed": 25,
+   "ocr": 0,
+   "failed": 1,
+   "errors": {
+    "fetch:connect": 1
+   },
+   "archive": {
+    "done": 141,
+    "skipped_old": 122,
+    "duplicate": 5,
+    "pending": 98,
+    "not_a_document": 12,
+    "failed": 1
+   },
+   "queue": 99,
+   "latest_order": "2026-12-22",
+   "seeds_failed": [],
+   "flags": [
+    "TLS fallback used 51\u00d7"
+   ],
+   "quality": {
+    "with_date": 99,
+    "with_petition": 43,
+    "with_text": 94
+   },
+   "lag_days_median": 141,
+   "listing_gaps": []
+  },
+  "tgerc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 2036,
+   "new": 789,
+   "processed": 21,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 259,
+    "skipped_old": 601,
+    "pending": 1171,
+    "failed": 4,
+    "duplicate": 1
+   },
+   "queue": 1171,
+   "latest_order": "2026-12-15",
+   "seeds_failed": [],
+   "flags": [
+    "listing shows 57 rows, 54 links captured",
+    "listing shows 38 rows, 32 links captured",
+    "listing shows 24 rows, 22 links captured",
+    "listing shows 711 rows, 351 links captured",
+    "listing shows 39 rows, 34 links captured",
+    "listing shows 24 rows, 13 links captured"
+   ],
+   "quality": {
+    "with_date": 95,
+    "with_petition": 71,
+    "with_text": 99
+   },
+   "lag_days_median": 169,
+   "listing_gaps": [
+    {
+     "page": "https://tgerc.telangana.gov.in/commissionorders2024.php",
+     "expected": 57,
+     "found": 54
+    },
+    {
+     "page": "https://tgerc.telangana.gov.in/final.php",
+     "expected": 38,
+     "found": 32
+    },
+    {
+     "page": "https://tgerc.telangana.gov.in/draft.php",
+     "expected": 24,
+     "found": 22
+    },
+    {
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/PMKUSUM%20COMP%20A%20GST%20IA%204%20in%20OP%20No%2024%20of%202020/comments%20and%20suggestions%20PMKUSUM%20COMP%20A%20GST.htm",
+     "expected": 711,
+     "found": 351
+    },
+    {
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/PPA/2025/amendment%20to%20model%20solar%20ppa-reg%20imported%20ene/OBJECTIONS/Objections%20on%20ppa.htm",
+     "expected": 39,
+     "found": 34
+    },
+    {
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/CESS/CESS%20OBJECTIONS.htm",
+     "expected": 24,
+     "found": 13
+    }
+   ]
+  },
+  "uperc": {
+   "mode": "shallow",
+   "pages_ok": 5,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 105,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 6,
+    "pending": 71,
+    "failed": 3,
+    "skipped_old": 26
+   },
+   "queue": 71,
+   "latest_order": "2026-12-01",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 17,
+    "with_text": 100
+   },
+   "lag_days_median": 76,
+   "listing_gaps": []
+  },
+  "rerc": {
+   "mode": "shallow",
+   "pages_ok": 21,
+   "pages_failed": 0,
+   "rendered": 2,
+   "found_this_run": 121,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 18,
+    "duplicate": 1,
+    "pending": 63,
+    "skipped_old": 36
+   },
+   "queue": 63,
+   "latest_order": "2023-01-31",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "only 11% have an order date \u2013 improve date parsing"
+   ],
+   "quality": {
+    "with_date": 11,
+    "with_petition": 0,
+    "with_text": 100
+   },
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "merc": {
+   "mode": "shallow",
+   "pages_ok": 1,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [
+    "https://merc.gov.in (robots)"
+   ],
+   "flags": [
+    "all pages failed (robots\u00d71)",
+    "1 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "kerc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1338,
+   "new": 317,
+   "processed": 1,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 91,
+    "pending": 720,
+    "skipped_old": 506,
+    "failed": 1,
+    "not_a_document": 20
+   },
+   "queue": 720,
+   "latest_order": "2026-12-01",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 27 rows, 15 links captured",
+    "TLS fallback used 8\u00d7"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 16,
+    "with_text": 100
+   },
+   "lag_days_median": 213,
+   "listing_gaps": [
+    {
+     "page": "https://kerc.karnataka.gov.in/28/draft-regulations/kn",
+     "expected": 27,
+     "found": 15
+    }
+   ]
+  },
+  "tnerc": {
+   "mode": "shallow",
+   "pages_ok": 26,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 784,
+   "new": 559,
+   "processed": 25,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 25,
+    "pending": 532,
+    "skipped_old": 225,
+    "duplicate": 2
+   },
+   "queue": 532,
+   "latest_order": "2026-12-23",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 45\u00d7"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 80,
+    "with_text": 96
+   },
+   "lag_days_median": 57,
+   "listing_gaps": []
+  },
+  "aperc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1368,
+   "new": 658,
+   "processed": 34,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 398,
+    "skipped_old": 345,
+    "duplicate": 29,
+    "failed": 1,
+    "pending": 598
+   },
+   "queue": 598,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 87,
+    "with_petition": 37,
+    "with_text": 89
+   },
+   "lag_days_median": 229,
+   "listing_gaps": []
+  },
+  "kserc": {
+   "mode": "shallow",
+   "pages_ok": 43,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 2053,
+   "new": 329,
+   "processed": 2,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 154,
+    "pending": 1524,
+    "skipped_old": 441,
+    "duplicate": 4
+   },
+   "queue": 1524,
+   "latest_order": "2026-11-23",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 692 rows, 283 links captured",
+    "listing shows 84 rows, 63 links captured"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 59,
+    "with_text": 98
+   },
+   "lag_days_median": 166,
+   "listing_gaps": [
+    {
+     "page": "https://erckerala.org/archives",
+     "expected": 692,
+     "found": 283
+    },
+    {
+     "page": "https://erckerala.org/pressrelease",
+     "expected": 84,
+     "found": 63
+    }
+   ]
+  },
+  "herc": {
+   "mode": "shallow",
+   "pages_ok": 0,
+   "pages_failed": 3,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 3,
+    "pending": 28,
+    "skipped_old": 69
+   },
+   "queue": 28,
+   "latest_order": "2023-01-30",
+   "seeds_failed": [
+    "https://herc.gov.in/CurrentYearOrders/1.aspx (timeout)",
+    "https://herc.gov.in/petition/1.aspx (timeout)",
+    "https://herc.gov.in/Regulation/1.aspx (timeout)"
+   ],
+   "flags": [
+    "site unreachable (timeout\u00d73) \u2013 possible geo-block: set the INDIA_PROXY secret",
+    "3 seed(s) failed",
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 67,
+    "with_text": 100
+   },
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "pserc": {
+   "mode": "shallow",
+   "pages_ok": 5,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 289,
+   "new": 289,
+   "processed": 95,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "pending": 194,
+    "done": 95
+   },
+   "queue": 194,
+   "latest_order": "2026-12-18",
+   "seeds_failed": [
+    "https://pserc.gov.in (connect)"
+   ],
+   "flags": [
+    "1 seed(s) failed",
+    "seeds unverified",
+    "listing shows 86 rows, 80 links captured",
+    "listing shows 59 rows, 54 links captured"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 100,
+    "with_text": 100
+   },
+   "lag_days_median": 182,
+   "listing_gaps": [
+    {
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2025.html",
+     "expected": 86,
+     "found": 80
+    },
+    {
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2026.html",
+     "expected": 59,
+     "found": 54
+    }
+   ]
+  },
+  "hperc": {
+   "mode": "shallow",
+   "pages_ok": 45,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 4531,
+   "new": 3,
+   "processed": 95,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 2059,
+    "pending": 1586,
+    "skipped_old": 859,
+    "duplicate": 9,
+    "not_a_document": 53
+   },
+   "queue": 1586,
+   "latest_order": "2026-12-21",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 59 rows, 51 links captured",
+    "listing shows 20 rows, 17 links captured"
+   ],
+   "quality": {
+    "with_date": 99,
+    "with_petition": 91,
+    "with_text": 100
+   },
+   "lag_days_median": 167,
+   "listing_gaps": [
+    {
+     "page": "https://hperc.org/archives/",
+     "expected": 59,
+     "found": 51
+    },
+    {
+     "page": "https://hperc.org/rpo-category/compliance-order/",
+     "expected": 20,
+     "found": 17
+    }
+   ]
+  },
+  "uerc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 2003,
+   "new": 0,
+   "processed": 1,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 238,
+    "failed": 1,
+    "skipped_old": 46,
+    "pending": 1716,
+    "duplicate": 2
+   },
+   "queue": 1716,
+   "latest_order": "2026-12-18",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 42,
+    "with_text": 100
+   },
+   "lag_days_median": 207,
+   "listing_gaps": []
+  },
+  "mperc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1919,
+   "new": 3,
+   "processed": 5,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1664,
+    "failed": 10,
+    "duplicate": 51,
+    "skipped_old": 890,
+    "pending": 1043
+   },
+   "queue": 1043,
+   "latest_order": "2026-12-18",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 84 rows, 52 links captured",
+    "listing shows 69 rows, 65 links captured",
+    "listing shows 28 rows, 26 links captured",
+    "listing shows 23 rows, 19 links captured",
+    "listing shows 56 rows, 23 links captured"
+   ],
+   "quality": {
+    "with_date": 92,
+    "with_petition": 60,
+    "with_text": 100
+   },
+   "lag_days_median": 163,
+   "listing_gaps": [
+    {
+     "page": "https://mperc.in/old_website/Orderpassed-eo-2023.htm",
+     "expected": 84,
+     "found": 52
+    },
+    {
+     "page": "https://mperc.in/petition?year=2021&status=Disposed",
+     "expected": 69,
+     "found": 65
+    },
+    {
+     "page": "https://mperc.in/page/other-orders-issued-by-the-commission",
+     "expected": 28,
+     "found": 26
+    },
+    {
+     "page": "https://mperc.in/page/annual-reports",
+     "expected": 23,
+     "found": 19
+    },
+    {
+     "page": "https://mperc.in/petition?year=2020&status=Disposed",
+     "expected": 56,
+     "found": 23
+    }
+   ]
+  },
+  "cserc": {
+   "mode": "shallow",
+   "pages_ok": 73,
+   "pages_failed": 7,
+   "rendered": 0,
+   "found_this_run": 1406,
+   "new": 349,
+   "processed": 1,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1157,
+    "pending": 548,
+    "duplicate": 218,
+    "skipped_old": 431,
+    "failed": 7,
+    "not_a_document": 22
+   },
+   "queue": 549,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 94 rows, 55 links captured",
+    "listing shows 36 rows, 27 links captured",
+    "listing shows 33 rows, 30 links captured",
+    "listing shows 32 rows, 27 links captured",
+    "listing shows 16 rows, 15 links captured",
+    "listing shows 112 rows, 9 links captured",
+    "listing shows 12 rows, 9 links captured",
+    "listing shows 33 rows, 25 links captured"
+   ],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 75,
+    "with_text": 99
+   },
+   "lag_days_median": 197,
+   "listing_gaps": [
+    {
+     "page": "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new",
+     "expected": 94,
+     "found": 55
+    },
+    {
+     "page": "https://cserc.gov.in/Welcome/consumer_affairs/6",
+     "expected": 36,
+     "found": 27
+    },
+    {
+     "page": "https://cserc.gov.in/Welcome/cgrf/1/184",
+     "expected": 33,
+     "found": 30
+    },
+    {
+     "page": "https://cserc.gov.in/Welcome/cgrf/1/186",
+     "expected": 32,
+     "found": 27
+    },
+    {
+     "page": "https://cserc.gov.in/Welcome/show_other_orders",
+     "expected": 16,
+     "found": 15
+    },
+    {
+     "page": "https://cserc.gov.in/Welcome/cgrf/1/185",
+     "expected": 112,
+     "found": 9
+    },
+    {
+     "page": "https://cserc.gov.in/Welcome/cgrf/1/354",
+     "expected": 12,
+     "found": 9
+    },
+    {
+     "page": "https://cserc.gov.in/Welcome/show_news",
+     "expected": 33,
+     "found": 25
+    }
+   ]
+  },
+  "oerc": {
+   "mode": "shallow",
+   "pages_ok": 56,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 1178,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 633,
+    "skipped_old": 472,
+    "failed": 34,
+    "duplicate": 209,
+    "pending": 42
+   },
+   "queue": 42,
+   "latest_order": "2026-12-15",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 23 rows, 12 links captured"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 58,
+    "with_text": 98
+   },
+   "lag_days_median": 268,
+   "listing_gaps": [
+    {
+     "page": "https://orierc.org/AnnualReport.aspx",
+     "expected": 23,
+     "found": 12
+    }
+   ]
+  },
+  "jserc": {
+   "mode": "shallow",
+   "pages_ok": 57,
+   "pages_failed": 23,
+   "rendered": 0,
+   "found_this_run": 2330,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1388,
+    "skipped_old": 1887,
+    "failed": 59,
+    "duplicate": 179,
+    "pending": 72,
+    "not_a_document": 5
+   },
+   "queue": 72,
+   "latest_order": "2026-12-11",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 2881 rows, 1306 links captured",
+    "listing shows 147 rows, 93 links captured",
+    "listing shows 132 rows, 105 links captured",
+    "listing shows 119 rows, 81 links captured"
+   ],
+   "quality": {
+    "with_date": 99,
+    "with_petition": 82,
+    "with_text": 99
+   },
+   "lag_days_median": 148,
+   "listing_gaps": [
+    {
+     "page": "https://jserc.org/dailyorder.aspx",
+     "expected": 2881,
+     "found": 1306
+    },
+    {
+     "page": "https://jserc.org/tariff.aspx",
+     "expected": 147,
+     "found": 93
+    },
+    {
+     "page": "https://jserc.org/publicnotice.aspx",
+     "expected": 132,
+     "found": 105
+    },
+    {
+     "page": "https://www.jserc.org/publicnotice.aspx",
+     "expected": 119,
+     "found": 81
+    }
+   ]
+  },
+  "berc": {
+   "mode": "shallow",
+   "pages_ok": 70,
+   "pages_failed": 0,
+   "rendered": 3,
+   "found_this_run": 12,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 8,
+    "skipped_old": 6
+   },
+   "queue": 0,
+   "latest_order": "2025-12-31",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "only 50% have an order date \u2013 improve date parsing"
+   ],
+   "quality": {
+    "with_date": 50,
+    "with_petition": 0,
+    "with_text": 100
+   },
+   "lag_days_median": 351,
+   "listing_gaps": []
+  },
+  "wberc": {
+   "mode": "shallow",
+   "pages_ok": 6,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 233,
+   "new": 3,
+   "processed": 2,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 99,
+    "skipped_old": 114,
+    "pending": 103,
+    "duplicate": 2
+   },
+   "queue": 103,
+   "latest_order": "2026-12-22",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 8\u00d7"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 73,
+    "with_text": 99
+   },
+   "lag_days_median": 129,
+   "listing_gaps": []
+  },
+  "aerc": {
+   "mode": "shallow",
+   "pages_ok": 7,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 160,
+   "new": 2,
+   "processed": 2,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 79,
+    "failed": 1,
+    "skipped_old": 38,
+    "duplicate": 3,
+    "pending": 39
+   },
+   "queue": 39,
+   "latest_order": "2026-12-17",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "only 76% have an order date \u2013 improve date parsing",
+    "TLS fallback used 10\u00d7"
+   ],
+   "quality": {
+    "with_date": 76,
+    "with_petition": 20,
+    "with_text": 96
+   },
+   "lag_days_median": 171,
+   "listing_gaps": []
+  },
+  "mserc": {
+   "mode": "shallow",
+   "pages_ok": 35,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 539,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 200,
+    "skipped_old": 263,
+    "failed": 11,
+    "pending": 62
+   },
+   "queue": 62,
+   "latest_order": "2026-12-11",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 92,
+    "with_petition": 36,
+    "with_text": 100
+   },
+   "lag_days_median": 182,
+   "listing_gaps": []
+  },
+  "terc": {
+   "mode": "shallow",
+   "pages_ok": 28,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 40,
+   "new": 2,
+   "processed": 2,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 26,
+    "skipped_old": 14
+   },
+   "queue": 0,
+   "latest_order": "2026-08-10",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 8 links captured"
+   ],
+   "quality": {
+    "with_date": 96,
+    "with_petition": 46,
+    "with_text": 100
+   },
+   "lag_days_median": 263,
+   "listing_gaps": [
+    {
+     "page": "https://terc.tripura.gov.in/gazette-notified-regulations",
+     "expected": 10,
+     "found": 9
+    },
+    {
+     "page": "https://terc.tripura.gov.in/draft-regulations",
+     "expected": 10,
+     "found": 8
+    }
+   ]
+  },
+  "nerc": {
+   "mode": "shallow",
+   "pages_ok": 3,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 42,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 4,
+   "errors": {
+    "fetch:http_5xx": 4
+   },
+   "archive": {
+    "done": 55,
+    "skipped_old": 72,
+    "duplicate": 1,
+    "failed": 6
+   },
+   "queue": 0,
+   "latest_order": "2026-09-17",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "only 56% have an order date \u2013 improve date parsing",
+    "only 69% have usable text \u2013 check OCR",
+    "TLS fallback used 3\u00d7"
+   ],
+   "quality": {
+    "with_date": 56,
+    "with_petition": 0,
+    "with_text": 69
+   },
+   "lag_days_median": 136,
+   "listing_gaps": []
+  },
+  "jercmm": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 90,
+    "failed": 2
+   },
+   "queue": 0,
+   "latest_order": "2026-10-09",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 3,
+    "with_text": 100
+   },
+   "lag_days_median": 217,
+   "listing_gaps": []
+  },
+  "jercut": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 766,
+    "duplicate": 30,
+    "failed": 2,
+    "skipped_old": 805
+   },
+   "queue": 0,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 92,
+    "with_petition": 78,
+    "with_text": 100
+   },
+   "lag_days_median": 211,
+   "listing_gaps": []
+  },
+  "sserc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "apserc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "jercjk": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  }
+ }
+}

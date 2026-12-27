@@ -1,0 +1,3630 @@
+{
+ "aerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://aerc.gov.in/": {
+    "docs": 38,
+    "last": "2026-12-23"
+   },
+   "https://aerc.gov.in/information/page-hearing-schedule": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://aerc.gov.in/pages/main/petitions": {
+    "docs": 83,
+    "last": "2026-12-23"
+   },
+   "https://aerc.gov.in/pages/sub/regulations": {
+    "docs": 15,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://aerc.gov.in": 0
+  }
+ },
+ "aperc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://aperc.gov.in/": {
+    "docs": 36,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Acts&Rules/Central": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Acts&Rules/State": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Annual_Reports": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Clarifications": {
+    "docs": 19,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Compendium_of_Regulations": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Filings/ARR_Filings": {
+    "docs": 51,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Filings/ARR_Filings?page=2": {
+    "docs": 27,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/GTCS": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Guidelines&Directions": {
+    "docs": 18,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Hearings/Hearing_Schedule": {
+    "docs": 19,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Hearings/Record_of_Proceedings": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Licences": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Load_forecast&Resource_Plan": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Orders/Commission_Orders": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Orders/R_and_C_orders": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Petitions_Data": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Practice_Directions": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Press_Releases": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Press_Releases?page=2": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Hearings": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=10": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=11": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=12": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=13": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=14": {
+    "docs": 44,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=15": {
+    "docs": 70,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=16": {
+    "docs": 34,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=17": {
+    "docs": 36,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=18": {
+    "docs": 79,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=19": {
+    "docs": 31,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=2": {
+    "docs": 63,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=20": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=3": {
+    "docs": 44,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=4": {
+    "docs": 45,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=5": {
+    "docs": 40,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=6": {
+    "docs": 43,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=7": {
+    "docs": 18,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=8": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Public_Notices?page=9": {
+    "docs": 31,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Consolidated_Regulations": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Draft_Regulations": {
+    "docs": 19,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Final_Regulations": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Individual_Regulations": {
+    "docs": 33,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=2": {
+    "docs": 37,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=3": {
+    "docs": 23,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=4": {
+    "docs": 33,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=5": {
+    "docs": 61,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Renewable_Energy/Orders": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Renewable_Energy/Regulations": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Repealed_Regulations": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/State_Advisory_Committee": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Tariff_Orders/Current_year_orders": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Tariff_Orders/Earlier_orders_(Year_wise)": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://aperc.gov.in/page/Tariff_Orders/Tariff_Schedule": {
+    "docs": 3,
+    "last": "2026-12-23"
+   }
+  },
+  "render": "always",
+  "seed_fails": {
+   "https://aperc.gov.in": 0
+  }
+ },
+ "apserc": {
+  "last_crawl": "2026-12-20T09:29:54.906045+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {},
+  "seed_fails": {}
+ },
+ "aptel": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "http://aptel.gov.in/en/archive-circulars": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/archive-circulars?page=1": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/archive-circulars?page=2": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/archive-judges-s-rosters": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/archive-judges-s-rosters?page=1": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/archive-judges-s-rosters?page=2": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/archive-statistics": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/calendars": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/circulars": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/circulars?page=1": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/circulars?page=11": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/circulars?page=12": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/circulars?page=2": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/circulars?page=3": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/downloads": {
+    "docs": 29,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/judges-s-rosters": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=1": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=12": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=2": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=3": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=4": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=5": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=6": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=7": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates-archive?page=8": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=1": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=10": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=2": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=3": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=4": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=5": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=6": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=7": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=8": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/new-updates?page=9": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/page/committees": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/en/statistics": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/Dailyorder19.html": {
+    "docs": 3162,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/Dailyorder2018.html": {
+    "docs": 6076,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/Freshcase2019.html": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/Judgesroster2017.html": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/d_panda1.html": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/judgementnew1.html": {
+    "docs": 308,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/judgementnew6.html": {
+    "docs": 161,
+    "last": "2026-12-23"
+   },
+   "http://aptel.gov.in/old_website/judgementnew7.html": {
+    "docs": 80,
+    "last": "2026-12-23"
+   },
+   "https://aptel.gov.in/en/acts": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://aptel.gov.in/en/upload-documents/list-finals-court-i-08122026": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://aptel.gov.in/en/upload-documents/list-finals-court-i-21122026": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://aptel.gov.in/en/upload-documents/list-finals-court-ii-08122026": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://aptel.gov.in/en/upload-documents/list-finals-court-ii-21122026-1": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://aptel.gov.in/en/upload-documents/reconstitute-internal-complaint-committee-sexual-harassment-women-workplace": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://aptel.gov.in/en/upload-documents/short-matters-court-i-08122026": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://aptel.gov.in/en/upload-documents/short-matters-court-i-21122026": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://aptel.gov.in/en/upload-documents/short-matters-court-ii-08122026": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://aptel.gov.in/en/upload-documents/short-matters-court-ii-21122026": {
+    "docs": 1,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://aptel.gov.in/en": 0
+  }
+ },
+ "berc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://berc.co.in/annual-report": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://berc.co.in/others/advisory-committee": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://berc.co.in/others/co-ordination-forum": {
+    "docs": 1,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://berc.co.in": 0
+  }
+ },
+ "cerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://cercind.gov.in/2009/Whats-New/tariff-pdf/appendix-I.htm": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Comment-1-SM-2026.html": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Comment-11-SM-2026.html": {
+    "docs": 35,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Comment-5-SM-2026.html": {
+    "docs": 43,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Comments-13SM2026.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Current_reg.html": {
+    "docs": 670,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Draft_reg.html": {
+    "docs": 457,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Presentation-1-SM-2026.html": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Presentation-11-SM-2026.html": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Presentation-5-SM-2026.html": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Presentation-DCM-3rd-Amnd.html": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Presentation-DSM(1stAM)2024.html": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Presentation-GNA-4th-Amnd.html": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/RO.html": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Rop08.html": {
+    "docs": 52,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Rop09.html": {
+    "docs": 224,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Rop10.html": {
+    "docs": 208,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Rop11.html": {
+    "docs": 231,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Rop12.html": {
+    "docs": 300,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Rop13.html": {
+    "docs": 391,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Rop14.html": {
+    "docs": 473,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Sched_hear.html": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Suppiment-Comments-SISTC-5th-Amnd.html": {
+    "docs": 26,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/Suppiment-PPT-SISTC-5th-Amnd.html": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/comments-4thAmp_sharing2024.html": {
+    "docs": 40,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/comments-AC(5rdAM)2024.html": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/comments-CB(1stAM)2024.html": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/comments-CBTE(2nd-amnd)2024.html": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/comments-CCC2024.html": {
+    "docs": 36,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/comments-DSM(1stAM)2024.html": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/persentation-4thAmp_sharing2024.html": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/persentation-IECG-2nd.html": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/presentation-13SM2026.html": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/presentation-CCC2024.html": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/presentation-SISTC-5th-Amnd.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/presentations-GNA-4EMA.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/public.html": {
+    "docs": 35,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_orders.html": {
+    "docs": 653,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_orders2023.html": {
+    "docs": 574,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_orders2024.html": {
+    "docs": 558,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_orders2025.html": {
+    "docs": 718,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2017.html": {
+    "docs": 454,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2018.html": {
+    "docs": 770,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2019.html": {
+    "docs": 932,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2020.html": {
+    "docs": 534,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2021.html": {
+    "docs": 987,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2022.html": {
+    "docs": 1003,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2023.html": {
+    "docs": 1337,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2024.html": {
+    "docs": 1356,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/recent_rops2025.html": {
+    "docs": 1914,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/sch_2019.html": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/sch_2020.html": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/sch_2021.html": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/sch_2022.html": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/sch_2023.html": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/sch_2024.html": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://cercind.gov.in/sch_2025.html": {
+    "docs": 24,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://cercind.gov.in/Current_reg.html": 0,
+   "https://cercind.gov.in/Draft_reg.html": 0,
+   "https://cercind.gov.in/Sched_hear.html": 0,
+   "https://cercind.gov.in/Technical_Validation.html": 0,
+   "https://cercind.gov.in/public.html": 0,
+   "https://cercind.gov.in/recent_orders.html": 0,
+   "https://cercind.gov.in/recent_orders2023.html": 0,
+   "https://cercind.gov.in/recent_orders2024.html": 0,
+   "https://cercind.gov.in/recent_orders2025.html": 0,
+   "https://cercind.gov.in/recent_orders2026.html": 0,
+   "https://cercind.gov.in/record_proceeding.html": 0,
+   "https://cercind.gov.in/sch_2023.html": 0,
+   "https://cercind.gov.in/sch_2024.html": 0,
+   "https://cercind.gov.in/sch_2025.html": 0,
+   "https://cercind.gov.in/sch_2026.html": 0
+  }
+ },
+ "cserc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://cserc.gov.in/": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/Petition_fees": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/about_us/1": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/cgrf/1/184": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/cgrf/1/185": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/cgrf/1/186": {
+    "docs": 27,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/cgrf/1/348": {
+    "docs": 27,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/cgrf/1/349": {
+    "docs": 155,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/cgrf/1/350": {
+    "docs": 23,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/cgrf/1/354": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/consumer_affairs/6": {
+    "docs": 34,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/01-07-2026_1782901314.pdf/1/428/56/15": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/01-07-2026_17829013141.pdf/2/428/56/15": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/01-08-2026_1785558419.pdf/1/438/3/15": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/08-07-2026_17834963391.pdf/2/429/30/19": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/08-07-2026_1783496545.pdf/1/430/61/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/08-10-2026_1791454243.pdf/1/458/3/0": {
+    "docs": 1,
+    "last": "2026-12-19"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/08-12-2026_17967106371.pdf/2/463//": {
+    "docs": 1,
+    "last": "2026-12-19"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/10-04-2026_1775803582.pdf/1/413/11/10": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/10-04-2026_17758035821.pdf/2/413/11/10": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/11-02-2026_1770796709.pdf/1/409/16/6": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/11-02-2026_1770819311.pdf/1/408/70/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/11-09-2026_1789126839.pdf/1/444/2/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/11-09-2026_1789126871.pdf/1/445/3/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/11-12-2026_1796986164.pdf/1/464//": {
+    "docs": 1,
+    "last": "2026-12-19"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/11-12-2026_1796986219.pdf/1/465//": {
+    "docs": 1,
+    "last": "2026-12-19"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/12-03-2026_17733048271.pdf/2/411/33/43": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/12-03-2026_1773316265.pdf/1/412/31/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/13-02-2026_1770975958.pdf/1/410/11/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/13-05-2026_1778674628.pdf/1/424/30/52": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/13-05-2026_17786746281.pdf/2/424/30/52": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/14-12-2026_1797247468.pdf/1/466//": {
+    "docs": 1,
+    "last": "2026-12-19"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/17-12-2026_1797504029.pdf/1/467//": {
+    "docs": 1,
+    "last": "2026-12-19"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/1786363689.pdf/2/439/9/37": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/1786969079.pdf/2/436/4/25": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/1786969556.pdf/2/437/9/16": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/18-06-2026_1781778748.pdf/1/426/30/36": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/18-06-2026_17817787481.pdf/2/426/30/36": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/20-08-2026_17872246871.pdf/2/440/5/16": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/21-07-2026_1784630564.pdf/1/431/44/22": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/21-07-2026_17846305641.pdf/2/431/44/22": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/21-07-2026_17846306761.pdf/2/432/19/12": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/22-01-2026_17690851711.pdf/2/402/54/29": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/22-01-2026_17690856411.pdf/2/403/37/19": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/22-09-2026_1790078184.pdf/1/446/5/22": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/22-09-2026_17900781841.pdf/2/446/5/22": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/23-06-2026_1782215492.pdf/1/427/52/15": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/23-06-2026_17822154921.pdf/2/427/52/15": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/25-08-2026_1787669160.pdf/1/442/6/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/29-07-2026_1785325049.pdf/1/433/69/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/29-07-2026_1785325148.pdf/1/434/36/0": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/29-07-2026_1785325415.pdf/1/436/4/25": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/29-07-2026_1785325490.pdf/1/437/9/16": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/news_list_download/./upload_news/30-09-2026_1790735912.pdf/1/447/2/0": {
+    "docs": 1,
+    "last": "2026-12-19"
+   },
+   "https://cserc.gov.in/Welcome/show_acts": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/show_news": {
+    "docs": 39,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/show_news_archive": {
+    "docs": 462,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/show_notified_regulation": {
+    "docs": 245,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new": {
+    "docs": 72,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/show_other_orders": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://cserc.gov.in/Welcome/show_tariff_orders": {
+    "docs": 56,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://cserc.gov.in": 0
+  }
+ },
+ "derc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://www.derc.gov.in/act-rule-policies/act/delhi-electricity-reforms-act-2000": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/act-rule-policies/act/electricity-act-2003": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions": {
+    "docs": 212,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=1": {
+    "docs": 82,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=2": {
+    "docs": 41,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=3": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=4": {
+    "docs": 19,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=5": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=6": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=7": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/general-order": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/general-order/archive": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/general-order?page=1": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order/archive": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=1": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=10": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=2": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=3": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=4": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=5": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=6": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=7": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=8": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order?page=9": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order/archive": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=1": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=2": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=28": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=29": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=3": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=4": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=5": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=6": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=7": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order?page=8": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/final-order": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/final-order/archive": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/interim-order": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/interim-order/archive": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/consumers-corner/general-notices": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/notices/gazette-notifications": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/notices/press-release": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/notices/public-notice": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/notices/public-notice?page=1": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/notices/public-notice?page=2": {
+    "docs": 12,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/notices/statutory-advice": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=1": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=11": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=2": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=3": {
+    "docs": 12,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=4": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=5": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=6": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=7": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/derc-Regulations?page=8": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/draft-regulations": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/draft-regulations?page=1": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/draft-regulations?page=2": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/draft-regulations?page=3": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/draft-regulations?page=4": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/draft-regulations?page=5": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/regulations/repealed-regulations": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/supply-code-%26-performance-standards/orders": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/supply-code-%26-performance-standards/regulations": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=1": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=13": {
+    "docs": 5,
+    "last": "2026-12-20"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=2": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=3": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=4": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=5": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=6": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=7": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://www.derc.gov.in/tarriff-orders?page=8": {
+    "docs": 20,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://www.derc.gov.in/arr-true-up-myt-petitions": 0,
+   "https://www.derc.gov.in/commissions-proceedings-orders/general-order": 0,
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order": 0,
+   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order": 0,
+   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/final-order": 0,
+   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/interim-order": 0,
+   "https://www.derc.gov.in/notices/public-notice": 0,
+   "https://www.derc.gov.in/regulations/derc-Regulations": 0,
+   "https://www.derc.gov.in/regulations/draft-regulations": 0,
+   "https://www.derc.gov.in/tarriff-orders": 0
+  }
+ },
+ "gerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://gercin.org/orders/orders_petition/judgement_orders": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/orders/orders_renewable_energy": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/orders/other_orders": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/orders/tariff_orders": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/orders_petition/daily_orders": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/codes_technical_regulations": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/consumer_regulations": {
+    "docs": 35,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/discussion_papers": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/draft_regulations": {
+    "docs": 18,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/general_regulations": {
+    "docs": 12,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/licensing_regulations": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/market_development_regulations": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/re_regulations": {
+    "docs": 38,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/repealed_regulations": {
+    "docs": 23,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulations/tariff_regulations": {
+    "docs": 19,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_agenda": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_minutes": {
+    "docs": 10,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://gercin.org/news-category": 0,
+   "https://gercin.org/orders/orders_petition/judgement_orders": 0,
+   "https://gercin.org/orders/orders_renewable_energy": 0,
+   "https://gercin.org/orders/other_orders": 0,
+   "https://gercin.org/orders/tariff_orders": 0,
+   "https://gercin.org/orders_petition/daily_orders": 0,
+   "https://gercin.org/regulations/discussion_papers": 0,
+   "https://gercin.org/regulations/draft_regulations": 0,
+   "https://gercin.org/regulations/general_regulations": 0,
+   "https://gercin.org/regulations/market_development_regulations": 0,
+   "https://gercin.org/regulations/tariff_regulations": 0
+  }
+ },
+ "herc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {}
+ },
+ "hperc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://hperc.org/": {
+    "docs": 36,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/annual-reports/": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/archives/": {
+    "docs": 51,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/cc_category/hearing-list/": {
+    "docs": 93,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/cc_category/judgement-order/": {
+    "docs": 483,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/consumers-corner/": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/current-year-daily/": {
+    "docs": 156,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/daily-orders-2/": {
+    "docs": 1854,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/filing-procedure/": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/nabl-accredited-laboratories/": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/national-electricity-policy/": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/order_type/distribution/": {
+    "docs": 38,
+    "last": "2026-12-18"
+   },
+   "https://hperc.org/order_type/generation/": {
+    "docs": 20,
+    "last": "2026-12-18"
+   },
+   "https://hperc.org/order_type/renewable-energy/": {
+    "docs": 34,
+    "last": "2026-12-18"
+   },
+   "https://hperc.org/order_type/sldc/": {
+    "docs": 5,
+    "last": "2026-12-18"
+   },
+   "https://hperc.org/order_type/transmission/": {
+    "docs": 32,
+    "last": "2026-12-18"
+   },
+   "https://hperc.org/previous-year-daily/": {
+    "docs": 1057,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/public-notices/": {
+    "docs": 175,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/rpo-category/compliance-order/": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/rule_regulationtype/current/": {
+    "docs": 227,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/rule_regulationtype/draft/": {
+    "docs": 96,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/rule_regulationtype/mop/": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/rule_regulationtype/repealed/": {
+    "docs": 135,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/whats-new/": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/wp-content/uploads/file/20230508020558-2023.1": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://hperc.org/wp-content/uploads/file/20250121100111-2025.B%20Tools": {
+    "docs": 1,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://hperc.org": 0
+  }
+ },
+ "jercjk": {
+  "last_crawl": "2026-12-20T09:29:54.906045+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {},
+  "seed_fails": {}
+ },
+ "jercmm": {
+  "last_crawl": "2026-12-20T09:29:54.906045+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://mnerc.mn.gov.in/annual-report/": {
+    "docs": 14,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/constitution-of-state-advisory-committee-and-its-functions-regulations-2010/": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/electricity-ombudsman-regulations-2010/": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/electricity-supply-code-regulations-2013/": {
+    "docs": 20,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/fees-fines-and-charges-regulations-2010/": {
+    "docs": 4,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/grid-code-regulations-2010/": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/meeting-minutes/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/metering-for-grid-connected-re-regulations-2016/": {
+    "docs": 6,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/public-hearing-notice-fy-26-27/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/public-notice-for-objections-or-suggestions-of-the-draft-manipur-electricity-regulatory-commission-electricity-supply-code-nineteenth-amendment-regulation-2026/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/public-notice-for-objections-or-suggestions-of-the-draft-manipur-electricity-regulatory-commission-framework-for-resource-adequacy-regulation-2026/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/public-notice-for-objections-or-suggestions-of-the-draft-manipur-electricity-regulatory-commission-grid-interactive-distributed-renewable-energy-sources-regulation-2026/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/regulations/": {
+    "docs": 25,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/reliability-indices-targets-for-manipur-for-system-average-interruption-duration-index-saidi-and-system-average-interruption-frequency-index-saifi/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/renewable-purchase-obligation-and-its-compliance-regulations-2010/": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/standard-of-performance-for-distribution-and-transmission-licensees-regulations-2014/": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/state-advisory-committee-for-the-state-of-manipur-2026/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/tariff-order-mspcl/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/tariff-order-mspdcl/": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://mnerc.mn.gov.in/terms-and-conditions-for-tariff-determination-from-renewable-energy-sources-regulations-2010/": {
+    "docs": 3,
+    "last": "2026-12-20"
+   }
+  },
+  "retired": [
+   "http://www.jerc.mizoram.gov.in"
+  ],
+  "seed_fails": {
+   "http://www.jerc.mizoram.gov.in": 3,
+   "https://mnerc.mn.gov.in": 0
+  }
+ },
+ "jercut": {
+  "last_crawl": "2026-12-20T09:29:54.906045+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://jercuts.gov.in/": {
+    "docs": 44,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/annual-reports/": {
+    "docs": 18,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/cgrf-progress-reports/": {
+    "docs": 7,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/current-regulation/": {
+    "docs": 59,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/electricity-consumer-rights/": {
+    "docs": 1,
+    "last": "2026-12-18"
+   },
+   "https://jercuts.gov.in/electricity-ombudsman/": {
+    "docs": 231,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/electricity-supply-code/": {
+    "docs": 4,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/interim-order/": {
+    "docs": 92,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category/andaman_nicobar/": {
+    "docs": 20,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category/chandigarh/": {
+    "docs": 25,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category/dadra_nagar_haveli/": {
+    "docs": 37,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category/daman_diu/": {
+    "docs": 18,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category/goa/": {
+    "docs": 21,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category/lakshadweep/": {
+    "docs": 18,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category/puducherry/": {
+    "docs": 40,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_misc/ord_misc_andaman_nico/": {
+    "docs": 84,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_misc/ord_misc_chandigarh/": {
+    "docs": 47,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_misc/ord_misc_dadra_haveli/": {
+    "docs": 83,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_misc/ord_misc_daman_diu/": {
+    "docs": 22,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_misc/ord_misc_goa/": {
+    "docs": 44,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_misc/ord_misc_lakshadweep/": {
+    "docs": 8,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_misc/ord_misc_puducheery/": {
+    "docs": 49,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_ppa/ord_ppa_chandigarh/": {
+    "docs": 26,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_ppa/ord_ppa_dadra_haveli/": {
+    "docs": 35,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_ppa/ord_ppa_daman_diu/": {
+    "docs": 8,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_ppa/ord_ppa_goa/": {
+    "docs": 15,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_ppa/ord_ppa_lakshadweep/": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_ppa/ord_ppa_puducherry/": {
+    "docs": 19,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/order_category_ppa/order_ppa_andaman_nico/": {
+    "docs": 52,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/petitions_category/aptel-petitions/": {
+    "docs": 99,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/petitions_category/jerc_petitions/": {
+    "docs": 203,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/public_notice_category/general/": {
+    "docs": 29,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/regulations_catagory/consolidated_regulations/": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/regulations_catagory/draft_regulations/": {
+    "docs": 26,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/regulations_catagory/repealed/": {
+    "docs": 6,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/standard-of-performance/": {
+    "docs": 6,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/state_advisory_category/minutes-of-meeting/": {
+    "docs": 14,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/state_advisory_category/sac/": {
+    "docs": 3,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/suo-moto/": {
+    "docs": 63,
+    "last": "2026-12-20"
+   },
+   "https://jercuts.gov.in/territory-wise-brief/": {
+    "docs": 7,
+    "last": "2026-12-20"
+   }
+  },
+  "seed_fails": {
+   "https://jercuts.gov.in": 0
+  }
+ },
+ "jserc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://jserc.org/": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/aboutus.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/annualreports1.aspx": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/dailyorder.aspx": {
+    "docs": 1331,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/dailyorder_2019.aspx": {
+    "docs": 110,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/hc_orders.html": {
+    "docs": 54,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/important_informations.html": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/interim_orders1.html": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/licensing.aspx": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/publicnotice.aspx": {
+    "docs": 134,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/tariff.aspx": {
+    "docs": 176,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/tariff_jseb03_04.html": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/tariff_jseb06_07.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/tariff_tsll05_06.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://jserc.org/tariff_tvnl05_06.html": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/aboutus.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/annualreports1.aspx": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/hc_orders.html": {
+    "docs": 54,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/interim_orders1.html": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/licensing.aspx": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/publicnotice.aspx": {
+    "docs": 108,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/tariff.aspx": {
+    "docs": 138,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/tariff_jseb03_04.html": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/tariff_jseb06_07.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/tariff_tsll05_06.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://www.jserc.org/tariff_tvnl05_06.html": {
+    "docs": 7,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://jserc.org": 0
+  }
+ },
+ "kerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://kerc.karnataka.gov.in/": {
+    "docs": 63,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/102/tariff-order-2006/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/103/tariff-order-2005/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/133/tariff-order-2024/kn": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/137/petitions-data-2024/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/138/active-petitions-/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/139/sine-die-petitions/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/140/petitions-disposed/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/142/current-guidelines/en": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/143/tariff-order-2025/en": {
+    "docs": 29,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/144/petition-disposed-2025/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/145/disposed-petition-year-wise/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/146/petition-data-2025/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/147/annual-performance-review-2025/kn": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/147/annual-performance-review-2026/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/148/petition-data-2026/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/149/petition-disposed-in-2026/en": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/150/transmission-licensee-petition/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/20/head-office/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/27/regulations/en": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/27/regulations/kn": {
+    "docs": 168,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/28/draft-regulations/kn": {
+    "docs": 28,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/29/repealed-regulations/kn": {
+    "docs": 51,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/32/about-us/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/33/chairman-and-members/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/34/retired-chairman-members-and-secretaries/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/35/officers/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/36/advisory-committee/kn": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/37/annual-report/kn": {
+    "docs": 52,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/38/annual-accounts/kn": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/39/reliability-index/kn": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/41/fuel-cost-adjustment-charges-%28fac%29/en": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/41/fuel-cost-adjustment-charges-%28fac%29/kn": {
+    "docs": 49,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/42/miscellaneous-orders/kn": {
+    "docs": 135,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/48/discussion-papers/kn": {
+    "docs": 31,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/49/ombudsman-orders/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/50/regulations/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/51/reform-efforts/kn": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/52/license/kn": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/57/tariff-orders-2012/en": {
+    "docs": 19,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/59/tariff-orders-2011/en": {
+    "docs": 12,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/60/tariff-orders-2013/en": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/61/tariff-order-2014/en": {
+    "docs": 28,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/62/tariff-order-2015/en": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/63/tariff-order-2016/en": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/64/tariff-order-2017/en": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/65/tariff-order-2018/en": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/66/tariff-order-2019/en": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/67/tariff-order-2020/en": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/68/tariff-order-2021/en": {
+    "docs": 31,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/69/tariff-order-2022/en": {
+    "docs": 26,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/70/court-orders/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/73/generic-tariff-orders/kn": {
+    "docs": 82,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/76/public-hearing-notice/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/79/court-hearing-notices/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/84/tariff-order-2023/en": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/86/tariff-orders-2010/en": {
+    "docs": 42,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/87/tariff-orders-2009/en": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/88/tariff-orders-2008/en": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/96/tariff-order/Kn": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/events/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://kerc.karnataka.gov.in/new-page/Regulations%20kannada/kn": {
+    "docs": 5,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://kerc.karnataka.gov.in": 0
+  }
+ },
+ "kserc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://erckerala.org/": {
+    "docs": 1095,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/acts": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/archives": {
+    "docs": 320,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/faqpage": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/internship": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/orderpage": {
+    "docs": 62,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/other_documents": {
+    "docs": 49,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/petitionpage": {
+    "docs": 168,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/policies": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/pressrelease": {
+    "docs": 63,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/quotations": {
+    "docs": 29,
+    "last": "2026-12-20"
+   },
+   "https://erckerala.org/regulationspage": {
+    "docs": 239,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/reports": {
+    "docs": 40,
+    "last": "2026-12-20"
+   },
+   "https://erckerala.org/scheduleofhearing": {
+    "docs": 37,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/state_coordination": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://erckerala.org/stateadvisory": {
+    "docs": 4,
+    "last": "2026-12-23"
+   }
+  },
+  "render": "always",
+  "seed_fails": {
+   "https://www.erckerala.org": 0,
+   "https://www.erckerala.org/orderpage": 0
+  }
+ },
+ "merc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {}
+ },
+ "mperc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "http://mperc.in/old_website/": {
+    "docs": 42,
+    "last": "2026-12-23"
+   },
+   "http://mperc.in/page/e-filing": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/": {
+    "docs": 26,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/eo_orders": {
+    "docs": 51,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/old_website/Orderpassed-eo-2023.htm": {
+    "docs": 351,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/old_website/Tariff-order-page.htm": {
+    "docs": 22,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/about-mp-power-sector-2": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/acts-and-rules-2": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/annual-reports": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/archive-of-publication-of-achievements-of-distribution-performance-standards": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/bidding-guidelines-under-section-63": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/consumer-literacy-advocacy-2": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/daily-orders-issued-by-electricity-ombudsman": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/distribution-tariff-orders": {
+    "docs": 35,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/electricity-ombudsman-hearing-schedule-2": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/format-for-representation-before-electricity-ombudsman": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/formation-2": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/generation-tariff-orders-2": {
+    "docs": 40,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/grievances-redressal-forum": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/guidelines-issued-by-the-commission": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/manual-of-procedure-for-handling-consumers-complaints": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/mp-electricity-supply-code-2021": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/mpidc-mohasa-babai-tariff-orders-2": {
+    "docs": 2,
+    "last": "2026-12-19"
+   },
+   "https://mperc.in/page/mpidc-pithampur-tariff-orders": {
+    "docs": 19,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/orders-in-smpno-45-2024": {
+    "docs": 77,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/organizational-structure-2": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/other-orders-issued-by-the-commission": {
+    "docs": 39,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/policies-2": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/practice-directions-issued-by-the-commission": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/publication-of-achievements-of-distribution-performance-standards": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/state-advisory-committee": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/page/transmission-tariff-orders-2": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?status=Disposed": {
+    "docs": 49,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?status=Pending": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?year=2020&status=Disposed": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?year=2021&status=Disposed": {
+    "docs": 71,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?year=2022&status=Disposed": {
+    "docs": 81,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?year=2023&status=Disposed": {
+    "docs": 88,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?year=2024&status=Disposed": {
+    "docs": 93,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/petition?year=2025&status=Disposed": {
+    "docs": 104,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/regulation?type=current": {
+    "docs": 269,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/regulation?type=repealed": {
+    "docs": 301,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/18ee7f74dca40294cdbcf24f2aedd590.12": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/1bacdcc2f1f42f6d0c837bdf048583a1.05ver1": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/1c014fd380d25700c3b2cc637b107693.doc%20832%20english": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/2f2e854afca6e0d8a288037b7ff45534.doc%20(2000)%20hindi": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/48aee5e054ca51f4b15f602733bf5301.11": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/54ded632203222dc20e449c32c216d0e.3%203328": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/6ec90eea97a5e9151e7d5fde674fdb91.%20regulations,%202020%20(300)%20hindi": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/735419199fe30bfe34d0844e08ab127d.doc(2000)%20english": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/7e15fcd4460b5b04b40fa57c20c28e0c.12": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/ad5d921e6e11c1a417fc2eed9a9c21c2.doc%20hindi%20832": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/b1f8ca7f82c8fbf24d072dae8ab35c8e.doc%20(260)": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/b557878f006af9842437a7c6599529ca.%20regulations,%202020%20(300)%20english": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/bf79dc4ee5f3f9b84255278af85ba3d3.11": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/c040a7d8ef2092113cb13b15eaaaa23f.doc%20(260)%20hindi": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/ccaa5754bd2e88101ea39839ee1f44ff.doc%20(1044)%20hindi": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mperc.in/uploads/regulation_document/e72e5c2a6adbe1860f29c91e772a2496.doc%20(1044)%20english": {
+    "docs": 1,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://mperc.in": 0
+  }
+ },
+ "mserc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://mserc.gov.in/": {
+    "docs": 53,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/actsnpolicies.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/annual_report.html": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/commission_noti.html": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/current_reg.html": {
+    "docs": 43,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/draft_reg.html": {
+    "docs": 27,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/licenses.html": {
+    "docs": 1,
+    "last": "2026-12-18"
+   },
+   "https://mserc.gov.in/minutes_sac.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/noti_sac.html": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/other_pet.html": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/otherorders.html": {
+    "docs": 59,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/public_noti.html": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/repealed_reg.html": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/tariff_pet.html": {
+    "docs": 29,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/tarifforders.html": {
+    "docs": 66,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/trueup_pet.html": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://mserc.gov.in/trueuporders.html": {
+    "docs": 62,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://mserc.gov.in": 0
+  }
+ },
+ "nerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://www.nerc.org.in/electricity-act-of-2003.html": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/hearing.html": {
+    "docs": 10,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/petition.html": {
+    "docs": 25,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/public-notice.html": {
+    "docs": 4,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/regulations/regulation-draft.html": {
+    "docs": 2,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/regulations/regulation-final.html": {
+    "docs": 42,
+    "last": "2026-12-23"
+   },
+   "https://www.nerc.org.in/rules/cgrf-ombudsman.html": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/rules/minutes.html": {
+    "docs": 16,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/tariff-order/generation-tariff.html": {
+    "docs": 7,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/tariff-order/ppa.html": {
+    "docs": 3,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/tariff-order/retail-tariff.html": {
+    "docs": 15,
+    "last": "2026-12-20"
+   },
+   "https://www.nerc.org.in/tariff-order/true-ups.html": {
+    "docs": 8,
+    "last": "2026-12-20"
+   }
+  },
+  "seed_fails": {
+   "https://www.nerc.org.in": 0
+  }
+ },
+ "oerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://orierc.org/": {
+    "docs": 38,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/AnnualReport.aspx": {
+    "docs": 23,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Central.aspx": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/DiscussionPaper.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Distribution_Retail_Supply.aspx": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/DraftRegulations.aspx": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/FormatsandGuildelines.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/GovtRules.aspx": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Performance_Review.aspx": {
+    "docs": 161,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Performance_of_Discoms.aspx": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/PressRelease.aspx": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/ReadMore_NewsEvents.aspx": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/RenewableEnergy.aspx": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/State_Advisory_Committee.aspx": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_GRIDCO.aspx": {
+    "docs": 18,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_OHPC.aspx": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_OPGC.aspx": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_OPTCL.aspx": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_P_FY_26_27.aspx": {
+    "docs": 94,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_P_FY_27_28.aspx": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_SLDC.aspx": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_p_FY_21_22.aspx": {
+    "docs": 77,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_p_FY_22_23.aspx": {
+    "docs": 96,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_p_FY_23_24.aspx": {
+    "docs": 102,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_p_FY_24_25.aspx": {
+    "docs": 87,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/Tariff_p_FY_25_26.aspx": {
+    "docs": 107,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/daily_cause_list.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/licenses.aspx": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://orierc.org/public_notice.aspx": {
+    "docs": 51,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/DiscussionPaper.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/DraftRegulations.aspx": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/GRF/": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/Tariff_GRIDCO.aspx": {
+    "docs": 23,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/Tariff_OHPC.aspx": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/Tariff_OPGC.aspx": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/Tariff_OPTCL.aspx": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/Tariff_P_FY_27_28.aspx": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://www.orierc.org/Tariff_SLDC.aspx": {
+    "docs": 19,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://orierc.org": 0
+  }
+ },
+ "pserc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://pserc.punjab.gov.in/pages/Petitions2023.html": {
+    "docs": 78,
+    "last": "2026-12-23"
+   },
+   "https://pserc.punjab.gov.in/pages/Petitions2024.html": {
+    "docs": 72,
+    "last": "2026-12-23"
+   },
+   "https://pserc.punjab.gov.in/pages/Petitions2025.html": {
+    "docs": 85,
+    "last": "2026-12-23"
+   },
+   "https://pserc.punjab.gov.in/pages/Petitions2026.html": {
+    "docs": 54,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://pserc.gov.in": 1,
+   "https://pserc.punjab.gov.in/pages/Petitions2023.html": 0,
+   "https://pserc.punjab.gov.in/pages/Petitions2024.html": 0,
+   "https://pserc.punjab.gov.in/pages/Petitions2025.html": 0,
+   "https://pserc.punjab.gov.in/pages/Petitions2026.html": 0
+  }
+ },
+ "rerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://rerc.rajasthan.gov.in/": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://rerc.rajasthan.gov.in/rspra": {
+    "docs": 16,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://rerc.rajasthan.gov.in": 0
+  }
+ },
+ "sserc": {
+  "last_crawl": "2026-12-20T09:29:54.906045+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {},
+  "seed_fails": {}
+ },
+ "terc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://terc.tripura.gov.in/": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://terc.tripura.gov.in/daily-orders": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://terc.tripura.gov.in/draft-regulations": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://terc.tripura.gov.in/gazette-notified-regulations": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://terc.tripura.gov.in/gazette-notified-regulations?page=1": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://terc.tripura.gov.in/notifications": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://terc.tripura.gov.in/press-release": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://terc.tripura.gov.in/tariff-order": {
+    "docs": 7,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://terc.tripura.gov.in": 0
+  }
+ },
+ "tgerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://tgerc.telangana.gov.in/": {
+    "docs": 37,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/Archive.php": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/Newspaper%20Clips.php": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/SoP%20Analysis.php": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/actsandrules.php": {
+    "docs": 18,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/arrfilings.php": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/cgrf.php": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/clarifications.php": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/commission.php": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/commissionorders2023.php": {
+    "docs": 65,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/commissionorders2024.php": {
+    "docs": 55,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/commissionorders2025.php": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/commissionorders2026.php": {
+    "docs": 40,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/consumeradvocacy.php": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/contactus.php": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/currentyearorders.php": {
+    "docs": 106,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/dailyorders.php": {
+    "docs": 210,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/draft.php": {
+    "docs": 47,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/earliertarifforders.php": {
+    "docs": 44,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/energyconservation.php": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2024-25%20AAR%20Discoms/AAR%20Retail.htm": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2024-25%20AAR%20Discoms/AAR%20dist%20business.htm": {
+    "docs": 8,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2024-25%20AAR%20Discoms/ARR%20Public%20notices.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2024-25%20AAR%20Transco/Transco%20Filings.htm": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/ADDITIONAL%20SURCHARGE%20H1%20FY%202025-26/AS%20H1%2025-26%20Objections/Objections.htm": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/ADDITIONAL%20SURCHARGE%20H1%20FY%202025-26/AS%20H2%20FY%202025-26.htm": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/ADDITIONAL%20SURCHARGE%20H1%20FY%202025-26/Replies/Replies.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/CESS/CESS%20Filings.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/DISCOMS/ARR%20Filings/OBJECTIONS/Objections%20on%20DISCOMS%20Filings.htm": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/SCCL/SCCL%20Annual%20tarrif%20for%20FY%202025-26/SCCL%20FY%202025-26.htm": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/ADDITIONAL%20SURCHARGE%20H2%20FY%202024-25/AS%20H2%20FY%202024-25.htm": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/ADDITIONAL%20SURCHARGE%20H2%20FY%202024-25/AS%20H2%20objections.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/ASH22023-24/ASH2filings.htm": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/ASH22023-24/objections%20and%20replies/Additional%20Surcharge%20Objections.htm": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%202024-25/CSS%20Objections/CSS%20Objections.htm": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%202024-25/CSSnoticeupload/index.htm": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%20fresh%20determination%20(HC)%202004-05%20to%202014-15/CSS%20objections/CSS%20Objections.htm": {
+    "docs": 23,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%20fresh%20determination%20(HC)%202004-05%20to%202014-15/index.htm": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/Resource%20PLans%20Filings/TSDISCOM%205%20&%206%20CP/Business%20plan%20Discom/index.htm": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/Resource%20PLans%20Filings/TSGENCO/TSGENCO/index.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/SCCL%20MYT%20filings%20FY%202024%20to%202029/SCCL%20Replies/SCCL5thMYTReplies.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/SCCL%20MYT%20filings%20FY%202024%20to%202029/SCCL5thMYTobjections/SCCL5thMYTObjections.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/AddCapEx%20Works%20at%20Hydro%20and%20Thermal%20Stations/AddCapEx%20Works%20TGGENCO%20petition.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/PMKUSUM%20COMP%20A%20GST%20IA%204%20in%20OP%20No%2024%20of%202020/comments%20and%20suggestions%20PMKUSUM%20COMP%20A%20GST.htm": {
+    "docs": 507,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/CESS/CESS%20OBJECTIONS.htm": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/CESS/Replies/CESS%20replies.htm": {
+    "docs": 24,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/TGGENCO/Replies/genco%20replies.htm": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/TGGENCO/TGGENCO%20Objections.htm": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/TGTRANSCO%20and%20SLDC/Replies/transco%20replies.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/TGTRANSCO%20and%20SLDC/TGTRANSCO%20and%20SLDC%20Objections.htm": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/PPA/2025/amendment%20to%20model%20solar%20ppa-reg%20imported%20ene/OBJECTIONS/Objections%20on%20ppa.htm": {
+    "docs": 57,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/PPA/2025/amendment%20to%20model%20solar%20ppa-reg%20imported%20ene/amendment%20to%20model%20solar%20ppa-reg.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/PPA/2026/OP%20No%2035%20of%202026%20Waste%20to%20Energy%20Proc/Objections.htm": {
+    "docs": 23,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Public%20Notice/Public%20Notices/2023/SCCL/Objections/Objections%20STPP.htm": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Public%20Notice/Public%20Notices/2023/SCCL/replies/RepliesSTPP.htm": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Public%20Notice/Public%20Notices/2023/TSREDCO/Objections/index.htm": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Public%20Notice/Public%20Notices/2024/KTPS%20V%20and%20RTS%20B%20PPA%20extension/draft%20ppa.htm": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Public%20Notice/Public%20Notices/2024/RPPO/RPPO%20Objections/RPPO%20Objections.htm": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/file_upload/uploads/Regulations/Draft/2023/Draft%20MYT%20Regulation/MYT%20Objections/MYT%20obj1.htm": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/filingpetitionandfee.php": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/final.php": {
+    "docs": 56,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/hearingschedule.php": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://tgerc.telangana.gov.in/licensees.php": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/objectionsreceived.php": {
+    "docs": 29,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/otherfilings.php": {
+    "docs": 37,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/policies&guidelines.php": {
+    "docs": 26,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/publicnotices.php": {
+    "docs": 291,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/reports.php": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/sac.php": {
+    "docs": 15,
+    "last": "2026-12-23"
+   },
+   "https://tgerc.telangana.gov.in/tariffschdule.php": {
+    "docs": 8,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://tgerc.telangana.gov.in": 0,
+   "https://tgerc.telangana.gov.in/commissionorders2023.php": 0,
+   "https://tgerc.telangana.gov.in/commissionorders2024.php": 0,
+   "https://tgerc.telangana.gov.in/commissionorders2025.php": 0,
+   "https://tgerc.telangana.gov.in/commissionorders2026.php": 0,
+   "https://tgerc.telangana.gov.in/currentyearorders.php": 0
+  }
+ },
+ "tnerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://tnerc.tn.gov.in": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/": {
+    "docs": 11,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/AdjOrders.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/Appealproc.htm": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/CaseOrders.aspx": {
+    "docs": 80,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/CaseOrdersOMB.aspx": {
+    "docs": 92,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/DailyOrders.aspx?type=DO": {
+    "docs": 56,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/DailyOrdersAdj.aspx": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/OtherOrder.aspx": {
+    "docs": 55,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/OtherOrders.aspx?type=other": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/TariffOrders.aspx": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/View.aspx?typeID=DR&type=Draft%20Regulation": {
+    "docs": 116,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/ViewDR.aspx": {
+    "docs": 116,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/ViewHearing.aspx?category=C": {
+    "docs": 50,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/ViewHearingAdj.aspx": {
+    "docs": 2,
+    "last": "2026-12-23"
+   },
+   "https://www.tnerc.tn.gov.in/website/viewHearingOMB.aspx": {
+    "docs": 171,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://www.tnerc.tn.gov.in": 0,
+   "https://www.tnerc.tn.gov.in/website/CaseOrders.aspx": 0,
+   "https://www.tnerc.tn.gov.in/website/OtherOrder.aspx": 0,
+   "https://www.tnerc.tn.gov.in/website/TariffOrders.aspx": 0
+  }
+ },
+ "uerc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://uerc.uk.gov.in": {
+    "docs": 8,
+    "last": "2026-12-19"
+   },
+   "https://uerc.uk.gov.in/": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/Petitions%20for%20the%20year%202025-26/": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/archive-draft-documents/": {
+    "docs": 54,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/citizen-corner/": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/concept-paper/": {
+    "docs": 7,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/consolidated-regulations/": {
+    "docs": 10,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/current-regulation-2024/": {
+    "docs": 173,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2013-en-daily-orders/": {
+    "docs": 6,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2014-en-daily-orders/": {
+    "docs": 53,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2015-en-daily-orders/": {
+    "docs": 46,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2016-en-daily-orders/": {
+    "docs": 52,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2017-en-daily-orders/": {
+    "docs": 33,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2018-en-daily-orders/": {
+    "docs": 26,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2019-en-daily-orders/": {
+    "docs": 29,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2020-en-daily-orders/": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2021-en-daily-orders/": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2022-en-daily-orders/": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2023-en-daily-orders/": {
+    "docs": 12,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2024-en-daily-orders/": {
+    "docs": 28,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/2025-en/": {
+    "docs": 32,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/daily-order-2025/": {
+    "docs": 41,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/tariff-orders/": {
+    "docs": 100,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/tariff-orders/page/2/": {
+    "docs": 100,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/tariff-orders/page/3/": {
+    "docs": 100,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document-category/tariff-orders/page/4/": {
+    "docs": 40,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document/approval-of-capital-investments-under-para-11-of-the-transmission-licence-involving-following-works-of-system-improvement/": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/document/state-advisory-committee/": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/electricity-act-2003/": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/hearing-archive/": {
+    "docs": 1,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/licenses/": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2003/": {
+    "docs": 4,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2004/": {
+    "docs": 17,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2005/": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2006/": {
+    "docs": 5,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2007/": {
+    "docs": 9,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2008/": {
+    "docs": 12,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2009/": {
+    "docs": 16,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2010/": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2011/": {
+    "docs": 13,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2012/": {
+    "docs": 20,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2013/": {
+    "docs": 25,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2014/": {
+    "docs": 50,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2015/": {
+    "docs": 38,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2016/": {
+    "docs": 70,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2017/": {
+    "docs": 57,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2018/": {
+    "docs": 39,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2019/": {
+    "docs": 45,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2020/": {
+    "docs": 30,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2021/": {
+    "docs": 32,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2022/": {
+    "docs": 51,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2023/": {
+    "docs": 45,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2024/": {
+    "docs": 51,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2025-table/": {
+    "docs": 58,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/miscellaneous-orders-2026/": {
+    "docs": 67,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/petitions-for-the-year-2026-27/": {
+    "docs": 75,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/pms/": {
+    "docs": 3,
+    "last": "2026-12-23"
+   },
+   "https://uerc.uk.gov.in/tariff-order-2026-27/": {
+    "docs": 2,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://uerc.gov.in": 0,
+   "https://uerc.uk.gov.in/current-regulation-2024/": 0,
+   "https://uerc.uk.gov.in/daily-orders-2/": 0,
+   "https://uerc.uk.gov.in/document-category/tariff-orders": 0,
+   "https://uerc.uk.gov.in/draft-documts-archive/": 0,
+   "https://uerc.uk.gov.in/miscellaneous-orders/": 0,
+   "https://uerc.uk.gov.in/petitions-2/": 0
+  }
+ },
+ "uperc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://www.uperc.org/Default2.aspx": {
+    "docs": 2,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://www.uperc.org": 0
+  }
+ },
+ "wberc": {
+  "last_crawl": "2026-12-23T09:58:13.761077+00:00",
+  "last_deep": "2026-12-17T12:09:02.190669+00:00",
+  "productive": {
+   "https://wberc.gov.in/": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://wberc.gov.in/acts": {
+    "docs": 3,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/annual-accounts": {
+    "docs": 14,
+    "last": "2026-12-23"
+   },
+   "https://wberc.gov.in/annual-reports": {
+    "docs": 12,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/central-policy": {
+    "docs": 7,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/commisioner-hearing-schedule": {
+    "docs": 10,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/complainant-redressal-mechanism": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/court-case": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/discussion-paper": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/draft-regulation": {
+    "docs": 34,
+    "last": "2026-12-23"
+   },
+   "https://wberc.gov.in/grievance-report": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/notice": {
+    "docs": 10,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/other-order": {
+    "docs": 21,
+    "last": "2026-12-23"
+   },
+   "https://wberc.gov.in/publication": {
+    "docs": 8,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/rules-by-goi": {
+    "docs": 10,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/rules-by-wbgov": {
+    "docs": 10,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/state-policy": {
+    "docs": 1,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/suo-moto-order": {
+    "docs": 10,
+    "last": "2026-12-20"
+   },
+   "https://wberc.gov.in/tariff-related-order": {
+    "docs": 47,
+    "last": "2026-12-23"
+   }
+  },
+  "seed_fails": {
+   "https://wberc.gov.in": 0
+  }
+ }
+}
