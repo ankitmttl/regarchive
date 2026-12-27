@@ -1,0 +1,3 @@
+# Two scrape runs can append to the metrics log at once: keep both lines when merging.
+data/state/metrics.jsonl merge=union
+data/state/proxy_usage.jsonl merge=union

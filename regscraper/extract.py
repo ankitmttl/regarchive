@@ -1,0 +1,542 @@
+"""Text extraction (pdftotext, OCR fallback) and metadata parsing for regulatory orders."""
+from __future__ import annotations
+
+import datetime as dt
+import logging
+import os
+import re
+import shutil
+import struct
+import subprocess
+import tempfile
+import threading
+import time
+import zipfile
+from dataclasses import dataclass, field
+from pathlib import Path
+
+log = logging.getLogger(__name__)
+
+MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], start=1)}
+# Hindi month names as they appear in SERC orders and notices (both common spellings)
+HINDI_MONTHS = {
+    "जनवरी": 1, "फरवरी": 2, "फ़रवरी": 2, "मार्च": 3, "अप्रैल": 4, "अप्रेल": 4, "मई": 5, "जून": 6,
+    "जुलाई": 7, "अगस्त": 8, "सितम्बर": 9, "सितंबर": 9, "अक्टूबर": 10, "अक्तूबर": 10,
+    "नवम्बर": 11, "नवंबर": 11, "दिसम्बर": 12, "दिसंबर": 12,
+}
+_HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
+_DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+# bump when date/petition parsing changes, so already-archived records get re-parsed once
+PARSER_VERSION = 5
+
+# CERC-style petition numbers: 563/TT/2025, 17/RP/2024
+CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
+# SERC/APTEL style: Petition No. 12 of 2024, O.P. No. 29 of 2025, Appeal No. 218 of 2025, Case No. 04/2026-27,
+# P. No. 72 of 2026 (CSERC/MPERC), Filing No. 495 of 2026 / CMA No: 219 of 2026 / MA No. 416 of 2025 (HPERC),
+# Misc. Application No. 08 of 2026 / Misc. Appl. No. 03 of 2026 (UERC),
+# D.R.P.No.8 of 2024 / P.P.A.P.No.1 of 2025 / M.P.No.6 of 2025 (TNERC; D.R.P. must not read as R.P.)
+SERC_PET = re.compile(
+    r"\b(D\.\s?R\.\s?P\.?|P\.\s?P\.\s?A\.\s?P\.?|M\.\s?P\.(?=\s*No)|Petition|Case|O\.\s?P\.?|OP|Appeal|APL|I\.\s?A\.?|IA|R\.\s?P\.?|Review Petition|Execution Petition|"
+    r"E\.\s?P\.?|Suo[- ]?Motu(?: Petition)?|SMP|Misc(?:ellaneous|\.)?\s*Appl(?:ication|n)?\.?|C\.?\s?M\.?\s?A\.?|"
+    r"M\.\s?A\.?|(?:MA|Filing|P\.)(?=\s*No))\s*(?:No\.?|Nos\.?|Number)?\s*[:.\-–]{0,3}\s*"
+    r"(\d{1,5})\s*(?:of|/)\s*((?:19|20)\d{2}(?:\s*-\s*\d{2})?)",
+    re.I,
+)
+# WBERC style: "CASE NO. OA – 567 / 26 – 27", "Case No: APR(R)-56/26-27", "TP (R) - 53 / 25 - 26" (financial-year suffix).
+# Taken only after "Case(s) No" in the text, or as a whole cell of the listing row ("| OA-567/26-27 |").
+_WB = r"([A-Z]{2,6})\s*(\(\s*R\s*\))?\s*[-–]\s*(\d{1,4})\s*/\s*(\d{2})\s*[-–]\s*(\d{2})"
+WB_CASE = re.compile(r"\bCases?\s*No[s.]*\s*[:.\-–]?\s*" + _WB + r"(?![\d/])", re.I)
+WB_CELL = re.compile(r"(?:^|\|)\s*" + _WB + r"\s*(?=\||$)")
+
+
+def _wb(m: re.Match) -> str:
+    return f"{m.group(1).upper()}{'(R)' if m.group(2) else ''}-{int(m.group(3))}/{m.group(4)}-{m.group(5)}"
+
+
+# label spellings that mean the same case type
+PET_ALIASES = {"P": "PETITION", "MISCAPPLICATION": "MA", "MISCAPPL": "MA", "MISCAPPLN": "MA",
+               "MISCELLANEOUSAPPLICATION": "MA", "MISCELLANEOUSAPPL": "MA"}
+CERC_TYPES = {
+    "TT": "transmission tariff", "GT": "generation tariff", "MP": "miscellaneous",
+    "AT": "adoption of tariff", "TL": "transmission licence", "TD": "trading licence",
+    "RP": "review", "SM": "suo motu", "IA": "interlocutory application", "RC": "regulatory compliance",
+    "EP": "execution", "ADP": "adoption", "CP": "contempt",
+}
+# "28/ 02/2024" (OCR/typesetting puts a space around a slash; only slashes, so "1. 2. 2024" lists never match)
+NUM_DATE = re.compile(r"\b(\d{1,2})(?:[.-]| ?/ ?)(\d{1,2})(?:[.-]| ?/ ?)((?:19|20)\d{2})\b")
+ISO_DATE = re.compile(r"\b((?:19|20)\d{2})-(\d{2})-(\d{2})\b")
+WORD_DATE = re.compile(
+    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:day\s+of\s+)?([A-Za-z]{3,9}|" + _HINDI_MON + r")[,.]?\s+((?:19|20)\d{2})\b"
+    r"|\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+((?:19|20)\d{2})\b"
+)
+# Month and year only ("August 2024", "December, 2026", "अगस्त, 2025"): a last resort when no full date is
+# legible (cover pages of tariff frameworks, OCR that garbled the day). "May" counts only when capitalised.
+MONTH_YEAR = re.compile(
+    r"(?<![A-Za-z])((?i:january|february|march|april|june|july|august|september|sept|october|november|december)|May|MAY"
+    r"|" + _HINDI_MON + r")\.?,?\s+((?:19|20)\d{2})\b"
+)
+ORDER_DATE_CUE = re.compile(
+    r"(दिनांक|date\s+of\s+(?:the\s+)?(?:order|judg(?:e)?ment|hearing|approval|decision)|order\s+dated|dated|pronounced\s+on"
+    r"|decided\s+on|date(?!\s+of\s+(?:filing|admission|registration|receipt|submission|institution)))\s*[:\-]?\s*",
+    re.I,
+)
+
+
+def _mk(y: int, m: int, d: int) -> dt.date | None:
+    try:
+        date = dt.date(y, m, d)
+    except ValueError:
+        return None
+    return date if 1990 <= y <= dt.date.today().year + 1 else None
+
+
+def find_dates(text: str) -> list[tuple[int, dt.date]]:
+    """All dates in text with their positions (Indian dd.mm.yyyy convention)."""
+    out = []
+    for m in NUM_DATE.finditer(text):
+        d = _mk(int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        if d:
+            out.append((m.start(), d))
+    for m in ISO_DATE.finditer(text):
+        d = _mk(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+        if d:
+            out.append((m.start(), d))
+    for m in WORD_DATE.finditer(text):
+        if m.group(1):
+            day, mon, yr = m.group(1), m.group(2), m.group(3)
+        else:
+            mon, day, yr = m.group(4), m.group(5), m.group(6)
+        mi = HINDI_MONTHS.get(mon) or MONTHS.get(mon[:3].lower())
+        if mi:
+            d = _mk(int(yr), mi, int(day))
+            if d:
+                out.append((m.start(), d))
+    return sorted(out)
+
+
+def order_date(head: str, latest: dt.date | None = None) -> dt.date | None:
+    """Best guess at the order's date from the first part of its text (never in the future)."""
+    latest = latest or dt.date.today() + dt.timedelta(days=7)
+    head = head.translate(_DEVANAGARI_DIGITS)
+    dates = [(p, d) for p, d in find_dates(head) if d <= latest]
+    if not dates:
+        return month_year(head, latest)
+    for cue in ORDER_DATE_CUE.finditer(head):
+        after = [d for pos, d in dates if cue.end() <= pos <= cue.end() + 40]
+        if after:
+            return after[0]
+    return dates[0][1]
+
+
+# The signature block that closes an order: "Place: Kohima  Date: 22.07.2026", "Dated: 14th March, 2023".
+SIGN_CUE = re.compile(
+    r"(?:\bdated\b|\bdate\b|\bdecided\s+on|\bpronounced\s+on|\bissued\s+on|दिनांक)\s*[:\-–.,]?\s*(?:the\s+)?", re.I)
+
+
+def signed_date(text: str, latest: dt.date | None = None, year_hint: int | None = None,
+                tail: int = 5000) -> dt.date | None:
+    """The date in the closing signature block (the last "Date:"/"Dated" cue in the final `tail` characters),
+    for documents whose opening pages (a long contents list, a cover page) carry no date. A date more than a
+    year away from the listing's year is ignored (likely a cited order, not this one)."""
+    latest = latest or dt.date.today() + dt.timedelta(days=7)
+    end = text[-tail:].translate(_DEVANAGARI_DIGITS)
+    dates = [(p, d) for p, d in find_dates(end) if d <= latest]
+    best = None
+    for cue in SIGN_CUE.finditer(end):
+        after = [d for pos, d in dates if cue.end() <= pos <= cue.end() + 25]
+        if after and (not year_hint or abs(after[0].year - year_hint) <= 1):
+            best = after[0]
+    return best
+
+
+def doc_date(text: str, listing: str, latest: dt.date | None = None,
+             year_hint: int | None = None) -> dt.date | None:
+    """Order date: the opening pages first, then the listing row, then the closing signature block."""
+    return (order_date(text[:6000], latest=latest) or order_date(listing, latest=latest)
+            or signed_date(text, latest=latest, year_hint=year_hint))
+
+
+def month_year(text: str, latest: dt.date) -> dt.date | None:
+    """First "Month YYYY" in the text, as the 1st of that month (never after `latest`)."""
+    for m in MONTH_YEAR.finditer(text.translate(_DEVANAGARI_DIGITS)):
+        mon = m.group(1)
+        mi = HINDI_MONTHS.get(mon) or MONTHS.get(mon[:3].lower())
+        d = _mk(int(m.group(2)), mi, 1) if mi else None
+        if d and d <= latest:
+            return d
+    return None
+
+
+def petitions(text: str) -> list[str]:
+    seen, out = set(), []
+    for m in CERC_PET.finditer(text):
+        p = f"{int(m.group(1))}/{m.group(2)}/{m.group(3)}"
+        if p not in seen:
+            seen.add(p)
+            out.append(p)
+    for m in SERC_PET.finditer(text):
+        kind = re.sub(r"[\s.]", "", m.group(1)).upper()
+        kind = PET_ALIASES.get(kind, kind)
+        p = f"{kind} {int(m.group(2))}/{re.sub(r'\s', '', m.group(3))}"
+        if p not in seen:
+            seen.add(p)
+            out.append(p)
+    for m in WB_CASE.finditer(text):
+        p = _wb(m)
+        if p not in seen:
+            seen.add(p)
+            out.append(p)
+    return out[:12]
+
+
+# A listing row whose second cell is a bare case number: "80 | 192/2026 | 18-11-2026 | ...", "7 | 07/RAIPUR/2026 | ..."
+# (CSERC, MPERC, JERC-UT, KSERC, GERC registers). Only the cell right after the serial counts, so dates and
+# regulation numbers elsewhere in the row are never taken for a case number.
+ROW_CASE = re.compile(r"^\s*\d{1,4}\s*\|\s*(\d{1,4})\s*/\s*(?:([A-Za-z]{2,10})\s*/\s*)?((?:19|20)\d{2})\s*\|")
+
+
+def row_case(context: str) -> list[str]:
+    m = ROW_CASE.match(context or "")
+    if not m:
+        w = WB_CELL.search(context or "")
+        return [_wb(w)] if w else []
+    n, infix, year = int(m.group(1)), m.group(2), m.group(3)
+    return [f"{n}/{infix.upper()}/{year}" if infix else f"CASE {n}/{year}"]
+
+
+def petitions_for(head: str, context: str) -> list[str]:
+    """Petition numbers from a document's text and its listing row; the row's case-number cell is the fallback."""
+    return petitions(head + " " + (context or "")) or row_case(context)
+
+
+def cerc_type(pets: list[str]) -> str | None:
+    for p in pets:
+        parts = p.split("/")
+        if len(parts) == 3 and parts[1] in CERC_TYPES:
+            return parts[1]
+    return None
+
+
+ADMIN = re.compile(
+    r"roster|no sitting|sitting of court|vacation|holiday|remain closed|circular|office order|nominations?\b|"
+    r"\bforms?\b|committee|tender|recruit|empanel|advertisement|vacanc", re.I)
+
+
+def _has_case(text: str) -> bool:
+    return bool(CERC_PET.search(text) or SERC_PET.search(text) or re.search(r"\b(?:DFR|AFR|OP\.?|I\.?\s?A)\s*No", text, re.I))
+
+
+def doc_kind(url: str, anchor: str, context: str, head: str) -> str:
+    s = f"{url} {anchor} {context}".lower()
+    h = head[:1500].lower()
+    if re.search(r"hearing_schedule|cause[\s_-]*list|sched_hear|hearing schedule", s):
+        return "cause_list"
+    if re.search(r"record[\s_-]*of[\s_-]*proceeding|/rop/|\brop\b", s) or "record of proceedings" in h:
+        return "rop"
+    # APTEL's letterhead is on its circulars, rosters and court-sitting notices too: a judgment needs the word
+    # "judgment" or a case number under the letterhead, and an administrative listing row is a notice.
+    named = re.search(r"judg(?:e)?ment", s)
+    letterhead = "appellate tribunal" in h[:400]
+    if named or "judgment" in h[:600] or (letterhead or "judg" in s) and _has_case(f"{anchor} {context} {h[:2000]}"):
+        return "notice" if ADMIN.search(f"{anchor} {context}") and not named else "judgment"
+    if letterhead or "judg" in s:
+        return "notice"
+    if "draft" in s and "regulation" in s or "draft" in h[:400] and "regulation" in h[:400]:
+        return "draft_regulation"
+    if re.search(r"discussion|consultation|staff paper|concept paper", s):
+        return "consultation"
+    if "regulation" in s and "order" not in s:
+        return "regulation"
+    if re.search(r"tariff[\s_-]*order|\barr\b|true[\s_-]*up|myt", s):
+        return "tariff_order"
+    if re.search(r"notice|hearing|cause[\s_-]*list|schedule", s):
+        return "notice"
+    if re.search(r"order|petition|/orders?/", s) or "order" in h[:800]:
+        return "order"
+    return "other"
+
+
+# ---------------------------------------------------------------- text extraction
+
+@dataclass
+class Text:
+    text: str
+    pages: int
+    ocr: bool = False
+    ocr_pages: int = 0
+    notes: list[str] = field(default_factory=list)
+
+
+def _run(cmd: list[str], timeout: int) -> str:
+    r = subprocess.run(cmd, capture_output=True, timeout=timeout)
+    return r.stdout.decode("utf-8", errors="replace")
+
+
+def pdf_pages(path: Path) -> int:
+    out = _run(["pdfinfo", str(path)], 60)
+    m = re.search(r"^Pages:\s+(\d+)", out, re.M)
+    return int(m.group(1)) if m else 0
+
+
+def _ocr_langs() -> str:
+    if not shutil.which("tesseract"):
+        return ""
+    have = set(_run(["tesseract", "--list-langs"], 30).split())
+    return "+".join(l for l in ("eng", "hin") if l in have) or "eng"
+
+
+_LANGS: str | None = None
+
+
+class OutOfTime(Exception):
+    """The slice's deadline passed mid-OCR: the document goes back in the queue for the next slice."""
+
+
+# Set by the pipeline to the slice's deadline (time.monotonic()); None = no limit.
+DEADLINE: float | None = None
+# OCR is CPU-bound: at most half the cores at once. 32 parallel tesseracts on a laptop made every one of them
+# crawl and the first Mac slice overran its 20-minute budget by over half an hour.
+# Env OCR_WORKERS overrides (the Mac runner uses 1 to keep its fans quiet).
+OCR_SLOTS = threading.BoundedSemaphore(int(os.environ.get("OCR_WORKERS") or 0) or max(1, (os.cpu_count() or 2) // 2))
+
+
+def _check_time() -> None:
+    if DEADLINE is not None and time.monotonic() > DEADLINE:
+        raise OutOfTime
+
+
+def ocr_pdf(path: Path, max_pages: int, dpi: int = 200) -> tuple[str, int]:
+    global _LANGS
+    if _LANGS is None:
+        _LANGS = _ocr_langs()
+    if not _LANGS or not shutil.which("pdftoppm"):
+        return "", 0
+    _check_time()
+    with OCR_SLOTS, tempfile.TemporaryDirectory() as td:
+        parts = []
+        for page in range(1, max_pages + 1):  # page by page, so the deadline is checked between pages
+            _check_time()
+            subprocess.run(["pdftoppm", "-r", str(dpi), "-gray", "-png", "-f", str(page), "-l", str(page),
+                            str(path), f"{td}/p"], capture_output=True, timeout=120)
+            imgs = sorted(Path(td).glob("p*.png"))
+            if not imgs:
+                break
+            parts.append(_run(["tesseract", str(imgs[0]), "-", "-l", _LANGS, "--psm", "3"], 180))
+            imgs[0].unlink()
+        return "\f".join(parts), len(parts)
+
+
+def extract_text(path: Path, kind: str, ocr: bool = True, ocr_max_pages: int = 40) -> Text:
+    if kind == "pdf":
+        pages = pdf_pages(path)
+        text = _run(["pdftotext", "-layout", "-enc", "UTF-8", str(path), "-"], 300)
+        dense = len(re.sub(r"\s", "", text)) / max(pages, 1)
+        t = Text(text, pages)
+        if dense < 80 and ocr:  # scanned or image-only order
+            otext, n = ocr_pdf(path, min(pages or ocr_max_pages, ocr_max_pages))
+            if len(otext.strip()) > len(text.strip()):
+                t = Text(otext, pages, ocr=True, ocr_pages=n)
+                if pages > n:
+                    t.notes.append(f"OCR stopped at page {n} of {pages}")
+        return t
+    if kind == "docx":
+        try:
+            with zipfile.ZipFile(path) as z:
+                xml = z.read("word/document.xml").decode("utf-8", errors="replace")
+            xml = re.sub(r"</w:p>", "\n", xml)
+            return Text(re.sub(r"<[^>]+>", "", xml), 0)
+        except Exception as e:
+            return Text("", 0, notes=[f"docx unreadable: {e}"])
+    if kind == "zip":
+        return _extract_zip(path, ocr, ocr_max_pages)
+    if kind == "doc":
+        text = _run(["antiword", str(path)], 120) if shutil.which("antiword") else ""
+        if not text.strip():
+            try:
+                text = word97_text(path.read_bytes())
+            except (ValueError, IndexError, struct.error) as e:
+                return Text("", 0, notes=[f"doc unreadable: {e}"])
+        return Text(text, 0)
+    return Text("", 0, notes=[f"no text extractor for {kind}"])
+
+
+ZIP_MAX_MEMBERS = 25
+ZIP_MAX_MEMBER_BYTES = 80 * 1024 * 1024
+ZIP_MAX_TOTAL_BYTES = 250 * 1024 * 1024
+
+
+def _extract_zip(path: Path, ocr: bool, ocr_max_pages: int) -> Text:
+    """Text of the PDFs/Word files inside a ZIP (OERC and CSERC ship tariff filings this way).
+    Members are read into memory one at a time, never extracted by name, so paths in the archive don't matter.
+    The OCR page budget is shared across members."""
+    try:
+        z = zipfile.ZipFile(path)
+    except (zipfile.BadZipFile, OSError) as e:
+        return Text("", 0, notes=[f"zip unreadable: {e}"])
+    parts, pages, ocr_used, notes, total, n = [], 0, 0, [], 0, 0
+    with z, tempfile.TemporaryDirectory() as td:
+        for info in sorted(z.infolist(), key=lambda i: i.filename):
+            if info.is_dir() or info.file_size == 0:
+                continue
+            if n >= ZIP_MAX_MEMBERS:
+                notes.append(f"zip: stopped after {ZIP_MAX_MEMBERS} members")
+                break
+            if info.file_size > ZIP_MAX_MEMBER_BYTES or total + info.file_size > ZIP_MAX_TOTAL_BYTES:
+                notes.append(f"zip: skipped large member {info.filename[-80:]}")
+                continue
+            try:
+                body = z.read(info)
+            except Exception as e:  # encrypted, corrupt, unsupported compression
+                notes.append(f"zip: unreadable member {info.filename[-80:]} ({type(e).__name__})")
+                continue
+            kind = sniff_kind(body[:1024], info.filename, "")
+            if kind not in ("pdf", "docx", "doc"):
+                continue
+            n += 1
+            total += len(body)
+            member = Path(td) / f"m{n}.{kind}"
+            member.write_bytes(body)
+            budget = max(ocr_max_pages - ocr_used, 0)
+            t = extract_text(member, kind, ocr=ocr and budget > 0, ocr_max_pages=budget or 1)
+            member.unlink()
+            pages += t.pages
+            ocr_used += t.ocr_pages
+            notes += [f"{info.filename[-60:]}: {x}" for x in t.notes]
+            if t.text.strip():
+                parts.append(f"=== {info.filename} ===\n{t.text}")
+    if not parts:
+        notes.append("zip: no readable documents inside")
+    return Text("\f".join(parts), pages, ocr=ocr_used > 0, ocr_pages=ocr_used, notes=notes)
+
+
+def sniff_kind(body_head: bytes, url: str, content_type: str) -> str | None:
+    """Judge by content, not by the server's label: gov sites serve login/error pages as application/pdf."""
+    if body_head[:4] == b"PK\x03\x04":  # before the %PDF- search: a stored PDF inside a ZIP shows it too
+        u = url.lower()
+        if u.endswith((".xlsx", ".docx", ".zip")):
+            return u.rsplit(".", 1)[1]
+        # no telling extension: the first member's name (at offset 30) tells Office files from plain archives
+        first = body_head[30:30 + int.from_bytes(body_head[26:28], "little")]
+        if first.startswith(b"xl/"):
+            return "xlsx"
+        if first.startswith((b"word/", b"[Content_Types].xml", b"_rels/", b"docProps/")):
+            return "docx"
+        return "zip"
+    if b"%PDF-" in body_head[:1024]:
+        return "pdf"
+    if body_head[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        return "xls" if url.lower().endswith(".xls") else "doc"
+    return None  # HTML error page, login wall, etc.
+
+
+def title_from(anchor: str, context: str, text: str) -> str:
+    junk = re.compile(r"^(download|view|click here|pdf|order|here|open|\d+(\.\d+)?\s*(kb|mb))$", re.I)
+    if anchor and len(anchor) > 12 and not junk.match(anchor):
+        return anchor[:300]
+    if context:
+        return context[:300]
+    for line in text.splitlines():
+        line = line.strip()
+        if len(line) > 15:
+            return re.sub(r"\s+", " ", line)[:300]
+    return ""
+
+
+# ------------------------------------------------------------------ legacy Word (.doc)
+# Homebrew has no antiword, so old Word 97-2003 files (NERC publishes its orders and regulations this way) are
+# read here: the OLE compound file gives the WordDocument and table streams, and the table stream's piece table
+# says where each run of text lies (8-bit cp1252 or UTF-16).
+
+def _ole_streams(data: bytes, wanted: set[str]) -> dict[str, bytes]:
+    if data[:8] != b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        raise ValueError("not an OLE compound file")
+    ssz = 1 << struct.unpack_from("<H", data, 0x1E)[0]
+    mssz = 1 << struct.unpack_from("<H", data, 0x20)[0]
+    dir_start, = struct.unpack_from("<I", data, 0x30)
+    cutoff, mfat_start, n_mfat, dif_start, n_dif = struct.unpack_from("<IIIII", data, 0x38)
+    END = 0xFFFFFFFE
+
+    def sector(n: int) -> bytes:
+        return data[(n + 1) * ssz:(n + 2) * ssz]
+
+    fat_secs = [x for x in struct.unpack_from("<109I", data, 0x4C) if x < END]
+    d, guard = dif_start, 0
+    while d < END and guard < n_dif + 1:
+        ents = struct.unpack(f"<{ssz // 4}I", sector(d))
+        fat_secs += [x for x in ents[:-1] if x < END]
+        d, guard = ents[-1], guard + 1
+    fat = []
+    for fs in fat_secs:
+        fat += struct.unpack(f"<{ssz // 4}I", sector(fs))
+
+    def chain(start: int, table: list[int], read) -> bytes:
+        out, n, seen = [], start, 0
+        while n < END and n < len(table) and seen <= len(table):
+            out.append(read(n))
+            n, seen = table[n], seen + 1
+        return b"".join(out)
+
+    dirs = chain(dir_start, fat, sector)
+    entries = []
+    for i in range(0, len(dirs) - 127, 128):
+        e = dirs[i:i + 128]
+        nlen = struct.unpack_from("<H", e, 0x40)[0]
+        name = e[:max(nlen - 2, 0)].decode("utf-16-le", errors="replace")
+        entries.append((name, e[0x42], struct.unpack_from("<I", e, 0x74)[0], struct.unpack_from("<I", e, 0x78)[0]))
+    if not entries:
+        raise ValueError("no OLE directory")
+    root = entries[0]
+    mini = chain(root[2], fat, sector)[:root[3]]
+    mfat = []
+    if n_mfat:
+        raw = chain(mfat_start, fat, sector)
+        mfat = list(struct.unpack(f"<{len(raw) // 4}I", raw))
+    out = {}
+    for name, typ, start, size in entries[1:]:
+        if typ != 2 or name not in wanted:
+            continue
+        if size < cutoff:
+            out[name] = chain(start, mfat, lambda n: mini[n * mssz:(n + 1) * mssz])[:size]
+        else:
+            out[name] = chain(start, fat, sector)[:size]
+    return out
+
+
+def word97_text(data: bytes) -> str:
+    """Plain text of a Word 97-2003 .doc (main text and the rest of the document, fields reduced to their
+    results, table cells tab-separated)."""
+    st = _ole_streams(data, {"WordDocument", "0Table", "1Table"})
+    wd = st.get("WordDocument") or b""
+    if len(wd) < 0x200 or struct.unpack_from("<H", wd, 0)[0] != 0xA5EC:
+        raise ValueError("not a Word 97-2003 document")
+    table = st.get("1Table" if struct.unpack_from("<H", wd, 0x0A)[0] & 0x0200 else "0Table") or b""
+    csw = struct.unpack_from("<H", wd, 0x20)[0]
+    p = 0x22 + csw * 2
+    cslw = struct.unpack_from("<H", wd, p)[0]
+    p += 2 + cslw * 4 + 2  # past fibRgLw and cbRgFcLcb
+    fc_clx, lcb_clx = struct.unpack_from("<II", wd, p + 33 * 8)
+    clx = table[fc_clx:fc_clx + lcb_clx]
+    i = 0
+    while i < len(clx) and clx[i] == 0x01:  # Prc (formatting) entries come first
+        i += 3 + struct.unpack_from("<H", clx, i + 1)[0]
+    if i >= len(clx) or clx[i] != 0x02:
+        raise ValueError("no piece table")
+    lcb = struct.unpack_from("<I", clx, i + 1)[0]
+    plc = clx[i + 5:i + 5 + lcb]
+    n = (lcb - 4) // 12
+    cps = struct.unpack_from(f"<{n + 1}I", plc, 0)
+    parts = []
+    for k in range(n):
+        fc = struct.unpack_from("<I", plc, (n + 1) * 4 + k * 8 + 2)[0]
+        count = cps[k + 1] - cps[k]
+        if fc & 0x40000000:
+            off = (fc & ~0x40000000) // 2
+            parts.append(wd[off:off + count].decode("cp1252", errors="replace"))
+        else:
+            parts.append(wd[fc:fc + 2 * count].decode("utf-16-le", errors="replace"))
+    text = "".join(parts)
+    text = re.sub("\x13[^\x13\x14\x15]*\x14", "", text)  # field instructions, keep the shown result
+    text = re.sub("\x13[^\x13\x14\x15]*\x15", "", text)  # fields with no result
+    text = text.replace("\x07", "\t").replace("\r", "\n").replace("\x0b", "\n").replace("\x0c", "\n")
+    return re.sub("[\x00-\x08\x0e-\x1f]", "", text)

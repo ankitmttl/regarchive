@@ -1,0 +1,246 @@
+# Electricity regulators to archive.
+#
+# Fields
+#   code          short id, used in file paths and release tags (lowercase)
+#   name          full name
+#   hosts         hosts the crawler may visit (documents may also live on these)
+#   seeds         listing pages to start from; "{year}" expands to every year from since_year to now
+#   render        auto | always | never  - use a headless browser for JS-built pages
+#   verified      true if the seed URLs were checked by hand; false = best guess, watch the health report
+#   skip          regexes; matching URLs are never visited or downloaded
+#   tls_fallback  retry without certificate verification when a site's TLS chain is broken
+#                 (public documents only, no credentials are ever sent)
+#   max_pages     page budget for one deep crawl of this site
+#   proxy         true = geo-blocked abroad; fetched through the INDIA_PROXY secret when it is set
+#   ercHub        IIT Kanpur CER ERC Hub code, used as a secondary source (curated regs + tariff orders)
+
+defaults:
+  since_year: 2003          # everything since the Electricity Act, 2003 (Ankit, 27-Dec; was 2023)
+  render: auto
+  tls_fallback: true
+  max_pages: 400
+  max_depth: 4
+  skip:
+    - "(?i)_hin\\.html"          # Hindi mirrors of English pages
+    - "(?i)/hi/"
+    - "(?i)/hindi/"
+    - "(?i)(login|signin|register|captcha|feedback|sitemap|tender|recruit|vacanc|career|rti|gallery|photo|video)"
+
+commissions:
+  - code: cerc
+    name: Central Electricity Regulatory Commission
+    hosts: [cercind.gov.in, www.cercind.gov.in]
+    verified: true
+    render: never
+    seeds:
+      - https://cercind.gov.in/recent_orders.html
+      - https://cercind.gov.in/recent_orders{year}.html
+      - https://cercind.gov.in/record_proceeding.html
+      - https://cercind.gov.in/Sched_hear.html
+      - https://cercind.gov.in/sch_{year}.html
+      - https://cercind.gov.in/Current_reg.html
+      - https://cercind.gov.in/Draft_reg.html
+      - https://cercind.gov.in/Technical_Validation.html
+      - https://cercind.gov.in/public.html
+    ercHub: CERC
+
+  - code: aptel
+    name: Appellate Tribunal for Electricity
+    hosts: [aptel.gov.in, www.aptel.gov.in]
+    verified: false
+    seeds:
+      - https://aptel.gov.in/en
+
+  - code: derc
+    name: Delhi Electricity Regulatory Commission
+    hosts: [www.derc.gov.in, derc.gov.in]
+    verified: true
+    seeds:
+      - https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/final-order
+      - https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/interim-order
+      - https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order
+      - https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order
+      - https://www.derc.gov.in/commissions-proceedings-orders/general-order
+      - https://www.derc.gov.in/arr-true-up-myt-petitions
+      - https://www.derc.gov.in/tarriff-orders
+      - https://www.derc.gov.in/regulations/derc-Regulations
+      - https://www.derc.gov.in/regulations/draft-regulations
+      - https://www.derc.gov.in/notices/public-notice
+    ercHub: DERC
+
+  - code: gerc
+    name: Gujarat Electricity Regulatory Commission
+    hosts: [gercin.org, www.gercin.org]
+    verified: true
+    seeds:
+      - https://gercin.org/orders/tariff_orders
+      - https://gercin.org/orders/orders_renewable_energy
+      - https://gercin.org/orders/orders_petition/judgement_orders
+      - https://gercin.org/orders_petition/daily_orders
+      - https://gercin.org/orders/other_orders
+      - https://gercin.org/regulations/general_regulations
+      - https://gercin.org/regulations/draft_regulations
+      - https://gercin.org/regulations/discussion_papers
+      - https://gercin.org/regulations/market_development_regulations
+      - https://gercin.org/regulations/tariff_regulations
+      - https://gercin.org/news-category
+    ercHub: GERC
+
+  - code: tgerc
+    name: Telangana Electricity Regulatory Commission
+    hosts: [tgerc.telangana.gov.in, www.tgerc.telangana.gov.in]
+    verified: true
+    proxy: true   # times out from GitHub's US runners
+    seeds:
+      - https://tgerc.telangana.gov.in/commissionorders{year}.php
+      - https://tgerc.telangana.gov.in/currentyearorders.php
+      - https://tgerc.telangana.gov.in
+    ercHub: TSERC
+
+  # ---- seeds below are homepages; the crawler finds the order pages itself ----
+  # UPERC: the homepage's menu gave 5 pages and 6 docs (23-Dec). Order_Users.aspx lists 50 orders (Dec 2026) and
+  # Tariff_Order_Users.aspx the tariff orders, all linked as App_File/*.pdf (seen 26-Dec). Menu entries for
+  # regulations/notices/ROPs have no hrefs in the page text, so the homepage stays for discovery.
+  - code: uperc
+    name: Uttar Pradesh ERC
+    hosts: [www.uperc.org, uperc.org]
+    verified: false
+    render: always
+    seeds:
+      - https://www.uperc.org/Order_Users.aspx
+      - https://www.uperc.org/Tariff_Order_Users.aspx
+      - https://www.uperc.org/WhatNew.aspx
+      - https://www.uperc.org
+    ercHub: UPERC
+  # RERC: from the homepage the crawl only reached /rspra (Act chapters), 18 docs, 11% dated (23-Dec). Its listing pages
+  # sit under /rerc-user-files/ (search results, 26-Dec): tariff-orders lists ~400 petitions with dates, but the
+  # stored copy showed no hrefs, so the links (or their script) are unseen and the seeds stay unverified.
+  - code: rerc
+    name: Rajasthan ERC
+    hosts: [rerc.rajasthan.gov.in]
+    verified: false
+    proxy: true
+    seeds:
+      - https://rerc.rajasthan.gov.in/rerc-user-files/tariff-orders
+      - https://rerc.rajasthan.gov.in/rerc-user-files/office-orders
+      - https://rerc.rajasthan.gov.in/rerc-user-files/regulations
+      - https://rerc.rajasthan.gov.in/rerc-user-files/Archives
+      - https://rerc.rajasthan.gov.in/rerc-soh/date-wise
+      - https://rerc.rajasthan.gov.in
+    ercHub: RERC
+  # MERC's robots.txt is "User-agent: * / Disallow: /" (checked 19-Dec): we respect it, so MERC comes only via ERC Hub.
+  - {code: merc,   name: Maharashtra ERC,          hosts: [merc.gov.in, www.merc.gov.in],                  verified: false, render: always, seeds: [https://merc.gov.in], ercHub: MERC}
+  - {code: kerc,   name: Karnataka ERC,            hosts: [kerc.karnataka.gov.in],                         verified: false, render: always, proxy: true, seeds: [https://kerc.karnataka.gov.in], ercHub: KERC}
+  # TNERC moved to tnerc.tn.gov.in: its orders and hearing notices are served from there (search results, 22-Dec);
+  # the old www.tnerc.gov.in timed out even from the Mac in India. 23-Dec: CaseOrders.aspx lists orders (10 a page,
+  # e.g. D.R.P.No.8 of 2024, 02/01/2025) behind a "Select year" control, so only the default year may be reachable;
+  # hrefs not yet seen, so still unverified.
+  - code: tnerc
+    name: Tamil Nadu ERC
+    hosts: [tnerc.tn.gov.in, www.tnerc.tn.gov.in, www.tnerc.gov.in, tnerc.gov.in]
+    verified: false
+    proxy: true
+    seeds:
+      - https://www.tnerc.tn.gov.in/website/CaseOrders.aspx
+      - https://www.tnerc.tn.gov.in/website/TariffOrders.aspx
+      - https://www.tnerc.tn.gov.in/website/OtherOrder.aspx
+      - https://www.tnerc.tn.gov.in
+    ercHub: TNERC
+  - {code: aperc,  name: Andhra Pradesh ERC,       hosts: [aperc.gov.in, www.aperc.gov.in],                verified: false, proxy: true, seeds: [https://aperc.gov.in], ercHub: APERC}
+  # KSERC's pages link PDFs on dev.erckerala.org/api/storage/... (seen in a browser, 19-Dec).
+  - {code: kserc,  name: Kerala State ERC,         hosts: [www.erckerala.org, erckerala.org, dev.erckerala.org], verified: false, seeds: [https://www.erckerala.org, https://www.erckerala.org/orderpage], ercHub: KSERC}
+  # HERC's homepage timed out from the Mac (20-Dec), but its listing pages are live: CurrentYearOrders/1.aspx lists
+  # orders with petition numbers and dates to 16-Dec-2025 and pages on (fetched 22-Dec); files are WriteReadData/Orders/*.pdf.
+  - code: herc
+    name: Haryana ERC
+    hosts: [herc.gov.in, www.herc.gov.in]
+    verified: false
+    proxy: true
+    seeds:
+      - https://herc.gov.in/CurrentYearOrders/1.aspx
+      - https://herc.gov.in/petition/1.aspx
+      - https://herc.gov.in/Regulation/1.aspx
+      - https://herc.gov.in
+    ercHub: HERC
+  # PSERC's homepage loaded as 1 page with no documents from the Mac (20-Dec). Its petition registers are
+  # yearly pages (pages/Petitions<year>.html, seen in search results on both pserc.gov.in and
+  # pserc.punjab.gov.in, 21-Dec); links on them not yet seen in a browser, so still unverified. 23-Dec: the 2025
+  # register shows petition rows but almost no document links (one "Model Agreement"), so expect few docs from it.
+  - code: pserc
+    name: Punjab State ERC
+    hosts: [pserc.gov.in, www.pserc.gov.in, pserc.punjab.gov.in]
+    verified: false
+    proxy: true
+    # pserc.gov.in refuses connections (every slice since 20-Dec); the site lives on pserc.punjab.gov.in.
+    # tariff-orders.html seen in search results 25-Dec (not fetched: robots.txt unreachable from abroad).
+    seeds:
+      - https://pserc.punjab.gov.in/pages/Petitions{year}.html
+      - https://pserc.punjab.gov.in/pages/tariff-orders.html
+    ercHub: PSERC
+  - {code: hperc,  name: Himachal Pradesh ERC,     hosts: [hperc.org, www.hperc.org],                      verified: false, seeds: [https://hperc.org], ercHub: HPERC}
+  # UERC moved to uerc.uk.gov.in (public notice of 16-Mar-2026, archived); files live on the S3WaaS CDN.
+  - code: uerc
+    name: Uttarakhand ERC
+    hosts: [uerc.uk.gov.in, www.uerc.uk.gov.in, uerc.gov.in, www.uerc.gov.in]
+    verified: false   # tariff orders + current regulations seen listing documents; the rest link to year pages
+    seeds:
+      - https://uerc.uk.gov.in/document-category/tariff-orders
+      - https://uerc.uk.gov.in/current-regulation-2024/
+      - https://uerc.uk.gov.in/daily-orders-2/
+      - https://uerc.uk.gov.in/miscellaneous-orders/
+      - https://uerc.uk.gov.in/petitions-2/
+      - https://uerc.uk.gov.in/draft-documts-archive/
+    ercHub: UERC
+  - {code: mperc,  name: Madhya Pradesh ERC,       hosts: [mperc.in, www.mperc.in],                        verified: false, seeds: [https://mperc.in], ercHub: MPERC}
+  - {code: cserc,  name: Chhattisgarh State ERC,   hosts: [cserc.gov.in, www.cserc.gov.in],                verified: false, seeds: [https://cserc.gov.in], ercHub: CSERC}
+  - {code: oerc,   name: Odisha ERC,               hosts: [orierc.org, www.orierc.org],                    verified: false, seeds: [https://orierc.org], ercHub: OERC}
+  - {code: jserc,  name: Jharkhand State ERC,      hosts: [jserc.org, www.jserc.org],                      verified: false, seeds: [https://jserc.org], ercHub: JSERC}
+  # BERC: 70 pages from the homepage gave only annual reports (8 docs, 23-Dec). Orders are Joomla listings
+  # (/orders/daily-orders, 25 rows a page, ~70 pages) whose rows open a page that embeds the PDF only through
+  # pdf.js "viewer.html?file=images/pdf/..." (seen 26-Dec; crawl unwraps it). Tariff/regulation pages from the menu.
+  - code: berc
+    name: Bihar ERC
+    hosts: [berc.co.in, www.berc.co.in]
+    verified: false
+    seeds:
+      - https://berc.co.in/orders/daily-orders
+      - https://berc.co.in/orders/other-orders
+      - https://berc.co.in/orders/tariff/distribution/sbpdcl
+      - https://berc.co.in/orders/tariff/distribution/nbpdcl
+      - https://berc.co.in/orders/tariff/generation
+      - https://berc.co.in/orders/tariff/transmission
+      - https://berc.co.in/orders/truing-up
+      - https://berc.co.in/rules-requlations/regulations/individual-regulation
+      - https://berc.co.in/rules-requlations/regulations/draft-regulations
+      - https://berc.co.in/arr-tariff-petitions
+      - https://berc.co.in/publice-notice
+      - https://berc.co.in
+    ercHub: BERC
+  - {code: wberc,  name: West Bengal ERC,          hosts: [wberc.gov.in, www.wberc.gov.in],                verified: false, proxy: true, seeds: [https://wberc.gov.in], ercHub: WBERC}
+  - {code: aerc,   name: Assam ERC,                hosts: [aerc.gov.in, www.aerc.gov.in],                  verified: false, proxy: true, seeds: [https://aerc.gov.in], ercHub: AERC}
+  - {code: mserc,  name: Meghalaya State ERC,      hosts: [mserc.gov.in, www.mserc.gov.in],                verified: false, seeds: [https://mserc.gov.in], ercHub: MSERC}
+  - {code: terc,   name: Tripura ERC,              hosts: [terc.tripura.gov.in],                           verified: false, proxy: true, seeds: [https://terc.tripura.gov.in], ercHub: TERC}
+  - {code: nerc,   name: Nagaland ERC,             hosts: [nerc.org.in, www.nerc.org.in],                  verified: false, seeds: [https://www.nerc.org.in], ercHub: NERC}
+  - {code: jercmm, name: JERC Manipur and Mizoram, hosts: [mnerc.mn.gov.in, jerc.mizoram.gov.in],          verified: false, seeds: [https://mnerc.mn.gov.in, http://www.jerc.mizoram.gov.in], ercHub: JERC-M&M}
+  - {code: jercut, name: JERC Goa and UTs,         hosts: [jercuts.gov.in, www.jercuts.gov.in],            verified: false, seeds: [https://jercuts.gov.in], ercHub: JERC-UTs}
+  # SSERC: sserc.org (http only; files under /pdf/others/). Listing pages not inspected yet (25-Dec).
+  - {code: sserc,  name: Sikkim State ERC,         hosts: [sserc.org, www.sserc.org],                      verified: false, seeds: [http://www.sserc.org/], ercHub: SSERC}
+  # APSERC: apserc.nic.in. Its listing pages carry no menu (the homepage links none of them), so each is a seed.
+  # Each was seen listing PDFs on 25-Dec (orders 18, tariff orders 26, regulations 52, petitions 4+34, ROPs 2024 20,
+  # orders 2023 2). File names contain spaces.
+  - code: apserc
+    name: Arunachal Pradesh State ERC
+    hosts: [apserc.nic.in, www.apserc.nic.in]
+    verified: true
+    seeds:
+      - https://apserc.nic.in/orders.html
+      - https://apserc.nic.in/tariff_order_for_licencees.html
+      - https://apserc.nic.in/regulation.html
+      - https://apserc.nic.in/petitions.html
+      - https://apserc.nic.in/archive-petition.html
+      - https://apserc.nic.in/rop24.html
+      - https://apserc.nic.in/orders23.html
+    ercHub: APSERC
+  # JERC J&K and Ladakh: jercjkl.jk.gov.in (its PDFs and notifications.html appear in search results, 25-Dec);
+  # robots.txt was unreachable from abroad (the Mac in India should reach it), so it is left unverified.
+  - {code: jercjk, name: JERC J&K and Ladakh,      hosts: [jercjkl.jk.gov.in, www.jercjkl.jk.gov.in],      verified: false, seeds: [https://jercjkl.jk.gov.in/notifications.html, https://jercjkl.jk.gov.in], ercHub: JERC-J&K}

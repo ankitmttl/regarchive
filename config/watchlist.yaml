@@ -1,0 +1,36 @@
+# What gets its own GitHub issue (and so a push notification in the GitHub app).
+# Everything else still appears in the pinned "Regulatory calendar" issue and calendar/UPCOMING.md.
+# Patterns are case-insensitive regular expressions matched against the event title and details.
+
+keywords:
+  - "energy storage|\\bBESS\\b|battery|pumped storage|\\bPSP\\b"
+  - "ancillary|\\bTRAS\\b|\\bSRAS\\b|frequency (control|response)|reserve (market|ancillary)"
+  - "\\bGNA\\b|general network access|connectivity"
+  - "deviation settlement|\\bDSM\\b"
+  - "market coupling|power market|power exchange|\\bGDAM\\b|\\bRTM\\b"
+  - "time[- ]of[- ](day|use)|\\bToD\\b"
+  - "open access|green energy open access|\\bGEOA\\b"
+  - "vehicle[- ]to[- ]grid|\\bV2G\\b|EV charging"
+  - "virtual power plant|demand response|aggregator"
+  - "hybrid|round[- ]the[- ]clock|\\bRTC\\b|\\bFDRE\\b|firm and dispatchable"
+
+# Counterparties and organisations to follow, matched by name.
+parties:
+  - SECI
+  - NHPC
+  - NTPC
+  - NVVN
+  - BSES
+  - Tata Power
+  - JSW
+  - Grid-India
+  - Grid Controller of India
+
+# CERC petition types that always matter (AT = adoption of tariff after a tender).
+petition_types: [AT]
+
+# Event kinds to always watch across all commissions (public hearings and comment deadlines on regulations).
+kinds: [public_hearing, deadline]
+
+# Commissions whose annual tariff-cycle milestones should get issues.
+cycles: [derc, uperc, rerc, merc, gerc, kerc, tnerc, herc]

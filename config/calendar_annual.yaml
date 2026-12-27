@@ -1,0 +1,43 @@
+# Annual and multi-year regulatory milestones, one entry per commission code.
+#
+# Commissions without an entry get the default cycle, labelled "typical – not yet verified".
+# Verifying an entry means reading that commission's current MYT/tariff regulations
+# (they're in the archive) and recording the actual deadlines, control period and source.
+# The daily repair run does this a few commissions at a time.
+#
+#   cycles:   recurring yearly milestones {name, month, day, detail}; [] for none
+#   dates:    one-off dates {name, date, detail, source}
+#   verified: true once checked against the commission's own regulations
+#   source:   URL of the regulation the entry was checked against
+
+defaults:
+  cycles:
+    - {name: "ARR / tariff petitions due", month: 11, day: 30,
+       detail: "Most SERC MYT regulations set 30 Nov for annual ARR/tariff (and true-up) petitions."}
+    - {name: "Tariff order expected", month: 3, day: 31,
+       detail: "Tariff orders are normally issued before the financial year starts."}
+    - {name: "New tariff year begins", month: 4, day: 1, detail: "FY start; new retail and wheeling tariffs apply."}
+
+commissions:
+  cerc:
+    verified: true
+    cycles: []
+    note: "CERC fixes generation/transmission tariffs per 5-year block, not annually. Hearings come from the monthly cause lists."
+    dates:
+      - {name: "2024-29 tariff period ends", date: 2029-03-31,
+         detail: "CERC Tariff Regulations 2024 cover FY 2024-25 to 2028-29. Approach paper and draft regulations for 2029-34 expected well before."}
+  aptel:
+    verified: true
+    cycles: []
+  merc:
+    verified: false
+    note: "5th MYT control period FY 2025-26 to FY 2029-30 (MERC MYT Regulations 2024)."
+    source: https://merc.gov.in/wp-content/uploads/2024/12/MSLDC-EXECUTIVE-SUMMARY_MYT-PETITION-2024.pdf
+    dates:
+      - {name: "5th MYT control period ends", date: 2030-03-31}
+  tnerc:
+    verified: false
+    note: "Draft TNERC MYT (Distribution) Regulations 2026: control period from FY 2027-28; mid-term review by 30 Nov of the 3rd year."
+    dates:
+      - {name: "MYT petition due (draft regulations)", date: 2026-11-30,
+         detail: "For the control period starting FY 2027-28, per draft regulations — confirm against the final notified version."}

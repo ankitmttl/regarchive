@@ -1,0 +1,19 @@
+name: test
+on:
+  push:
+    paths: ["regscraper/**", "tests/**", "config/**", "requirements.txt", ".github/workflows/**"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-eng tesseract-ocr-hin
+      - run: pip install -q -r requirements.txt pytest && python -m playwright install --with-deps chromium
+      - run: python -m pytest -q

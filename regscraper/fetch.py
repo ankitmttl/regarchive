@@ -1,0 +1,346 @@
+"""Polite HTTP fetching: per-host rate limit, robots.txt, retries, TLS fallback, optional browser rendering."""
+from __future__ import annotations
+
+import logging
+import queue
+import threading
+import time
+import urllib.parse
+import urllib.robotparser
+from collections import Counter
+from dataclasses import dataclass
+from urllib.parse import urlsplit
+
+import requests
+import urllib3
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+log = logging.getLogger(__name__)
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+
+UA = ("regscraper/1.0 (archive of public Indian electricity regulatory orders; "
+      "contact: {contact})")
+
+
+class FetchError(Exception):
+    def __init__(self, kind: str, detail: str = ""):
+        super().__init__(f"{kind}: {detail}" if detail else kind)
+        self.kind = kind
+
+
+@dataclass
+class Response:
+    url: str            # final URL after redirects
+    status: int
+    content_type: str
+    body: bytes
+    insecure: bool = False
+    rendered: bool = False
+
+    @property
+    def text(self) -> str:
+        return self.body.decode("utf-8", errors="replace")
+
+
+RENDER_COST = 3 * 2**20  # a rendered page through the proxy, with its images and scripts (estimate)
+
+
+class Fetcher:
+    def __init__(self, contact: str = "unset", delay: float = 1.5, timeout: float = 45,
+                 max_bytes: int = 100 * 2**20, obey_robots: bool = True,
+                 proxy: str | None = None, proxy_hosts: frozenset[str] = frozenset()):
+        self.delay = delay
+        # Geo-blocked hosts go through an India-based HTTP proxy (INDIA_PROXY); everything else goes direct.
+        # The URL may carry credentials, so it is never logged.
+        self.proxy = proxy or None
+        self.proxy_hosts = frozenset(h.lower() for h in proxy_hosts) if self.proxy else frozenset()
+        # Paid proxies bill per GB: stop using the proxy once this run's share of the monthly allowance
+        # is spent (None = no cap). Rendered pages pull images/scripts too, so they count as RENDER_COST.
+        self.proxy_budget: int | None = None
+        self.proxy_used = 0
+        self.timeout = timeout
+        self.max_bytes = max_bytes
+        self.obey_robots = obey_robots
+        self.ua = UA.format(contact=contact)
+        self._local = threading.local()
+        self._host_locks: dict[str, threading.Lock] = {}
+        self._host_last: dict[str, float] = {}
+        self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+        # hosts whose certificate failed verification this slice: go straight to the unverified request.
+        # A failed check costs ~12 s of urllib3 retries with back-off, while holding the host's turn; on 23-Dec it
+        # was paid on every request to APTEL, GERC, KERC, TNERC, NERC, AERC, WBERC...
+        self._bad_tls: set[str] = set()
+        # hosts that refused a connection (connect timeout, after urllib3's retries) this slice: fail fast after that.
+        # 23-Dec: herc.gov.in spent ~13.5 min of the crawl on three seeds timing out, so 5 sites missed their crawl.
+        self._dead: set[str] = set()
+        self._meta = threading.Lock()
+        self.stats: Counter = Counter()  # "<host> <kind>" -> count
+        self._renderer: Renderer | None = None
+
+    def proxy_exhausted(self, url: str) -> bool:
+        return (self.proxies_for(url) is not None and self.proxy_budget is not None
+                and self.proxy_used >= self.proxy_budget)
+
+    def _charge_proxy(self, url: str, n: int) -> None:
+        if self.proxies_for(url) is not None:
+            with self._meta:
+                self.proxy_used += n
+
+    def proxies_for(self, url: str) -> dict | None:
+        if self.proxy and urlsplit(url).netloc.lower() in self.proxy_hosts:
+            return {"http": self.proxy, "https": self.proxy}
+        return None
+
+    # -- plumbing ---------------------------------------------------------
+    def _session(self) -> requests.Session:
+        s = getattr(self._local, "s", None)
+        if s is None:
+            s = requests.Session()
+            retry = Retry(total=3, connect=3, read=2, backoff_factor=2,
+                          status_forcelist=(429, 500, 502, 503, 504), allowed_methods=("GET", "HEAD"),
+                          respect_retry_after_header=True)
+            s.mount("http://", HTTPAdapter(max_retries=retry))
+            s.mount("https://", HTTPAdapter(max_retries=retry))
+            s.headers.update({"User-Agent": self.ua, "Accept-Language": "en-IN,en;q=0.9"})
+            self._local.s = s
+        return s
+
+    def _wait_turn(self, host: str) -> threading.Lock:
+        with self._meta:
+            lock = self._host_locks.setdefault(host, threading.Lock())
+        lock.acquire()
+        gap = time.monotonic() - self._host_last.get(host, 0)
+        if gap < self.delay:
+            time.sleep(self.delay - gap)
+        return lock
+
+    def _done(self, host: str, lock: threading.Lock) -> None:
+        self._host_last[host] = time.monotonic()
+        lock.release()
+
+    def _note(self, host: str, kind: str) -> None:
+        with self._meta:
+            self.stats[f"{host} {kind}"] += 1
+
+    def allowed(self, url: str) -> bool:
+        if not self.obey_robots:
+            return True
+        parts = urlsplit(url)
+        key = f"{parts.scheme}://{parts.netloc}"
+        with self._meta:
+            known = key in self._robots
+        if not known:
+            rp: urllib.robotparser.RobotFileParser | None = urllib.robotparser.RobotFileParser()
+            try:
+                r = self._get(key + "/robots.txt", tls_fallback=True, check_robots=False, limit=512 * 1024)
+                if r.status == 200 and "html" not in r.content_type:
+                    rp.parse(r.text.splitlines())
+                else:
+                    rp = None  # no usable robots.txt -> everything allowed
+            except FetchError:
+                rp = None
+            with self._meta:
+                self._robots[key] = rp
+        rp = self._robots[key]
+        return True if rp is None else rp.can_fetch(self.ua, url)
+
+    def robots_rule(self, url: str) -> str | None:
+        """The robots.txt rule that blocks `url` for our user agent, e.g. "User-agent: * / Disallow: /",
+        so the health report says why a site was skipped instead of just "robots"."""
+        parts = urlsplit(url)
+        rp = self._robots.get(f"{parts.scheme}://{parts.netloc}")
+        if rp is None or rp.can_fetch(self.ua, url):
+            return None
+        path = urllib.parse.quote(urllib.parse.unquote(parts.path or "/")) or "/"
+        entries = [e for e in rp.entries if e.applies_to(self.ua)]
+        if not entries:  # the "*" group (kept in entries or as default_entry, depending on Python version)
+            entries = [e for e in rp.entries if "*" in e.useragents] + ([rp.default_entry] if rp.default_entry else [])
+        for e in entries:
+            # longest matching rule wins (newer Pythons return the match length, older ones a bool)
+            hits = [(int(m), line) for line in e.rulelines if (m := line.applies_to(path))]
+            if hits:
+                _, line = max(hits, key=lambda h: h[0])
+                if not line.allowance:
+                    return f"User-agent: {', '.join(e.useragents)} / Disallow: {line.path}"
+                return None
+        if rp.disallow_all:
+            return "robots.txt unreadable (401/403) – treated as disallow-all"
+        return "disallowed by robots.txt"
+
+    # -- public -----------------------------------------------------------
+    def get(self, url: str, tls_fallback: bool = True, limit: int | None = None) -> Response:
+        return self._get(url, tls_fallback=tls_fallback, check_robots=True, limit=limit)
+
+    def _get(self, url: str, tls_fallback: bool, check_robots: bool, limit: int | None) -> Response:
+        host = urlsplit(url).netloc.lower()
+        if check_robots and not self.allowed(url):
+            self._note(host, "robots_disallowed")
+            raise FetchError("robots", url)
+        if self.proxy_exhausted(url):
+            self._note(host, "proxy_budget")
+            raise FetchError("proxy_budget", "India proxy allowance for this month is used up")
+        if host in self._dead:
+            self._note(host, "timeout")
+            raise FetchError("timeout", f"{host} could not be reached earlier in this slice")
+        limit = limit or self.max_bytes
+        lock = self._wait_turn(host)
+        try:
+            tries = (True, False) if tls_fallback else (True,)
+            if tls_fallback and host in self._bad_tls:
+                tries = (False,)
+            for verify in tries:
+                try:
+                    with self._session().get(url, timeout=self.timeout, stream=True, verify=verify,
+                                             allow_redirects=True, proxies=self.proxies_for(url)) as r:
+                        size = int(r.headers.get("Content-Length") or 0)
+                        if size > limit:
+                            raise FetchError("too_large", f"{size} bytes")
+                        chunks, got = [], 0
+                        for chunk in r.iter_content(65536):
+                            got += len(chunk)
+                            self._charge_proxy(url, len(chunk))
+                            if got > limit:
+                                raise FetchError("too_large", f">{limit} bytes")
+                            chunks.append(chunk)
+                        if r.status_code >= 400:
+                            kind = f"http_{r.status_code}" if r.status_code < 500 else "http_5xx"
+                            self._note(host, kind)
+                            raise FetchError(kind, url)
+                        self._note(host, "ok" if verify else "ok_insecure_tls")
+                        return Response(r.url, r.status_code, r.headers.get("Content-Type", "").lower(),
+                                        b"".join(chunks), insecure=not verify)
+                except requests.exceptions.SSLError as e:
+                    if verify and tls_fallback:
+                        log.warning("TLS verification failed for %s, retrying without (and for the rest of this "
+                                    "slice): %s", host, e)
+                        with self._meta:
+                            self._bad_tls.add(host)
+                        continue
+                    self._note(host, "tls")
+                    raise FetchError("tls", str(e)[:200]) from e
+            raise FetchError("tls", "unreachable")  # pragma: no cover
+        except requests.exceptions.ConnectTimeout as e:
+            with self._meta:
+                self._dead.add(host)
+            self._note(host, "timeout")
+            raise FetchError("timeout", str(e)[:200]) from e
+        except requests.exceptions.Timeout as e:
+            self._note(host, "timeout")
+            raise FetchError("timeout", str(e)[:200]) from e
+        except requests.exceptions.ProxyError as e:
+            self._note(host, "proxy")
+            raise FetchError("proxy", "India proxy unreachable or refused the request") from e
+        except requests.exceptions.ConnectionError as e:
+            self._note(host, "connect")
+            raise FetchError("connect", str(e)[:200]) from e
+        except requests.exceptions.RetryError as e:
+            self._note(host, "http_retry_exhausted")
+            raise FetchError("http_5xx", str(e)[:200]) from e
+        finally:
+            self._done(host, lock)
+
+    def render(self, url: str) -> Response:
+        """Fetch through a headless browser (for pages built by JavaScript)."""
+        if not self.allowed(url):
+            raise FetchError("robots", url)
+        if self.proxy_exhausted(url):
+            raise FetchError("proxy_budget", "India proxy allowance for this month is used up")
+        self._charge_proxy(url, RENDER_COST)
+        if self._renderer is None:
+            with self._meta:
+                if self._renderer is None:
+                    self._renderer = Renderer(self.ua, self.proxy)
+        host = urlsplit(url).netloc.lower()
+        lock = self._wait_turn(host)
+        try:
+            html, final = self._renderer.render(url, self.timeout, proxied=self.proxies_for(url) is not None)
+            self._note(host, "rendered")
+            return Response(final, 200, "text/html", html.encode(), rendered=True)
+        except FetchError:
+            self._note(host, "render_failed")
+            raise
+        finally:
+            self._done(host, lock)
+
+    def close(self) -> None:
+        if self._renderer:
+            self._renderer.close()
+
+
+class Renderer:
+    """Runs Playwright on one dedicated thread (its sync API is not thread-safe)."""
+
+    def __init__(self, ua: str, proxy: str | None = None):
+        self._q: queue.Queue = queue.Queue()
+        self._ua = ua
+        self._proxy = proxy
+        self._ready = threading.Event()
+        self._err: Exception | None = None
+        self._t = threading.Thread(target=self._run, daemon=True)
+        self._t.start()
+        self._ready.wait(120)
+        if self._err:
+            raise FetchError("render_unavailable", str(self._err))
+
+    def _run(self) -> None:
+        try:
+            from playwright.sync_api import sync_playwright
+            pw = sync_playwright().start()
+            browser = pw.chromium.launch()
+            ctx = browser.new_context(user_agent=self._ua, ignore_https_errors=True)
+            pctx = browser.new_context(user_agent=self._ua, ignore_https_errors=True,
+                                       proxy=_playwright_proxy(self._proxy)) if self._proxy else None
+        except Exception as e:  # playwright missing or browser not installed
+            self._err = e
+            self._ready.set()
+            return
+        self._ready.set()
+        while True:
+            job = self._q.get()
+            if job is None:
+                break
+            url, timeout, box, done, proxied = job
+            page = (pctx if proxied and pctx else ctx).new_page()
+            try:
+                # many gov sites never go network-idle (analytics, chat widgets): wait for the DOM, then a beat
+                page.goto(url, timeout=timeout * 1000, wait_until="domcontentloaded")
+                try:
+                    page.wait_for_load_state("networkidle", timeout=8000)
+                except Exception:
+                    pass
+                box.append((page.content(), page.url))
+            except Exception as e:
+                box.append(e)
+            finally:
+                page.close()
+                done.set()
+        ctx.close()
+        if pctx:
+            pctx.close()
+        browser.close()
+        pw.stop()
+
+    def render(self, url: str, timeout: float, proxied: bool = False) -> tuple[str, str]:
+        box: list = []
+        done = threading.Event()
+        self._q.put((url, timeout, box, done, proxied))
+        if not done.wait(timeout + 30):
+            raise FetchError("timeout", "render")
+        if isinstance(box[0], Exception):
+            raise FetchError("render_failed", str(box[0])[:200])
+        return box[0]
+
+    def close(self) -> None:
+        self._q.put(None)
+        self._t.join(30)
+
+
+def _playwright_proxy(url: str) -> dict:
+    """http://user:pass@host:port -> Playwright's {"server", "username", "password"}."""
+    p = urlsplit(url)
+    out = {"server": f"{p.scheme}://{p.hostname}:{p.port}" if p.port else f"{p.scheme}://{p.hostname}"}
+    if p.username:
+        out["username"] = urllib.parse.unquote(p.username)
+        out["password"] = urllib.parse.unquote(p.password or "")
+    return out

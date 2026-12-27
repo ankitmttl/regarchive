@@ -1,0 +1,84 @@
+"""Load commissions.yaml into Commission objects."""
+from __future__ import annotations
+
+import datetime as dt
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+from urllib.parse import quote
+
+import yaml
+
+ERCHUB_HOST = "cer.iitk.ac.in"
+ERCHUB_URL = "https://cer.iitk.ac.in/ERC_Hub/ercs?erc={code}"
+
+
+@dataclass
+class Seed:
+    url: str
+    max_depth: int
+    hosts: frozenset[str]
+    source: str = "official"  # official | erchub
+    optional: bool = False    # a year page that may not exist (yet); a 404 is not an error
+
+
+@dataclass
+class Commission:
+    code: str
+    name: str
+    hosts: frozenset[str]
+    seeds: list[Seed]
+    since_year: int
+    render: str = "auto"
+    verified: bool = False
+    tls_fallback: bool = True
+    max_pages: int = 400
+    max_depth: int = 4
+    skip: list[re.Pattern] = field(default_factory=list)
+    proxy: bool = False       # geo-blocked abroad: fetch through the India proxy (INDIA_PROXY) when set
+
+    def skipped(self, url: str) -> bool:
+        return any(p.search(url) for p in self.skip)
+
+
+def _expand(url: str, since: int, until: int) -> list[str]:
+    if "{year}" not in url:
+        return [url]
+    return [url.replace("{year}", str(y)) for y in range(since, until + 1)]
+
+
+def load(path: str | Path, only: set[str] | None = None, today: dt.date | None = None) -> list[Commission]:
+    raw = yaml.safe_load(Path(path).read_text())
+    d = raw.get("defaults", {})
+    this_year = (today or dt.date.today()).year
+    out: list[Commission] = []
+    for c in raw["commissions"]:
+        code = c["code"].lower()
+        if only and code not in only:
+            continue
+        since = int(c.get("since_year", d.get("since_year", 2003)))
+        hosts = frozenset(h.lower() for h in c.get("hosts", []))
+        depth = int(c.get("max_depth", d.get("max_depth", 4)))
+        seeds: list[Seed] = []
+        for s in c.get("seeds", []):
+            # Year templates are listing pages already; no need to crawl deep from each.
+            for u in _expand(s, since, this_year):
+                # a year page may not exist (not yet, or before the site began): a 404 there is not an error
+                seeds.append(Seed(u, depth, hosts, optional="{year}" in s))
+        if c.get("ercHub"):
+            seeds.append(Seed(ERCHUB_URL.format(code=quote(c["ercHub"], safe="")), 0,
+                              frozenset({ERCHUB_HOST}), source="erchub"))
+        skip = [re.compile(p) for p in d.get("skip", []) + c.get("skip", [])]
+        out.append(Commission(
+            code=code, name=c["name"], hosts=hosts, seeds=seeds, since_year=since,
+            render=c.get("render", d.get("render", "auto")),
+            verified=bool(c.get("verified", False)),
+            tls_fallback=bool(c.get("tls_fallback", d.get("tls_fallback", True))),
+            max_pages=int(c.get("max_pages", d.get("max_pages", 400))),
+            max_depth=depth, skip=skip, proxy=bool(c.get("proxy", False)),
+        ))
+    return out
+
+
+def proxy_hosts(commissions: list[Commission]) -> frozenset[str]:
+    return frozenset(h for c in commissions if c.proxy for h in c.hosts)

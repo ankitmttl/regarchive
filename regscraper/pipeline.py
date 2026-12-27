@@ -1,0 +1,687 @@
+"""One run: crawl every commission, download and extract new documents, write the health report."""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import logging
+import re
+import tempfile
+import time
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import dataclass, field
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+from . import extract as ex
+from .config import Commission, Seed
+from .crawl import CrawlReport, crawl, official_site_down
+from .fetch import Fetcher, FetchError
+from .store import DONE, DUPLICATE, FAILED, NOT_DOC, OLD, PENDING, Archive, doc_id
+
+log = logging.getLogger(__name__)
+URL_YEAR = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
+DEEP_EVERY_DAYS = 7
+SHALLOW_PAGES = 80
+# A backlog-only run (every hourly slice on the Mac runner) crawls any site not crawled for this long.
+# Sites are crawled oldest-first, so each one is crawled about once a day whenever the runner is online.
+STALE_CRAWL_HOURS = 20
+# A deep crawl cut short by the slice's time limit is retried; after this many tries it counts as done
+# for the week, so one very large site can't take every slice.
+DEEP_MAX_TRIES = 3
+
+
+@dataclass
+class Options:
+    max_minutes: float = 330
+    crawl_share: float = 0.35
+    max_docs: int = 2000
+    workers: int = 8
+    ocr: bool = True
+    ocr_max_pages: int = 40
+    force_deep: bool = False
+    no_crawl: bool = False
+    catch_up: bool = True     # with no_crawl, still crawl sites whose last crawl is stale
+
+
+@dataclass
+class RunStats:
+    started: str = ""
+    crawl: dict[str, CrawlReport] = field(default_factory=dict)
+    mode: dict[str, str] = field(default_factory=dict)
+    new: Counter = field(default_factory=Counter)
+    processed: Counter = field(default_factory=Counter)
+    failed: Counter = field(default_factory=Counter)
+    ocr: Counter = field(default_factory=Counter)
+    errors: dict[str, Counter] = field(default_factory=lambda: defaultdict(Counter))
+
+
+def _hint_years(*texts: str) -> list[int]:
+    years = []
+    for t in texts:
+        years += [d.year for _, d in ex.find_dates(t or "")]
+    return years
+
+
+def _url_years(url: str) -> list[int]:
+    this = dt.date.today().year
+    return [int(y) for y in URL_YEAR.findall(unquote(urlsplit(url).path)) if 1995 <= int(y) <= this + 1]
+
+
+def discovered_year(url: str, anchor: str, context: str) -> int | None:
+    ys = _hint_years(context, anchor) or _url_years(url)
+    return max(ys) if ys else None
+
+
+# ------------------------------------------------------------------ self-tuning
+# What the crawler learns is kept in data/state/crawl.json, per commission:
+#   productive  listing pages that yielded documents  -> re-crawled first in every shallow run
+#   seed_fails  consecutive failures per configured seed; at RETIRE_AFTER the seed is retired
+#   render      "always" once a site has needed the headless browser
+LEARNED_MAX = 60
+RETIRE_AFTER = 3
+
+
+def tune_before_crawl(c: Commission, st: dict) -> None:
+    if c.render == "auto" and st.get("render") == "always":
+        c.render = "always"
+    retired = set(st.get("retired", []))
+    if retired:
+        c.seeds = [s for s in c.seeds if s.url not in retired]
+
+
+def learned_seeds(st: dict, configured: set[str]) -> list[str]:
+    prod = st.get("productive", {})
+    ranked = sorted(prod, key=lambda u: (prod[u].get("last", ""), prod[u].get("docs", 0)), reverse=True)
+    return [u for u in ranked if u not in configured][:LEARNED_MAX]
+
+
+def learn_after_crawl(c: Commission, rep: CrawlReport, st: dict, now: dt.datetime) -> None:
+    today = now.strftime("%Y-%m-%d")
+    yields = Counter(cand.found_on for cand in rep.candidates.values() if cand.source == "official")
+    prod = st.setdefault("productive", {})
+    for page, n in yields.items():
+        prod[page] = {"docs": n, "last": today}
+    # forget pages that stopped producing for 30 days
+    cutoff = (now - dt.timedelta(days=30)).strftime("%Y-%m-%d")
+    for page in [p for p, v in prod.items() if v.get("last", "") < cutoff]:
+        del prod[page]
+    if rep.pages_ok == 0 or official_site_down(rep):
+        return  # whole site down or geo-blocked: not the seeds' fault, learn nothing
+    # a learned page that is now gone (APTEL's dated cause lists, list-finals-court-i-08122026) is forgotten
+    # at once instead of failing every crawl for 30 days
+    for x in rep.seeds_failed:
+        page, _, kind = x.partition(" (")
+        if kind.rstrip(")") in ("http_404", "http_410") and page in prod:
+            del prod[page]
+    failed = {x.split(" (")[0] for x in rep.seeds_failed}
+    fails = st.setdefault("seed_fails", {})
+    for s in c.seeds:
+        if s.source != "official":
+            continue
+        fails[s.url] = fails.get(s.url, 0) + 1 if s.url in failed else 0
+        if fails[s.url] >= RETIRE_AFTER and s.url not in st.get("retired", []):
+            st.setdefault("retired", []).append(s.url)
+            log.warning("%s: retiring seed after %d failed runs: %s", c.code, RETIRE_AFTER, s.url)
+    # only switch the whole site to the (slow) browser if most of it is JS-built
+    if c.render == "auto" and rep.rendered >= max(2, 0.3 * rep.pages_ok):
+        st["render"] = "always"
+
+
+# ------------------------------------------------------------------ crawl phase
+
+def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Options, stats: RunStats,
+              deadline: float) -> None:
+    state = arc.state()
+    now = dt.datetime.now(dt.timezone.utc)
+
+    def one(c: Commission) -> tuple[Commission, CrawlReport, str]:
+        st = state.get(c.code, {})
+        tune_before_crawl(c, st)
+        last = st.get("last_deep")
+        deep = opt.force_deep or not last or (now - dt.datetime.fromisoformat(last)).days >= DEEP_EVERY_DAYS
+        if deep:
+            rep = crawl(c, f, deadline=deadline)
+        else:
+            # shallow: configured seeds plus every page that has produced documents before
+            seeds = c.seeds + [Seed(u, 1, c.hosts) for u in learned_seeds(st, {s.url for s in c.seeds})]
+            rep = crawl(c, f, max_pages=SHALLOW_PAGES, max_depth=1, seeds=seeds, deadline=deadline)
+        return c, rep, "deep" if deep else "shallow"
+
+    # least recently crawled first, and no new site is started once the crawl phase is out of time:
+    # the sites left over are the stalest ones for the next slice
+    todo = sorted((c for c in commissions if c.seeds), key=lambda c: state.get(c.code, {}).get("last_crawl") or "")
+    with ThreadPoolExecutor(max_workers=opt.workers) as pool:
+        futs, queue = set(), list(todo)
+        while queue or futs:
+            while queue and len(futs) < opt.workers and time.monotonic() < deadline:
+                futs.add(pool.submit(one, queue.pop(0)))
+            if not futs:
+                log.warning("crawl phase out of time; %d sites wait for the next slice: %s",
+                            len(queue), ", ".join(c.code for c in queue))
+                break
+            fut = next(as_completed(futs))
+            futs.discard(fut)
+            c, rep, mode = fut.result()
+            stats.crawl[c.code], stats.mode[c.code] = rep, mode
+            for cand in rep.candidates.values():
+                if (old := arc.get(cand.url)) is not None:
+                    enrich_from_listing(old, cand, arc)
+                    continue
+                y = discovered_year(cand.url, cand.anchor, cand.context)
+                status = OLD if (y is not None and y < c.since_year) else PENDING
+                arc.upsert({
+                    "id": doc_id(cand.url), "url": cand.url, "commission": c.code, "source": cand.source,
+                    "found_on": cand.found_on, "anchor": cand.anchor, "context": cand.context,
+                    "year_hint": y, "status": status, "attempts": 0,
+                    "discovered": now.strftime("%Y-%m-%dT%H:%MZ"),
+                })
+                if status == PENDING:
+                    stats.new[c.code] += 1
+            learn_after_crawl(c, rep, state.setdefault(c.code, {}), now)
+            cst = state.setdefault(c.code, {})
+            if mode == "deep" and rep.pages_ok > 0:
+                cst["deep_tries"] = cst.get("deep_tries", 0) + 1 if rep.stopped_early else 0
+                if not rep.stopped_early or cst["deep_tries"] >= DEEP_MAX_TRIES:
+                    cst["last_deep"] = now.isoformat()
+                    cst.pop("deep_tries", None)
+            cst["last_crawl"] = now.isoformat()
+    arc.save_state(state)
+    arc.save()
+
+
+def enrich_from_listing(rec: dict, cand, arc: Archive) -> bool:
+    """A document first archived without its listing row (fetched as a 'page', so no anchor or context)
+    gets the row when a listing links to it, and its missing date/petitions are re-derived."""
+    if rec.get("context") or not (cand.context or cand.anchor) or cand.found_on == cand.url:
+        return False
+    rec.update(found_on=cand.found_on, anchor=cand.anchor, context=cand.context)
+    if rec.get("status") == DONE:
+        listing = cand.context + " " + cand.anchor
+        text = arc.read_text(rec)
+        if not rec.get("order_date"):
+            od = ex.doc_date(text, listing, latest=_date_cap(rec), year_hint=rec.get("year_hint"))
+            if od:
+                rec["order_date"] = od.isoformat()
+        if not rec.get("petitions"):
+            pets = ex.petitions_for(text[:6000], cand.context)
+            if pets:
+                rec["petitions"] = pets
+                rec["petition_type"] = ex.cerc_type(pets)
+        if not rec.get("title") or rec.get("title") == rec.get("filename"):
+            rec["title"] = ex.title_from(cand.anchor, cand.context, text)
+    arc.upsert(rec)
+    return True
+
+
+def stale_crawls(commissions: list[Commission], state: dict, now: dt.datetime) -> list[Commission]:
+    """Commissions whose last crawl is missing or older than STALE_CRAWL_HOURS."""
+    out = []
+    for c in commissions:
+        last = state.get(c.code, {}).get("last_crawl")
+        if not last or now - dt.datetime.fromisoformat(last) >= dt.timedelta(hours=STALE_CRAWL_HOURS):
+            out.append(c)
+    return sorted(out, key=lambda c: state.get(c.code, {}).get("last_crawl") or "")
+
+
+# ------------------------------------------------------------------ process phase
+
+def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fallback: bool) -> str:
+    rec["attempts"] = rec.get("attempts", 0) + 1
+    rec["last_try"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+    try:
+        resp = f.get(rec["url"], tls_fallback=tls_fallback)
+    except FetchError as e:
+        if e.kind == "proxy_budget":  # not the document's fault: try again when the allowance resets
+            rec["attempts"] -= 1
+            return f"fetch:{e.kind}"
+        rec.update(status=FAILED, error=e.kind, retryable=e.kind not in ("http_404", "http_410", "robots", "too_large"))
+        return f"fetch:{e.kind}"
+    kind = ex.sniff_kind(resp.body[:1024], resp.url, resp.content_type)
+    if kind is None:
+        # name the page we got (soft 404, login wall, bot check), so the next repair can tell them apart
+        m = re.search(rb"<title[^>]*>(.*?)</title>", resp.body[:20000], re.I | re.S)
+        title = re.sub(r"\s+", " ", m.group(1).decode("utf-8", "replace")).strip()[:80] if m else ""
+        rec.update(status=NOT_DOC, error=f"got {resp.content_type or 'unknown'}" + (f": {title}" if title else ""))
+        return "not_a_document"
+    sha = hashlib.sha256(resp.body).hexdigest()
+    kept_copy = rec.get("pdf_url") if rec.get("sha256") == sha else None  # re-processing an unchanged file
+    rec.update(sha256=sha, size=len(resp.body), file_kind=kind, final_url=resp.url,
+               insecure_tls=resp.insecure or None)
+    rec.pop("error", None)
+    if sha in arc.by_sha and arc.by_sha[sha] != rec["id"]:
+        rec.update(status=DUPLICATE, duplicate_of=arc.by_sha[sha])
+        return "duplicate"
+    with tempfile.NamedTemporaryFile(suffix=f".{kind}") as tmp:
+        tmp.write(resp.body)
+        tmp.flush()
+        path = Path(tmp.name)
+        try:
+            t = ex.extract_text(path, kind, ocr=opt.ocr, ocr_max_pages=opt.ocr_max_pages)
+        except ex.OutOfTime:  # slice ended mid-OCR: try again next slice, without spending an attempt
+            rec.update(status=PENDING, attempts=rec["attempts"] - 1)
+            return "deferred"
+        head = t.text[:6000]
+        od = ex.doc_date(t.text, rec.get("context", "") + " " + rec.get("anchor", ""), year_hint=rec.get("year_hint"))
+        pets = ex.petitions_for(head, rec.get("context", ""))
+        rec.update(
+            pages=t.pages, ocr=t.ocr or None, ocr_pages=t.ocr_pages or None, notes=t.notes or None,
+            text_chars=len(t.text), order_date=od.isoformat() if od else None,
+            petitions=pets, petition_type=ex.cerc_type(pets), parsed_v=ex.PARSER_VERSION,
+            kind=ex.doc_kind(rec["url"], rec.get("anchor", ""), rec.get("context", ""), head),
+            title=ex.title_from(rec.get("anchor", ""), rec.get("context", ""), t.text),
+            filename=unquote(urlsplit(rec["url"]).path.rsplit("/", 1)[-1]),
+        )
+        rec["text_path"] = arc.write_text(rec, t.text) if t.text.strip() else None
+        rec["pdf_url"] = kept_copy or store.put(rec, path)
+        # no copy stored this run (upload allowance used up): the text is archived; the copy is owed
+        rec["copy_pending"] = True if (rec["pdf_url"] is None and getattr(store, "budget", None)) else None
+    rec["status"] = DONE
+    rec = {k: v for k, v in rec.items() if v is not None}
+    arc.upsert(rec)
+    return "ocr" if t.ocr else "ok"
+
+
+def process_all(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Options,
+                stats: RunStats, deadline: float) -> None:
+    by_code = {c.code: c for c in commissions}
+    todo = [r for r in arc.pending() if r["commission"] in by_code]
+    # newest first, so the recent orders land before the long backfill tail
+    todo.sort(key=lambda r: (r.get("year_hint") or 0, r.get("discovered", "")), reverse=True)
+    # one queue per host so the per-host delay doesn't serialise everything; every host gets a fair
+    # share of the run's budget so one big site (CERC) can't starve the rest
+    by_host: dict[str, list[dict]] = defaultdict(list)
+    for r in todo:
+        by_host[urlsplit(r["url"]).netloc].append(r)
+    share = max(25, opt.max_docs // max(len(by_host), 1))
+    by_host = {h: rs[:share] for h, rs in by_host.items()}
+    todo = [r for rs in by_host.values() for r in rs]
+    log.info("processing %d documents across %d hosts", len(todo), len(by_host))
+    done_since_save = 0
+
+    def drain(host: str, recs: list[dict]) -> list[tuple[dict, str]]:
+        out = []
+        for r in recs:
+            if time.monotonic() > deadline:
+                break
+            c = by_code[r["commission"]]
+            if f.proxy_exhausted(r["url"]):
+                break  # leave the rest pending for next month rather than burning their attempts
+            try:
+                res = process_one(r, arc, f, store, opt, c.tls_fallback)
+            except Exception as e:  # never let one bad file kill the run
+                log.exception("unexpected error on %s", r["url"])
+                r.update(status=FAILED, error=f"crash: {type(e).__name__}: {str(e)[:150]}")
+                res = "crash"
+            if r["status"] != DONE:
+                arc.upsert(r)
+            out.append((r, res))
+        return out
+
+    with ThreadPoolExecutor(max_workers=max(opt.workers, min(len(by_host), 32))) as pool:
+        futs = [pool.submit(drain, h, rs) for h, rs in by_host.items()]
+        for fut in as_completed(futs):
+            for r, res in fut.result():
+                code = r["commission"]
+                if r["status"] == DONE:
+                    stats.processed[code] += 1
+                    if res == "ocr":
+                        stats.ocr[code] += 1
+                elif r["status"] in (FAILED,):
+                    stats.failed[code] += 1
+                    stats.errors[code][res] += 1
+                done_since_save += 1
+            if done_since_save >= 100:
+                arc.save()
+                done_since_save = 0
+    # upload allowance left over (the queue for this slice ran out early): pay off owed original copies
+    backfilled = set(backfill_copies(arc, f, store, deadline, set(by_code)))
+    store.flush()
+    failed_assets = {Path(p).name for p in getattr(store, "failed", [])}
+    if failed_assets:
+        for r in arc.records.values():
+            if r.get("status") == DONE and r.get("sha256") and f"{r['sha256'][:20]}.{r.get('file_kind')}" in failed_assets:
+                r.pop("pdf_url", None)
+                if r["id"] in backfilled:  # the text is fine; only the copy is still owed
+                    r["copy_pending"] = True
+                else:
+                    r.update(status=PENDING, note="original file upload failed; will retry")
+    arc.save()
+
+
+# ------------------------------------------------------------------ repairs to stored records
+
+def _date_cap(rec: dict) -> dt.date:
+    """An order can't be dated much later than the day we found it."""
+    try:
+        seen = dt.date.fromisoformat(rec.get("discovered", "")[:10])
+    except ValueError:
+        seen = dt.date.today()
+    return min(seen, dt.date.today()) + dt.timedelta(days=7)
+
+
+def reparse_stale(arc: Archive) -> int:
+    """Re-derive a missing order date or petition list from the archived text when the parser has improved
+    since the record was made (parsed_v < PARSER_VERSION). Values already found are kept. Returns how many
+    records gained something."""
+    gained = 0
+    for rec in list(arc.records.values()):
+        if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
+            continue
+        rec["parsed_v"] = ex.PARSER_VERSION
+        relabel = rec.get("kind") == "judgment"  # APTEL notices were labelled judgments before v3
+        if rec.get("order_date") and rec.get("petitions") and not relabel:
+            continue
+        text = arc.read_text(rec)
+        head = text[:6000]
+        if relabel:
+            rec["kind"] = ex.doc_kind(rec.get("url", ""), rec.get("anchor", ""), rec.get("context", ""), head)
+        ctx = rec.get("context", "") + " " + rec.get("anchor", "")
+        before = (rec.get("order_date"), bool(rec.get("petitions")))
+        if not rec.get("order_date"):
+            cap = _date_cap(rec)
+            od = ex.doc_date(text, ctx, latest=cap, year_hint=rec.get("year_hint"))
+            if od:
+                rec["order_date"] = od.isoformat()
+        if not rec.get("petitions"):
+            pets = ex.petitions_for(head, rec.get("context", ""))
+            if pets:
+                rec.update(petitions=pets, petition_type=ex.cerc_type(pets))
+        if (rec.get("order_date"), bool(rec.get("petitions"))) != before:
+            gained += 1
+        arc.upsert({k: v for k, v in rec.items() if v is not None})
+    if gained:
+        log.info("re-parsed archived text: %d documents gained an order date or petition number", gained)
+    return gained
+
+
+def requeue_unextracted_zips(arc: Archive) -> int:
+    """ZIPs and old Word (.doc) files archived before their text extraction existed have no text: download and
+    process them once more."""
+    n = 0
+    for rec in list(arc.records.values()):
+        notes = rec.get("notes") or []
+        if rec.get("status") == DONE and ("no text extractor for zip" in notes or "no text extractor for doc" in notes):
+            rec.update(status=PENDING, attempts=0)
+            rec.pop("notes", None)
+            arc.upsert(rec)
+            n += 1
+    if n:
+        log.info("re-queued %d ZIP/.doc files for text extraction", n)
+    return n
+
+
+def backfill_copies(arc: Archive, f: Fetcher, store, deadline: float, codes: set[str] | None = None) -> list[str]:
+    """Upload owed original copies (copy_pending) with whatever upload allowance this slice has left.
+    Newest first; a file that no longer fits the allowance is skipped for a smaller one. A file that changed
+    since its text was archived goes back in the queue to be processed in full. Returns the ids stored."""
+    budget = getattr(store, "budget", None)
+    if budget is None:
+        return []
+    owed = [r for r in arc.records.values() if r.get("status") == DONE and r.get("copy_pending")
+            and (codes is None or r["commission"] in codes)]
+    owed.sort(key=lambda r: (r.get("order_date") or "", r.get("discovered", "")), reverse=True)
+    stored: list[str] = []
+    for rec in owed:
+        if time.monotonic() > deadline or budget - store.spent < 64 * 1024:
+            break
+        if rec.get("size") and store.spent + rec["size"] > budget:
+            continue
+        try:
+            resp = f.get(rec["url"])
+        except FetchError as e:
+            log.info("copy backfill: %s: %s", rec["url"], e.kind)
+            continue
+        if hashlib.sha256(resp.body).hexdigest() != rec.get("sha256"):
+            rec.update(status=PENDING, attempts=0, note="file changed since its text was archived")
+            rec.pop("copy_pending", None)
+            arc.upsert(rec)
+            continue
+        with tempfile.NamedTemporaryFile(suffix=f".{rec.get('file_kind') or 'bin'}") as tmp:
+            tmp.write(resp.body)
+            tmp.flush()
+            url = store.put(rec, Path(tmp.name))
+        if url:
+            rec["pdf_url"] = url
+            rec.pop("copy_pending", None)
+            arc.upsert(rec)
+            stored.append(rec["id"])
+    if stored:
+        log.info("copy backfill: %d original files queued for upload", len(stored))
+    return stored
+
+
+def requeue_in_scope(arc: Archive, commissions: list[Commission]) -> int:
+    """Documents skipped as older than since_year go back in the queue once since_year is lowered (2023 -> 2003
+    on 27-Dec, to cover everything since the Electricity Act, 2003). The queue is newest first, so recent
+    documents still come before the backfill. Returns how many were re-queued."""
+    since = {c.code: c.since_year for c in commissions}
+    n = 0
+    for rec in list(arc.records.values()):
+        y, floor = rec.get("year_hint"), since.get(rec.get("commission"))
+        if rec.get("status") == OLD and floor is not None and (y is None or y >= floor):
+            rec.update(status=PENDING, attempts=0)
+            arc.upsert(rec)
+            n += 1
+    if n:
+        log.info("re-queued %d documents now inside since_year", n)
+    return n
+
+
+def recheck_erchub_html(arc: Archive) -> int:
+    """ERC Hub links that returned an HTML page from GitHub's US runners (692 between 17 and 18 Dec, while
+    others from the same listings downloaded fine) are tried once more from the Mac in India, now recording
+    the page title. Returns how many were re-queued."""
+    n = 0
+    for rec in list(arc.records.values()):
+        if (rec.get("status") == NOT_DOC and rec.get("source") == "erchub" and not rec.get("rechecked")
+                and (rec.get("error") or "").startswith("got text/html")):
+            rec.update(status=PENDING, attempts=0, rechecked=True)
+            rec.pop("error", None)
+            arc.upsert(rec)
+            n += 1
+    if n:
+        log.info("re-queued %d ERC Hub links that had returned an HTML page", n)
+    return n
+
+
+def redate_future(arc: Archive) -> int:
+    """Re-derive order dates that lie in the future (e.g. a comment deadline picked up before the
+    future-date guard existed), from the archived text, else the listing context. Returns how many changed."""
+    changed = 0
+    for rec in list(arc.records.values()):
+        od = rec.get("order_date")
+        if rec.get("status") != DONE or not od:
+            continue
+        cap = _date_cap(rec)
+        if od <= cap.isoformat():
+            continue
+        new = (ex.order_date(arc.read_text(rec)[:6000], latest=cap)
+               or ex.order_date(rec.get("context", "") + " " + rec.get("anchor", ""), latest=cap))
+        if new:
+            rec["order_date"] = new.isoformat()
+        else:
+            rec.pop("order_date", None)
+        arc.upsert(rec)
+        changed += 1
+    if changed:
+        log.info("re-dated %d documents whose order date was in the future", changed)
+    return changed
+
+
+# ------------------------------------------------------------------ report
+
+SERIAL = re.compile(r"^(\d{1,4})\s*\|")
+
+
+def quality(recs: list[dict]) -> dict:
+    """How well documents were parsed: share with an order date, petition numbers, real text."""
+    done = [r for r in recs if r["status"] == DONE]
+    if not done:
+        return {}
+    pct = lambda n: round(100 * n / len(done))
+    return {"with_date": pct(sum(bool(r.get("order_date")) for r in done)),
+            "with_petition": pct(sum(bool(r.get("petitions")) for r in done)),
+            "with_text": pct(sum(r.get("text_chars", 0) > 500 for r in done))}
+
+
+def freshness(recs: list[dict], days: int = 14) -> float | None:
+    """Median days from order date to archiving, for documents discovered recently."""
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%d")
+    lags = sorted((dt.date.fromisoformat(r["discovered"][:10]) - dt.date.fromisoformat(r["order_date"])).days
+                  for r in recs if r["status"] == DONE and r.get("order_date") and r.get("discovered", "") >= since)
+    lags = [x for x in lags if 0 <= x < 365]
+    return lags[len(lags) // 2] if lags else None
+
+
+def listing_gaps(rep: CrawlReport | None) -> list[dict]:
+    """Numbered listings (Sl.No. 639, 638, ...) say how many documents a page should have."""
+    if not rep:
+        return []
+    by_page: dict[str, list[int]] = defaultdict(list)
+    links = Counter(cand.found_on for cand in rep.candidates.values())
+    for cand in rep.candidates.values():
+        m = SERIAL.match(cand.context or "")
+        if m:
+            by_page[cand.found_on].append(int(m.group(1)))
+    gaps = []
+    # Pages audited row by row while crawling: exact counts, independent of which page first linked a PDF
+    # or of two rows sharing one PDF (both made the serial-range count overstate gaps: JSERC 2881 vs 1306).
+    audited = getattr(rep, "page_rows", {}) or {}
+    for page, a in audited.items():
+        if a["rows"] >= 10 and a["with_doc"] < 0.95 * a["rows"]:
+            gaps.append({"page": page, "expected": a["rows"], "found": a["with_doc"],
+                         "rows_without_link": a.get("rowless", [])[:3]})
+    for page, serials in by_page.items():
+        if page in audited:
+            continue
+        # Only a page whose rows mostly start with a serial is a numbered listing. On CERC's ROP pages
+        # 13 of 1914 rows start with a petition number ("170 | ..."), which looked like a 1671-row gap.
+        if len(serials) < 0.5 * links[page]:
+            continue
+        expected = max(serials) - min(serials) + 1
+        found = len(set(serials))
+        if expected >= 10 and found < 0.95 * expected:
+            gaps.append({"page": page, "expected": expected, "found": found})
+    return gaps
+
+def health(commissions: list[Commission], arc: Archive, f: Fetcher, stats: RunStats) -> tuple[str, dict]:
+    status_by: dict[str, Counter] = defaultdict(Counter)
+    latest: dict[str, str] = {}
+    queue = Counter(r["commission"] for r in arc.pending())
+    for r in arc.records.values():
+        status_by[r["commission"]][r["status"]] += 1
+        if r["status"] == DONE and r.get("order_date") and r["order_date"] <= _date_cap(r).isoformat():
+            latest[r["commission"]] = max(latest.get(r["commission"], ""), r["order_date"])
+    rows, data = [], {}
+    recs_by: dict[str, list[dict]] = defaultdict(list)
+    for r in arc.records.values():
+        recs_by[r["commission"]].append(r)
+    for c in commissions:
+        rep = stats.crawl.get(c.code)
+        st = status_by[c.code]
+        flags = []
+        if not c.seeds:
+            flags.append("no official seed (ERC Hub only)")
+        if c.proxy and getattr(f, "proxy", None) and f.proxy_budget is not None and f.proxy_used >= f.proxy_budget:
+            flags.append("India proxy monthly cap reached – raise INDIA_PROXY_MONTHLY_MB or wait for next month")
+        if rep:
+            if official_site_down(rep):
+                kinds = ", ".join(f"{k}×{v}" for k, v in rep.errors.most_common(3))
+                if "proxy" in rep.errors:
+                    flags.append(f"site unreachable ({kinds}) – the India proxy failed: check the INDIA_PROXY VM")
+                elif {"connect", "timeout"} & set(rep.errors):
+                    if c.proxy and getattr(f, "proxy", None):
+                        flags.append(f"site unreachable ({kinds}) even through the India proxy – site may be down")
+                    elif c.proxy:
+                        flags.append(f"site unreachable ({kinds}) – possible geo-block: set the INDIA_PROXY secret")
+                    else:
+                        flags.append(f"site unreachable ({kinds}) – possible geo-block: mark `proxy: true` in commissions.yaml")
+                else:
+                    flags.append(f"all pages failed ({kinds})")
+            elif rep.official_ok and not any(x.source == "official" for x in rep.candidates.values()):
+                flags.append("pages load but no documents found – fix seeds")
+            if rep.seeds_failed:
+                flags.append(f"{len(rep.seeds_failed)} seed(s) failed")
+            if rep.errors.get("robots"):
+                rules = sorted({r for s in rep.seeds_failed if s.endswith("(robots)")
+                                if (r := f.robots_rule(s.rsplit(" (", 1)[0]))})
+                if rules:
+                    flags.append("blocked by robots.txt (" + "; ".join(rules) + ") – needs the site's permission, not a code fix")
+        if not c.verified:
+            flags.append("seeds unverified")
+        q, lag, gaps = quality(recs_by[c.code]), freshness(recs_by[c.code]), listing_gaps(rep)
+        if q and q["with_date"] < 80:
+            flags.append(f"only {q['with_date']}% have an order date – improve date parsing")
+        if q and q["with_text"] < 85:
+            flags.append(f"only {q['with_text']}% have usable text – check OCR")
+        for g in gaps:
+            flags.append(f"listing shows {g['expected']} rows, {g['found']} links captured")
+        hosts = c.hosts | ({"cer.iitk.ac.in"} if any(s.source == "erchub" for s in c.seeds) else set())
+        insecure = sum(v for k, v in f.stats.items() if k.endswith("ok_insecure_tls") and k.split()[0] in hosts)
+        if insecure:
+            flags.append(f"TLS fallback used {insecure}×")
+        d = {
+            "mode": stats.mode.get(c.code), "pages_ok": rep.pages_ok if rep else 0,
+            "pages_failed": rep.pages_failed if rep else 0, "rendered": rep.rendered if rep else 0,
+            "found_this_run": len(rep.candidates) if rep else 0, "new": stats.new[c.code],
+            "processed": stats.processed[c.code], "ocr": stats.ocr[c.code], "failed": stats.failed[c.code],
+            "errors": dict(stats.errors[c.code]), "archive": dict(st), "queue": queue[c.code], "latest_order": latest.get(c.code),
+            "seeds_failed": rep.seeds_failed if rep else [], "flags": flags,
+            "quality": q, "lag_days_median": lag, "listing_gaps": gaps,
+        }
+        data[c.code] = d
+        rows.append(f"| {c.code} | {d['mode'] or '–'} | {d['pages_ok']}/{d['pages_failed']} | "
+                    f"{d['new']} | {d['processed']} ({d['ocr']} OCR) | {st.get(DONE, 0)} | "
+                    f"{queue[c.code]} | {d['latest_order'] or '–'} | "
+                    f"{'/'.join(str(q.get(k, '–')) for k in ('with_date', 'with_petition', 'with_text')) if q else '–'} | "
+                    f"{lag if lag is not None else '–'} | "
+                    f"{'; '.join(flags) or 'ok'} |")
+    md = [f"# Scraper health – {stats.started}", "",
+          "| Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | "
+          "Parsed % date/petition/text | Lag days | Notes |",
+          "|---|---|---|---|---|---|---|---|---|---|---|", *rows, ""]
+    for c in commissions:
+        sf = data[c.code]["seeds_failed"]
+        if sf:
+            md += [f"**{c.code} failed seeds:** " + ", ".join(sf), ""]
+    return "\n".join(md), data
+
+
+def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Options,
+        report_dir: str | Path = "reports") -> RunStats:
+    stats = RunStats(started=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"))
+    t0 = time.monotonic()
+    end = t0 + opt.max_minutes * 60
+    redate_future(arc)
+    reparse_stale(arc)
+    requeue_unextracted_zips(arc)
+    requeue_in_scope(arc, commissions)
+    recheck_erchub_html(arc)
+    to_crawl = commissions
+    if opt.no_crawl:
+        to_crawl = stale_crawls(commissions, arc.state(), dt.datetime.now(dt.timezone.utc)) if opt.catch_up else []
+        if to_crawl:
+            log.info("catching up on stale crawls: %s", ", ".join(c.code for c in to_crawl))
+    if to_crawl:
+        crawl_all(to_crawl, arc, f, opt, stats, t0 + opt.max_minutes * 60 * opt.crawl_share)
+    # leave time after processing for the last uploads and the commit (home upload links are slow)
+    proc_end = end - max(120, opt.max_minutes * 60 * 0.15)
+    ex.DEADLINE = proc_end
+    try:
+        process_all(commissions, arc, f, store, opt, stats, proc_end)
+    finally:
+        ex.DEADLINE = None
+    md, data = health(commissions, arc, f, stats)
+    rd = Path(report_dir)
+    rd.mkdir(parents=True, exist_ok=True)
+    (rd / "health.md").write_text(md)
+    (rd / "health.json").write_text(json.dumps({"run": stats.started, "commissions": data}, indent=1))
+    # one line per run, so improvement (or decay) is visible over time
+    summary = {"run": stats.started, "crawled": bool(stats.crawl), "by": {
+        k: {x: v[x] for x in ("archive", "quality", "lag_days_median", "pages_ok", "pages_failed", "new", "processed")}
+        | {"flags": len(v["flags"])} for k, v in data.items()}}
+    with open(arc.state_dir / "metrics.jsonl", "a") as fh:
+        fh.write(json.dumps(summary, sort_keys=True) + "\n")
+    return stats

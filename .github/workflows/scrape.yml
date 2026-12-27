@@ -1,0 +1,187 @@
+name: scrape
+
+# Public repo: GitHub-hosted runners are free here. Every 6 h the commissions reachable from GitHub's
+# (US) runners are split into parallel shards; each shard crawls and processes its own commissions and
+# hands its files to one collector job, which commits once (no push races between shards).
+# Sites that only answer from an Indian network (proxy: true in config/commissions.yaml) are done by the
+# India runner from the private repo, which pushes its own commissions' files here.
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Commission codes, comma-separated (blank = all hosted ones)"
+        required: false
+      deep:
+        description: "Force a deep crawl"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write            # commit the archive, releases for original files
+  issues: write              # calendar issue + watched-event issues
+  actions: read
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+env:
+  SCRAPER_CONTACT: ${{ vars.SCRAPER_CONTACT || 'contact@ingroenergy.com' }}
+  PIP_DISABLE_PIP_VERSION_CHECK: "1"
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - id: m
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            m=$(python -c "import json,sys; print(json.dumps({'shard':[sys.argv[1]]}))" "${{ inputs.only }}")
+          else
+            m=$(python -m regscraper shards --runner hosted -n 12)
+          fi
+          echo "matrix=$m" >> "$GITHUB_OUTPUT"; echo "$m"
+
+  shard:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PDF_UPLOAD_MB_PER_RUN: "60000"   # effectively unlimited here; also turns on the copy backfill
+      OCR_WORKERS: ${{ vars.OCR_WORKERS || '2' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils tesseract-ocr tesseract-ocr-eng tesseract-ocr-hin
+          pip install -q -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - run: python -m playwright install --with-deps chromium
+      - name: Run scraper
+        id: run
+        run: |
+          name=$(echo "${{ matrix.shard }}" | tr ',' '-')
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+          lines=$(wc -l < data/state/metrics.jsonl 2>/dev/null || echo 0)
+          echo "$lines" > /tmp/metrics_lines
+          args="--only ${{ matrix.shard }} --minutes 300 --pdf-store release --reports reports/shards/$name"
+          [ "${{ inputs.deep }}" = "true" ] && args="$args --deep"
+          python -m regscraper run $args
+      - name: Package this shard's files
+        if: always() && steps.run.outputs.name != ''
+        run: |
+          mkdir -p /tmp/out
+          files=()
+          for c in $(echo "${{ matrix.shard }}" | tr ',' ' '); do
+            for f in "data/index/$c.jsonl" "data/text/$c" "data/state/crawl/$c.json"; do [ -e "$f" ] && files+=("$f"); done
+          done
+          [ -d "reports/shards/${{ steps.run.outputs.name }}" ] && files+=("reports/shards/${{ steps.run.outputs.name }}")
+          tail -n +$(( $(cat /tmp/metrics_lines) + 1 )) data/state/metrics.jsonl > /tmp/out/metrics.new 2>/dev/null || true
+          tar -czf /tmp/out/files.tgz "${files[@]}"
+          ls -la /tmp/out
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.run.outputs.name != ''
+        with:
+          name: shard-${{ steps.run.outputs.name }}
+          path: /tmp/out
+          retention-days: 3
+
+  collect:
+    needs: shard
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: {pattern: "shard-*", path: /tmp/shards}
+      - name: Merge shard output
+        run: |
+          shopt -s nullglob
+          for d in /tmp/shards/shard-*; do
+            [ -f "$d/files.tgz" ] && tar -xzf "$d/files.tgz"
+            [ -s "$d/metrics.new" ] && cat "$d/metrics.new" >> data/state/metrics.jsonl
+          done
+          python - <<'PY'
+          import glob, json, pathlib
+          rows, data = [], {}
+          for p in sorted(glob.glob("reports/shards/*/health.json")) + sorted(glob.glob("reports/india/health.json")):
+              data.update(json.load(open(p)).get("commissions", {}))
+          for p in sorted(glob.glob("reports/shards/*/health.md")) + sorted(glob.glob("reports/india/health.md")):
+              lines = open(p).read().splitlines()
+              rows += [l for l in lines if l.startswith("| ") and not l.startswith("| Commission")]
+          hdr = open(sorted(glob.glob("reports/shards/*/health.md"))[0]).read().splitlines()[2:4] if rows else []
+          pathlib.Path("reports").mkdir(exist_ok=True)
+          pathlib.Path("reports/health.md").write_text("# Scraper health (all shards + India runner)\n\n" + "\n".join(hdr + sorted(rows)) + "\n")
+          pathlib.Path("reports/health.json").write_text(json.dumps({"commissions": data}, indent=1, sort_keys=True))
+          PY
+      - name: Calendar
+        run: python -m regscraper calendar --out calendar --sync-issues || true
+      - name: Commit
+        run: |
+          git config user.name "regscraper-bot"
+          git config user.email "regscraper-bot@users.noreply.github.com"
+          git add data reports calendar
+          if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
+          git commit -q -m "archive $(date -u '+%F %H:%M') UTC"
+          for i in 1 2 3 4 5; do
+            if git pull -q --rebase -X theirs; then git push -q && exit 0; else git rebase --abort || true; fi
+            sleep $((i * 20))
+          done
+          exit 1
+      - name: Summary
+        if: always()
+        run: |
+          cat reports/health.md >> "$GITHUB_STEP_SUMMARY" || true
+          head -40 calendar/UPCOMING.md >> "$GITHUB_STEP_SUMMARY" || true
+
+  index:
+    needs: collect
+    if: always() && needs.collect.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - name: Search index and calendar feeds (at most every 24 h)
+        run: |
+          gh release view calendar >/dev/null 2>&1 || gh release create calendar --title "Regulatory calendar" --latest=false \
+            --notes "iCalendar feeds rebuilt every run."
+          gh release upload calendar calendar/regulatory.ics calendar/regulatory-hearings.ics calendar/regulatory-cycles.ics --clobber || true
+          last=$(gh api "repos/${{ github.repository }}/releases/tags/index" --jq '.assets[] | select(.name=="regarchive.sqlite.gz") | .updated_at' 2>/dev/null || true)
+          if [ -n "$last" ] && python -c "import datetime as d,sys; t=d.datetime.fromisoformat(sys.argv[1].replace('Z','+00:00')); sys.exit(0 if d.datetime.now(d.timezone.utc)-t < d.timedelta(hours=24) else 1)" "$last"; then
+            echo "index published at $last"; exit 0; fi
+          python -m regscraper build-index --out build/regarchive.sqlite
+          gzip -f build/regarchive.sqlite
+          gh release view index >/dev/null 2>&1 || gh release create index --title "Search index" --latest=false \
+            --notes "SQLite full-text index of the archive, rebuilt daily. Download, gunzip, then: python -m regscraper search 'query' --db regarchive.sqlite"
+          python -m regscraper replace-asset index build/regarchive.sqlite.gz
