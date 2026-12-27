@@ -52,3 +52,42 @@ def test_one_site_crash_keeps_other_sites(monkeypatch, tmp_path):
     st = pipeline.RunStats()
     pipeline.crawl_all(cs, arc, Fetcher(contact="t"), pipeline.Options(workers=2), st, deadline=10**12)
     assert any(r["commission"] == "good" for r in arc.records.values())
+
+
+def test_down_site_is_retried_every_slice_cheaply(monkeypatch, tmp_path):
+    """27-Dec: HERC and RERC refuse TCP from every location (check-host.net, 40 nodes incl. Mumbai/Rajpura);
+    a failed crawl must not count as a crawl, and while still down only a 10 s TCP check is spent per slice."""
+    from regscraper import pipeline
+    from regscraper.config import Commission, Seed
+    from regscraper.crawl import CrawlReport
+    from regscraper.store import Archive
+
+    calls = []
+
+    def fake_crawl(c, f, **kw):
+        calls.append(c.code)
+        rep = CrawlReport(pages_ok=1)            # ERC Hub mirror loaded...
+        rep.official_failed = 4                    # ...the site itself did not
+        rep.seeds_failed = ["https://herc.gov.in/ (timeout)"]
+        return rep
+
+    monkeypatch.setattr(pipeline, "crawl", fake_crawl)
+    c = Commission("herc", "HERC", frozenset({"herc.gov.in"}), [Seed("https://herc.gov.in/", 1, frozenset({"herc.gov.in"}))], 2003)
+    arc = Archive(tmp_path)
+    pipeline.crawl_all([c], arc, Fetcher(contact="t"), pipeline.Options(workers=1), pipeline.RunStats(), deadline=10**12)
+    st = arc.state()["herc"]
+    assert "down_since" in st and "last_crawl" not in st           # still stale: next slice retries
+
+    monkeypatch.setattr(pipeline, "host_answers", lambda h, timeout=10: False)
+    pipeline.crawl_all([c], arc, Fetcher(contact="t"), pipeline.Options(workers=1), pipeline.RunStats(), deadline=10**12)
+    assert calls == ["herc"]                                       # second slice: TCP check only, no crawl
+
+    monkeypatch.setattr(pipeline, "host_answers", lambda h, timeout=10: True)
+    def back(c, f, **kw):
+        rep = CrawlReport(pages_ok=5)
+        rep.official_ok = 5
+        return rep
+    monkeypatch.setattr(pipeline, "crawl", back)
+    pipeline.crawl_all([c], arc, Fetcher(contact="t"), pipeline.Options(workers=1), pipeline.RunStats(), deadline=10**12)
+    st = arc.state()["herc"]
+    assert "down_since" not in st and "last_crawl" in st

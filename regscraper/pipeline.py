@@ -138,6 +138,13 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
 
     def one(c: Commission) -> tuple[Commission, CrawlReport, str]:
         st = state.get(c.code, {})
+        # A site that was down last time gets a 10-second TCP check first, so a dead server costs seconds
+        # per slice, not minutes, while still being retried on every slice until it comes back.
+        if st.get("down_since") and not any(host_answers(h) for h in sorted(c.hosts)[:2]):
+            rep = CrawlReport()
+            rep.errors["site_down"] += 1
+            rep.seeds_failed = [f"{s.url} (site_down)" for s in c.seeds if s.source == "official"][:3]
+            return c, rep, "skipped_down"
         tune_before_crawl(c, st)
         last = st.get("last_deep")
         deep = opt.force_deep or not last or (now - dt.datetime.fromisoformat(last)).days >= DEEP_EVERY_DAYS
@@ -183,8 +190,14 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                 })
                 if status == PENDING:
                     stats.new[c.code] += 1
-            learn_after_crawl(c, rep, state.setdefault(c.code, {}), now)
             cst = state.setdefault(c.code, {})
+            if mode == "skipped_down" or (official_site_down(rep) and not rep.official_ok):
+                # Not a crawl: keep last_crawl as it was so the next slice tries again, and remember since when.
+                cst.setdefault("down_since", now.isoformat())
+                cst["last_attempt"] = now.isoformat()
+                continue
+            cst.pop("down_since", None)
+            learn_after_crawl(c, rep, cst, now)
             if mode == "deep" and rep.pages_ok > 0:
                 cst["deep_tries"] = cst.get("deep_tries", 0) + 1 if rep.stopped_early else 0
                 if not rep.stopped_early or cst["deep_tries"] >= DEEP_MAX_TRIES:
@@ -217,6 +230,22 @@ def enrich_from_listing(rec: dict, cand, arc: Archive) -> bool:
             rec["title"] = ex.title_from(cand.anchor, cand.context, text)
     arc.upsert(rec)
     return True
+
+
+def host_answers(host: str, timeout: float = 10) -> bool:
+    """True if the host accepts a TCP connection on 443 or 80 (honours INDIA_PROXY by skipping the check)."""
+    import os
+    import socket
+    if os.environ.get("INDIA_PROXY"):
+        return True  # the proxy decides reachability; let the normal fetch try
+    name = host.split(":")[0]
+    for port in (443, 80):
+        try:
+            with socket.create_connection((name, port), timeout=timeout):
+                return True
+        except OSError:
+            continue
+    return False
 
 
 def stale_crawls(commissions: list[Commission], state: dict, now: dt.datetime) -> list[Commission]:
