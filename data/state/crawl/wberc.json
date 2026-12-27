@@ -1,0 +1,317 @@
+{
+ "last_crawl": "2026-12-27T15:12:53.202241+00:00",
+ "last_deep": "2026-12-27T15:12:53.202241+00:00",
+ "productive": {
+  "https://wberc.gov.in/": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/acts": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/annual-accounts": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/annual-reports": {
+   "docs": 12,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/bn/commisioner-hearing-schedule": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/bn/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=17": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/central-policy": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/commisioner-hearing-schedule": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=1": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=4": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=5": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=6": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/complainant-redressal-mechanism": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/court-case": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/discussion-paper": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/draft-regulation": {
+   "docs": 34,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/grievance-report": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=1": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=3": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=4": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=5": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=6": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=7": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/notice?page=8": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=1": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=10": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=11": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=12": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=13": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=14": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=15": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=16": {
+   "docs": 29,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=17": {
+   "docs": 12,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=2": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=3": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=4": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=5": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=6": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=7": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=8": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=9": {
+   "docs": 30,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/publication": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/regulations-under-the-electricity-act-2003": {
+   "docs": 25,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/regulations-under-the-electricity-act-2003?body_value=&page=1": {
+   "docs": 25,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/regulations-under-the-electricity-act-2003?body_value=&page=2": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/regulations-under-the-electricity-act-2003?body_value=&page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/regulations-under-the-electricity-act-2003?body_value=&page=4": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/repealed": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/repealed_2003": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/repealed_2003?body_value=&page=1": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/repealed_2003?body_value=&page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/repealed_2003?body_value=&page=3": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/rules-by-goi": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/rules-by-goi?page=1": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/rules-by-wbgov": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/rules-by-wbgov?page=1": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/state-policy": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/suo-moto-order": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/suo-moto-order?field_reference_petition_no_value=&body_value=&page=1": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/suo-moto-order?field_reference_petition_no_value=&body_value=&page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/suo-moto-order?field_reference_petition_no_value=&body_value=&page=3": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/suo-moto-order?field_reference_petition_no_value=&body_value=&page=4": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order": {
+   "docs": 46,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=1": {
+   "docs": 50,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=2": {
+   "docs": 50,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=3": {
+   "docs": 50,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=4": {
+   "docs": 50,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=5": {
+   "docs": 55,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=6": {
+   "docs": 49,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=7": {
+   "docs": 50,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=8": {
+   "docs": 55,
+   "last": "2026-12-27"
+  },
+  "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=9": {
+   "docs": 74,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://wberc.gov.in": 0
+ }
+}

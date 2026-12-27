@@ -1,0 +1,526 @@
+{
+ "last_crawl": "2026-12-27T15:12:53.202241+00:00",
+ "last_deep": "2026-12-27T15:12:53.202241+00:00",
+ "productive": {
+  "https://aperc.gov.in/": {
+   "docs": 36,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Acts&Rules/Central": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Acts&Rules/State": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Annual_Reports": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Annual_Reports?page=2": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Clarifications": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Clarifications?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Codes": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Compendium_of_Regulations": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Cost_Data": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/FPPCA_FILLINGS": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Filings/ARR_Filings": {
+   "docs": 51,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Filings/ARR_Filings?page=2": {
+   "docs": 27,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/GTCS": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Guidelines&Directions": {
+   "docs": 17,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Guidelines&Directions?page=2": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Guidelines&Directions?page=3": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Guidelines&Directions?page=4": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Hearing_Schedule": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Hearing_Schedule?page=2": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Hearing_Schedule?page=3": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Hearing_Schedule?page=4": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Hearing_Schedule?page=5": {
+   "docs": 12,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Hearing_Schedule?page=6": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=10": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=11": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=12": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=13": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=14": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=15": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=16": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=17": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=18": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=19": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=2": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=20": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=21": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=3": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=4": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=5": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=6": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=7": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=8": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Hearings/Record_of_Proceedings?page=9": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Licences": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Load_forecast&Resource_Plan": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=10": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=11": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=12": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=13": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=14": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=15": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=16": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=17": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=18": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=19": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=2": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=20": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=21": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=22": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=23": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=24": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=25": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=26": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=27": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=28": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=29": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=3": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=30": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=31": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=4": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=5": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=6": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=7": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=8": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/Commission_Orders?page=9": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/R_and_C_orders": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Orders/R_and_C_orders?page=2": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Others": {
+   "docs": 23,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Others?page=2": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Petitions_Data": {
+   "docs": 14,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Practice_Directions": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Press_Releases": {
+   "docs": 25,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Press_Releases?page=2": {
+   "docs": 10,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Hearings": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices": {
+   "docs": 25,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=10": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=11": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=12": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=13": {
+   "docs": 24,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=14": {
+   "docs": 44,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=15": {
+   "docs": 70,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=16": {
+   "docs": 34,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=17": {
+   "docs": 36,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=18": {
+   "docs": 79,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=19": {
+   "docs": 31,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=2": {
+   "docs": 63,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=20": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=3": {
+   "docs": 44,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=4": {
+   "docs": 45,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=5": {
+   "docs": 40,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=6": {
+   "docs": 44,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=7": {
+   "docs": 18,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=8": {
+   "docs": 22,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Public_Notices?page=9": {
+   "docs": 24,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Consolidated_Regulations": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Draft_Regulations": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Draft_Regulations?page=2": {
+   "docs": 17,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Final_Regulations": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Individual_Regulations": {
+   "docs": 33,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=2": {
+   "docs": 37,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=3": {
+   "docs": 22,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=4": {
+   "docs": 33,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Regulations/Individual_Regulations?page=5": {
+   "docs": 62,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Renewable_Energy/Orders": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Renewable_Energy/Regulations": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Repealed_Regulations": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Rules": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Standard_of_Performance-_SOP": {
+   "docs": 11,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/State_Advisory_Committee": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/State_Advisory_Committee?page=2": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Tariff_Orders/Current_year_orders": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Tariff_Orders/Current_year_orders?page=2": {
+   "docs": 23,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Tariff_Orders/Current_year_orders?page=3": {
+   "docs": 17,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Tariff_Orders/Earlier_orders_(Year_wise)": {
+   "docs": 20,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Tariff_Orders/Earlier_orders_(Year_wise)?page=2": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "https://aperc.gov.in/page/Tariff_Orders/Tariff_Schedule": {
+   "docs": 3,
+   "last": "2026-12-27"
+  }
+ },
+ "render": "always",
+ "seed_fails": {
+  "https://aperc.gov.in": 0
+ }
+}

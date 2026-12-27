@@ -1,0 +1,41 @@
+{
+ "last_crawl": "2026-12-27T15:12:53.202241+00:00",
+ "last_deep": "2026-12-27T15:12:53.202241+00:00",
+ "productive": {
+  "https://terc.tripura.gov.in/": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://terc.tripura.gov.in/daily-orders": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://terc.tripura.gov.in/draft-regulations": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://terc.tripura.gov.in/gazette-notified-regulations": {
+   "docs": 9,
+   "last": "2026-12-27"
+  },
+  "https://terc.tripura.gov.in/gazette-notified-regulations?page=1": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://terc.tripura.gov.in/notifications": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://terc.tripura.gov.in/press-release": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://terc.tripura.gov.in/tariff-order": {
+   "docs": 7,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://terc.tripura.gov.in": 0
+ }
+}

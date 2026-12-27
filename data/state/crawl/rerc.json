@@ -1,0 +1,17 @@
+{
+ "last_crawl": "2026-12-27T15:12:53.202241+00:00",
+ "last_deep": "2026-12-27T15:12:53.202241+00:00",
+ "productive": {
+  "https://rerc.rajasthan.gov.in/": {
+   "docs": 2,
+   "last": "2026-12-23"
+  },
+  "https://rerc.rajasthan.gov.in/rspra": {
+   "docs": 16,
+   "last": "2026-12-23"
+  }
+ },
+ "seed_fails": {
+  "https://rerc.rajasthan.gov.in": 0
+ }
+}

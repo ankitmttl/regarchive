@@ -1,0 +1,205 @@
+{
+ "last_crawl": "2026-12-27T15:12:53.202241+00:00",
+ "last_deep": "2026-12-27T15:12:53.202241+00:00",
+ "productive": {
+  "https://aerc.gov.in/": {
+   "docs": 38,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-consumer-advocacy": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=10": {
+   "docs": 7,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=2": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=3": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=4": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=5": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=6": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=7": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=8": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-electricity-ombudsman?page=9": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/information/page-hearing-schedule": {
+   "docs": 24,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2004": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2005": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2006": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2007": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2008": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2009": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2010": {
+   "docs": 2,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2011": {
+   "docs": 4,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2012": {
+   "docs": 8,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2013": {
+   "docs": 13,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2014": {
+   "docs": 6,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2015": {
+   "docs": 22,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2016": {
+   "docs": 87,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2017": {
+   "docs": 39,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2018": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2019": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2020": {
+   "docs": 18,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2021": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2022": {
+   "docs": 19,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2023": {
+   "docs": 31,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2024": {
+   "docs": 28,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2025": {
+   "docs": 43,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-orders-details?year=2026": {
+   "docs": 34,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-regulation-/consolidated": {
+   "docs": 46,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-regulation-/individual": {
+   "docs": 99,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/page-regulation-/repealed": {
+   "docs": 22,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/main/notifications": {
+   "docs": 123,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/main/petitions": {
+   "docs": 83,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/main/schemes": {
+   "docs": 3,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/sub/electricity-act": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/sub/energy-conservation-act": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/sub/minutesrecord-notes-of-meeting": {
+   "docs": 5,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/sub/regulations": {
+   "docs": 15,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/pages/sub/state-advisory-committee": {
+   "docs": 1,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/subpages/annual-reports": {
+   "docs": 21,
+   "last": "2026-12-27"
+  },
+  "https://aerc.gov.in/subpages/record-notes-smart-grid-consultation": {
+   "docs": 3,
+   "last": "2026-12-27"
+  }
+ },
+ "seed_fails": {
+  "https://aerc.gov.in": 0
+ }
+}
