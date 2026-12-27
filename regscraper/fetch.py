@@ -237,6 +237,13 @@ class Fetcher:
         except requests.exceptions.RetryError as e:
             self._note(host, "http_retry_exhausted")
             raise FetchError("http_5xx", str(e)[:200]) from e
+        except requests.exceptions.TooManyRedirects as e:
+            # 27-Dec: one site's redirect loop escaped as an uncaught exception and killed a whole India slice
+            self._note(host, "redirect_loop")
+            raise FetchError("redirect_loop", str(e)[:200]) from e
+        except requests.exceptions.RequestException as e:   # anything else requests can raise (invalid URL, chunked...)
+            self._note(host, "request_error")
+            raise FetchError("request_error", f"{type(e).__name__}: {str(e)[:180]}") from e
         finally:
             self._done(host, lock)
 

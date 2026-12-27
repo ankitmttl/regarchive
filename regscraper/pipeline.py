@@ -163,7 +163,11 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                 break
             fut = next(as_completed(futs))
             futs.discard(fut)
-            c, rep, mode = fut.result()
+            try:
+                c, rep, mode = fut.result()
+            except Exception:  # one site's bug must never cost the other sites' crawl results (27-Dec)
+                log.exception("a site's crawl crashed; the others' results are kept")
+                continue
             stats.crawl[c.code], stats.mode[c.code] = rep, mode
             for cand in rep.candidates.values():
                 if (old := arc.get(cand.url)) is not None:
