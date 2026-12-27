@@ -54,6 +54,12 @@ class ReleaseStore:
         if budget_mb is None:
             budget_mb = float(os.environ.get("PDF_UPLOAD_MB_PER_RUN") or 0)
         self.budget = int(budget_mb * 2**20) if budget_mb else None
+        # Upload count allowance for one run. All 12 hosted shards share one GITHUB_TOKEN quota of ~1,000
+        # API calls an hour; on 27-Dec they spent it on uploads and the index job then failed on a 403.
+        # Env PDF_UPLOAD_FILES_PER_RUN; 0 or unset = no limit.
+        self.max_files = int(os.environ.get("PDF_UPLOAD_FILES_PER_RUN") or 0) or None
+        self.files = 0
+        self.rate_limited = False  # set on GitHub's rate-limit answer: no more uploads this run
         self.spent = 0
         self.skipped = 0
         self.stage = Path(tempfile.mkdtemp(prefix="pdfstage-"))
@@ -73,10 +79,12 @@ class ReleaseStore:
         is used up (the caller marks the record copy_pending)."""
         size = path.stat().st_size
         with self._lock:
-            if self.budget is not None and self.spent + size > self.budget:
+            if (self.rate_limited or (self.budget is not None and self.spent + size > self.budget)
+                    or (self.max_files is not None and self.files >= self.max_files)):
                 self.skipped += 1
                 return None
             self.spent += size
+            self.files += 1
         tag = self._tag(rec)
         name = asset_name(rec)
         staged = self.stage / tag / name
@@ -101,6 +109,9 @@ class ReleaseStore:
             return subprocess.CompletedProcess(["gh", *args], 127, "", f"gh unavailable: {e}")
 
     def _upload(self, tag: str, files: list[Path]) -> None:
+        if self.rate_limited:
+            self.failed += [str(f) for f in files]
+            return
         if tag not in self._known_tags:
             if self._gh("release", "view", tag).returncode != 0:
                 r = self._gh("release", "create", tag, "--title", tag, "--latest=false",
@@ -119,6 +130,10 @@ class ReleaseStore:
             time.sleep(wait)
             r = self._gh("release", "upload", tag, *map(str, files), "--clobber")
         if r.returncode != 0:
+            if "rate limit" in r.stderr.lower():
+                if not self.rate_limited:
+                    log.warning("GitHub API rate limit reached: no more uploads this run, copies stay pending")
+                self.rate_limited = True
             log.error("upload to %s failed: %s", tag, r.stderr.strip()[:500])
             self.failed += [str(f) for f in files]
         else:
