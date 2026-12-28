@@ -18,7 +18,8 @@ class Seed:
     url: str
     max_depth: int
     hosts: frozenset[str]
-    source: str = "official"  # official | erchub
+    source: str = "official"  # official | erchub | licensee:<NAME>
+    require: str | None = None  # licensee seeds: a document is kept only if its text matches (names the commission)
     optional: bool = False    # a year page that may not exist (yet); a 404 is not an error
 
 
@@ -69,6 +70,14 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
         if c.get("ercHub"):
             seeds.append(Seed(ERCHUB_URL.format(code=quote(c["ercHub"], safe="")), 0,
                               frozenset({ERCHUB_HOST}), source="erchub"))
+        # A utility's own site, where the orders and petitions that bind it are published (28-Dec: HERC and
+        # RERC closed their sites, MERC's robots.txt forbids crawling). Its files are archived under the
+        # commission, tagged with the utility, and only those whose text names the commission.
+        for lic in c.get("licensees", []):
+            lhosts = frozenset(h.lower() for h in lic["hosts"])
+            for u in lic["seeds"]:
+                seeds.append(Seed(u, int(lic.get("max_depth", 2)), lhosts, source=f"licensee:{lic['name']}",
+                                  require=lic["require"]))
         skip = [re.compile(p) for p in d.get("skip", []) + c.get("skip", [])]
         out.append(Commission(
             code=code, name=c["name"], hosts=hosts, seeds=seeds, since_year=since,

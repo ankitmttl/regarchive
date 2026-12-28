@@ -141,6 +141,17 @@ commissions:
     proxy: true
     seeds: [https://merc.gov.in]
     ercHub: MERC
+    # MSEDCL publishes the petitions it files before MERC and MERC's orders on them (robots.txt on
+    # www.mahadiscom.in allows all; portal.mahadiscom.in has none). Only files naming MERC are kept.
+    licensees:
+      - name: MSEDCL
+        hosts: [www.mahadiscom.in, mahadiscom.in, portal.mahadiscom.in]
+        require: "MAHARASHTRA\\s+ELECTRICITY\\s+REGULATORY\\s+COMMISSION|\\bMERC\\b"
+        seeds:
+          - https://portal.mahadiscom.in/custom/petitions-filed-by-msedcl.php
+          - https://www.mahadiscom.in/en/petitions-filed-by-msedcl/
+          - https://www.mahadiscom.in/custom/commercial-circulars.php
+          - https://www.mahadiscom.in/en/home/
     gazettes:
       - kind: maharashtra
         section: "10"

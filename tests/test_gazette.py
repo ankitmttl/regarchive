@@ -76,3 +76,31 @@ def test_only_issues_naming_the_commission_are_kept(tmp_path, monkeypatch):
     # second run: nothing downloaded again
     out = gz.run_gazettes([c], arc, Fetcher(contact="t"), NoStore(), pipeline.Options(), 10**12, pipeline.ingest)
     assert out["merc:maharashtra"]["issues"] == 0
+
+
+def test_merc_takes_msedcl_files_that_name_merc(tmp_path, monkeypatch):
+    """28-Dec: utilities publish the commission's orders; their seeds keep only files naming the commission."""
+    c = next(x for x in load("config/commissions.yaml") if x.code == "merc")
+    lic = [s for s in c.seeds if s.source == "licensee:MSEDCL"]
+    assert lic and all("portal.mahadiscom.in" in s.hosts for s in lic) and all(s.require for s in lic)
+    arc = Archive(tmp_path)
+    rec = {"id": "x", "url": "https://portal.mahadiscom.in/wp-content/uploads/a.pdf", "commission": "merc",
+           "source": "licensee:MSEDCL", "status": "pending", "attempts": 0, "require": lic[0].require}
+
+    class R:
+        body, url, content_type, insecure = b"%PDF-1.4 x", rec["url"], "application/pdf", False
+
+    class F:
+        def get(self, *a, **k):
+            return R()
+
+    class T:
+        text, pages, ocr, ocr_pages, notes = "Tender notice for supply of meters", 1, False, 0, None
+    monkeypatch.setattr(pipeline.ex, "extract_text", lambda *a, **k: T())
+    assert pipeline.process_one(rec, arc, F(), NoStore(), pipeline.Options(), True) == "not_relevant"
+    assert arc.records["x"]["status"] == "not_a_document"
+    T.text = "Before the MAHARASHTRA ELECTRICITY REGULATORY COMMISSION Case No. 68 of 2022 ORDER"
+    rec2 = dict(rec, id="y", url=rec["url"] + "?2", status="pending")
+    R.body = b"%PDF-1.4 y"
+    assert pipeline.process_one(rec2, arc, F(), NoStore(), pipeline.Options(), True) == "ok"
+    assert arc.records["y"]["status"] == "done"

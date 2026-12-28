@@ -142,7 +142,8 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
         # A site that was down last time gets a 10-second TCP check first, so a dead server costs seconds
         # per slice, not minutes, while still being retried on every slice until it comes back.
         if st.get("down_since") and not any(host_answers(h) for h in sorted(c.hosts)[:2]):
-            rep = CrawlReport()
+            others = [s for s in c.seeds if s.source != "official"]  # ERC Hub, utilities: still crawled
+            rep = crawl(c, f, seeds=others, deadline=deadline) if others else CrawlReport()
             rep.errors["site_down"] += 1
             rep.seeds_failed = [f"{s.url} (site_down)" for s in c.seeds if s.source == "official"][:3]
             return c, rep, "skipped_down"
@@ -177,6 +178,7 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                 log.exception("a site's crawl crashed; the others' results are kept")
                 continue
             stats.crawl[c.code], stats.mode[c.code] = rep, mode
+            requires = {sd.source: sd.require for sd in c.seeds if sd.require}
             for cand in rep.candidates.values():
                 if (old := arc.get(cand.url)) is not None:
                     enrich_from_listing(old, cand, arc)
@@ -188,7 +190,7 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                     "found_on": cand.found_on, "anchor": cand.anchor, "context": cand.context,
                     "year_hint": y, "status": status, "attempts": 0,
                     "discovered": now.strftime("%Y-%m-%dT%H:%MZ"),
-                })
+                } | ({"require": requires[cand.source]} if cand.source in requires else {}))
                 if status == PENDING:
                     stats.new[c.code] += 1
             cst = state.setdefault(c.code, {})
@@ -272,7 +274,13 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
             return f"fetch:{e.kind}"
         rec.update(status=FAILED, error=e.kind, retryable=e.kind not in ("http_404", "http_410", "robots", "too_large"))
         return f"fetch:{e.kind}"
-    return ingest(rec, resp.body, resp.url, resp.content_type, arc, store, opt, insecure=resp.insecure)
+    require = re.compile(rec["require"], re.I) if rec.get("require") else None
+    result = ingest(rec, resp.body, resp.url, resp.content_type, arc, store, opt, insecure=resp.insecure,
+                    require=require)
+    if result == "not_relevant":  # a utility's file that does not name the commission (a tender, a notice)
+        rec.update(status=NOT_DOC, error="does not name the commission")
+        arc.upsert(rec)
+    return result
 
 
 def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archive, store, opt: Options,
