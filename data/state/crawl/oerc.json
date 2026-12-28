@@ -1,5 +1,5 @@
 {
- "last_crawl": "2026-12-27T13:36:51.622712+00:00",
+ "last_crawl": "2026-12-27T22:21:45.646463+00:00",
  "last_deep": "2026-12-27T13:36:51.622712+00:00",
  "productive": {
   "https://orierc.org/": {
@@ -8,7 +8,7 @@
   },
   "https://orierc.org/AnnualReport.aspx": {
    "docs": 23,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/CGRF_Distribution_Licensee_Obligation.aspx": {
    "docs": 7,
@@ -16,7 +16,7 @@
   },
   "https://orierc.org/Central.aspx": {
    "docs": 4,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/DiscussionPaper.aspx": {
    "docs": 1,
@@ -24,7 +24,7 @@
   },
   "https://orierc.org/Distribution_Retail_Supply.aspx": {
    "docs": 21,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/DraftRegulations.aspx": {
    "docs": 6,
@@ -32,11 +32,11 @@
   },
   "https://orierc.org/FormatsandGuildelines.aspx": {
    "docs": 1,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/GovtRules.aspx": {
    "docs": 3,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/LICENCES.aspx": {
    "docs": 1,
@@ -44,15 +44,15 @@
   },
   "https://orierc.org/Performance_Review.aspx": {
    "docs": 161,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/Performance_of_Discoms.aspx": {
    "docs": 21,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/PressRelease.aspx": {
    "docs": 4,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/ProceduralRegulations.aspx": {
    "docs": 17,
@@ -64,7 +64,7 @@
   },
   "https://orierc.org/RenewableEnergy.aspx": {
    "docs": 8,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/RepealedCGRFDistributionLicenseeObligation.aspx": {
    "docs": 9,
@@ -80,30 +80,30 @@
   },
   "https://orierc.org/State_Advisory_Committee.aspx": {
    "docs": 13,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://orierc.org/TariffRegulations.aspx": {
    "docs": 17,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_GRIDCO.aspx": {
-   "docs": 23,
+   "docs": 18,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_OHPC.aspx": {
-   "docs": 21,
+   "docs": 16,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_OPGC.aspx": {
-   "docs": 11,
+   "docs": 8,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_OPTCL.aspx": {
-   "docs": 21,
+   "docs": 17,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_P_FY_26_27.aspx": {
-   "docs": 93,
+   "docs": 94,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_P_FY_27_28.aspx": {
@@ -111,27 +111,27 @@
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_SLDC.aspx": {
-   "docs": 19,
+   "docs": 15,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_p_FY_21_22.aspx": {
-   "docs": 72,
+   "docs": 77,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_p_FY_22_23.aspx": {
-   "docs": 91,
+   "docs": 96,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_p_FY_23_24.aspx": {
-   "docs": 98,
+   "docs": 102,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_p_FY_24_25.aspx": {
-   "docs": 82,
+   "docs": 87,
    "last": "2026-12-27"
   },
   "https://orierc.org/Tariff_p_FY_25_26.aspx": {
-   "docs": 106,
+   "docs": 107,
    "last": "2026-12-27"
   },
   "https://orierc.org/daily_cause_list.aspx": {
@@ -156,7 +156,7 @@
   },
   "https://www.orierc.org/GRF/": {
    "docs": 1,
-   "last": "2026-12-23"
+   "last": "2026-12-27"
   },
   "https://www.orierc.org/Tariff_GRIDCO.aspx": {
    "docs": 23,

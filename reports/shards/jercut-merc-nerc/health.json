@@ -1,0 +1,123 @@
+{
+ "run": "2026-12-27 22:22 UTC",
+ "commissions": {
+  "merc": {
+   "mode": "shallow",
+   "pages_ok": 1,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [
+    "https://merc.gov.in (robots)"
+   ],
+   "flags": [
+    "all pages failed (robots\u00d71)",
+    "1 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "nerc": {
+   "mode": "shallow",
+   "pages_ok": 1,
+   "pages_failed": 13,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 44,
+    "failed": 89,
+    "duplicate": 1
+   },
+   "queue": 0,
+   "latest_order": "2026-09-17",
+   "seeds_failed": [
+    "https://www.nerc.org.in (robots)",
+    "https://www.nerc.org.in/regulations/regulation-final.html (robots)",
+    "https://www.nerc.org.in/petition.html (robots)",
+    "https://www.nerc.org.in/rules/minutes.html (robots)",
+    "https://www.nerc.org.in/tariff-order/retail-tariff.html (robots)",
+    "https://www.nerc.org.in/hearing.html (robots)",
+    "https://www.nerc.org.in/tariff-order/true-ups.html (robots)",
+    "https://www.nerc.org.in/tariff-order/generation-tariff.html (robots)",
+    "https://www.nerc.org.in/public-notice.html (robots)",
+    "https://www.nerc.org.in/tariff-order/ppa.html (robots)",
+    "https://www.nerc.org.in/regulations/regulation-draft.html (robots)",
+    "https://www.nerc.org.in/electricity-act-of-2003.html (robots)",
+    "https://www.nerc.org.in/rules/cgrf-ombudsman.html (robots)"
+   ],
+   "flags": [
+    "all pages failed (robots\u00d713)",
+    "13 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
+    "seeds unverified",
+    "only 66% have an order date \u2013 improve date parsing",
+    "TLS fallback used 1\u00d7"
+   ],
+   "quality": {
+    "with_date": 66,
+    "with_petition": 0,
+    "with_text": 86
+   },
+   "lag_days_median": 136,
+   "listing_gaps": []
+  },
+  "jercut": {
+   "mode": "shallow",
+   "pages_ok": 77,
+   "pages_failed": 3,
+   "rendered": 0,
+   "found_this_run": 1609,
+   "new": 0,
+   "processed": 690,
+   "ocr": 289,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1498,
+    "duplicate": 107,
+    "failed": 4
+   },
+   "queue": 0,
+   "latest_order": "2026-12-23",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 21 rows, 15 links captured"
+   ],
+   "quality": {
+    "with_date": 96,
+    "with_petition": 84,
+    "with_text": 100
+   },
+   "lag_days_median": 210,
+   "listing_gaps": [
+    {
+     "page": "https://jercuts.gov.in/state_advisory_category/minutes-of-meeting/",
+     "expected": 21,
+     "found": 15,
+     "rows_without_link": [
+      "<tr> <td>9</td> <td>Minutes of the 13th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>",
+      "<tr> <td>10</td> <td>Minutes of the 12th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>",
+      "<tr> <td>11</td> <td>Minutes of the 11th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

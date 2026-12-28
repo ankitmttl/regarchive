@@ -1,0 +1,119 @@
+{
+ "run": "2026-12-27 22:21 UTC",
+ "commissions": {
+  "gerc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1047,
+   "new": 0,
+   "processed": 641,
+   "ocr": 81,
+   "failed": 23,
+   "errors": {
+    "fetch:timeout": 23
+   },
+   "archive": {
+    "done": 1365,
+    "duplicate": 66,
+    "skipped_old": 32,
+    "not_a_document": 57,
+    "failed": 23
+   },
+   "queue": 23,
+   "latest_order": "2026-12-29",
+   "seeds_failed": [],
+   "flags": [
+    "listing shows 15 rows, 0 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "TLS fallback used 1272\u00d7"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 47,
+    "with_text": 99
+   },
+   "lag_days_median": 157,
+   "listing_gaps": [
+    {
+     "page": "https://gercin.org/news-category",
+     "expected": 15,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td class=\"text-center\" data-label=\"#\"> 1 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6IkduNzYzUG9wQm5paXZLajFqRnRWVkE9PSIsInZhbHVlIjoiZUtsZDFqeURQNGNJSUxubUt3K3F5UT09IiwibWFjIjoiMTcyYWY1NjIzNDA1NjkzMGRjNzk1YzM5NDBjOTU1YzQzMDEzM2M3NzQ5NTViYjdhZjg2NTkwYjBlOGE2NDFkNyIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"MGVCL \u2013 2785/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> MGV",
+      "<tr> <td class=\"text-center\" data-label=\"#\"> 2 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6IjFtTWRIakYzY0h3YUhMcWttR0Uxd0E9PSIsInZhbHVlIjoiU2hSOE55Ukp2Z2pDMzJhSTlXY1NhUT09IiwibWFjIjoiNWE3MGQ2OTljNzQzNTMwY2U1YzU5YzZiMDJmODM0NTA1NTNhZDdiNGMwNGQ0MGFhZDBhY2I0OGVhNjliMGI1YyIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"DGVCL \u2013 2787/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> DGV",
+      "<tr> <td class=\"text-center\" data-label=\"#\"> 3 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6ImppZzNqK0FkNzFrMVMvY2JENnljSXc9PSIsInZhbHVlIjoicy8yb0FOQjV2d1VON2pkeGZpd1ZXZz09IiwibWFjIjoiMThiMzA5OGMxNjgwMmM0NjQ2MmM2ZDYxM2EzZjVjYjEwN2Y0YjFkYTYwYjM1OWU4OTEyMTJiN2FiNGY0YzZiOCIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"UGVCL \u2013 2784/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> UGV"
+     ]
+    },
+    {
+     "page": "https://gercin.org/regulations/draft_regulations?page=4",
+     "expected": 10,
+     "found": 9,
+     "rows_without_link": [
+      "<tr> <td data-label=\"Sr.No.\" rowspan=\"2\"> 39 </td> <td data-label=\"Regulations\"> <strong> Draft GERC (MYT) (First Amendment) Regulations, 2016 </strong> </td> <td data-label=\"Date\" style=\"white-space: nowrap;\"> 30-08-2016 </td> <td data-label=\"Notification\"> </td> <td class=\"text-center\" data-label=\"Download (English)\"> \u2014 </td> <td class=\"text-center\" data-label=\"Download (Gujarati)\"> \u2014 </td> </tr>"
+     ]
+    }
+   ]
+  },
+  "uperc": {
+   "mode": "shallow",
+   "pages_ok": 8,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 153,
+   "new": 0,
+   "processed": 42,
+   "ocr": 42,
+   "failed": 97,
+   "errors": {
+    "fetch:timeout": 97
+   },
+   "archive": {
+    "done": 56,
+    "failed": 100
+   },
+   "queue": 97,
+   "latest_order": "2026-12-24",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 91,
+    "with_text": 100
+   },
+   "lag_days_median": 75,
+   "listing_gaps": []
+  },
+  "jercjk": {
+   "mode": "shallow",
+   "pages_ok": 0,
+   "pages_failed": 3,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [
+    "https://jercjkl.jk.gov.in/notifications.html (connect)",
+    "https://jercjkl.jk.gov.in (connect)",
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JERC-J%26K (timeout)"
+   ],
+   "flags": [
+    "site unreachable (connect\u00d72, timeout\u00d71) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "3 seed(s) failed",
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "last_crawl": "2026-12-27T13:36:56.594191+00:00",
+ "last_crawl": "2026-12-27T22:21:31.353582+00:00",
  "last_deep": "2026-12-27T13:36:56.594191+00:00",
  "productive": {
   "https://cserc.gov.in/": {
@@ -643,11 +643,11 @@
    "last": "2026-12-27"
   },
   "https://cserc.gov.in/Welcome/show_news_archive": {
-   "docs": 466,
+   "docs": 467,
    "last": "2026-12-27"
   },
   "https://cserc.gov.in/Welcome/show_notified_regulation": {
-   "docs": 248,
+   "docs": 247,
    "last": "2026-12-27"
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition": {

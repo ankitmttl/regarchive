@@ -42,9 +42,9 @@
 | 2027-02-25 | 11:30 | CSERC | CSERC hearing PETITION 68/2026 | [source](https://cserc.gov.in/upload/Proceeding/82-2026_8975_2664.pdf) |
 | 2027-02-25 | 11:30 | CSERC | CSERC hearing PETITION 69/2026 | [source](https://cserc.gov.in/upload/Proceeding/77-2026_3868_2665.pdf) |
 | 2027-02-25 | 11:30 | CSERC | CSERC hearing PETITION 57/2026 | [source](https://cserc.gov.in/upload/Proceeding/64-2026_5943_2661.pdf) |
+| 2027-02-26 | 11:30 | CSERC | CSERC hearing PETITION 134/2026 | [source](https://cserc.gov.in/upload/Proceeding/160-2026_9259_2657.pdf) |
 | 2027-02-26 | 11:30 | CSERC | CSERC hearing | [source](https://cserc.gov.in/upload/Proceeding/163-2026_2250_2655.pdf) |
 | 2027-02-26 | 11:30 | CSERC | CSERC hearing PETITION 133/2026 | [source](https://cserc.gov.in/upload/Proceeding/163-2026_2250_2655.pdf) |
-| 2027-02-26 | 11:30 | CSERC | CSERC hearing PETITION 134/2026 | [source](https://cserc.gov.in/upload/Proceeding/160-2026_9259_2657.pdf) |
 | 2027-03-31 |  | CSERC | CSERC: Tariff order expected |  |
 | 2027-04-01 |  | CSERC | CSERC: New tariff year begins |  |
 | 2027-11-30 |  | CSERC | CSERC: ARR / tariff petitions due |  |

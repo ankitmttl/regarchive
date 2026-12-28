@@ -1,383 +1,46 @@
 {
- "run": "2026-12-27 13:36 UTC",
+ "run": "2026-12-27 22:21 UTC",
  "commissions": {
   "derc": {
-   "mode": "deep",
-   "pages_ok": 380,
-   "pages_failed": 1,
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 3635,
-   "new": 12,
-   "processed": 921,
-   "ocr": 58,
-   "failed": 4,
+   "found_this_run": 1433,
+   "new": 0,
+   "processed": 996,
+   "ocr": 76,
+   "failed": 1,
    "errors": {
-    "fetch:http_403": 1,
-    "fetch:too_large": 3
+    "fetch:http_403": 1
    },
    "archive": {
-    "done": 1706,
-    "pending": 1689,
-    "duplicate": 165,
+    "done": 2702,
+    "pending": 679,
+    "duplicate": 179,
     "skipped_old": 6,
     "failed": 12,
     "not_a_document": 74
    },
-   "queue": 1690,
+   "queue": 680,
    "latest_order": "2026-12-24",
    "seeds_failed": [],
    "flags": [
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 20 rows, 16 links captured",
-    "listing shows 20 rows, 12 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 20 rows, 15 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 25 rows, 0 links captured",
-    "listing shows 15 rows, 0 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 7 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 7 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 6 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 20 rows, 15 links captured",
-    "listing shows 20 rows, 16 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 20 rows, 16 links captured",
-    "listing shows 11 rows, 7 links captured",
-    "listing shows 10 rows, 7 links captured",
-    "listing shows 10 rows, 5 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 6 links captured"
+    "listing shows 10 rows, 9 links captured"
    ],
    "quality": {
-    "with_date": 96,
-    "with_petition": 67,
+    "with_date": 97,
+    "with_petition": 64,
     "with_text": 99
    },
-   "lag_days_median": 195,
+   "lag_days_median": 190,
    "listing_gaps": [
-    {
-     "page": "https://www.derc.gov.in/notices/public-notice?page=5",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 55 </td> <td class=\"views-field views-field-title\"> Hon'ble Justice (Retd.) Sh. Jayant Nath joined DERC as Pro-tem Chairperson on August 31, 2023 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-08-31T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">31/08/2023</span> </td> <td class=\"views-field views-field-field-upload-attachement\"> </td> <td class=\"views-field views-field-field-upload-file\"> - </td> </tr>"
-     ]
-    },
     {
      "page": "https://www.derc.gov.in/notices/public-notice?page=7",
      "expected": 10,
      "found": 9,
      "rows_without_link": [
       "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 78 </td> <td class=\"views-field views-field-title\"> Interview for the post of Chairpersons in CGRFs scheduled for 11:30 A.M. on 21.12.2021 stands postponed due to administrative exigencies and fresh date will be intimated subsequently </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-12-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/12/2021</span> </td> <td class=\"views-field views-field-field-upload-attachement\"> </td> <td class=\"views-field views-field-field-up"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new?page=1",
-     "expected": 20,
-     "found": 16,
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 21 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Personnel Officers, on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 17/12/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-personnel-officers-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 22 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Assistant Accounts Officer, on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 17/12/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-assistant-accounts-officer-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 24 </td> <td class=\"views-field views-field-title\"> Change of Email ID for Recruitment-related Correspondence </td> <td class=\"views-field views-field-created\"> 16/12/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/change-email-id-recruitment-related-correspondence\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new?page=3",
-     "expected": 20,
-     "found": 12,
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 61 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Deputy Director (IT) on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 25/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-deputy-director-it-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 62 </td> <td class=\"views-field views-field-title\"> Selection for the Posts of Assistant Director (IT) on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 25/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-posts-assistant-director-it-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 72 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 19.11.2026 stand adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-created\"> 18/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/parties-are-hereby-informed-due-non-availability-coram-matters-listed-hearing-commission-0\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new?page=4",
-     "expected": 20,
-     "found": 18,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 85 </td> <td class=\"views-field views-field-title\"> Relaxation under Regulation 172 of the Delhi Electricity Regulatory Commission (Terms and Conditions for Determination of Tariff) Regulations, 2017 and its amendments thereof. </td> <td class=\"views-field views-field-created\"> 10/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/regulations/relaxation-under-regulation-172-delhi-electricity-regulatory-commission-terms-and-2\">Details</a> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 95 </td> <td class=\"views-field views-field-title\"> Press Note on Electricity Ombudsman, NCT of Delhi &amp; Oath-Taking Ceremony </td> <td class=\"views-field views-field-created\"> 06/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/pressrelease/press-note-electricity-ombudsman-nct-delhi-oath-taking-ceremony\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new?page=5",
-     "expected": 20,
-     "found": 15,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 102 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Executive Director (Law), on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 04/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-executive-director-law-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 107 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Executive Director (Engineering), on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 02/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-executive-director-engineering-deputation-basis-delhi-electricity\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 108 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Executive Director (Tariff), on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 02/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-executive-director-tariff-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new/archive",
-     "expected": 20,
-     "found": 18,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 2 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Electricity Ombudsman for NCT of Delhi </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-10-28T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">28/10/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-electricity-ombudsman-nct-delhi\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 14 </td> <td class=\"views-field views-field-title\"> Sh. Ajay Kumar Jain </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-10-01T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">01/10/2024</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/about-us/profile-of-commissioners/sh-ajay-kumar-jain\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/about-us/whos-who",
-     "expected": 25,
-     "found": 0,
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 1 </td> <td class=\"views-field views-field-title\"> Sh. S.C.L. Das </td> <td class=\"views-field views-field-field-designation\"> Chairperson </td> <td class=\"views-field views-field-nothing\"> 41063460 </td> <td class=\"views-field views-field-field-email-feedback\"> chairman[at]derc[dot]gov[dot]in </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 2 </td> <td class=\"views-field views-field-title\"> Sh. Chandan Singh </td> <td class=\"views-field views-field-field-designation\"> PPS to Chairperson </td> <td class=\"views-field views-field-nothing\"> 41063460 </td> <td class=\"views-field views-field-field-email-feedback\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 3 </td> <td class=\"views-field views-field-title\"> Sh. Ajay Kumar Jain </td> <td class=\"views-field views-field-field-designation\"> Member(Legal) </td> <td class=\"views-field views-field-nothing\"> 41601642 </td> <td class=\"views-field views-field-field-email-feedback\"> Member1[at]derc[dot]gov[dot]in </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/about-us/whos-who?page=1",
-     "expected": 15,
-     "found": 0,
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 26 </td> <td class=\"views-field views-field-title\"> Sh. Abhishek Srivastava </td> <td class=\"views-field views-field-field-designation\"> Dy Director (T&amp;D) </td> <td class=\"views-field views-field-nothing\"> 41080417 </td> <td class=\"views-field views-field-field-email-feedback\"> ddtd1[at]derc[dot]gov[dot]in </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 27 </td> <td class=\"views-field views-field-title\"> Sh. Abhishek Srivastava </td> <td class=\"views-field views-field-field-designation\"> Dy.Director (IT) </td> <td class=\"views-field views-field-nothing\"> 41080417 </td> <td class=\"views-field views-field-field-email-feedback\"> itdivision[at]derc[dot]gov[dot]in </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 28 </td> <td class=\"views-field views-field-title\"> Sh. Vineet Taneja </td> <td class=\"views-field views-field-field-designation\"> Executive Director (Law) </td> <td class=\"views-field views-field-nothing\"> 41601641 </td> <td class=\"views-field views-field-field-email-feedback\"> dirlaw[at]derc[dot]gov[dot]in </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 10 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 19.11.2026 stand adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-11-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/11/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=2",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 25 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 15.05.2026 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-14T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">14/05/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=3",
-     "expected": 10,
-     "found": 7,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 36 </td> <td class=\"views-field views-field-title\"> In view of the adjournment request made by the Respondent Counsels, the matters reposted for hearing on 16.01.2026 vide notice dated 07.01.2026 shall now be taken up for the hearing on 20.01.2026. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 37 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 09.01.2026 stand adjourned to 16.01.2026 at 2:30 PM (Hybrid Mode). </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 39 </td> <td class=\"views-field views-field-title\"> The parties are hereby informed that the Petitions listed for hearing on 30.12.2025 stand adjourned. The next date(s) of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-12-29T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">29/12/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=4",
-     "expected": 10,
-     "found": 8,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 47 </td> <td class=\"views-field views-field-title\"> The parties are hereby informed that due to unavoidable circumstances, the Petitions listed for hearing on 29.07.2025 stand adjourned. The next date(s) of hearing will be informed in due course </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-07-29T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">29/07/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 49 </td> <td class=\"views-field views-field-title\"> The parties are hereby informed that due to non-availability of the Commission\u2019s Coram, the Petitions listed for hearing on 15.07.2025 stand adjourned. The next date(s) of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-07-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/07/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=6",
-     "expected": 10,
-     "found": 7,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 67 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing on 08.01.2025, (earlier preponed to 07.01.2025), will now be listed for physical hearing on 15.01.2025 at 2:00 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-01-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/01/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 68 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing on 08.01.2025, earlier preponed to 07.01.2025, stand adjourned. The next date will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 69 </td> <td class=\"views-field views-field-title\"> The parties are informed that the petitions listed for hearing on 08.01.2025 have been preponed to 07.01.2025 at 02:30 PM due to non-availability of the Commission. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=7",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 79 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 18.10.2024 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-10-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/10/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=8",
-     "expected": 10,
-     "found": 8,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 83 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 08.08.2024 have been postponed to 09.08.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-08-08T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">08/08/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 87 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 01.08.2024 have been postponed to 02.08.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-07-31T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">31/07/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=9",
-     "expected": 10,
-     "found": 8,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 96 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 09.05.2024 have been postponed to 14.05.2024 at 2:30 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-05-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/05/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 98 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 30.04.2024 have been postponed to 01.05.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-05-01T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">01/05/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=10",
-     "expected": 10,
-     "found": 6,
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 101 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 16.04.2024 have been postponed to 18.04.2024 at 2:30 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-04-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/04/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 103 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 09.04.2024 have been postponed to 10.04.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-04-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/04/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 105 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 05.04.2024 have been preponed to 1:30 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-04-05T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">05/04/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=11",
-     "expected": 10,
-     "found": 8,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 112 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 07.03.2024 have been postponed to 08.03.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-03-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/03/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 118 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 08.02.2024 have been postponed to 13.02.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-02-08T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">08/02/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=12",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 123 </td> <td class=\"views-field views-field-title\"> The parties are informed that the petitions listed for hearing before the Commission on 09.01.2024 have been postponed to 10.01.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-01-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/01/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=2",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 29 </td> <td class=\"views-field views-field-title\"> It is hereby notified that henceforth i.e. from 26.10.2020, hearings of Petitions in DERC shall commence from 2.00 P.M. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2020-10-23T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">23/10/2020</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=3",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 33 </td> <td class=\"views-field views-field-title\"> In wake of the instructions to avoid gathering keeping in view the threat of CoronaVirus spreading,the hearings scheduled for the month of Mar&amp;Apr20 are postponed till further orders. The next date of hearing will be informed to the parties in due course </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2020-03-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/03/2020</span> </td> <td class=\"views-field views-field-f"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=4",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 44 </td> <td class=\"views-field views-field-title\"> Cause List of the Petitions filed before the Commission under Section 142 and other than under Section 142 of the Electricity Act, 2003 listed in the M/o March, 2019 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2019-03-06T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">06/03/2019</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=8",
-     "expected": 10,
-     "found": 9,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 84 </td> <td class=\"views-field views-field-title\"> The parties are informed that the bench will not constitute on 24.05.2016 and the next date will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new/archive?page=1",
-     "expected": 20,
-     "found": 18,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 25 </td> <td class=\"views-field views-field-title\"> Sh. S.C.L. Das </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-06-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/06/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/about-us/profile-of-commissioners/sh-scl-das\">Details</a> </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 40 </td> <td class=\"views-field views-field-title\"> ANNULMENT OF TENDERING PROCESS FOR APPOINTMENT OF COMPTROLLER &amp; AUDITOR GENERAL (C&amp;AG) EMPANELLED AUDITORS FOR VERIFICATION, RECONCILIATION &amp; FINALIZATION OF ENFORCEMENT SALES FOR BSES RAJDHANI POWER LIMITED (BRPL) AS PER THE METHODOLOGY DECIDED BY ...... </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-10-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/10/2026</span> </td> <td class=\""
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new/archive?page=3",
-     "expected": 20,
-     "found": 15,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 74 </td> <td class=\"views-field views-field-title\"> PUBLIC NOTICE-PETITIONS FOR TRUE-UP OF EXPENSES OF FY 2023-24 FILED BY GENERATION COMPANIES (IPGCL &amp; PPCL) AND DISTRIBUTION COMPANIES (NDMC &amp; TPDDL) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-19T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">19/05/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/public-notice-petitions-true-expenses-fy-2023-24-filed-generat",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 75 </td> <td class=\"views-field views-field-title\"> PETITIONS FOR TRUE-UP OF EXPENSES OF FY 2023-24 FILED BY GENERATION COMPANIES (IPGCL &amp; PPCL) AND DISTRIBUTION COMPANIES (NDMC &amp; TPDDL) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-19T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">19/05/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/arrtrueupmytpetitions/petitions-true-expenses-fy-2023-24-filed-generation-companies-ipgcl-",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 77 </td> <td class=\"views-field views-field-title\"> ENGAGEMENT OF C&amp;AG EMPANELLED CA FIRM FOR INTENSIVE AUDIT OF DELHI DISTRIBUTION COMPANIES IN LINE WITH DIRECTIONS IN JUDGEMENT DATED 6/08/2025 OF HON\u2019BLE SUPREME COURT OF INDIA BEING IMPLEMENTED THROUGH ORDERS OF HON\u2019BLE APTEL IN SUOMOTO PETITION TITLED A </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/05/2026</span> </td> <td class=\"views-field views-field-"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new/archive?page=4",
-     "expected": 20,
-     "found": 16,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 86 </td> <td class=\"views-field views-field-title\"> Inviting Comments/suggestions/objections on Draft Delhi Electricity Regulatory Commission(Term and Conditions For Green Energy Open Access)(First Amendment )Regulations, 2026 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-04-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/04/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/inviting-commentssuggestionsobjections-draft",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 87 </td> <td class=\"views-field views-field-title\"> APPOINTMENT OF COMPTROLLER &amp; AUDITOR GENERAL (C&amp;AG) EMPANELLED AUDITORS FOR VERIFICATION, RECONCILIATION &amp; FINALIZATION OF ENFORCEMENT SALES OF TWO DISCOMS AS PER THE METHODOLOGY DECIDED BY HON\u2019BLE SUPREME COURT IN JUDGEMENT DATED 18/10/2022 FOR THE PERIO </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-04-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/04/2026</span> </td> <td class=\"views-field view",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 98 </td> <td class=\"views-field views-field-title\"> Corrigendum to Public Notice for advertisement inviting applications for the post of electricity ombudsman in the office of the electricity ombudsman and chairperson, consumer grievances redressal forum, BSES Yamuna power limited </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-04-02T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">02/04/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/pu"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new/archive?page=7",
-     "expected": 20,
-     "found": 18,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 152 </td> <td class=\"views-field views-field-title\"> NOTICE FOR ANNULMENT OF TENDERING PROCESS FOR APPOINTMENT OF C&amp;AG EMPANELLED AUDITORS FOR REGULATORY AUDIT OF BOOKS OF ACCOUNT OF DISCOMS IN NCT OF DELHI FOR TRUE-UP OF FY 2023-24 (TENDER NOTICE DATED 29/10/2025) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-28T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">28/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/n",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 154 </td> <td class=\"views-field views-field-title\"> Inviting comments/suggestions/objections on Draft Delhi Electricity Regulatory Commission (Terms and Conditions of Open Access) (Second Amendment) Regulations, 2025 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-23T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">23/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/inviting-commentssuggestionsobjections-draft-delhi-el"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new/archive?page=8",
-     "expected": 20,
-     "found": 16,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 166 </td> <td class=\"views-field views-field-title\"> In view of the adjournment request made by the Respondent Counsels, the matters reposted for hearing on 16.01.2026 vide notice dated 07.01.2026 shall now be taken up for the hearing on 20.01.2026. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/view-adjournment-request",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 167 </td> <td class=\"views-field views-field-title\"> Inviting comments/suggestions/objections on Draft Delhi Electricity Regulatory Commission (Terms and Conditions of Open Access) (Second Amendment) Regulations, 2025 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-14T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">14/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/inviting-commentssuggestionsobjections-draft-delhi-ele",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 168 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 09.01.2026 stand adjourned to 16.01.2026 at 2:30 PM (Hybrid Mode). </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/parties-are-hereby-informed"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/whats-new/archive?page=72",
-     "expected": 11,
-     "found": 7,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 1443 </td> <td class=\"views-field views-field-title\"> Annual Report (2018-19) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-02-02T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">02/02/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/reports/annual-report-2018-19\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 1446 </td> <td class=\"views-field views-field-title\"> Extension of Last Date for comments/suggestions on the Consultation Paper for Development of Intra- State Transmission System through Tariff Based Competitive Bidding process </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/extension-last-date-commentssuggestions-co",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 1447 </td> <td class=\"views-field views-field-title\"> As per direction of Delhi Government, Office premises will remain close from 05.01.2022 till further orders. In view of this, petitions listed for hearing before the Commission stands adjourned until further order. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-01-04T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">04/01/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/direct"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=13",
-     "expected": 10,
-     "found": 7,
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 136 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 10.10.2023 have been adjourned due to non-availability of the Commission. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-10-10T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">10/10/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 139 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 22.08.2023 have been adjourned. The next date of hearing will be informed in due course </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-08-22T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">22/08/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 140 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 08.08.2023 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-08-08T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">08/08/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=14",
-     "expected": 10,
-     "found": 5,
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 141 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 27.07.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-07-27T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">27/07/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 142 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 20.07.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-07-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/07/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 143 </td> <td class=\"views-field views-field-title\"> It is informed that the Petitions listed for hearing before the Commission on 13.07.2023 from Item No.1 to 15 in the Cause-list are adjourned as requested by the Petitioners. The next date will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-07-13T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">13/07/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=15",
-     "expected": 10,
-     "found": 8,
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 157 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition Nos. 23 and 58 of 2021 listed for hearing before the Commission on 25.04.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-04-25T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">25/04/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 158 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Review Petition No. 30/2021 listed for hearing before the Commission on 25.04.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-04-25T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">25/04/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "page": "https://www.derc.gov.in/cause-list/daily?page=16",
-     "expected": 10,
-     "found": 6,
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 161 </td> <td class=\"views-field views-field-title\"> The Petition No. 11/2023 listed for hearing before the Commission on 11.04.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-04-11T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">11/04/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 167 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 16.03.2023 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-03-16T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">16/03/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 168 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 02.03.2023 have been adjourned due to non-availability of the Commission. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-03-02T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">02/03/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
      ]
     }
    ]

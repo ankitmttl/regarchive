@@ -1,23 +1,135 @@
 {
  "commissions": {
+  "aerc": {
+   "archive": {
+    "done": 163,
+    "duplicate": 11,
+    "failed": 1,
+    "pending": 877,
+    "skipped_old": 1
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified",
+    "listing shows 10 rows, 0 links captured",
+    "listing shows 13 rows, 0 links captured",
+    "listing shows 23 rows, 0 links captured",
+    "listing shows 14 rows, 0 links captured",
+    "TLS fallback used 185\u00d7"
+   ],
+   "found_this_run": 1053,
+   "lag_days_median": 194,
+   "latest_order": "2026-12-17",
+   "listing_gaps": [
+    {
+     "expected": 10,
+     "found": 0,
+     "page": "https://aerc.gov.in/subpages/members-of-smart-grid-consultation",
+     "rows_without_link": [
+      "<tr> <td>1.</td> <td>Mr. Dipak Chakravarty</td> <td>Member</td> <td>Assam Electricity Regulatory Commission</td> </tr>",
+      "<tr> <td>2.</td> <td>-</td> <td>The Additional Chief Secretary/ Commissioner, Govt. of Assam</td> <td>Power (Elect.) Department</td> </tr>",
+      "<tr> <td>3.</td> <td>-</td> <td>The Managing Director</td> <td>Assam Power Distribution Company Limited</td> </tr>"
+     ]
+    },
+    {
+     "expected": 13,
+     "found": 0,
+     "page": "https://aerc.gov.in/pages/sub/what-we-do",
+     "rows_without_link": [
+      "<tr> <th sc=\"\" style=\"width: 10rem;\">1</th> <td style=\"width: 100%;text-align:center\">Determine the tariff for generation, supply, transmission and wheeling of electricity, wholesale, bulk or retail, as the case may be, within the State: Providing that where open access has been permitted to a category of consumers under section 42, the State Commission shall determine only the wheeling charges and surcharge thereon, if any, for the said category of consumers;</td> </tr>",
+      "<tr> <th sc=\"\" style=\"width: 10rem;\">2</th> <td style=\"width: 100%;text-align:center\">Regulate electricity purchase and procurement process of distribution licensees including the price at which electricity shall be procured from the generating companies or licensees or from other sources through agreements for purchase of power for distribution and supply within the State;</td> </tr>",
+      "<tr> <th sc=\"\" style=\"width: 10rem;\">3</th> <td style=\"width: 100%;text-align:center\">Facilitate intra-state transmission and wheeling of electricity;</td> </tr>"
+     ]
+    },
+    {
+     "expected": 23,
+     "found": 0,
+     "page": "https://aerc.gov.in/pages/sub/who-is-who",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Lt. Gen. Rana Pratap Kalita (Retd.) </td> <td>Chairperson</td> <td>aerc_ghy[a]hotmail[dot]com</td> <td>(0361) 2330031</td> </tr>",
+      "<tr> <td>2</td> <td>Upananda Kataki</td> <td>Member (Technical)</td> <td>aerc_ghy[a]hotmail[dot]com</td> <td>(0361) 2334431</td> </tr>",
+      "<tr> <td>3</td> <td>Chatra Bhukhan Gogoi</td> <td>Member(Law)</td> <td>aerc_ghy[a]hotmail[dot]com</td> <td>(0361) 2330033</td> </tr>"
+     ]
+    },
+    {
+     "expected": 14,
+     "found": 0,
+     "page": "https://aerc.gov.in/pages/sub/renewable-purchase-obligationrpo",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>OIL, Moran</td> <td>Oil India Ltd.(OIL), Duliajan\u2013 786 602,</td> </tr>",
+      "<tr> <td>2</td> <td>IOC(AOD)</td> <td>Indian Oil Corporation Ltd. (Assam Oil Corporation Ltd.), Digboi Refinery, Tinsukia-786 171</td> </tr>",
+      "<tr> <td>3</td> <td>IOC Bongaigaon Refinery</td> <td>Bongaigaon Refinery (IOCL.), PO Dhaligaon, Chirang-783 385</td> </tr>"
+     ]
+    }
+   ],
+   "mode": "deep",
+   "new": 892,
+   "ocr": 1,
+   "pages_failed": 0,
+   "pages_ok": 91,
+   "processed": 84,
+   "quality": {
+    "with_date": 93,
+    "with_petition": 55,
+    "with_text": 98
+   },
+   "queue": 877,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "aperc": {
+   "archive": {
+    "done": 411,
+    "duplicate": 30,
+    "failed": 1,
+    "pending": 2141,
+    "skipped_old": 12
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified"
+   ],
+   "found_this_run": 2583,
+   "lag_days_median": 242,
+   "latest_order": "2026-12-16",
+   "listing_gaps": [],
+   "mode": "deep",
+   "new": 1222,
+   "ocr": 1,
+   "pages_failed": 2,
+   "pages_ok": 182,
+   "processed": 13,
+   "quality": {
+    "with_date": 88,
+    "with_petition": 39,
+    "with_text": 89
+   },
+   "queue": 2141,
+   "rendered": 0,
+   "seeds_failed": []
+  },
   "apserc": {
    "archive": {
-    "done": 7,
-    "failed": 1,
-    "pending": 475,
+    "done": 362,
+    "duplicate": 6,
+    "failed": 13,
+    "pending": 107,
     "skipped_old": 2
    },
    "errors": {
-    "crash": 1
+    "crash": 1,
+    "fetch:http_404": 12
    },
-   "failed": 1,
+   "failed": 13,
    "flags": [
     "listing shows 11 rows, 0 links captured",
     "listing shows 12 rows, 0 links captured"
    ],
-   "found_this_run": 485,
-   "lag_days_median": 332,
-   "latest_order": "2026-10-05",
+   "found_this_run": 490,
+   "lag_days_median": 258,
+   "latest_order": "2026-11-11",
    "listing_gaps": [
     {
      "expected": 11,
@@ -40,174 +152,119 @@
      ]
     }
    ],
-   "mode": "deep",
-   "new": 483,
-   "ocr": 13,
+   "mode": "shallow",
+   "new": 5,
+   "ocr": 111,
    "pages_failed": 0,
-   "pages_ok": 68,
-   "processed": 17,
+   "pages_ok": 72,
+   "processed": 355,
    "quality": {
-    "with_date": 100,
-    "with_petition": 0,
-    "with_text": 100
+    "with_date": 95,
+    "with_petition": 12,
+    "with_text": 96
    },
-   "queue": 476,
-   "rendered": 46,
+   "queue": 108,
+   "rendered": 0,
    "seeds_failed": []
   },
   "aptel": {
    "archive": {
-    "done": 936,
-    "duplicate": 338,
-    "failed": 56,
-    "pending": 28511
+    "done": 1974,
+    "duplicate": 344,
+    "failed": 47,
+    "pending": 30797
    },
-   "errors": {
-    "crash": 9,
-    "fetch:http_404": 2
-   },
-   "failed": 11,
+   "errors": {},
+   "failed": 0,
    "flags": [
     "seeds unverified",
-    "listing shows 15 rows, 14 links captured",
-    "listing shows 12 rows, 0 links captured",
-    "listing shows 15 rows, 14 links captured",
-    "listing shows 15 rows, 14 links captured",
-    "TLS fallback used 893\u00d7"
+    "TLS fallback used 2521\u00d7"
    ],
-   "found_this_run": 29827,
-   "lag_days_median": 163,
-   "latest_order": "2026-12-21",
-   "listing_gaps": [
-    {
-     "expected": 15,
-     "found": 14,
-     "page": "http://aptel.gov.in/en/new-updates?page=5",
-     "rows_without_link": [
-      "<tr> <td class=\"views-field views-field-counter\" headers=\"view-counter-table-column\">78 </td> <td class=\"views-field views-field-title\" headers=\"view-title-table-column\">Calendar 2023 </td> <td class=\"views-field views-field-field-upload-doc-date\" headers=\"view-field-upload-doc-date-table-column\">07/12/2022 </td> <td class=\"views-field views-field-nothing\" headers=\"view-nothing-table-column\"><div class=\"notification-view\"> <div class=\"tab-date\"> </div> </div> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 12,
-     "found": 0,
-     "page": "https://aptel.gov.in/en/page/previous-chairpersons-members-and-officers",
-     "rows_without_link": [
-      "<tr><td>1</td><td>Shri Justice Anil Dev Singh</td><td>13.05.2005</td><td>12.05.2008</td></tr>",
-      "<tr><td>2</td><td>Shri Justice M. Karpaga Vinayagam</td><td>14.11.2008</td><td>13.11.2011</td></tr>",
-      "<tr><td>3</td><td>Shri Justice M. Karpaga Vinayagam</td><td>01.12.2011</td><td>30.11.2014</td></tr>"
-     ]
-    },
-    {
-     "expected": 15,
-     "found": 14,
-     "page": "http://aptel.gov.in/en/circulars?page=11",
-     "rows_without_link": [
-      "<tr> <td class=\"views-field views-field-counter\" headers=\"view-counter-table-column\">168 </td> <td class=\"views-field views-field-title\" headers=\"view-title-table-column\"> Registry Misc-2012 </td> <td class=\"views-field views-field-field-upload-doc-date\" headers=\"view-field-upload-doc-date-table-column\">01/01/1970 </td> <td class=\"views-field views-field-nothing\" headers=\"view-nothing-table-column\"><div class=\"notification-view\"> <div class=\"tab-date\"> </div> </div> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 15,
-     "found": 14,
-     "page": "http://www.aptel.gov.in/en/new-updates?page=5",
-     "rows_without_link": [
-      "<tr> <td class=\"views-field views-field-counter\" headers=\"view-counter-table-column\">78 </td> <td class=\"views-field views-field-title\" headers=\"view-title-table-column\">Calendar 2023 </td> <td class=\"views-field views-field-field-upload-doc-date\" headers=\"view-field-upload-doc-date-table-column\">07/12/2022 </td> <td class=\"views-field views-field-nothing\" headers=\"view-nothing-table-column\"><div class=\"notification-view\"> <div class=\"tab-date\"> </div> </div> </td> </tr>"
-     ]
-    }
-   ],
-   "mode": "deep",
-   "new": 14,
-   "ocr": 46,
-   "pages_failed": 6,
-   "pages_ok": 191,
-   "processed": 408,
+   "found_this_run": 32769,
+   "lag_days_median": 162,
+   "latest_order": "2026-12-23",
+   "listing_gaps": [],
+   "mode": "shallow",
+   "new": 3321,
+   "ocr": 23,
+   "pages_failed": 4,
+   "pages_ok": 76,
+   "processed": 1038,
    "quality": {
-    "with_date": 96,
-    "with_petition": 59,
-    "with_text": 99
+    "with_date": 98,
+    "with_petition": 78,
+    "with_text": 100
    },
-   "queue": 28520,
+   "queue": 30797,
    "rendered": 0,
    "seeds_failed": []
   },
   "berc": {
    "archive": {
-    "done": 24,
-    "failed": 1,
-    "pending": 369,
+    "done": 389,
+    "duplicate": 3,
+    "failed": 2,
     "skipped_old": 1
    },
    "errors": {
-    "crash": 1
+    "fetch:too_large": 2
    },
-   "failed": 1,
+   "failed": 2,
    "flags": [
     "1 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 383,
-   "lag_days_median": 55,
-   "latest_order": "2026-12-09",
+   "found_this_run": 189,
+   "lag_days_median": 109,
+   "latest_order": "2026-12-16",
    "listing_gaps": [],
-   "mode": "deep",
-   "new": 380,
-   "ocr": 6,
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 49,
    "pages_failed": 1,
-   "pages_ok": 399,
-   "processed": 87,
+   "pages_ok": 79,
+   "processed": 365,
    "quality": {
-    "with_date": 88,
-    "with_petition": 50,
-    "with_text": 100
+    "with_date": 93,
+    "with_petition": 53,
+    "with_text": 99
    },
-   "queue": 370,
-   "rendered": 30,
+   "queue": 0,
+   "rendered": 0,
    "seeds_failed": [
     "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=BERC (timeout)"
    ]
   },
   "cerc": {
    "archive": {
-    "done": 5411,
-    "duplicate": 13,
-    "failed": 67,
-    "pending": 23918,
+    "done": 7204,
+    "duplicate": 16,
+    "failed": 210,
+    "pending": 21979,
     "skipped_old": 219
    },
    "errors": {
-    "fetch:http_404": 1,
-    "fetch:timeout": 61
+    "fetch:http_404": 22,
+    "fetch:timeout": 182
    },
-   "failed": 62,
-   "flags": [
-    "listing shows 16 rows, 0 links captured"
-   ],
-   "found_this_run": 28993,
+   "failed": 204,
+   "flags": [],
+   "found_this_run": 24561,
    "lag_days_median": 185,
    "latest_order": "2026-12-24",
-   "listing_gaps": [
-    {
-     "expected": 16,
-     "found": 0,
-     "page": "https://cercind.gov.in/Profile.html",
-     "rows_without_link": [
-      "<tr> <td style=\"text-align:center\">1 </td> <td>Shri A.R. Ramanathan </td> <td>August, 1998 - December, 2000 </td> </tr>",
-      "<tr> <td style=\"text-align:center\">2</td> <td>Shri D.P. Sinha </td> <td>August, 1998 - November, 2002 </td> </tr>",
-      "<tr> <td style=\"text-align:center\">3</td> <td>Shri G.S. Rajamani </td> <td>August, 1998 - July, 2003 </td> </tr>"
-     ]
-    }
-   ],
-   "mode": "deep",
-   "new": 128,
-   "ocr": 97,
-   "pages_failed": 32,
-   "pages_ok": 368,
-   "processed": 1935,
+   "listing_gaps": [],
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 119,
+   "pages_failed": 25,
+   "pages_ok": 55,
+   "processed": 1793,
    "quality": {
-    "with_date": 99,
-    "with_petition": 91,
+    "with_date": 97,
+    "with_petition": 85,
     "with_text": 100
    },
-   "queue": 23979,
+   "queue": 22161,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -522,66 +579,24 @@
   },
   "derc": {
    "archive": {
-    "done": 1706,
-    "duplicate": 165,
+    "done": 2702,
+    "duplicate": 179,
     "failed": 12,
     "not_a_document": 74,
-    "pending": 1689,
+    "pending": 679,
     "skipped_old": 6
    },
    "errors": {
-    "fetch:http_403": 1,
-    "fetch:too_large": 3
+    "fetch:http_403": 1
    },
-   "failed": 4,
+   "failed": 1,
    "flags": [
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 20 rows, 16 links captured",
-    "listing shows 20 rows, 12 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 20 rows, 15 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 25 rows, 0 links captured",
-    "listing shows 15 rows, 0 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 7 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 7 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 6 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 20 rows, 15 links captured",
-    "listing shows 20 rows, 16 links captured",
-    "listing shows 20 rows, 18 links captured",
-    "listing shows 20 rows, 16 links captured",
-    "listing shows 11 rows, 7 links captured",
-    "listing shows 10 rows, 7 links captured",
-    "listing shows 10 rows, 5 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 6 links captured"
+    "listing shows 10 rows, 9 links captured"
    ],
-   "found_this_run": 3635,
-   "lag_days_median": 195,
+   "found_this_run": 1433,
+   "lag_days_median": 190,
    "latest_order": "2026-12-24",
    "listing_gaps": [
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/notices/public-notice?page=5",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 55 </td> <td class=\"views-field views-field-title\"> Hon'ble Justice (Retd.) Sh. Jayant Nath joined DERC as Pro-tem Chairperson on August 31, 2023 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-08-31T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">31/08/2023</span> </td> <td class=\"views-field views-field-field-upload-attachement\"> </td> <td class=\"views-field views-field-field-upload-file\"> - </td> </tr>"
-     ]
-    },
     {
      "expected": 10,
      "found": 9,
@@ -589,315 +604,20 @@
      "rows_without_link": [
       "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 78 </td> <td class=\"views-field views-field-title\"> Interview for the post of Chairpersons in CGRFs scheduled for 11:30 A.M. on 21.12.2021 stands postponed due to administrative exigencies and fresh date will be intimated subsequently </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-12-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/12/2021</span> </td> <td class=\"views-field views-field-field-upload-attachement\"> </td> <td class=\"views-field views-field-field-up"
      ]
-    },
-    {
-     "expected": 20,
-     "found": 16,
-     "page": "https://www.derc.gov.in/whats-new?page=1",
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 21 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Personnel Officers, on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 17/12/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-personnel-officers-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 22 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Assistant Accounts Officer, on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 17/12/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-assistant-accounts-officer-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 24 </td> <td class=\"views-field views-field-title\"> Change of Email ID for Recruitment-related Correspondence </td> <td class=\"views-field views-field-created\"> 16/12/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/change-email-id-recruitment-related-correspondence\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 12,
-     "page": "https://www.derc.gov.in/whats-new?page=3",
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 61 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Deputy Director (IT) on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 25/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-deputy-director-it-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 62 </td> <td class=\"views-field views-field-title\"> Selection for the Posts of Assistant Director (IT) on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 25/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-posts-assistant-director-it-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 72 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 19.11.2026 stand adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-created\"> 18/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/parties-are-hereby-informed-due-non-availability-coram-matters-listed-hearing-commission-0\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 18,
-     "page": "https://www.derc.gov.in/whats-new?page=4",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 85 </td> <td class=\"views-field views-field-title\"> Relaxation under Regulation 172 of the Delhi Electricity Regulatory Commission (Terms and Conditions for Determination of Tariff) Regulations, 2017 and its amendments thereof. </td> <td class=\"views-field views-field-created\"> 10/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/regulations/relaxation-under-regulation-172-delhi-electricity-regulatory-commission-terms-and-2\">Details</a> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 95 </td> <td class=\"views-field views-field-title\"> Press Note on Electricity Ombudsman, NCT of Delhi &amp; Oath-Taking Ceremony </td> <td class=\"views-field views-field-created\"> 06/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/pressrelease/press-note-electricity-ombudsman-nct-delhi-oath-taking-ceremony\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 15,
-     "page": "https://www.derc.gov.in/whats-new?page=5",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 102 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Executive Director (Law), on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 04/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-executive-director-law-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 107 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Executive Director (Engineering), on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 02/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-executive-director-engineering-deputation-basis-delhi-electricity\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 108 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Executive Director (Tariff), on deputation basis in Delhi Electricity Regulatory Commission (DERC) </td> <td class=\"views-field views-field-created\"> 02/11/2026 </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-executive-director-tariff-deputation-basis-delhi-electricity-regulatory\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 18,
-     "page": "https://www.derc.gov.in/whats-new/archive",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 2 </td> <td class=\"views-field views-field-title\"> Selection for the Post of Electricity Ombudsman for NCT of Delhi </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-10-28T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">28/10/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/selection-post-electricity-ombudsman-nct-delhi\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 14 </td> <td class=\"views-field views-field-title\"> Sh. Ajay Kumar Jain </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-10-01T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">01/10/2024</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/about-us/profile-of-commissioners/sh-ajay-kumar-jain\">Details</a> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 25,
-     "found": 0,
-     "page": "https://www.derc.gov.in/about-us/whos-who",
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 1 </td> <td class=\"views-field views-field-title\"> Sh. S.C.L. Das </td> <td class=\"views-field views-field-field-designation\"> Chairperson </td> <td class=\"views-field views-field-nothing\"> 41063460 </td> <td class=\"views-field views-field-field-email-feedback\"> chairman[at]derc[dot]gov[dot]in </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 2 </td> <td class=\"views-field views-field-title\"> Sh. Chandan Singh </td> <td class=\"views-field views-field-field-designation\"> PPS to Chairperson </td> <td class=\"views-field views-field-nothing\"> 41063460 </td> <td class=\"views-field views-field-field-email-feedback\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 3 </td> <td class=\"views-field views-field-title\"> Sh. Ajay Kumar Jain </td> <td class=\"views-field views-field-field-designation\"> Member(Legal) </td> <td class=\"views-field views-field-nothing\"> 41601642 </td> <td class=\"views-field views-field-field-email-feedback\"> Member1[at]derc[dot]gov[dot]in </td> </tr>"
-     ]
-    },
-    {
-     "expected": 15,
-     "found": 0,
-     "page": "https://www.derc.gov.in/about-us/whos-who?page=1",
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 26 </td> <td class=\"views-field views-field-title\"> Sh. Abhishek Srivastava </td> <td class=\"views-field views-field-field-designation\"> Dy Director (T&amp;D) </td> <td class=\"views-field views-field-nothing\"> 41080417 </td> <td class=\"views-field views-field-field-email-feedback\"> ddtd1[at]derc[dot]gov[dot]in </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 27 </td> <td class=\"views-field views-field-title\"> Sh. Abhishek Srivastava </td> <td class=\"views-field views-field-field-designation\"> Dy.Director (IT) </td> <td class=\"views-field views-field-nothing\"> 41080417 </td> <td class=\"views-field views-field-field-email-feedback\"> itdivision[at]derc[dot]gov[dot]in </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 28 </td> <td class=\"views-field views-field-title\"> Sh. Vineet Taneja </td> <td class=\"views-field views-field-field-designation\"> Executive Director (Law) </td> <td class=\"views-field views-field-nothing\"> 41601641 </td> <td class=\"views-field views-field-field-email-feedback\"> dirlaw[at]derc[dot]gov[dot]in </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/daily",
-     "rows_without_link": [
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 10 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 19.11.2026 stand adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-11-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/11/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=2",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 25 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 15.05.2026 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-14T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">14/05/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 7,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=3",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 36 </td> <td class=\"views-field views-field-title\"> In view of the adjournment request made by the Respondent Counsels, the matters reposted for hearing on 16.01.2026 vide notice dated 07.01.2026 shall now be taken up for the hearing on 20.01.2026. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 37 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 09.01.2026 stand adjourned to 16.01.2026 at 2:30 PM (Hybrid Mode). </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 39 </td> <td class=\"views-field views-field-title\"> The parties are hereby informed that the Petitions listed for hearing on 30.12.2025 stand adjourned. The next date(s) of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-12-29T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">29/12/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=4",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 47 </td> <td class=\"views-field views-field-title\"> The parties are hereby informed that due to unavoidable circumstances, the Petitions listed for hearing on 29.07.2025 stand adjourned. The next date(s) of hearing will be informed in due course </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-07-29T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">29/07/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 49 </td> <td class=\"views-field views-field-title\"> The parties are hereby informed that due to non-availability of the Commission\u2019s Coram, the Petitions listed for hearing on 15.07.2025 stand adjourned. The next date(s) of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-07-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/07/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 7,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=6",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 67 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing on 08.01.2025, (earlier preponed to 07.01.2025), will now be listed for physical hearing on 15.01.2025 at 2:00 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-01-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/01/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 68 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing on 08.01.2025, earlier preponed to 07.01.2025, stand adjourned. The next date will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 69 </td> <td class=\"views-field views-field-title\"> The parties are informed that the petitions listed for hearing on 08.01.2025 have been preponed to 07.01.2025 at 02:30 PM due to non-availability of the Commission. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2025-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2025</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=7",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 79 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 18.10.2024 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-10-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/10/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=8",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 83 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 08.08.2024 have been postponed to 09.08.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-08-08T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">08/08/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 87 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 01.08.2024 have been postponed to 02.08.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-07-31T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">31/07/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=9",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 96 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 09.05.2024 have been postponed to 14.05.2024 at 2:30 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-05-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/05/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 98 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 30.04.2024 have been postponed to 01.05.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-05-01T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">01/05/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 6,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=10",
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 101 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 16.04.2024 have been postponed to 18.04.2024 at 2:30 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-04-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/04/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 103 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 09.04.2024 have been postponed to 10.04.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-04-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/04/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 105 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 05.04.2024 have been preponed to 1:30 PM </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-04-05T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">05/04/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=11",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 112 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 07.03.2024 have been postponed to 08.03.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-03-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/03/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 118 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 08.02.2024 have been postponed to 13.02.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-02-08T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">08/02/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=12",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 123 </td> <td class=\"views-field views-field-title\"> The parties are informed that the petitions listed for hearing before the Commission on 09.01.2024 have been postponed to 10.01.2024 at 2:30 PM. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2024-01-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/01/2024</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=2",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 29 </td> <td class=\"views-field views-field-title\"> It is hereby notified that henceforth i.e. from 26.10.2020, hearings of Petitions in DERC shall commence from 2.00 P.M. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2020-10-23T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">23/10/2020</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=3",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 33 </td> <td class=\"views-field views-field-title\"> In wake of the instructions to avoid gathering keeping in view the threat of CoronaVirus spreading,the hearings scheduled for the month of Mar&amp;Apr20 are postponed till further orders. The next date of hearing will be informed to the parties in due course </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2020-03-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/03/2020</span> </td> <td class=\"views-field views-field-f"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=4",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 44 </td> <td class=\"views-field views-field-title\"> Cause List of the Petitions filed before the Commission under Section 142 and other than under Section 142 of the Electricity Act, 2003 listed in the M/o March, 2019 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2019-03-06T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">06/03/2019</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://www.derc.gov.in/cause-list/monthly-provisional?page=8",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 84 </td> <td class=\"views-field views-field-title\"> The parties are informed that the bench will not constitute on 24.05.2016 and the next date will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 18,
-     "page": "https://www.derc.gov.in/whats-new/archive?page=1",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 25 </td> <td class=\"views-field views-field-title\"> Sh. S.C.L. Das </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-06-09T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">09/06/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/about-us/profile-of-commissioners/sh-scl-das\">Details</a> </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 40 </td> <td class=\"views-field views-field-title\"> ANNULMENT OF TENDERING PROCESS FOR APPOINTMENT OF COMPTROLLER &amp; AUDITOR GENERAL (C&amp;AG) EMPANELLED AUDITORS FOR VERIFICATION, RECONCILIATION &amp; FINALIZATION OF ENFORCEMENT SALES FOR BSES RAJDHANI POWER LIMITED (BRPL) AS PER THE METHODOLOGY DECIDED BY ...... </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-10-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/10/2026</span> </td> <td class=\""
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 15,
-     "page": "https://www.derc.gov.in/whats-new/archive?page=3",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 74 </td> <td class=\"views-field views-field-title\"> PUBLIC NOTICE-PETITIONS FOR TRUE-UP OF EXPENSES OF FY 2023-24 FILED BY GENERATION COMPANIES (IPGCL &amp; PPCL) AND DISTRIBUTION COMPANIES (NDMC &amp; TPDDL) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-19T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">19/05/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/public-notice-petitions-true-expenses-fy-2023-24-filed-generat",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 75 </td> <td class=\"views-field views-field-title\"> PETITIONS FOR TRUE-UP OF EXPENSES OF FY 2023-24 FILED BY GENERATION COMPANIES (IPGCL &amp; PPCL) AND DISTRIBUTION COMPANIES (NDMC &amp; TPDDL) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-19T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">19/05/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/arrtrueupmytpetitions/petitions-true-expenses-fy-2023-24-filed-generation-companies-ipgcl-",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 77 </td> <td class=\"views-field views-field-title\"> ENGAGEMENT OF C&amp;AG EMPANELLED CA FIRM FOR INTENSIVE AUDIT OF DELHI DISTRIBUTION COMPANIES IN LINE WITH DIRECTIONS IN JUDGEMENT DATED 6/08/2025 OF HON\u2019BLE SUPREME COURT OF INDIA BEING IMPLEMENTED THROUGH ORDERS OF HON\u2019BLE APTEL IN SUOMOTO PETITION TITLED A </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-05-18T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">18/05/2026</span> </td> <td class=\"views-field views-field-"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 16,
-     "page": "https://www.derc.gov.in/whats-new/archive?page=4",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 86 </td> <td class=\"views-field views-field-title\"> Inviting Comments/suggestions/objections on Draft Delhi Electricity Regulatory Commission(Term and Conditions For Green Energy Open Access)(First Amendment )Regulations, 2026 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-04-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/04/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/inviting-commentssuggestionsobjections-draft",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 87 </td> <td class=\"views-field views-field-title\"> APPOINTMENT OF COMPTROLLER &amp; AUDITOR GENERAL (C&amp;AG) EMPANELLED AUDITORS FOR VERIFICATION, RECONCILIATION &amp; FINALIZATION OF ENFORCEMENT SALES OF TWO DISCOMS AS PER THE METHODOLOGY DECIDED BY HON\u2019BLE SUPREME COURT IN JUDGEMENT DATED 18/10/2022 FOR THE PERIO </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-04-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/04/2026</span> </td> <td class=\"views-field view",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 98 </td> <td class=\"views-field views-field-title\"> Corrigendum to Public Notice for advertisement inviting applications for the post of electricity ombudsman in the office of the electricity ombudsman and chairperson, consumer grievances redressal forum, BSES Yamuna power limited </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-04-02T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">02/04/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/pu"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 18,
-     "page": "https://www.derc.gov.in/whats-new/archive?page=7",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 152 </td> <td class=\"views-field views-field-title\"> NOTICE FOR ANNULMENT OF TENDERING PROCESS FOR APPOINTMENT OF C&amp;AG EMPANELLED AUDITORS FOR REGULATORY AUDIT OF BOOKS OF ACCOUNT OF DISCOMS IN NCT OF DELHI FOR TRUE-UP OF FY 2023-24 (TENDER NOTICE DATED 29/10/2025) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-28T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">28/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/n",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 154 </td> <td class=\"views-field views-field-title\"> Inviting comments/suggestions/objections on Draft Delhi Electricity Regulatory Commission (Terms and Conditions of Open Access) (Second Amendment) Regulations, 2025 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-23T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">23/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/inviting-commentssuggestionsobjections-draft-delhi-el"
-     ]
-    },
-    {
-     "expected": 20,
-     "found": 16,
-     "page": "https://www.derc.gov.in/whats-new/archive?page=8",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 166 </td> <td class=\"views-field views-field-title\"> In view of the adjournment request made by the Respondent Counsels, the matters reposted for hearing on 16.01.2026 vide notice dated 07.01.2026 shall now be taken up for the hearing on 20.01.2026. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-15T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">15/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/view-adjournment-request",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 167 </td> <td class=\"views-field views-field-title\"> Inviting comments/suggestions/objections on Draft Delhi Electricity Regulatory Commission (Terms and Conditions of Open Access) (Second Amendment) Regulations, 2025 </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-14T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">14/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/inviting-commentssuggestionsobjections-draft-delhi-ele",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 168 </td> <td class=\"views-field views-field-title\"> The Parties are hereby informed that due to non-availability of Coram, the matters listed for hearing before the Commission on 09.01.2026 stand adjourned to 16.01.2026 at 2:30 PM (Hybrid Mode). </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2026-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2026</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/parties-are-hereby-informed"
-     ]
-    },
-    {
-     "expected": 11,
-     "found": 7,
-     "page": "https://www.derc.gov.in/whats-new/archive?page=72",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 1443 </td> <td class=\"views-field views-field-title\"> Annual Report (2018-19) </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-02-02T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">02/02/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/reports/annual-report-2018-19\">Details</a> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 1446 </td> <td class=\"views-field views-field-title\"> Extension of Last Date for comments/suggestions on the Consultation Paper for Development of Intra- State Transmission System through Tariff Based Competitive Bidding process </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-01-07T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">07/01/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/publicnotice/extension-last-date-commentssuggestions-co",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 1447 </td> <td class=\"views-field views-field-title\"> As per direction of Delhi Government, Office premises will remain close from 05.01.2022 till further orders. In view of this, petitions listed for hearing before the Commission stands adjourned until further order. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-01-04T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">04/01/2022</span> </td> <td class=\"views-field views-field-field-attached\"> <a href=\"/causelist/direct"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 7,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=13",
-     "rows_without_link": [
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 136 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 10.10.2023 have been adjourned due to non-availability of the Commission. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-10-10T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">10/10/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 139 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 22.08.2023 have been adjourned. The next date of hearing will be informed in due course </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-08-22T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">22/08/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even views-row-last\"> <td class=\"views-field views-field-counter\"> 140 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 08.08.2023 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-08-08T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">08/08/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 5,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=14",
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 141 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 27.07.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-07-27T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">27/07/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 142 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition listed for hearing before the Commission on 20.07.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-07-20T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">20/07/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 143 </td> <td class=\"views-field views-field-title\"> It is informed that the Petitions listed for hearing before the Commission on 13.07.2023 from Item No.1 to 15 in the Cause-list are adjourned as requested by the Petitioners. The next date will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-07-13T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">13/07/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=15",
-     "rows_without_link": [
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 157 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petition Nos. 23 and 58 of 2021 listed for hearing before the Commission on 25.04.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-04-25T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">25/04/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 158 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Review Petition No. 30/2021 listed for hearing before the Commission on 25.04.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-04-25T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">25/04/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 6,
-     "page": "https://www.derc.gov.in/cause-list/daily?page=16",
-     "rows_without_link": [
-      "<tr class=\"odd views-row-first\"> <td class=\"views-field views-field-counter\"> 161 </td> <td class=\"views-field views-field-title\"> The Petition No. 11/2023 listed for hearing before the Commission on 11.04.2023 has been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-04-11T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">11/04/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 167 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 16.03.2023 have been adjourned. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-03-16T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">16/03/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>",
-      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 168 </td> <td class=\"views-field views-field-title\"> The parties are informed that the Petitions listed for hearing before the Commission on 02.03.2023 have been adjourned due to non-availability of the Commission. The next date of hearing will be informed in due course. </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2023-03-02T00:00:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">02/03/2023</span> </td> <td class=\"views-field views-field-field-attached\"> </td> </tr>"
-     ]
     }
    ],
-   "mode": "deep",
-   "new": 12,
-   "ocr": 58,
-   "pages_failed": 1,
-   "pages_ok": 380,
-   "processed": 921,
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 76,
+   "pages_failed": 0,
+   "pages_ok": 80,
+   "processed": 996,
    "quality": {
-    "with_date": 96,
-    "with_petition": 67,
+    "with_date": 97,
+    "with_petition": 64,
     "with_text": 99
    },
-   "queue": 1690,
+   "queue": 680,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -1121,12 +841,50 @@
    "rendered": 0,
    "seeds_failed": []
   },
+  "herc": {
+   "archive": {
+    "done": 14,
+    "duplicate": 1,
+    "not_a_document": 42,
+    "pending": 43
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "site unreachable (timeout\u00d74) \u2013 possible geo-block: set the INDIA_PROXY secret",
+    "4 seed(s) failed",
+    "seeds unverified"
+   ],
+   "found_this_run": 103,
+   "lag_days_median": null,
+   "latest_order": "2023-01-30",
+   "listing_gaps": [],
+   "mode": "deep",
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 4,
+   "pages_ok": 1,
+   "processed": 11,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 36,
+    "with_text": 100
+   },
+   "queue": 43,
+   "rendered": 0,
+   "seeds_failed": [
+    "https://herc.gov.in/CurrentYearOrders/1.aspx (timeout)",
+    "https://herc.gov.in/petition/1.aspx (timeout)",
+    "https://herc.gov.in/Regulation/1.aspx (timeout)",
+    "https://herc.gov.in (timeout)"
+   ]
+  },
   "hperc": {
    "archive": {
-    "done": 2640,
-    "duplicate": 15,
+    "done": 3630,
+    "duplicate": 25,
     "not_a_document": 97,
-    "pending": 1798,
+    "pending": 798,
     "skipped_old": 19
    },
    "errors": {},
@@ -1183,18 +941,18 @@
      ]
     }
    ],
-   "mode": "deep",
-   "new": 3,
-   "ocr": 292,
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 159,
    "pages_failed": 1,
-   "pages_ok": 49,
-   "processed": 994,
+   "pages_ok": 52,
+   "processed": 990,
    "quality": {
-    "with_date": 99,
-    "with_petition": 89,
+    "with_date": 100,
+    "with_petition": 88,
     "with_text": 100
    },
-   "queue": 1798,
+   "queue": 798,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -1251,12 +1009,12 @@
      ]
     }
    ],
-   "mode": "deep",
-   "new": 2,
-   "ocr": 1,
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 0,
    "pages_failed": 1,
    "pages_ok": 37,
-   "processed": 2,
+   "processed": 0,
    "quality": {
     "with_date": 96,
     "with_petition": 3,
@@ -1268,23 +1026,19 @@
   },
   "jercut": {
    "archive": {
-    "done": 808,
-    "duplicate": 67,
-    "failed": 6,
-    "pending": 728
+    "done": 1498,
+    "duplicate": 107,
+    "failed": 4
    },
-   "errors": {
-    "crash": 2,
-    "fetch:http_404": 2
-   },
-   "failed": 4,
+   "errors": {},
+   "failed": 0,
    "flags": [
     "seeds unverified",
     "listing shows 21 rows, 15 links captured"
    ],
    "found_this_run": 1609,
-   "lag_days_median": 211,
-   "latest_order": "2026-12-16",
+   "lag_days_median": 210,
+   "latest_order": "2026-12-23",
    "listing_gaps": [
     {
      "expected": 21,
@@ -1297,40 +1051,39 @@
      ]
     }
    ],
-   "mode": "deep",
-   "new": 6,
-   "ocr": 114,
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 289,
    "pages_failed": 3,
-   "pages_ok": 90,
-   "processed": 359,
+   "pages_ok": 77,
+   "processed": 690,
    "quality": {
-    "with_date": 93,
-    "with_petition": 79,
+    "with_date": 96,
+    "with_petition": 84,
     "with_text": 100
    },
-   "queue": 730,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },
   "jserc": {
    "archive": {
-    "done": 2038,
-    "duplicate": 277,
-    "failed": 92,
+    "done": 2471,
+    "duplicate": 673,
+    "failed": 211,
     "not_a_document": 88,
-    "pending": 1099
+    "pending": 151
    },
    "errors": {
-    "fetch:http_404": 33
+    "fetch:http_404": 119
    },
-   "failed": 33,
+   "failed": 119,
    "flags": [
     "seeds unverified",
     "listing shows 43 rows, 0 links captured",
-    "listing shows 43 rows, 0 links captured",
-    "listing shows 18 rows, 0 links captured"
+    "listing shows 43 rows, 0 links captured"
    ],
-   "found_this_run": 3585,
+   "found_this_run": 3597,
    "lag_days_median": 148,
    "latest_order": "2026-12-11",
    "listing_gaps": [
@@ -1353,30 +1106,175 @@
       "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 02</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> Execution Case No 01 of 2026 arising out of Suo-moto Case No. 23 of 2025<br/> The Commission on its motion<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited through its Executive Director (C&amp;R), JBVNL</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Hearing on Execution Case No. 01 of 2026 arising out of Suo-motu Case No.23 of 2025</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M",
       "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 03</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> <strong>Execution Case No. 02 of 2026 </strong> <br/> M/s Shah Sponge &amp; Power Limited Versus Jharkhand Bijli Vitran Nigam Limited (JBVNL) &amp; Ors. </td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Implementation of order dated 02.04.2026 passed by Learned Electricity Ombudsman Case No. EOJ/11 of 2024</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"center\" bgcolor"
      ]
+    }
+   ],
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 51,
+   "pages_failed": 16,
+   "pages_ok": 64,
+   "processed": 446,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 78,
+    "with_text": 99
+   },
+   "queue": 151,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "kerc": {
+   "archive": {
+    "done": 113,
+    "failed": 1,
+    "not_a_document": 40,
+    "pending": 2952,
+    "skipped_old": 15
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified",
+    "listing shows 65 rows, 5 links captured",
+    "listing shows 21 rows, 5 links captured",
+    "listing shows 65 rows, 5 links captured",
+    "listing shows 67 rows, 5 links captured",
+    "listing shows 73 rows, 5 links captured",
+    "listing shows 61 rows, 5 links captured",
+    "listing shows 21 rows, 5 links captured",
+    "listing shows 67 rows, 5 links captured",
+    "listing shows 73 rows, 5 links captured",
+    "listing shows 61 rows, 5 links captured",
+    "listing shows 15 rows, 5 links captured",
+    "TLS fallback used 44\u00d7"
+   ],
+   "found_this_run": 3121,
+   "lag_days_median": 213,
+   "latest_order": "2026-12-01",
+   "listing_gaps": [
+    {
+     "expected": 65,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/138/active-petitions-/en",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
     },
     {
-     "expected": 18,
-     "found": 0,
-     "page": "https://jserc.org/links.aspx",
+     "expected": 21,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/49/ombudsman-orders/kn",
      "rows_without_link": [
-      "<tr> <td align=\"center\" height=\"1\" valign=\"top\" width=\"10%\"> <font face=\"Verdana\" size=\"2\">1.</font></td> <td align=\"center\" valign=\"top\" width=\"65%\"> <font face=\"Verdana\" size=\"2\" style=\"text-align: center\">Central Electricity Regulatory Commission</font></td> <td align=\"center\" valign=\"top\" width=\"25%\"> <a href=\"http://www.cercind.gov.in\" style=\"text-decoration: none\"> cercind.gov.in</a></td> </tr>",
-      "<tr> <td align=\"center\" height=\"1\" valign=\"top\" width=\"10%\"> <font face=\"Verdana\" size=\"2\">2.</font></td> <td align=\"center\" valign=\"top\" width=\"65%\"> Assam Electricity Regulatory Commission</td> <td align=\"center\" valign=\"top\" width=\"25%\"> <a href=\"http://aerc.nic.in/\" style=\"TEXT-DECORATION: none\"> aerc.nic.in</a></td> </tr>",
-      "<tr> <td align=\"center\" height=\"18\" valign=\"top\" width=\"10%\"> <font face=\"Verdana\" size=\"2\">3.</font></td> <td align=\"left\" valign=\"top\" width=\"65%\"> <font face=\"Verdana\" size=\"2\">Andhra Pradesh Electricity Regulatory Commission</font></td> <td align=\"center\" valign=\"top\" width=\"25%\"> <a href=\"http://www.ercap.org/\" style=\"TEXT-DECORATION: none\"> ercap.org</a></td> </tr>"
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 65,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/138/active-petitions-/kn",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 67,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/140/petitions-disposed/en",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 73,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/144/petition-disposed-2025/en",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 61,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/149/petition-disposed-in-2026/en",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 21,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/49/ombudsman-orders/en",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 67,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/140/petitions-disposed/kn",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 73,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/144/petition-disposed-2025/kn",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 61,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/149/petition-disposed-in-2026/kn",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
+     ]
+    },
+    {
+     "expected": 15,
+     "found": 5,
+     "page": "https://kerc.karnataka.gov.in/35/officers/kn",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Non Visual Desktop Access (NVDA)</td> <td><a href=\"http://www.nvda-project.org/\" target=\"_blank\" title=\"Opens in a new window\">http://www.nvda-project.org/</a>(External website that opens in a new window)</td> <td>Free</td> </tr>",
+      "<tr> <td>2</td> <td>JAWS</td> <td><a href=\"https://www.freedomscientific.com/products/software/jaws/\" target=\"_blank\" title=\"Opens in a new window\">http://www.freedomscientific.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>",
+      "<tr> <td>3</td> <td>Window-Eyes</td> <td><a href=\"http://www.gwmicro.com/\" target=\"_blank\" title=\"Opens in a new window\">http://www.gwmicro.com</a>(External website that opens in a new window)</td> <td>Commercial</td> </tr>"
      ]
     }
    ],
    "mode": "deep",
-   "new": 4,
-   "ocr": 79,
-   "pages_failed": 25,
-   "pages_ok": 72,
-   "processed": 881,
+   "new": 1783,
+   "ocr": 3,
+   "pages_failed": 0,
+   "pages_ok": 200,
+   "processed": 22,
    "quality": {
     "with_date": 100,
-    "with_petition": 80,
-    "with_text": 99
+    "with_petition": 25,
+    "with_text": 100
    },
-   "queue": 1099,
+   "queue": 2952,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -1644,13 +1542,11 @@
     "duplicate": 1,
     "failed": 89
    },
-   "errors": {
-    "fetch:robots": 83
-   },
-   "failed": 83,
+   "errors": {},
+   "failed": 0,
    "flags": [
-    "all pages failed (robots\u00d71)",
-    "1 seed(s) failed",
+    "all pages failed (robots\u00d713)",
+    "13 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
     "only 66% have an order date \u2013 improve date parsing",
@@ -1660,10 +1556,10 @@
    "lag_days_median": 136,
    "latest_order": "2026-09-17",
    "listing_gaps": [],
-   "mode": "deep",
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 1,
+   "pages_failed": 13,
    "pages_ok": 1,
    "processed": 0,
    "quality": {
@@ -1674,26 +1570,37 @@
    "queue": 0,
    "rendered": 0,
    "seeds_failed": [
-    "https://www.nerc.org.in (robots)"
+    "https://www.nerc.org.in (robots)",
+    "https://www.nerc.org.in/regulations/regulation-final.html (robots)",
+    "https://www.nerc.org.in/petition.html (robots)",
+    "https://www.nerc.org.in/rules/minutes.html (robots)",
+    "https://www.nerc.org.in/tariff-order/retail-tariff.html (robots)",
+    "https://www.nerc.org.in/hearing.html (robots)",
+    "https://www.nerc.org.in/tariff-order/true-ups.html (robots)",
+    "https://www.nerc.org.in/tariff-order/generation-tariff.html (robots)",
+    "https://www.nerc.org.in/public-notice.html (robots)",
+    "https://www.nerc.org.in/tariff-order/ppa.html (robots)",
+    "https://www.nerc.org.in/regulations/regulation-draft.html (robots)",
+    "https://www.nerc.org.in/electricity-act-of-2003.html (robots)",
+    "https://www.nerc.org.in/rules/cgrf-ombudsman.html (robots)"
    ]
   },
   "oerc": {
    "archive": {
     "done": 633,
     "duplicate": 209,
-    "failed": 530,
-    "pending": 16,
+    "failed": 546,
     "skipped_old": 2
    },
    "errors": {
-    "fetch:timeout": 496
+    "fetch:timeout": 512
    },
-   "failed": 496,
+   "failed": 512,
    "flags": [
     "seeds unverified",
     "listing shows 15 rows, 12 links captured"
    ],
-   "found_this_run": 971,
+   "found_this_run": 1231,
    "lag_days_median": 268,
    "latest_order": "2026-12-15",
    "listing_gaps": [
@@ -1708,11 +1615,11 @@
      ]
     }
    ],
-   "mode": "deep",
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 56,
-   "pages_ok": 53,
+   "pages_failed": 17,
+   "pages_ok": 63,
    "processed": 0,
    "quality": {
     "with_date": 93,
@@ -1722,6 +1629,330 @@
    "queue": 512,
    "rendered": 0,
    "seeds_failed": []
+  },
+  "pserc": {
+   "archive": {
+    "done": 295,
+    "pending": 975
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified",
+    "listing shows 18 rows, 0 links captured",
+    "listing shows 15 rows, 0 links captured",
+    "listing shows 12 rows, 0 links captured",
+    "listing shows 20 rows, 0 links captured",
+    "listing shows 61 rows, 1 links captured",
+    "listing shows 27 rows, 1 links captured",
+    "listing shows 28 rows, 10 links captured",
+    "listing shows 52 rows, 47 links captured",
+    "listing shows 25 rows, 18 links captured",
+    "listing shows 16 rows, 0 links captured",
+    "listing shows 23 rows, 0 links captured",
+    "listing shows 23 rows, 0 links captured",
+    "listing shows 19 rows, 0 links captured",
+    "listing shows 57 rows, 0 links captured",
+    "listing shows 40 rows, 0 links captured",
+    "listing shows 51 rows, 0 links captured",
+    "listing shows 11 rows, 0 links captured",
+    "listing shows 56 rows, 0 links captured",
+    "listing shows 17 rows, 0 links captured",
+    "listing shows 27 rows, 0 links captured",
+    "listing shows 23 rows, 0 links captured",
+    "listing shows 16 rows, 0 links captured",
+    "listing shows 13 rows, 0 links captured"
+   ],
+   "found_this_run": 1270,
+   "lag_days_median": 182,
+   "latest_order": "2026-12-24",
+   "listing_gaps": [
+    {
+     "expected": 18,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2003.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:13;mso-row-margin-right:1.5pt\"> <td height=\"57\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">1.</p> </td> <td height=\"57\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt",
+      "<tr style=\"mso-yfti-irow:14;mso-row-margin-right:1.5pt\"> <td height=\"57\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">2.</p> </td> <td height=\"57\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt",
+      "<tr style=\"mso-yfti-irow:22;mso-row-margin-right:1.5pt\"> <td height=\"152\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">3.</p> </td> <td height=\"152\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-a"
+     ]
+    },
+    {
+     "expected": 15,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2004.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"114\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">1.</p> </td> <td height=\"114\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:soli",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"114\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">2.</p> </td> <td height=\"114\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:soli",
+      "<tr style=\"mso-yfti-irow:19;mso-row-margin-right:1.5pt\"> <td height=\"76\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">3.</p> </td> <td height=\"76\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt"
+     ]
+    },
+    {
+     "expected": 12,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2005.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:26;mso-row-margin-right:1.5pt\"> <td height=\"133\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">1.</p> </td> <td height=\"133\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-a",
+      "<tr style=\"mso-yfti-irow:27;mso-row-margin-right:1.5pt\"> <td height=\"95\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">2.</p> </td> <td height=\"95\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt",
+      "<tr style=\"mso-yfti-irow:51;mso-row-margin-right:1.5pt\"> <td height=\"133\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">3.</p> </td> <td height=\"133\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-a"
+     ]
+    },
+    {
+     "expected": 20,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2006.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:129\"> <td height=\"228\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">1.</p> </td> <td height=\"228\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid windowtext .5pt;m",
+      "<tr style=\"mso-yfti-irow:48;mso-row-margin-right:1.5pt\"> <td height=\"76\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">2.</p> </td> <td height=\"76\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt",
+      "<tr style=\"mso-yfti-irow:54;mso-row-margin-right:1.5pt\"> <td height=\"114\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">3.</p> </td> <td height=\"114\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-a"
+     ]
+    },
+    {
+     "expected": 61,
+     "found": 1,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2007.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:68\"> <td height=\"190\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">1.</p> </td> <td height=\"190\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid windowtext .5pt;ms",
+      "<tr style=\"mso-yfti-irow:70\"> <td height=\"114\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">2.</p> </td> <td height=\"114\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid windowtext .5pt;ms",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"190\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">3.</p> </td> <td height=\"190\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:soli"
+     ]
+    },
+    {
+     "expected": 27,
+     "found": 1,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2008.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:132\"> <td height=\"76\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">1.</p> </td> <td height=\"76\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid windowtext .5pt;mso",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"285\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">2.</p> </td> <td height=\"285\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:soli",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"285\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">3.</p> </td> <td height=\"285\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:soli"
+     ]
+    },
+    {
+     "expected": 28,
+     "found": 10,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2009.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"38\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">2.</p> </td> <td height=\"38\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid ",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"152\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">3.</p> </td> <td height=\"152\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:soli",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"76\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">4.</p> </td> <td height=\"76\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid "
+     ]
+    },
+    {
+     "expected": 52,
+     "found": 47,
+     "page": "https://pserc.punjab.gov.in/pages/Petitions2010.html",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"14\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">12.</p></td> <td height=\"14\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid ",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"14\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">19.</p></td> <td height=\"14\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid ",
+      "<tr style=\"mso-yfti-irow:0;mso-yfti-lastrow:yes\"> <td height=\"14\" style=\"border-left:1.0pt solid windowtext; border-right:1.0pt solid windowtext; border-bottom:1.0pt solid windowtext; width:48;border-top:medium none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding-left:5.4pt; padding-right:5.4pt; padding-top:0in; padding-bottom:0in\" valign=\"top\"> <p class=\"MsoNormal\">32.</p></td> <td height=\"14\" style=\"width:87;border-top:medium none;border-left:medium none; border-bottom:1.0pt solid windowtext;border-right:1.0pt solid windowtext; mso-border-top-alt:solid "
+     ]
+    },
+    {
+     "expected": 25,
+     "found": 18,
+     "page": "https://pserc.punjab.gov.in/pages/tariff-orders.html",
+     "rows_without_link": [
+      "<tr> <th height=\"31\" scope=\"row\">17</th> <td><a href=\"../pages/TARIFF%20ORDER%202010-11/tariff_order2010-11.htm\">Tariff Order 2010-11</a></td> </tr>",
+      "<tr> <th height=\"31\" scope=\"row\">18</th> <td><a href=\"../pages/tariff_order2009-10.htm\">Tariff Order 2009-10</a></td> </tr>",
+      "<tr> <th height=\"31\" scope=\"row\">21</th> <td><a href=\"../pages/tariff_order_2k6_2k7_main.html\">Tariff Order 2006-07</a></td> </tr>"
+     ]
+    },
+    {
+     "expected": 16,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/10-2005.html",
+     "rows_without_link": [
+      "<tr><th>1 </th><th>2 </th><th>3 </th><th>4 </th><th>5 </th><th>6 </th><th>7 </th><th>8</th></tr>",
+      "<tr><td>1. </td><td>Generation </td><td>A </td><td>MU </td><td>545 </td><td>2591 </td><td>896 </td><td>4032</td></tr>",
+      "<tr><td>2. </td><td>Heat Rate </td><td>B </td><td>Kcal/Kwh Generation </td><td>2770 </td><td>2500 </td><td>2500</td><td> </td><td></td></tr>"
+     ]
+    },
+    {
+     "expected": 23,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/7_2006.html",
+     "rows_without_link": [
+      "<tr><td>1.</td><td>Generation</td><td>A</td><td>MU</td><td>552.97</td><td>2521.07</td><td>742.96</td><td>3817 </td></tr>",
+      "<tr><td>2.</td><td>Heat Rate</td><td>B</td><td>Kcal/kwh<br/>Generation</td><td>2770</td><td>2500</td><td>2500</td><td> </td></tr>",
+      "<tr><td>3.</td><td>Specific oil Consumption</td><td>C</td><td>Ml/kwh</td><td>2.0</td><td>2.0</td><td>2.0 </td><td> </td></tr>"
+     ]
+    },
+    {
+     "expected": 23,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/4-2007.html",
+     "rows_without_link": [
+      "<tr><td>1.</td><td> Land </td><td>75.61 </td><td>109.35 </td></tr>",
+      "<tr><td>2. </td><td>Rehabilitation &amp; Resettlement </td><td>5.00 </td><td>5.00 </td></tr>",
+      "<tr><td>3. </td><td>Preliminary Expenses </td><td>0.25 </td><td>0.25 </td></tr>"
+     ]
+    },
+    {
+     "expected": 19,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/165.html",
+     "rows_without_link": [
+      "<tr> <td style=\"width:66.15pt;border:solid windowtext 1.0pt; border-top:none;padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"88\"> <p class=\"MsoNormal\" style=\"text-align:justify;line-height:150%\"><span style=\"font-family:Arial\">1</span></p> </td> <td style=\"width:361.9pt;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"483\"> <p class=\"MsoNormal\"><span style=\"font-family:Arial\">M/s Khalsa Super Pack, Plot No.3, Focal Point, Tarn Taran, Punjab</span></p> </td> </tr>",
+      "<tr> <td style=\"width:66.15pt;border:solid windowtext 1.0pt; border-top:none;padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"88\"> <p class=\"MsoNormal\" style=\"text-align:justify;line-height:150%\"><span style=\"font-family:Arial\">2</span></p> </td> <td style=\"width:361.9pt;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"483\"> <p class=\"MsoNormal\"><span style=\"font-family:Arial\">M/s. Amritsar Industries Association, 279, East Mohan Nagar, Amritsar-143006.</span></p> </td> </tr>",
+      "<tr> <td style=\"width:66.15pt;border:solid windowtext 1.0pt; border-top:none;padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"88\"> <p class=\"MsoNormal\" style=\"text-align:justify;line-height:150%\"><span style=\"font-family:Arial\">3</span></p> </td> <td style=\"width:361.9pt;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"483\"> <p class=\"MsoNormal\" style=\"text-align:justify\"><span style=\"font-family:Arial\">Shri Angad Singh, Col.(Retd.), Gen. Secretary,</span></p> <p class=\"MsoNormal\" style="
+     ]
+    },
+    {
+     "expected": 57,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/TARIFF%20ORDER%202010-11/tariff_order2010-11.htm",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:1;height:9.85pt\"> <td style=\"width:.75in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt;height:9.85pt\" valign=\"top\" width=\"72\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-top:2.0pt;margin-right:0in; margin-bottom:2.0pt;margin-left:0in;text-align:center\"><span style=\"font-size:11.0pt;font-family:Arial\">1.<o:p></o:p></span></p> </td> <td style=\"width:2.75in;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.",
+      "<tr style=\"mso-yfti-irow:2\"> <td style=\"width:.75in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"72\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-top:2.0pt;margin-right:0in; margin-bottom:2.0pt;margin-left:0in;text-align:center\"><span style=\"font-size:11.0pt;font-family:Arial\">2.<o:p></o:p></span></p> </td> <td style=\"width:2.75in;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; mso-border-top-alt:soli",
+      "<tr style=\"mso-yfti-irow:3\"> <td style=\"width:.75in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"72\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-top:2.0pt;margin-right:0in; margin-bottom:2.0pt;margin-left:0in;text-align:center\"><span style=\"font-size:11.0pt;font-family:Arial\">3<o:p></o:p></span></p> </td> <td style=\"width:2.75in;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; mso-border-top-alt:solid"
+     ]
+    },
+    {
+     "expected": 40,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/TARIFF%20ORDER%202010-11/ANNEXURE-To-Tariff%20Order%202010-11.htm",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:1\"> <td style=\"width:.95in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"91\"> <p class=\"MsoNormal\"><span style=\"font-size:11.0pt;font-family:Arial\">1<o:p></o:p></span></p> </td> <td style=\"width:369.0pt;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt; mso-border-alt:solid windowtext .5pt;padding:0in 5.",
+      "<tr style=\"mso-yfti-irow:2\"> <td style=\"width:.95in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"91\"> <p class=\"MsoNormal\"><span style=\"font-size:11.0pt;font-family:Arial\">2<o:p></o:p></span></p> </td> <td style=\"width:369.0pt;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt; mso-border-alt:solid windowtext .5pt;padding:0in 5.",
+      "<tr style=\"mso-yfti-irow:3\"> <td style=\"width:.95in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"91\"> <p class=\"MsoNormal\"><span style=\"font-size:11.0pt;font-family:Arial\">3<o:p></o:p></span></p> </td> <td style=\"width:369.0pt;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt; mso-border-top-alt:solid windowtext .5pt;mso-border-left-alt:solid windowtext .5pt; mso-border-alt:solid windowtext .5pt;padding:0in 5."
+     ]
+    },
+    {
+     "expected": 51,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/tariff_order2009-10.htm",
+     "rows_without_link": [
+      "<tr style=\"mso-yfti-irow:1;height:9.85pt\"> <td style=\"width:.75in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt;height:9.85pt\" valign=\"top\" width=\"72\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-top:2.0pt;margin-right:0in; margin-bottom:2.0pt;margin-left:0in;text-align:center\"><span style=\"font-size:10.0pt;line-height:150%;mso-bidi-font-family:Arial\">1.<o:p></o:p></span></p> </td> <td style=\"width:2.75in;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border",
+      "<tr style=\"mso-yfti-irow:2\"> <td style=\"width:.75in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"72\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-top:2.0pt;margin-right:0in; margin-bottom:2.0pt;margin-left:0in;text-align:center\"><span style=\"font-size:10.0pt;line-height:150%;mso-bidi-font-family:Arial\">2.<o:p></o:p></span></p> </td> <td style=\"width:2.75in;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0p",
+      "<tr style=\"mso-yfti-irow:3\"> <td style=\"width:.75in;border:solid windowtext 1.0pt; border-top:none;mso-border-top-alt:solid windowtext .5pt;mso-border-alt:solid windowtext .5pt; padding:0in 5.4pt 0in 5.4pt\" valign=\"top\" width=\"72\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-top:2.0pt;margin-right:0in; margin-bottom:2.0pt;margin-left:0in;text-align:center\"><span style=\"font-size:10.0pt;line-height:150%;mso-bidi-font-family:Arial\">3<o:p></o:p></span></p> </td> <td style=\"width:2.75in;border-top:none;border-left: none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt"
+     ]
+    },
+    {
+     "expected": 11,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/contents_tariff_order_2k4_2k5_main.html",
+     "rows_without_link": [
+      "<tr> <td style=\"BORDER-RIGHT: windowtext 0.5pt solid; PADDING-RIGHT: 5.4pt; BORDER-TOP: medium none; PADDING-LEFT: 5.4pt; PADDING-BOTTOM: 0in; BORDER-LEFT: windowtext 0.5pt solid; WIDTH: 76.4pt; PADDING-TOP: 0in; BORDER-BOTTOM: windowtext 0.5pt solid; mso-border-top-alt: solid windowtext .5pt\" valign=\"top\" width=\"102\"> <p align=\"center\" class=\"MsoNormal\" style=\"MARGIN: 10pt 0in; TEXT-ALIGN: center\"><span style=\"FONT-SIZE: 13pt; FONT-FAMILY: Arial; mso-bidi-font-size: 12.0pt\">1.<o:p></o:p></span></p></td> <td style=\"BORDER-RIGHT: windowtext 0.5pt solid; PADDING-RIGHT: 5.4pt; BORDER-TOP: medium ",
+      "<tr> <td style=\"BORDER-RIGHT: windowtext 0.5pt solid; PADDING-RIGHT: 5.4pt; BORDER-TOP: medium none; PADDING-LEFT: 5.4pt; PADDING-BOTTOM: 0in; BORDER-LEFT: windowtext 0.5pt solid; WIDTH: 76.4pt; PADDING-TOP: 0in; BORDER-BOTTOM: windowtext 0.5pt solid; mso-border-top-alt: solid windowtext .5pt\" valign=\"top\" width=\"102\"> <p align=\"center\" class=\"MsoNormal\" style=\"MARGIN: 10pt 0in; TEXT-ALIGN: center\"><span style=\"FONT-SIZE: 13pt; FONT-FAMILY: Arial; mso-bidi-font-size: 12.0pt\">2.<o:p></o:p></span></p></td> <td style=\"BORDER-RIGHT: windowtext 0.5pt solid; PADDING-RIGHT: 5.4pt; BORDER-TOP: medium ",
+      "<tr> <td style=\"BORDER-RIGHT: windowtext 0.5pt solid; PADDING-RIGHT: 5.4pt; BORDER-TOP: medium none; PADDING-LEFT: 5.4pt; PADDING-BOTTOM: 0in; BORDER-LEFT: windowtext 0.5pt solid; WIDTH: 76.4pt; PADDING-TOP: 0in; BORDER-BOTTOM: windowtext 0.5pt solid; mso-border-top-alt: solid windowtext .5pt\" valign=\"top\" width=\"102\"> <p align=\"center\" class=\"MsoNormal\" style=\"MARGIN: 10pt 0in; TEXT-ALIGN: center\"><span style=\"FONT-SIZE: 13pt; FONT-FAMILY: Arial; mso-bidi-font-size: 12.0pt\">3.<o:p></o:p></span></p></td> <td style=\"BORDER-RIGHT: windowtext 0.5pt solid; PADDING-RIGHT: 5.4pt; BORDER-TOP: medium "
+     ]
+    },
+    {
+     "expected": 56,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/tariff_order_2k4_2k5_1.html",
+     "rows_without_link": [
+      "<tr> <td valign=\"top\" width=\"100\">1.</td> <td valign=\"top\" width=\"300\">Chambers of Commerce </td> <td valign=\"top\" width=\"100\">7</td> </tr>",
+      "<tr> <td valign=\"top\" width=\"100\">2.</td> <td valign=\"top\" width=\"300\">Consumer protection and Grievance Redressal Forum </td> <td valign=\"top\" width=\"100\">6</td> </tr>",
+      "<tr> <td valign=\"top\" width=\"100\">3.</td> <td valign=\"top\" width=\"300\">Defence</td> <td valign=\"top\" width=\"100\">1</td> </tr>"
+     ]
+    },
+    {
+     "expected": 17,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/tariff_order_2k4_2k5_2.html",
+     "rows_without_link": [
+      "<tr><td>1.</td> <td>Domestic</td> <td>4917</td> <td>4917</td> <td>4902</td> <td>4787</td> <td>4913</td> </tr>",
+      "<tr><td>2.</td> <td>Non-Residential</td> <td>1111</td> <td>1111</td> <td>1133</td> <td>1125</td> <td>1204</td> </tr>",
+      "<tr><td>3.</td> <td>Public Lighting</td> <td>88</td> <td>88</td> <td>75</td> <td>85</td> <td>89</td> </tr>"
+     ]
+    },
+    {
+     "expected": 27,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/tariff_order_2k4_2k5_3.html",
+     "rows_without_link": [
+      "<tr><td>1.</td> <td>Domestic</td> <td>5491</td> <td>5065</td> <td>5259</td> <td>5261</td> </tr>",
+      "<tr><td>2.</td> <td>Non-Residential</td> <td>1212</td> <td>1235</td> <td>1279</td> <td>1279</td> </tr>",
+      "<tr><td>3.</td> <td>Small Power</td> <td>643</td> <td>623</td> <td>719</td> <td>718</td> </tr>"
+     ]
+    },
+    {
+     "expected": 23,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/tariff_order_2k4_2k5_4.html",
+     "rows_without_link": [
+      "<tr><td>1.</td> <td>Improve MIS to give consistent data and explain sources and basis for estimating projections </td> <td>Directive No.1 </td> <td>Directive No. 1 </td> <td>No progress even after two years.</td> </tr>",
+      "<tr> <td>2.</td> <td>To take up studies in respect of cost of service to each category of consumers, voltage wise. </td> <td> Directive No.2 </td> <td>Directive No. 2 </td> <td>Non-compliance </td> </tr>",
+      "<tr><td>3.</td> <td>Scheme to allow consumers to make advance payment of energy bills and rebate, to ease liquidity crunch faced by the Board. </td> <td>Directive No.2 </td> <td>Directive No.3</td> <td>Scheme implemented </td> </tr>"
+     ]
+    },
+    {
+     "expected": 16,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/tariff_order_2k4_2k5_5.html",
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Generation expenses</td> <td>1911</td> <td>1911</td> <td>0</td> <td>0</td></tr>",
+      "<tr><td>2</td> <td>Power Purchase expenses</td> <td>2314</td> <td>2303</td> <td>0</td> <td>11</td></tr>",
+      "<tr><td>3</td> <td>Employees Cost*</td> <td>1775</td> <td>1572</td> <td>178</td> <td25> </td25></tr>"
+     ]
+    },
+    {
+     "expected": 13,
+     "found": 0,
+     "page": "https://pserc.punjab.gov.in/pages/tariff_order_2k4_2k5_7.html",
+     "rows_without_link": [
+      "<tr> <td>2</td> <td>Non-Residential </td> <td>1212 </td> <td>1235 </td> <td>1279 </td> <td>1279 </td> <td>1344 </td> <td>5.5 </td></tr>",
+      "<tr> <td>3</td> <td>Small Power </td> <td>643 </td> <td>623 </td> <td>719 </td> <td>718 </td> <td>738 </td> <td>3 </td></tr>",
+      "<tr> <td>4</td> <td>Medium supply </td> <td>1537 </td> <td>1541 </td> <td>1477 </td> <td>1479 </td> <td>1500 </td> <td>2</td></tr>"
+     ]
+    }
+   ],
+   "mode": "deep",
+   "new": 981,
+   "ocr": 0,
+   "pages_failed": 0,
+   "pages_ok": 222,
+   "processed": 200,
+   "quality": {
+    "with_date": 98,
+    "with_petition": 98,
+    "with_text": 100
+   },
+   "queue": 975,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "rerc": {
+   "archive": {
+    "done": 24,
+    "duplicate": 1,
+    "not_a_document": 71,
+    "pending": 22
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "site unreachable (timeout\u00d76) \u2013 possible geo-block: set the INDIA_PROXY secret",
+    "6 seed(s) failed",
+    "seeds unverified",
+    "only 33% have an order date \u2013 improve date parsing"
+   ],
+   "found_this_run": 103,
+   "lag_days_median": null,
+   "latest_order": "2023-01-31",
+   "listing_gaps": [],
+   "mode": "deep",
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 6,
+   "pages_ok": 1,
+   "processed": 6,
+   "quality": {
+    "with_date": 33,
+    "with_petition": 4,
+    "with_text": 100
+   },
+   "queue": 22,
+   "rendered": 0,
+   "seeds_failed": [
+    "https://rerc.rajasthan.gov.in/rerc-user-files/tariff-orders (timeout)",
+    "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders (timeout)",
+    "https://rerc.rajasthan.gov.in/rerc-user-files/regulations (timeout)",
+    "https://rerc.rajasthan.gov.in/rerc-user-files/Archives (timeout)",
+    "https://rerc.rajasthan.gov.in/rerc-soh/date-wise (timeout)",
+    "https://rerc.rajasthan.gov.in (timeout)"
+   ]
   },
   "sserc": {
    "archive": {
@@ -1752,58 +1983,394 @@
    "rendered": 0,
    "seeds_failed": []
   },
-  "uerc": {
+  "terc": {
    "archive": {
-    "done": 311,
-    "duplicate": 12,
-    "failed": 7,
-    "not_a_document": 74,
-    "pending": 2127
+    "done": 40
    },
-   "errors": {
-    "fetch:http_403": 3,
-    "fetch:http_404": 3
-   },
-   "failed": 6,
+   "errors": {},
+   "failed": 0,
    "flags": [
     "seeds unverified",
-    "listing shows 14 rows, 0 links captured"
+    "listing shows 15 rows, 0 links captured",
+    "listing shows 10 rows, 0 links captured",
+    "listing shows 15 rows, 0 links captured"
    ],
-   "found_this_run": 2531,
-   "lag_days_median": 219,
-   "latest_order": "2026-12-18",
+   "found_this_run": 40,
+   "lag_days_median": 263,
+   "latest_order": "2026-08-10",
    "listing_gaps": [
     {
-     "expected": 14,
+     "expected": 15,
      "found": 0,
-     "page": "https://uerc.uk.gov.in/contact-us/",
+     "page": "https://terc.tripura.gov.in/state-advisory-committee-sac",
      "rows_without_link": [
-      "<tr> <td>1</td> <td>Sh. Anurag Sharma, Member-Law</td> <td>2642179</td> <td></td> </tr>",
-      "<tr> <td>2</td> <td>Sh. Prabhat Kishor Dimri, Member-Technical</td> <td>2641133</td> <td></td> </tr>",
-      "<tr> <td>3</td> <td>Sh. Neeraj Sati, Secretary</td> <td>2643799</td> <td></td> </tr>"
+      "<tr> <td class=\"views-field views-field-counter views-align-center\" headers=\"view-counter-table-column\">1 </td> <td class=\"views-field views-field-field-name-and-designation views-align-left\" headers=\"view-field-name-and-designation-table-column\">D. Radhakrishna, Chairman, Tripura Electricity Regulatory Commission, Bidyut Bhavan Complex, Bhutoria, Banamalipur, Agartala - 799001 </td> <td class=\"views-field views-field-title views-align-left\">Ex-Officio Chairperson </td> </tr>",
+      "<tr> <td class=\"views-field views-field-counter views-align-center\" headers=\"view-counter-table-column\">2 </td> <td class=\"views-field views-field-field-name-and-designation views-align-left\" headers=\"view-field-name-and-designation-table-column\">Sri Jiban Krishna Sen, Member, Tripura Electricity Regulatory Commission, Bidyut Bhavan, Banamalipur, Agartala - 799001 </td> <td class=\"views-field views-field-title views-align-left\">Ex-officio Member </td> </tr>",
+      "<tr> <td class=\"views-field views-field-counter views-align-center\" headers=\"view-counter-table-column\">3 </td> <td class=\"views-field views-field-field-name-and-designation views-align-left\" headers=\"view-field-name-and-designation-table-column\">Principal Secretary, Department of Power, Govt. of Tripura </td> <td class=\"views-field views-field-title views-align-left\">Ex-officio Member </td> </tr>"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 0,
+     "page": "https://terc.tripura.gov.in/special-court-tripura",
+     "rows_without_link": [
+      "<tr><td><p class=\"text-align-center\">1</p></td><td>The Court of Sessions Judge</td><td>West Tripura Judicial District, Agartala</td></tr>",
+      "<tr><td><p class=\"text-align-center\">2</p></td><td>The Court of Sessions Judge</td><td>Unakoti Judicial District, Kailashahar</td></tr>",
+      "<tr><td><p class=\"text-align-center\">3</p></td><td>The Court of Sessions Judge</td><td>North Tripura Judicial District, Dharmanagar</td></tr>"
+     ]
+    },
+    {
+     "expected": 15,
+     "found": 0,
+     "page": "https://terc.tripura.gov.in/staff-terc-council-minister",
+     "rows_without_link": [
+      "<tr><td><p class=\"text-align-center\">1</p></td><td><p class=\"text-align-center\">Chairman</p></td><td><p class=\"text-align-center\">1</p></td></tr>",
+      "<tr><td><p class=\"text-align-center\">2</p></td><td><p class=\"text-align-center\">Member</p></td><td><p class=\"text-align-center\">1</p></td></tr>",
+      "<tr><td><p class=\"text-align-center\">3</p></td><td><p class=\"text-align-center\">Secretary</p></td><td><p class=\"text-align-center\">1</p></td></tr>"
      ]
     }
    ],
    "mode": "deep",
-   "new": 528,
-   "ocr": 193,
+   "new": 0,
+   "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 148,
-   "processed": 678,
+   "pages_ok": 56,
+   "processed": 14,
    "quality": {
-    "with_date": 93,
-    "with_petition": 35,
+    "with_date": 92,
+    "with_petition": 42,
+    "with_text": 100
+   },
+   "queue": 0,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "tgerc": {
+   "archive": {
+    "done": 262,
+    "duplicate": 1,
+    "failed": 4,
+    "pending": 5210,
+    "skipped_old": 11
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "listing shows 12 rows, 0 links captured",
+    "listing shows 24 rows, 13 links captured",
+    "listing shows 56 rows, 39 links captured",
+    "listing shows 45 rows, 28 links captured",
+    "listing shows 80 rows, 63 links captured",
+    "listing shows 65 rows, 47 links captured",
+    "listing shows 48 rows, 43 links captured",
+    "listing shows 14 rows, 1 links captured",
+    "listing shows 26 rows, 24 links captured",
+    "listing shows 76 rows, 37 links captured",
+    "listing shows 53 rows, 13 links captured",
+    "listing shows 30 rows, 25 links captured"
+   ],
+   "found_this_run": 5488,
+   "lag_days_median": 169,
+   "latest_order": "2026-12-15",
+   "listing_gaps": [
+    {
+     "expected": 12,
+     "found": 0,
+     "page": "https://tgerc.telangana.gov.in/commissionorders.php",
+     "rows_without_link": [
+      "<tr> <td align=\"center\" width=\"89\">12</td> <td align=\"center\"> <a href=\"commissionorders2026.php\" target=\"_blank\">2026</a></td> </tr>",
+      "<tr> <td align=\"center\" width=\"89\">11</td> <td align=\"center\"> <a href=\"commissionorders2025.php\" target=\"_blank\">2025</a></td> </tr>",
+      "<tr> <td align=\"center\" width=\"89\">10</td> <td align=\"center\"> <a href=\"commissionorders2024.php\" target=\"_blank\">2024</a></td> </tr>"
+     ]
+    },
+    {
+     "expected": 24,
+     "found": 13,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/CESS/CESS%20OBJECTIONS.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-bottom:0in;margin-bottom:.0001pt; text-align:center;line-height:normal\"> <span lang=\"EN-US\" style=\"font-family: 'Bookman Old Style',serif; \"> 2</span></p></td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windo",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> <p align=\"center\" class=\"MsoNormal\" style=\"line-height: normal; margin-bottom: .0001pt\"> <span style=\"font-family: 'Bookman Old Style',serif\">3</span></p></td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> <p align=\"center\" class=\"MsoNormal\" style=\"line-height: normal; margin-bottom: .0001pt\"> <span style=\"font-family: 'Bookman Old Style',serif\">4</span></p></td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0"
+     ]
+    },
+    {
+     "expected": 56,
+     "found": 39,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/NPDCL%20RST/NPDCL%20rst%20Objections.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 19</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> Bandi Krishnareddy<br/> H.No. 1-164",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 20</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> C.V. Bhaskar Rao, <br/> 8/302, Kaly",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 21</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> D. Ramu, <br/> Nallakunta, Hyderaba"
+     ]
+    },
+    {
+     "expected": 45,
+     "found": 28,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/NPDCL%20DB/NPDCL%20Objections.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> <p align=\"center\" class=\"MsoNormal\" style=\"line-height: normal; margin-bottom: .0001pt\"> <span style=\"font-family: 'Bookman Old Style',serif\">12</span></p></td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> <p align=\"center\" class=\"MsoNormal\" style=\"line-height: normal; margin-bottom: .0001pt\"> <span style=\"font-family: 'Bookman Old Style',serif\">13</span></p></td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> <p align=\"center\" class=\"MsoNormal\" style=\"line-height: normal; margin-bottom: .0001pt\"> <span style=\"font-family: 'Bookman Old Style',serif\">14</span></p></td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1."
+     ]
+    },
+    {
+     "expected": 80,
+     "found": 63,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/SPDCL%20RST/SPDCL%20rstObjections.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 19</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> Satha Rao Ashok Reddy<br/> Pedda Ma",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 20</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> Bandi Krishnareddy<br/> H.No. 1-164",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 21</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> C.V. Bhaskar Rao, <br/> 8/302, Kaly"
+     ]
+    },
+    {
+     "expected": 65,
+     "found": 47,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/SPDCL%20DB/SPDCL%20DB%20Objections.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> <p align=\"center\" class=\"MsoNormal\" style=\"margin-bottom:0in;margin-bottom:.0001pt; text-align:center;line-height:normal\"> <span lang=\"EN-US\" style=\"font-family: 'Bookman Old Style',serif; \"> 10</span></p></td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid wind",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 11</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> J. Sri Ranga Rao, <br/> Ho.No. 503,",
+      "<tr> <td align=\"center\" style=\"width: 41.05pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\" width=\"55\"> 12</td> <td align=\"center\" style=\"width: 475px; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0in; padding-bottom: 0in\" valign=\"top\"> Dr. AV Rao,<br/> H.No. 12-13-483/39"
+     ]
+    },
+    {
+     "expected": 48,
+     "found": 43,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/TGRPDCL/comments%20and%20suggestions/comments%20and%20suggestions.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\" class=\"auto-style4\" width=\"58\"> 14</td> <td align=\"center\" class=\"auto-style4\" style=\"width: 430px\"> Sri.Chepuri Chandragoud<br/>HNO: 18-15-52/1B, Hanuman Nagar, Prashanth Nagar, Near Dudimallareddy function Hall, Siddipet, 502103</td> <td align=\"center\" width=\"96\"> <a href=\"Chepuri%20chandragoud.jpg\" target=\"_blank\">view</a></td> </tr>",
+      "<tr> <td align=\"center\" class=\"auto-style4\" width=\"58\"> 15</td> <td align=\"center\" class=\"auto-style4\" style=\"width: 430px\"> Sri.G Mahender Reddy, Velikatta, Kondapaka, Siddipet</td> <td align=\"center\" width=\"96\"> <a href=\"G%20Mahender%20Reddy.jpg\" target=\"_blank\">view</a></td> </tr>",
+      "<tr> <td align=\"center\" class=\"auto-style4\" width=\"58\"> 16</td> <td align=\"center\" class=\"auto-style4\" style=\"width: 430px\"> Sri. K. Jaswantha Reddy, 11-1-78/2, Siddipet, 502013</td> <td align=\"center\" width=\"96\"> <a href=\"K%20Jaswantha%20Reddy.jpg\" target=\"_blank\">view</a></td> </tr>"
+     ]
+    },
+    {
+     "expected": 14,
+     "found": 1,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2018-19/CESS/CESSobjindex.htm",
+     "rows_without_link": [
+      "<tr height=\"17\" style=\"height:12.75pt\"> <td align=\"center\" height=\"17\" style=\"height: 12.75pt; width: 48pt; color: windowtext; font-size: 10.0pt; font-weight: 400; font-style: normal; text-decoration: none; font-family: MS Sans Serif; vertical-align: middle; white-space: nowrap; border: .5pt solid windowtext; padding-left: 1px; padding-right: 1px; padding-top: 1px\" width=\"64\"> <font face=\"Bookman Old Style\" style=\"font-size: 11pt\">2</font></td> <td align=\"left\" style=\"width: 600px; font-family: Arial, sans-serif; vertical-align: middle; white-space: normal; color: windowtext; font-size: 10.0pt",
+      "<tr height=\"17\" style=\"height:12.75pt\"> <td align=\"center\" height=\"17\" style=\"height: 12.75pt; color: windowtext; font-size: 10.0pt; font-weight: 400; font-style: normal; text-decoration: none; font-family: MS Sans Serif; vertical-align: middle; white-space: nowrap; border-left: .5pt solid windowtext; border-right: .5pt solid windowtext; border-top: medium none; border-bottom: .5pt solid windowtext; padding-left: 1px; padding-right: 1px; padding-top: 1px\"> <font face=\"Bookman Old Style\" style=\"font-size: 11pt\">3</font></td> <td align=\"left\" style=\"width: 600px; font-family: Arial, sans-serif; ",
+      "<tr height=\"17\" style=\"height:12.75pt\"> <td align=\"center\" height=\"17\" style=\"height: 12.75pt; color: windowtext; font-size: 10.0pt; font-weight: 400; font-style: normal; text-decoration: none; font-family: MS Sans Serif; vertical-align: middle; white-space: nowrap; border-left: .5pt solid windowtext; border-right: .5pt solid windowtext; border-top: medium none; border-bottom: .5pt solid windowtext; padding-left: 1px; padding-right: 1px; padding-top: 1px\"> <font face=\"Bookman Old Style\" style=\"font-size: 11pt\">4</font></td> <td align=\"left\" style=\"width: 600px; font-family: Arial, sans-serif; "
+     ]
+    },
+    {
+     "expected": 26,
+     "found": 24,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2018-19/ARR2018-19/TSSPNPcomonobjindex.htm",
+     "rows_without_link": [
+      "<tr height=\"17\" style=\"height:12.75pt\"> <td align=\"center\" height=\"17\" style=\"height: 12.75pt; color: windowtext; font-size: 10.0pt; font-weight: 400; font-style: normal; text-decoration: none; font-family: MS Sans Serif; text-align: general; vertical-align: bottom; white-space: nowrap; border-left: .5pt solid windowtext; border-right: .5pt solid windowtext; border-top: medium none; border-bottom: .5pt solid windowtext; padding-left: 1px; padding-right: 1px; padding-top: 1px\"> 7</td> <td style=\"width: 500px; font-family: Arial, sans-serif; vertical-align: middle; white-space: normal; color: wi",
+      "<tr height=\"17\" style=\"height:12.75pt\"> <td align=\"center\" height=\"17\" style=\"height: 12.75pt; color: windowtext; font-size: 10.0pt; font-weight: 400; font-style: normal; text-decoration: none; font-family: MS Sans Serif; text-align: general; vertical-align: bottom; white-space: nowrap; border-left: .5pt solid windowtext; border-right: .5pt solid windowtext; border-top: medium none; border-bottom: .5pt solid windowtext; padding-left: 1px; padding-right: 1px; padding-top: 1px\"> 8</td> <td style=\"width: 500px; font-family: Arial, sans-serif; vertical-align: middle; white-space: normal; color: wi"
+     ]
+    },
+    {
+     "expected": 76,
+     "found": 37,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2016-17/OBJ/tsspdclobj.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\"><font face=\"Bookman Old Style\">17</font></td> <td><font face=\"Bookman Old Style\">K.Shankar Tolukatta, Moinabad, R.R.dist</font></td> <td align=\"center\" width=\"83\"><font face=\"Bookman Old Style\">496</font></td> </tr>",
+      "<tr> <td align=\"center\"><font face=\"Bookman Old Style\">18</font></td> <td><font face=\"Bookman Old Style\">Singi Reddy Srinivas Reddy, Shamirpet, R.R.dist</font></td> <td align=\"center\" width=\"83\"><font face=\"Bookman Old Style\">497</font></td> </tr>",
+      "<tr> <td align=\"center\"><font face=\"Bookman Old Style\">19</font></td> <td><font face=\"Bookman Old Style\">Lakshma Reddy, Bantaram, R.R.Dist</font></td> <td align=\"center\" width=\"83\"><font face=\"Bookman Old Style\">498</font></td> </tr>"
+     ]
+    },
+    {
+     "expected": 53,
+     "found": 13,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2016-17/OBJ/tsnpdclobj.htm",
+     "rows_without_link": [
+      "<tr> <td><font face=\"Bookman Old Style\">13</font></td> <td><font face=\"Bookman Old Style\">Kodela Sammaiah</font></td> </tr>",
+      "<tr> <td><font face=\"Bookman Old Style\">15</font></td> <td><font face=\"Bookman Old Style\">J.Sampath Rao,9-6-22, Ramnagar,Karimnagar</font></td> <td align=\"center\" width=\"132\"><font face=\"Bookman Old Style\">538</font></td> </tr>",
+      "<tr> <td><font face=\"Bookman Old Style\">16</font></td> <td><font face=\"Bookman Old Style\">D.Ravi,Motpalli,Karimnagar</font></td> <td align=\"center\" width=\"132\"><font face=\"Bookman Old Style\">539</font></td> </tr>"
+     ]
+    },
+    {
+     "expected": 30,
+     "found": 25,
+     "page": "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2016-17/OBJ/allobj.htm",
+     "rows_without_link": [
+      "<tr> <td align=\"center\"><font face=\"Bookman Old Style\">19</font></td> <td width=\"295\"><font face=\"Bookman Old Style\">M.Sreedhar Reddy,504,<br/> Rajput Residency, H,No.2-1-174,175,Nallakunta,Hyd</font></td> <td align=\"center\" width=\"83\"><font face=\"Bookman Old Style\">491</font></td> </tr>",
+      "<tr> <td align=\"center\"><font face=\"Bookman Old Style\">20</font></td> <td width=\"295\"><font face=\"Bookman Old Style\">Anantha Reddy,Indian Nursery Association,Hyd</font></td> <td align=\"center\" width=\"83\"><font face=\"Bookman Old Style\">492</font></td> </tr>",
+      "<tr> <td align=\"center\"><font face=\"Bookman Old Style\">21</font></td> <td width=\"295\"><font face=\"Bookman Old Style\">G.Narender Reddy,Pegatapalli,<br/> Karimnagar</font></td> <td align=\"center\" width=\"83\"><font face=\"Bookman Old Style\">493</font></td> </tr>"
+     ]
+    }
+   ],
+   "mode": "deep",
+   "new": 3448,
+   "ocr": 0,
+   "pages_failed": 15,
+   "pages_ok": 282,
+   "processed": 3,
+   "quality": {
+    "with_date": 96,
+    "with_petition": 71,
+    "with_text": 99
+   },
+   "queue": 5210,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "tnerc": {
+   "archive": {
+    "done": 61,
+    "duplicate": 31,
+    "failed": 21,
+    "pending": 2347,
+    "skipped_old": 22
+   },
+   "errors": {
+    "fetch:redirect_loop": 21
+   },
+   "failed": 21,
+   "flags": [
+    "seeds unverified",
+    "listing shows 10 rows, 0 links captured",
+    "listing shows 11 rows, 0 links captured",
+    "listing shows 10 rows, 0 links captured",
+    "listing shows 11 rows, 0 links captured",
+    "listing shows 10 rows, 0 links captured",
+    "listing shows 11 rows, 0 links captured",
+    "listing shows 11 rows, 0 links captured",
+    "listing shows 65 rows, 46 links captured",
+    "TLS fallback used 110\u00d7"
+   ],
+   "found_this_run": 2479,
+   "lag_days_median": 183,
+   "latest_order": "2026-12-24",
+   "listing_gaps": [
+    {
+     "expected": 10,
+     "found": 0,
+     "page": "https://www.tnerc.tn.gov.in/ViewLabs.aspx",
+     "rows_without_link": [
+      "<tr><td align=\"center\">1</td><td align=\"center\">M/s.Genesis Smart Devices(P) Ltd</td><td align=\"center\">G.muthusubramanian, CEO, 9952015555</td><td align=\"center\">#S-34, SIDCO Industrial Estate, Kakkalur, Thiruvallur - 602 003, Contact email -info@genesissmart.in</td><td align=\"center\">05/10/2030</td></tr>",
+      "<tr><td align=\"center\">2</td><td align=\"center\">TNPDCL Testing Laboratory, Chennai-02</td><td align=\"center\">EE/R&amp;D, Mobile: 9280073665, e-mail:eenablhq@tnebnet.org </td><td align=\"center\">TNPDCL Testing Laboratory, No.129, Wallajah Road, Triplicane, Chennai -02, </td><td align=\"center\">05/09/2030</td></tr>",
+      "<tr><td align=\"center\">3</td><td align=\"center\">M/s. TULA Labs Private Limited,</td><td align=\"center\">Thiru.P.Pari - 9789991943 &amp; 9363636348,Email id- tulalabspvtltd@gmail.com</td><td align=\"center\">115/B Part, Viva-C, Rajankuppam Road, Ayanambakkam, Chennai \u2013 600 095. Email id- tulalabspvtltd@gmail.com</td><td align=\"center\">29/07/2030</td></tr>"
+     ]
+    },
+    {
+     "expected": 11,
+     "found": 0,
+     "page": "https://www.tnerc.tn.gov.in/ViewCaseSum.aspx",
+     "rows_without_link": [
+      "<tr><td align=\"center\">1</td><td align=\"center\">January-2026</td><td align=\"center\">179</td><td align=\"center\">5</td><td align=\"center\">14</td><td align=\"center\">170</td><td align=\"center\">23</td><td align=\"center\">5</td></tr>",
+      "<tr><td align=\"center\">2</td><td align=\"center\">February-2026</td><td align=\"center\">170</td><td align=\"center\">13</td><td align=\"center\">24</td><td align=\"center\">159</td><td align=\"center\">18</td><td align=\"center\">6</td></tr>",
+      "<tr><td align=\"center\">3</td><td align=\"center\">March-2026</td><td align=\"center\">159</td><td align=\"center\">2</td><td align=\"center\">18</td><td align=\"center\">143</td><td align=\"center\">0</td><td align=\"center\">0</td></tr>"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 0,
+     "page": "https://tnerc.tn.gov.in/ViewLabs.aspx",
+     "rows_without_link": [
+      "<tr><td align=\"center\">1</td><td align=\"center\">M/s.Genesis Smart Devices(P) Ltd</td><td align=\"center\">G.muthusubramanian, CEO, 9952015555</td><td align=\"center\">#S-34, SIDCO Industrial Estate, Kakkalur, Thiruvallur - 602 003, Contact email -info@genesissmart.in</td><td align=\"center\">05/10/2030</td></tr>",
+      "<tr><td align=\"center\">2</td><td align=\"center\">TNPDCL Testing Laboratory, Chennai-02</td><td align=\"center\">EE/R&amp;D, Mobile: 9280073665, e-mail:eenablhq@tnebnet.org </td><td align=\"center\">TNPDCL Testing Laboratory, No.129, Wallajah Road, Triplicane, Chennai -02, </td><td align=\"center\">05/09/2030</td></tr>",
+      "<tr><td align=\"center\">3</td><td align=\"center\">M/s. TULA Labs Private Limited,</td><td align=\"center\">Thiru.P.Pari - 9789991943 &amp; 9363636348,Email id- tulalabspvtltd@gmail.com</td><td align=\"center\">115/B Part, Viva-C, Rajankuppam Road, Ayanambakkam, Chennai \u2013 600 095. Email id- tulalabspvtltd@gmail.com</td><td align=\"center\">29/07/2030</td></tr>"
+     ]
+    },
+    {
+     "expected": 11,
+     "found": 0,
+     "page": "https://tnerc.tn.gov.in/ViewCaseSum.aspx",
+     "rows_without_link": [
+      "<tr><td align=\"center\">1</td><td align=\"center\">January-2026</td><td align=\"center\">179</td><td align=\"center\">5</td><td align=\"center\">14</td><td align=\"center\">170</td><td align=\"center\">23</td><td align=\"center\">5</td></tr>",
+      "<tr><td align=\"center\">2</td><td align=\"center\">February-2026</td><td align=\"center\">170</td><td align=\"center\">13</td><td align=\"center\">24</td><td align=\"center\">159</td><td align=\"center\">18</td><td align=\"center\">6</td></tr>",
+      "<tr><td align=\"center\">3</td><td align=\"center\">March-2026</td><td align=\"center\">159</td><td align=\"center\">2</td><td align=\"center\">18</td><td align=\"center\">143</td><td align=\"center\">0</td><td align=\"center\">0</td></tr>"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 0,
+     "page": "https://www.tnerc.tn.gov.in/website/ViewLabs.aspx",
+     "rows_without_link": [
+      "<tr><td align=\"center\">1</td><td align=\"center\">M/s.Genesis Smart Devices(P) Ltd</td><td align=\"center\">G.muthusubramanian, CEO, 9952015555</td><td align=\"center\">#S-34, SIDCO Industrial Estate, Kakkalur, Thiruvallur - 602 003, Contact email -info@genesissmart.in</td><td align=\"center\">05/10/2030</td></tr>",
+      "<tr><td align=\"center\">2</td><td align=\"center\">TNPDCL Testing Laboratory, Chennai-02</td><td align=\"center\">EE/R&amp;D, Mobile: 9280073665, e-mail:eenablhq@tnebnet.org </td><td align=\"center\">TNPDCL Testing Laboratory, No.129, Wallajah Road, Triplicane, Chennai -02, </td><td align=\"center\">05/09/2030</td></tr>",
+      "<tr><td align=\"center\">3</td><td align=\"center\">M/s. TULA Labs Private Limited,</td><td align=\"center\">Thiru.P.Pari - 9789991943 &amp; 9363636348,Email id- tulalabspvtltd@gmail.com</td><td align=\"center\">115/B Part, Viva-C, Rajankuppam Road, Ayanambakkam, Chennai \u2013 600 095. Email id- tulalabspvtltd@gmail.com</td><td align=\"center\">29/07/2030</td></tr>"
+     ]
+    },
+    {
+     "expected": 11,
+     "found": 0,
+     "page": "https://www.tnerc.tn.gov.in/website/ViewCaseSum.aspx",
+     "rows_without_link": [
+      "<tr><td align=\"center\">1</td><td align=\"center\">January-2026</td><td align=\"center\">179</td><td align=\"center\">5</td><td align=\"center\">14</td><td align=\"center\">170</td><td align=\"center\">23</td><td align=\"center\">5</td></tr>",
+      "<tr><td align=\"center\">2</td><td align=\"center\">February-2026</td><td align=\"center\">170</td><td align=\"center\">13</td><td align=\"center\">24</td><td align=\"center\">159</td><td align=\"center\">18</td><td align=\"center\">6</td></tr>",
+      "<tr><td align=\"center\">3</td><td align=\"center\">March-2026</td><td align=\"center\">159</td><td align=\"center\">2</td><td align=\"center\">18</td><td align=\"center\">143</td><td align=\"center\">0</td><td align=\"center\">0</td></tr>"
+     ]
+    },
+    {
+     "expected": 11,
+     "found": 0,
+     "page": "https://www.tnerc.tn.gov.in/ViewSAC.aspx",
+     "rows_without_link": [
+      "<tr style=\"height: 55px\"><td align=\"center\">1</td> <td align=\"Left\">Chairman<br/> Tamil Nadu Electricity Regulatory Commission 4th Floor , SIDCO Corporate Office Building. Thiru Vi Ka Industrial Estate , Guindy, Chennai-600 032</td> </tr>",
+      "<tr style=\"height: 55px\"><td align=\"center\">2</td> <td align=\"Left\">Member (Legal),<br/> Tamil Nadu Electricity Regulatory Commission 4th Floor , SIDCO Corporate Office Building. Thiru Vi Ka Industrial Estate , Guindy, Chennai-600 032 </td> </tr>",
+      "<tr style=\"height: 55px\"><td align=\"center\">3</td> <td align=\"Left\">Member<br/> Tamil Nadu Electricity Regulatory Commission 4th Floor , SIDCO Corporate Office Building. Thiru Vi Ka Industrial Estate , Guindy, Chennai-600 032</td> </tr>"
+     ]
+    },
+    {
+     "expected": 65,
+     "found": 46,
+     "page": "https://www.tnerc.tn.gov.in/ViewCircular.aspx",
+     "rows_without_link": [
+      "<tr style=\"height: 46px\"><td align=\"center\"> 4</td><td align=\"center\" width=\"15%\"> 65</td><td align=\"center\"> 02/06/2026 </td><td align=\"center\" width=\"60%\"> TNERC - Court sitting/hearing will not be conducted with effect from 02.06.2026 </td></tr>",
+      "<tr style=\"height: 46px\"><td align=\"center\"> 5</td><td align=\"center\" width=\"15%\"> 66</td><td align=\"center\"> 25/09/2026 </td><td align=\"center\" width=\"60%\"> There will be no sitting on 29.09.2026 </td></tr>",
+      "<tr style=\"height: 46px\"><td align=\"center\"> 6</td><td align=\"center\" width=\"15%\"> 67</td><td align=\"center\"> 05/12/2026 </td><td align=\"center\" width=\"60%\"> <a href=\"../Circular/files/05122026-051220261227.jpg\" target=\"_blank\">There will be no sitting on 10.12.2026 </a></td></tr>"
+     ]
+    }
+   ],
+   "mode": "deep",
+   "new": 1686,
+   "ocr": 2,
+   "pages_failed": 14,
+   "pages_ok": 98,
+   "processed": 36,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 51,
     "with_text": 98
    },
-   "queue": 2130,
+   "queue": 2368,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "uerc": {
+   "archive": {
+    "done": 1323,
+    "duplicate": 18,
+    "failed": 8,
+    "not_a_document": 74,
+    "pending": 1108
+   },
+   "errors": {
+    "crash": 1,
+    "fetch:http_403": 3
+   },
+   "failed": 4,
+   "flags": [
+    "seeds unverified"
+   ],
+   "found_this_run": 2417,
+   "lag_days_median": 219,
+   "latest_order": "2026-12-18",
+   "listing_gaps": [],
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 160,
+   "pages_failed": 0,
+   "pages_ok": 80,
+   "processed": 1012,
+   "quality": {
+    "with_date": 97,
+    "with_petition": 30,
+    "with_text": 99
+   },
+   "queue": 1112,
    "rendered": 0,
    "seeds_failed": []
   },
   "uperc": {
    "archive": {
-    "done": 14,
-    "failed": 100,
-    "pending": 42
+    "done": 56,
+    "failed": 100
    },
    "errors": {
     "fetch:timeout": 97
@@ -1813,21 +2380,188 @@
     "seeds unverified"
    ],
    "found_this_run": 153,
-   "lag_days_median": 24,
+   "lag_days_median": 75,
    "latest_order": "2026-12-24",
    "listing_gaps": [],
-   "mode": "deep",
-   "new": 50,
-   "ocr": 16,
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 42,
    "pages_failed": 0,
    "pages_ok": 8,
-   "processed": 16,
+   "processed": 42,
    "quality": {
     "with_date": 100,
-    "with_petition": 64,
+    "with_petition": 91,
     "with_text": 100
    },
-   "queue": 139,
+   "queue": 97,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "wberc": {
+   "archive": {
+    "done": 107,
+    "duplicate": 2,
+    "failed": 1,
+    "not_a_document": 60,
+    "pending": 1360,
+    "skipped_old": 39
+   },
+   "errors": {
+    "fetch:too_large": 1
+   },
+   "failed": 1,
+   "flags": [
+    "seeds unverified",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 18 rows, 0 links captured",
+    "listing shows 21 rows, 0 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "TLS fallback used 196\u00d7"
+   ],
+   "found_this_run": 1572,
+   "lag_days_median": 130,
+   "latest_order": "2026-12-22",
+   "listing_gaps": [
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=1",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 12 </td> <td class=\"views-field views-field-title\"> WBERC/APR(R)-4/13-14 </td> <td class=\"views-field views-field-field-petitioner\"> WBSETCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-09-21T16:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 21, 2022 - 4:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>HEARING IN TERMS OF APTEL ORDER DATED 26.05.2022 IN APPEALS NO. 20 OF 2015 AND 21 OF 2015.</p> </td></tr> <"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=4",
+     "rows_without_link": [
+      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 45 </td> <td class=\"views-field views-field-title\"> OA-362/15-16 </td> <td class=\"views-field views-field-field-petitioner\"> WBPDCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-09-23T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 23, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>FOR REMOVAL OF DIFFICULTIES IN ACHIEVING THE NORMATIVE STATION HEAT RATE ALLOWED BY HON'BLE COMMISSION FOR SAGARDIGHI"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=5",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 58 </td> <td class=\"views-field views-field-title\"> WBERC/OA-351/20-21 </td> <td class=\"views-field views-field-field-petitioner\"> BRAITHWAITE &amp; CO. LIMITED </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-05-11T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">May 11, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>NET METERING FOR ROOF TOP GRID CONNECTED SOLAR PLANT UNDER RESCO MODEL, ADJUDICATION OR RESOL"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/bn/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=1",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 12 </td> <td class=\"views-field views-field-title\"> WBERC/APR(R)-4/13-14 </td> <td class=\"views-field views-field-field-petitioner\"> WBSETCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-09-21T16:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 21, 2022 - 4:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>HEARING IN TERMS OF APTEL ORDER DATED 26.05.2022 IN APPEALS NO. 20 OF 2015 AND 21 OF 2015.</p> </td></tr> <"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/bn/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=4",
+     "rows_without_link": [
+      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 45 </td> <td class=\"views-field views-field-title\"> OA-362/15-16 </td> <td class=\"views-field views-field-field-petitioner\"> WBPDCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-09-23T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 23, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>FOR REMOVAL OF DIFFICULTIES IN ACHIEVING THE NORMATIVE STATION HEAT RATE ALLOWED BY HON'BLE COMMISSION FOR SAGARDIGHI"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/bn/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=5",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 58 </td> <td class=\"views-field views-field-title\"> WBERC/OA-351/20-21 </td> <td class=\"views-field views-field-field-petitioner\"> BRAITHWAITE &amp; CO. LIMITED </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-05-11T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">May 11, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>NET METERING FOR ROOF TOP GRID CONNECTED SOLAR PLANT UNDER RESCO MODEL, ADJUDICATION OR RESOL"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D=&field_date_value_1%5Bvalue%5D=&body_value=&page=4",
+     "rows_without_link": [
+      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 45 </td> <td class=\"views-field views-field-title\"> OA-362/15-16 </td> <td class=\"views-field views-field-field-petitioner\"> WBPDCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-09-23T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 23, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>FOR REMOVAL OF DIFFICULTIES IN ACHIEVING THE NORMATIVE STATION HEAT RATE ALLOWED BY HON'BLE COMMISSION FOR SAGARDIGHI"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D=&field_date_value_1%5Bvalue%5D=&body_value=&page=5",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 58 </td> <td class=\"views-field views-field-title\"> WBERC/OA-351/20-21 </td> <td class=\"views-field views-field-field-petitioner\"> BRAITHWAITE &amp; CO. LIMITED </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-05-11T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">May 11, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>NET METERING FOR ROOF TOP GRID CONNECTED SOLAR PLANT UNDER RESCO MODEL, ADJUDICATION OR RESOL"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D=&field_date_value_1%5Bvalue%5D=&body_value=&page=1",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 12 </td> <td class=\"views-field views-field-title\"> WBERC/APR(R)-4/13-14 </td> <td class=\"views-field views-field-field-petitioner\"> WBSETCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-09-21T16:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 21, 2022 - 4:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>HEARING IN TERMS OF APTEL ORDER DATED 26.05.2022 IN APPEALS NO. 20 OF 2015 AND 21 OF 2015.</p> </td></tr> <"
+     ]
+    },
+    {
+     "expected": 18,
+     "found": 0,
+     "page": "https://wberc.gov.in/important-links",
+     "rows_without_link": [
+      "<tr> <td>1.</td> <td><a href=\"http://aptel.gov.in/\" target=\"_blank\" title=\"On clicking this link will lead to external window\">Appellate Tribunal For Electricity</a></td> </tr>",
+      "<tr> <td>2.</td> <td><a href=\"http://www.cea.nic.in/\" target=\"_blank\" title=\"On clicking this link will lead to external window\">Central Electricity Authority</a></td> </tr>",
+      "<tr> <td>3.</td> <td><a href=\"http://www.cercind.gov.in/\" target=\"_blank\" title=\"On clicking this link will lead to external window\">Central Electricity Regulatory Commission</a></td> </tr>"
+     ]
+    },
+    {
+     "expected": 21,
+     "found": 0,
+     "page": "https://wberc.gov.in/state-advisory-committee",
+     "rows_without_link": [
+      "<tr><td>1.</td> <td> Chairperson, WBERC</td> <td>WBERC</td> <td>Chairperson</td> </tr>",
+      "<tr><td>2.</td> <td> Member, WBERC</td> <td>WBERC</td> <td>Member</td> </tr>",
+      "<tr><td>3.</td> <td> Member, WBERC</td> <td>WBERC</td> <td>Member</td> </tr>"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/bn/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D=&field_date_value_1%5Bvalue%5D=&body_value=&page=4",
+     "rows_without_link": [
+      "<tr class=\"odd\"> <td class=\"views-field views-field-counter\"> 45 </td> <td class=\"views-field views-field-title\"> OA-362/15-16 </td> <td class=\"views-field views-field-field-petitioner\"> WBPDCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-09-23T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 23, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>FOR REMOVAL OF DIFFICULTIES IN ACHIEVING THE NORMATIVE STATION HEAT RATE ALLOWED BY HON'BLE COMMISSION FOR SAGARDIGHI"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/bn/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D=&field_date_value_1%5Bvalue%5D=&body_value=&page=5",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 58 </td> <td class=\"views-field views-field-title\"> WBERC/OA-351/20-21 </td> <td class=\"views-field views-field-field-petitioner\"> BRAITHWAITE &amp; CO. LIMITED </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2021-05-11T14:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">May 11, 2021 - 2:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>NET METERING FOR ROOF TOP GRID CONNECTED SOLAR PLANT UNDER RESCO MODEL, ADJUDICATION OR RESOL"
+     ]
+    },
+    {
+     "expected": 10,
+     "found": 9,
+     "page": "https://wberc.gov.in/bn/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D=&field_date_value_1%5Bvalue%5D=&body_value=&page=1",
+     "rows_without_link": [
+      "<tr class=\"even\"> <td class=\"views-field views-field-counter\"> 12 </td> <td class=\"views-field views-field-title\"> WBERC/APR(R)-4/13-14 </td> <td class=\"views-field views-field-field-petitioner\"> WBSETCL </td> <td class=\"views-field views-field-field-date\"> <span class=\"date-display-single\" content=\"2022-09-21T16:30:00+05:30\" datatype=\"xsd:dateTime\" property=\"dc:date\">September 21, 2022 - 4:30pm</span> </td> <td class=\"views-field views-field-body\"> <table> <tr><td class=\"hearingbody\"><p>HEARING IN TERMS OF APTEL ORDER DATED 26.05.2022 IN APPEALS NO. 20 OF 2015 AND 21 OF 2015.</p> </td></tr> <"
+     ]
+    }
+   ],
+   "mode": "deep",
+   "new": 1212,
+   "ocr": 2,
+   "pages_failed": 0,
+   "pages_ok": 188,
+   "processed": 8,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 69,
+    "with_text": 98
+   },
+   "queue": 1360,
    "rendered": 0,
    "seeds_failed": []
   }

@@ -1,52 +1,40 @@
 {
- "run": "2026-12-27 13:36 UTC",
+ "run": "2026-12-27 22:21 UTC",
  "commissions": {
   "uerc": {
-   "mode": "deep",
-   "pages_ok": 148,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 2531,
-   "new": 528,
-   "processed": 678,
-   "ocr": 193,
-   "failed": 6,
+   "found_this_run": 2417,
+   "new": 0,
+   "processed": 1012,
+   "ocr": 160,
+   "failed": 4,
    "errors": {
-    "fetch:http_404": 3,
-    "fetch:http_403": 3
+    "fetch:http_403": 3,
+    "crash": 1
    },
    "archive": {
-    "done": 311,
-    "failed": 7,
+    "done": 1323,
+    "failed": 8,
     "not_a_document": 74,
-    "pending": 2127,
-    "duplicate": 12
+    "duplicate": 18,
+    "pending": 1108
    },
-   "queue": 2130,
+   "queue": 1112,
    "latest_order": "2026-12-18",
    "seeds_failed": [],
    "flags": [
-    "seeds unverified",
-    "listing shows 14 rows, 0 links captured"
+    "seeds unverified"
    ],
    "quality": {
-    "with_date": 93,
-    "with_petition": 35,
-    "with_text": 98
+    "with_date": 97,
+    "with_petition": 30,
+    "with_text": 99
    },
    "lag_days_median": 219,
-   "listing_gaps": [
-    {
-     "page": "https://uerc.uk.gov.in/contact-us/",
-     "expected": 14,
-     "found": 0,
-     "rows_without_link": [
-      "<tr> <td>1</td> <td>Sh. Anurag Sharma, Member-Law</td> <td>2642179</td> <td></td> </tr>",
-      "<tr> <td>2</td> <td>Sh. Prabhat Kishor Dimri, Member-Technical</td> <td>2641133</td> <td></td> </tr>",
-      "<tr> <td>3</td> <td>Sh. Neeraj Sati, Secretary</td> <td>2643799</td> <td></td> </tr>"
-     ]
-    }
-   ]
+   "listing_gaps": []
   }
  }
 }

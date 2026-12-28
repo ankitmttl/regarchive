@@ -1,5 +1,5 @@
 {
- "last_crawl": "2026-12-27T13:37:04.878154+00:00",
+ "last_crawl": "2026-12-27T22:21:35.175125+00:00",
  "last_deep": "2026-12-27T13:37:04.878154+00:00",
  "productive": {
   "http://mperc.in/old_website/": {
@@ -23,7 +23,7 @@
    "last": "2026-12-27"
   },
   "https://mperc.in/old_website/Tariff-order-page.htm": {
-   "docs": 20,
+   "docs": 21,
    "last": "2026-12-27"
   },
   "https://mperc.in/old_website/TariffPages/Tariff-Small-Biogas.htm": {
@@ -1203,7 +1203,7 @@
    "last": "2026-12-27"
   },
   "https://mperc.in/page/distribution-tariff-orders": {
-   "docs": 40,
+   "docs": 35,
    "last": "2026-12-27"
   },
   "https://mperc.in/page/electricity-ombudsman-hearing-schedule-2": {
@@ -1219,7 +1219,7 @@
    "last": "2026-12-23"
   },
   "https://mperc.in/page/generation-tariff-orders-2": {
-   "docs": 45,
+   "docs": 40,
    "last": "2026-12-27"
   },
   "https://mperc.in/page/grievances-redressal-forum": {
@@ -1227,7 +1227,7 @@
    "last": "2026-12-23"
   },
   "https://mperc.in/page/guidelines-issued-by-the-commission": {
-   "docs": 3,
+   "docs": 1,
    "last": "2026-12-27"
   },
   "https://mperc.in/page/manual-of-procedure-for-handling-consumers-complaints": {
@@ -1243,7 +1243,7 @@
    "last": "2026-12-27"
   },
   "https://mperc.in/page/mpidc-pithampur-tariff-orders": {
-   "docs": 26,
+   "docs": 20,
    "last": "2026-12-27"
   },
   "https://mperc.in/page/municipal-solid-waste-tariff-orders": {
@@ -1251,7 +1251,7 @@
    "last": "2026-12-27"
   },
   "https://mperc.in/page/orders-in-smpno-45-2024": {
-   "docs": 78,
+   "docs": 77,
    "last": "2026-12-27"
   },
   "https://mperc.in/page/organizational-structure-2": {
@@ -1267,7 +1267,7 @@
    "last": "2026-12-23"
   },
   "https://mperc.in/page/practice-directions-issued-by-the-commission": {
-   "docs": 2,
+   "docs": 1,
    "last": "2026-12-27"
   },
   "https://mperc.in/page/publication-of-achievements-of-distribution-performance-standards": {
@@ -1287,7 +1287,7 @@
    "last": "2026-12-23"
   },
   "https://mperc.in/page/transmission-tariff-orders-2": {
-   "docs": 11,
+   "docs": 7,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?status=Disposed": {
@@ -1347,15 +1347,15 @@
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2015&status=Disposed": {
-   "docs": 57,
+   "docs": 58,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2016&status=Disposed": {
-   "docs": 70,
+   "docs": 71,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2017&status=Disposed": {
-   "docs": 59,
+   "docs": 60,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2018&status=Disposed": {
@@ -1371,23 +1371,23 @@
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2021&status=Disposed": {
-   "docs": 70,
+   "docs": 71,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2022&status=Disposed": {
-   "docs": 78,
+   "docs": 81,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2023&status=Disposed": {
-   "docs": 83,
+   "docs": 88,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2024&status=Disposed": {
-   "docs": 84,
+   "docs": 93,
    "last": "2026-12-27"
   },
   "https://mperc.in/petition?year=2025&status=Disposed": {
-   "docs": 100,
+   "docs": 104,
    "last": "2026-12-27"
   },
   "https://mperc.in/regulation?type=current": {

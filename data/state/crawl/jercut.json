@@ -1,5 +1,5 @@
 {
- "last_crawl": "2026-12-27T13:36:51.622712+00:00",
+ "last_crawl": "2026-12-27T22:22:15.007564+00:00",
  "last_deep": "2026-12-27T13:36:51.622712+00:00",
  "productive": {
   "https://jercuts.gov.in/": {
@@ -31,7 +31,7 @@
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/current-regulation/": {
-   "docs": 58,
+   "docs": 59,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/electricity-consumer-rights/": {
@@ -47,7 +47,7 @@
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/interim-order/": {
-   "docs": 89,
+   "docs": 96,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/jerc-rules-by-govt-of-india/": {
@@ -55,7 +55,7 @@
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category/andaman_nicobar/": {
-   "docs": 21,
+   "docs": 20,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category/chandigarh/": {
@@ -83,15 +83,15 @@
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category_misc/ord_misc_andaman_nico/": {
-   "docs": 85,
+   "docs": 84,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category_misc/ord_misc_chandigarh/": {
-   "docs": 50,
+   "docs": 47,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category_misc/ord_misc_dadra_haveli/": {
-   "docs": 85,
+   "docs": 83,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category_misc/ord_misc_daman_diu/": {
@@ -127,7 +127,7 @@
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category_ppa/ord_ppa_lakshadweep/": {
-   "docs": 3,
+   "docs": 2,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/order_category_ppa/ord_ppa_puducherry/": {
@@ -163,7 +163,7 @@
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/standard-of-performance/": {
-   "docs": 5,
+   "docs": 6,
    "last": "2026-12-27"
   },
   "https://jercuts.gov.in/state_advisory_category/minutes-of-meeting/": {

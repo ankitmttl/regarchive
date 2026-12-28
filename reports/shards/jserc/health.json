@@ -1,0 +1,62 @@
+{
+ "run": "2026-12-27 22:21 UTC",
+ "commissions": {
+  "jserc": {
+   "mode": "shallow",
+   "pages_ok": 64,
+   "pages_failed": 16,
+   "rendered": 0,
+   "found_this_run": 3597,
+   "new": 0,
+   "processed": 446,
+   "ocr": 51,
+   "failed": 119,
+   "errors": {
+    "fetch:http_404": 119
+   },
+   "archive": {
+    "pending": 151,
+    "done": 2471,
+    "duplicate": 673,
+    "failed": 211,
+    "not_a_document": 88
+   },
+   "queue": 151,
+   "latest_order": "2026-12-11",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 43 rows, 0 links captured",
+    "listing shows 43 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 78,
+    "with_text": 99
+   },
+   "lag_days_median": 148,
+   "listing_gaps": [
+    {
+     "page": "https://jserc.org/hearing.aspx",
+     "expected": 43,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 01</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style64\" width=\"177\"> <strong>Case No.20 of 2025</strong><br/> Jharkhand Renewable Energy Development Agency (JREDA)<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited (JBVNL)</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style65\"> Approval of Feed -in Tariff for Ground Mounted, Canal-top and Floating solar projects having capacity less than 10 MW</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style66\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"c",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 02</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> Execution Case No 01 of 2026 arising out of Suo-moto Case No. 23 of 2025<br/> The Commission on its motion<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited through its Executive Director (C&amp;R), JBVNL</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Hearing on Execution Case No. 01 of 2026 arising out of Suo-motu Case No.23 of 2025</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 03</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> <strong>Execution Case No. 02 of 2026 </strong> <br/> M/s Shah Sponge &amp; Power Limited Versus Jharkhand Bijli Vitran Nigam Limited (JBVNL) &amp; Ors. </td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Implementation of order dated 02.04.2026 passed by Learned Electricity Ombudsman Case No. EOJ/11 of 2024</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"center\" bgcolor"
+     ]
+    },
+    {
+     "page": "https://www.jserc.org/hearing.aspx",
+     "expected": 43,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 01</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style64\" width=\"177\"> <strong>Case No.20 of 2025</strong><br/> Jharkhand Renewable Energy Development Agency (JREDA)<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited (JBVNL)</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style65\"> Approval of Feed -in Tariff for Ground Mounted, Canal-top and Floating solar projects having capacity less than 10 MW</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style66\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"c",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 02</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> Execution Case No 01 of 2026 arising out of Suo-moto Case No. 23 of 2025<br/> The Commission on its motion<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited through its Executive Director (C&amp;R), JBVNL</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Hearing on Execution Case No. 01 of 2026 arising out of Suo-motu Case No.23 of 2025</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M",
+      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 03</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> <strong>Execution Case No. 02 of 2026 </strong> <br/> M/s Shah Sponge &amp; Power Limited Versus Jharkhand Bijli Vitran Nigam Limited (JBVNL) &amp; Ors. </td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Implementation of order dated 02.04.2026 passed by Learned Electricity Ombudsman Case No. EOJ/11 of 2024</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"center\" bgcolor"
+     ]
+    }
+   ]
+  }
+ }
+}

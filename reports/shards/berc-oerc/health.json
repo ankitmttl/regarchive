@@ -1,0 +1,86 @@
+{
+ "run": "2026-12-27 22:21 UTC",
+ "commissions": {
+  "oerc": {
+   "mode": "shallow",
+   "pages_ok": 63,
+   "pages_failed": 17,
+   "rendered": 0,
+   "found_this_run": 1231,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 512,
+   "errors": {
+    "fetch:timeout": 512
+   },
+   "archive": {
+    "done": 633,
+    "failed": 546,
+    "duplicate": 209,
+    "skipped_old": 2
+   },
+   "queue": 512,
+   "latest_order": "2026-12-15",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 15 rows, 12 links captured"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 58,
+    "with_text": 98
+   },
+   "lag_days_median": 268,
+   "listing_gaps": [
+    {
+     "page": "https://orierc.org/ProceduralRegulations.aspx",
+     "expected": 15,
+     "found": 12,
+     "rows_without_link": [
+      "<tr> <td>10.</td> <td>Regulation for imposing fines and charge for non-compliance or isolation on part of generating companies, licensees, or other persons</td> <td><a href=\"http://www.orierc.org/Orders/regulations/fines.htm\" target=\"_blank\">Download</a></td> </tr>",
+      "<tr> <td>13.</td> <td>Commission's Grievance Handling Procedure</td> <td><a href=\"http://www.orierc.org/Orders/procedures/grievance.htm\" target=\"_blank\">Download</a></td> </tr>",
+      "<tr> <td>15.</td> <td>OERC (Method of Recruitment and Conditions of service of Officers and Staff) Regulations, 1997</td> <td><a href=\"http://www.orierc.org/Orders/regulations/service.htm\" target=\"_blank\">Download</a></td> </tr>"
+     ]
+    }
+   ]
+  },
+  "berc": {
+   "mode": "shallow",
+   "pages_ok": 79,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 189,
+   "new": 0,
+   "processed": 365,
+   "ocr": 49,
+   "failed": 2,
+   "errors": {
+    "fetch:too_large": 2
+   },
+   "archive": {
+    "done": 389,
+    "duplicate": 3,
+    "failed": 2,
+    "skipped_old": 1
+   },
+   "queue": 0,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=BERC (timeout)"
+   ],
+   "flags": [
+    "1 seed(s) failed",
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 53,
+    "with_text": 99
+   },
+   "lag_days_median": 109,
+   "listing_gaps": []
+  }
+ }
+}

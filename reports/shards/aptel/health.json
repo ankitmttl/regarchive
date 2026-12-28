@@ -1,0 +1,37 @@
+{
+ "run": "2026-12-27 22:21 UTC",
+ "commissions": {
+  "aptel": {
+   "mode": "shallow",
+   "pages_ok": 76,
+   "pages_failed": 4,
+   "rendered": 0,
+   "found_this_run": 32769,
+   "new": 3321,
+   "processed": 1038,
+   "ocr": 23,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1974,
+    "duplicate": 344,
+    "pending": 30797,
+    "failed": 47
+   },
+   "queue": 30797,
+   "latest_order": "2026-12-23",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 2521\u00d7"
+   ],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 78,
+    "with_text": 100
+   },
+   "lag_days_median": 162,
+   "listing_gaps": []
+  }
+ }
+}

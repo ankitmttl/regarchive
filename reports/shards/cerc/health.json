@@ -1,51 +1,38 @@
 {
- "run": "2026-12-27 13:36 UTC",
+ "run": "2026-12-27 22:21 UTC",
  "commissions": {
   "cerc": {
-   "mode": "deep",
-   "pages_ok": 368,
-   "pages_failed": 32,
+   "mode": "shallow",
+   "pages_ok": 55,
+   "pages_failed": 25,
    "rendered": 0,
-   "found_this_run": 28993,
-   "new": 128,
-   "processed": 1935,
-   "ocr": 97,
-   "failed": 62,
+   "found_this_run": 24561,
+   "new": 0,
+   "processed": 1793,
+   "ocr": 119,
+   "failed": 204,
    "errors": {
-    "fetch:http_404": 1,
-    "fetch:timeout": 61
+    "fetch:http_404": 22,
+    "fetch:timeout": 182
    },
    "archive": {
-    "done": 5411,
-    "pending": 23918,
-    "duplicate": 13,
-    "failed": 67,
+    "done": 7204,
+    "pending": 21979,
+    "duplicate": 16,
+    "failed": 210,
     "skipped_old": 219
    },
-   "queue": 23979,
+   "queue": 22161,
    "latest_order": "2026-12-24",
    "seeds_failed": [],
-   "flags": [
-    "listing shows 16 rows, 0 links captured"
-   ],
+   "flags": [],
    "quality": {
-    "with_date": 99,
-    "with_petition": 91,
+    "with_date": 97,
+    "with_petition": 85,
     "with_text": 100
    },
    "lag_days_median": 185,
-   "listing_gaps": [
-    {
-     "page": "https://cercind.gov.in/Profile.html",
-     "expected": 16,
-     "found": 0,
-     "rows_without_link": [
-      "<tr> <td style=\"text-align:center\">1 </td> <td>Shri A.R. Ramanathan </td> <td>August, 1998 - December, 2000 </td> </tr>",
-      "<tr> <td style=\"text-align:center\">2</td> <td>Shri D.P. Sinha </td> <td>August, 1998 - November, 2002 </td> </tr>",
-      "<tr> <td style=\"text-align:center\">3</td> <td>Shri G.S. Rajamani </td> <td>August, 1998 - July, 2003 </td> </tr>"
-     ]
-    }
-   ]
+   "listing_gaps": []
   }
  }
 }

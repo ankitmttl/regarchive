@@ -1,5 +1,5 @@
 {
- "last_crawl": "2026-12-27T13:36:51.744805+00:00",
+ "last_crawl": "2026-12-27T22:21:36.432438+00:00",
  "last_deep": "2026-12-27T13:36:51.744805+00:00",
  "productive": {
   "https://cercind.gov.in/2009/Whats-New/tariff-pdf/appendix-I.htm": {
@@ -307,11 +307,11 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Neworder2005.html": {
-   "docs": 267,
+   "docs": 268,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Neworder2006.html": {
-   "docs": 341,
+   "docs": 343,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/O&M_Data.html": {
@@ -391,11 +391,11 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Rop09.html": {
-   "docs": 223,
+   "docs": 224,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Rop10.html": {
-   "docs": 209,
+   "docs": 208,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Rop11.html": {
@@ -403,11 +403,11 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Rop12.html": {
-   "docs": 300,
+   "docs": 255,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Rop13.html": {
-   "docs": 391,
+   "docs": 2,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Rop14.html": {
@@ -923,11 +923,11 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/recent_orders_rops2013.html": {
-   "docs": 441,
+   "docs": 924,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/recent_orders_rops2014.html": {
-   "docs": 361,
+   "docs": 406,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/recent_rops.html": {
