@@ -36,6 +36,7 @@ class Commission:
     max_depth: int = 4
     skip: list[re.Pattern] = field(default_factory=list)
     proxy: bool = False       # geo-blocked abroad: fetch through the India proxy (INDIA_PROXY) when set
+    gazettes: list = field(default_factory=list)  # gazette.GazetteSource: state e-Gazettes carrying its notices
 
     def skipped(self, url: str) -> bool:
         return any(p.search(url) for p in self.skip)
@@ -76,8 +77,16 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             tls_fallback=bool(c.get("tls_fallback", d.get("tls_fallback", True))),
             max_pages=int(c.get("max_pages", d.get("max_pages", 400))),
             max_depth=depth, skip=skip, proxy=bool(c.get("proxy", False)),
+            gazettes=[_gazette(g) for g in c.get("gazettes", [])],
         ))
     return out
+
+
+def _gazette(g: dict):
+    from .gazette import GazetteSource
+    return GazetteSource(kind=g["kind"], section=str(g["section"]), match=re.compile(g["match"], re.I),
+                         division=str(g.get("division", "1")), label=g.get("label", ""),
+                         max_issues=int(g.get("max_issues", 40)))
 
 
 def proxy_hosts(commissions: list[Commission]) -> frozenset[str]:

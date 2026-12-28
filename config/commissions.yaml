@@ -129,7 +129,23 @@ commissions:
       - https://rerc.rajasthan.gov.in
     ercHub: RERC
   # MERC's robots.txt is "User-agent: * / Disallow: /" (checked 19-Dec): we respect it, so MERC comes only via ERC Hub.
-  - {code: merc,   name: Maharashtra ERC,          hosts: [merc.gov.in, www.merc.gov.in],                  verified: false, render: always, seeds: [https://merc.gov.in], ercHub: MERC}
+  # MERC: merc.gov.in's robots.txt is "User-agent: * / Disallow: /" (28-Dec), so its own pages are not crawled
+  # (the crawl stops at robots) until MERC permits it. Its regulations and notifications come from the
+  # Maharashtra Government Gazette, Part IV-C (Central Section), searched from the India runner (the portal was
+  # reached from the Mac; robots.txt there is 404).
+  - code: merc
+    name: Maharashtra ERC
+    hosts: [merc.gov.in, www.merc.gov.in]
+    verified: false
+    render: always
+    proxy: true
+    seeds: [https://merc.gov.in]
+    ercHub: MERC
+    gazettes:
+      - kind: maharashtra
+        section: "10"
+        label: "Maharashtra Government Gazette, Part IV-C"
+        match: "MAHARASHTRA\\s+ELECTRICITY\\s+REGULATORY\\s+COMMISSION|विद्युत\\s+नियामक\\s+आयोग"
   - {code: kerc,   name: Karnataka ERC,            hosts: [kerc.karnataka.gov.in],                         verified: false, render: always, proxy: true, seeds: [https://kerc.karnataka.gov.in], ercHub: KERC}
   # TNERC moved to tnerc.tn.gov.in: its orders and hearing notices are served from there (search results, 22-Dec);
   # the old www.tnerc.gov.in timed out even from the Mac in India. 23-Dec: CaseOrders.aspx lists orders (10 a page,

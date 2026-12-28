@@ -55,6 +55,7 @@ class RunStats:
     failed: Counter = field(default_factory=Counter)
     ocr: Counter = field(default_factory=Counter)
     errors: dict[str, Counter] = field(default_factory=lambda: defaultdict(Counter))
+    gazette: dict = field(default_factory=dict)
 
 
 def _hint_years(*texts: str) -> list[int]:
@@ -271,23 +272,31 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
             return f"fetch:{e.kind}"
         rec.update(status=FAILED, error=e.kind, retryable=e.kind not in ("http_404", "http_410", "robots", "too_large"))
         return f"fetch:{e.kind}"
-    kind = ex.sniff_kind(resp.body[:1024], resp.url, resp.content_type)
+    return ingest(rec, resp.body, resp.url, resp.content_type, arc, store, opt, insecure=resp.insecure)
+
+
+def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archive, store, opt: Options,
+           insecure: bool = False, require: re.Pattern | None = None) -> str:
+    """Identify, de-duplicate, extract and store one downloaded file. `require`: keep the record only if the
+    text matches (a gazette issue carries many departments' notices; only the commission's are archived)."""
+    resp_body, resp_url = body, final_url
+    kind = ex.sniff_kind(resp_body[:1024], resp_url, content_type)
     if kind is None:
         # name the page we got (soft 404, login wall, bot check), so the next repair can tell them apart
-        m = re.search(rb"<title[^>]*>(.*?)</title>", resp.body[:20000], re.I | re.S)
+        m = re.search(rb"<title[^>]*>(.*?)</title>", resp_body[:20000], re.I | re.S)
         title = re.sub(r"\s+", " ", m.group(1).decode("utf-8", "replace")).strip()[:80] if m else ""
-        rec.update(status=NOT_DOC, error=f"got {resp.content_type or 'unknown'}" + (f": {title}" if title else ""))
+        rec.update(status=NOT_DOC, error=f"got {content_type or 'unknown'}" + (f": {title}" if title else ""))
         return "not_a_document"
-    sha = hashlib.sha256(resp.body).hexdigest()
+    sha = hashlib.sha256(resp_body).hexdigest()
     kept_copy = rec.get("pdf_url") if rec.get("sha256") == sha else None  # re-processing an unchanged file
-    rec.update(sha256=sha, size=len(resp.body), file_kind=kind, final_url=resp.url,
-               insecure_tls=resp.insecure or None)
+    rec.update(sha256=sha, size=len(resp_body), file_kind=kind, final_url=resp_url,
+               insecure_tls=insecure or None)
     rec.pop("error", None)
     if sha in arc.by_sha and arc.by_sha[sha] != rec["id"]:
         rec.update(status=DUPLICATE, duplicate_of=arc.by_sha[sha])
         return "duplicate"
     with tempfile.NamedTemporaryFile(suffix=f".{kind}") as tmp:
-        tmp.write(resp.body)
+        tmp.write(resp_body)
         tmp.flush()
         path = Path(tmp.name)
         try:
@@ -295,6 +304,8 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
         except ex.OutOfTime:  # slice ended mid-OCR: try again next slice, without spending an attempt
             rec.update(status=PENDING, attempts=rec["attempts"] - 1)
             return "deferred"
+        if require is not None and not require.search(t.text):
+            return "not_relevant"
         head = t.text[:6000]
         od = ex.doc_date(t.text, rec.get("context", "") + " " + rec.get("anchor", ""), year_hint=rec.get("year_hint"))
         pets = ex.petitions_for(head, rec.get("context", ""))
@@ -699,6 +710,10 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
             log.info("catching up on stale crawls: %s", ", ".join(c.code for c in to_crawl))
     if to_crawl:
         crawl_all(to_crawl, arc, f, opt, stats, t0 + opt.max_minutes * 60 * opt.crawl_share)
+    if any(c.gazettes for c in commissions):
+        from .gazette import run_gazettes
+        stats.gazette = run_gazettes(commissions, arc, f, store, opt,
+                                     time.monotonic() + opt.max_minutes * 60 * 0.25, ingest)
     # leave time after processing for the last uploads and the commit (home upload links are slow)
     proc_end = end - max(120, opt.max_minutes * 60 * 0.15)
     ex.DEADLINE = proc_end

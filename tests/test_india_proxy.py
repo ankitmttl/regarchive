@@ -9,7 +9,7 @@ from regscraper.config import load, proxy_hosts
 from regscraper.fetch import Fetcher, FetchError, _playwright_proxy
 
 ROOT = Path(__file__).resolve().parents[1]
-GEO_BLOCKED = {"kerc", "tgerc", "rerc", "tnerc", "aperc", "herc", "pserc", "wberc", "aerc", "terc"}
+GEO_BLOCKED = {"kerc", "tgerc", "rerc", "tnerc", "aperc", "herc", "pserc", "wberc", "aerc", "terc", "merc"}  # merc: its gazette portal is searched from the India runner (28-Dec)
 
 
 class _Recorder(BaseHTTPRequestHandler):
