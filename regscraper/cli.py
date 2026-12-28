@@ -65,6 +65,14 @@ def main(argv: list[str] | None = None) -> int:
     u.add_argument("file")
     u.add_argument("--repo", default=os.environ.get("ARCHIVE_REPO") or os.environ.get("GITHUB_REPOSITORY"))
 
+    pl = sub.add_parser("probe-listings", help="fast coverage check: crawl listing pages only, no downloads; "
+                        "save each page whose numbered rows lack captured links, for building fixtures")
+    pl.add_argument("--only", required=True, help="comma-separated commission codes")
+    pl.add_argument("--pages", type=int, default=40, help="pages per commission")
+    pl.add_argument("--minutes", type=float, default=4, help="time per commission")
+    pl.add_argument("--out", default="probes")
+    pl.add_argument("--all-pages", action="store_true", help="save every listing page, not only gaps")
+
     k = sub.add_parser("calendar", help="build the regulatory calendar feeds (.ics) and UPCOMING.md")
     k.add_argument("--annual", default="config/calendar_annual.yaml")
     k.add_argument("--out", default="calendar")
@@ -116,6 +124,50 @@ def main(argv: list[str] | None = None) -> int:
             print(textwrap.indent(textwrap.fill(h["title"] or "", 100), "    "))
             print(textwrap.indent(textwrap.fill((h["snip"] or "").replace("\n", " "), 100), "    > "))
             print(f"    {h['url']}\n")
+        return 0
+
+    if a.cmd == "probe-listings":
+        import hashlib
+        import time as _time
+        from .crawl import crawl as _crawl
+        cs = config.load(a.config, set(a.only.lower().split(",")))
+        f = Fetcher(contact=os.environ.get("SCRAPER_CONTACT", "unset"), delay=1.0)
+        summary = {}
+        for c in cs:
+            out = Path(a.out) / c.code
+            out.mkdir(parents=True, exist_ok=True)
+            for old in out.glob("*.html"):
+                old.unlink()
+            saved = []
+            orig_get, orig_render = f.get, f.render
+
+            def keep(resp, _c=c, _out=out, _saved=saved):
+                # every HTML page is kept in memory by URL; gaps are written once the audit is known
+                if "html" in (resp.content_type or "") or resp.body.lstrip()[:15].lower().startswith((b"<!doctype", b"<html")):
+                    _saved.append((resp.url, resp.body))
+                return resp
+            f.get = lambda url, *x, **k: keep(orig_get(url, *x, **k))
+            f.render = lambda url, *x, **k: keep(orig_render(url, *x, **k))
+            t0 = _time.monotonic()
+            try:
+                rep = _crawl(c, f, max_pages=a.pages, deadline=_time.monotonic() + a.minutes * 60)
+            finally:
+                f.get, f.render = orig_get, orig_render
+            pages = {}
+            for url, body in saved:
+                audit = rep.page_rows.get(url, {})
+                gap = audit.get("rows", 0) > audit.get("with_doc", 0)
+                if gap or a.all_pages:
+                    name = hashlib.sha1(url.encode()).hexdigest()[:10] + ".html"
+                    (out / name).write_bytes(body[:1_500_000])
+                    pages[url] = {"file": name, **{k: audit.get(k) for k in ("rows", "with_doc")}}
+            summary[c.code] = {"pages_ok": rep.pages_ok, "pages_failed": rep.pages_failed,
+                               "documents": len(rep.candidates), "errors": dict(rep.errors),
+                               "seeds_failed": rep.seeds_failed, "gap_pages": pages,
+                               "seconds": round(_time.monotonic() - t0)}
+            (out / "summary.json").write_text(json.dumps(summary[c.code], indent=1))
+            print(f"{c.code}: {rep.pages_ok} pages, {len(rep.candidates)} documents, {len(pages)} gap pages saved")
+        f.close()
         return 0
 
     if a.cmd == "calendar":
