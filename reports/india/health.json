@@ -1,5 +1,5 @@
 {
- "run": "2026-12-28 08:53 UTC",
+ "run": "2026-12-28 09:47 UTC",
  "commissions": {
   "tgerc": {
    "mode": null,
@@ -8,24 +8,26 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 178,
-   "ocr": 0,
-   "failed": 0,
-   "errors": {},
+   "processed": 351,
+   "ocr": 2,
+   "failed": 1,
+   "errors": {
+    "fetch:too_large": 1
+   },
    "archive": {
-    "done": 668,
-    "pending": 4803,
+    "done": 1019,
+    "pending": 4451,
     "skipped_old": 11,
     "duplicate": 2,
-    "failed": 4
+    "failed": 5
    },
-   "queue": 4803,
+   "queue": 4451,
    "latest_order": "2026-12-23",
    "seeds_failed": [],
    "flags": [],
    "quality": {
-    "with_date": 98,
-    "with_petition": 85,
+    "with_date": 99,
+    "with_petition": 89,
     "with_text": 100
    },
    "lag_days_median": 173,
@@ -64,31 +66,37 @@
    "listing_gaps": []
   },
   "merc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 10,
+   "pages_failed": 2,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 330,
    "new": 0,
    "processed": 0,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 107,
+    "done": 109,
     "not_a_document": 794,
     "duplicate": 2,
     "failed": 2
    },
    "queue": 0,
    "latest_order": "2026-12-21",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://merc.gov.in (robots)",
+    "https://www.mahadiscom.in/en/petitions-filed-by-msedcl/ (http_404)"
+   ],
    "flags": [
+    "all pages failed (robots\u00d71, http_404\u00d71)",
+    "2 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 71,
+    "with_petition": 70,
     "with_text": 100
    },
    "lag_days_median": 7,
@@ -101,27 +109,27 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 2,
-   "ocr": 1,
+   "processed": 5,
+   "ocr": 2,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 133,
-    "pending": 2927,
+    "done": 138,
+    "pending": 2922,
     "failed": 1,
     "skipped_old": 15,
     "not_a_document": 45
    },
-   "queue": 2927,
+   "queue": 2922,
    "latest_order": "2026-12-01",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 4\u00d7"
+    "TLS fallback used 7\u00d7"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 25,
+    "with_petition": 24,
     "with_text": 100
    },
    "lag_days_median": 213,
@@ -134,32 +142,32 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 0,
-   "ocr": 0,
-   "failed": 31,
+   "processed": 95,
+   "ocr": 3,
+   "failed": 10,
    "errors": {
-    "fetch:redirect_loop": 31
+    "fetch:redirect_loop": 10
    },
    "archive": {
-    "done": 67,
-    "pending": 2315,
+    "done": 162,
+    "pending": 2123,
     "failed": 31,
     "skipped_old": 22,
-    "duplicate": 47
+    "duplicate": 144
    },
-   "queue": 2325,
+   "queue": 2123,
    "latest_order": "2026-12-24",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 2\u00d7"
+    "TLS fallback used 97\u00d7"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 55,
+    "with_petition": 53,
     "with_text": 99
    },
-   "lag_days_median": 205,
+   "lag_days_median": 134,
    "listing_gaps": []
   },
   "aperc": {
@@ -169,27 +177,27 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 3,
-   "ocr": 1,
+   "processed": 28,
+   "ocr": 3,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 482,
-    "pending": 2061,
+    "done": 510,
+    "pending": 2021,
     "skipped_old": 12,
-    "duplicate": 35,
-    "not_a_document": 4,
+    "duplicate": 42,
+    "not_a_document": 9,
     "failed": 1
    },
-   "queue": 2061,
+   "queue": 2021,
    "latest_order": "2026-12-16",
    "seeds_failed": [],
    "flags": [
     "seeds unverified"
    ],
    "quality": {
-    "with_date": 89,
-    "with_petition": 39,
+    "with_date": 90,
+    "with_petition": 37,
     "with_text": 90
    },
    "lag_days_median": 245,
@@ -233,15 +241,17 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 203,
-   "ocr": 1,
-   "failed": 0,
-   "errors": {},
-   "archive": {
-    "done": 900,
-    "pending": 370
+   "processed": 369,
+   "ocr": 0,
+   "failed": 1,
+   "errors": {
+    "fetch:http_404": 1
    },
-   "queue": 370,
+   "archive": {
+    "done": 1269,
+    "failed": 1
+   },
+   "queue": 0,
    "latest_order": "2026-12-24",
    "seeds_failed": [],
    "flags": [
@@ -262,33 +272,33 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 2,
-   "ocr": 2,
+   "processed": 8,
+   "ocr": 4,
    "failed": 3,
    "errors": {
     "fetch:http_403": 3
    },
    "archive": {
-    "done": 116,
-    "pending": 1344,
+    "done": 124,
+    "pending": 1335,
     "skipped_old": 39,
     "failed": 4,
     "duplicate": 2,
-    "not_a_document": 64
+    "not_a_document": 65
    },
-   "queue": 1347,
+   "queue": 1336,
    "latest_order": "2026-12-22",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 2\u00d7"
+    "TLS fallback used 3\u00d7"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 67,
+    "with_petition": 65,
     "with_text": 98
    },
-   "lag_days_median": 138,
+   "lag_days_median": 141,
    "listing_gaps": []
   },
   "aerc": {
@@ -298,23 +308,23 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 1,
-   "ocr": 1,
+   "processed": 5,
+   "ocr": 2,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 177,
-    "pending": 863,
+    "done": 182,
+    "pending": 858,
     "failed": 1,
     "duplicate": 11,
     "skipped_old": 1
    },
-   "queue": 863,
+   "queue": 858,
    "latest_order": "2026-12-17",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 3\u00d7"
+    "TLS fallback used 7\u00d7"
    ],
    "quality": {
     "with_date": 93,
@@ -353,25 +363,32 @@
    "listing_gaps": []
   },
   "jercjk": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 6,
    "pages_failed": 0,
-   "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
-   "ocr": 0,
+   "rendered": 1,
+   "found_this_run": 73,
+   "new": 73,
+   "processed": 11,
+   "ocr": 2,
    "failed": 0,
    "errors": {},
-   "archive": {},
-   "queue": 0,
-   "latest_order": null,
+   "archive": {
+    "pending": 62,
+    "done": 11
+   },
+   "queue": 62,
+   "latest_order": "2026-08-17",
    "seeds_failed": [],
    "flags": [
     "seeds unverified"
    ],
-   "quality": {},
-   "lag_days_median": null,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 36,
+    "with_text": 100
+   },
+   "lag_days_median": 361,
    "listing_gaps": []
   }
  }
