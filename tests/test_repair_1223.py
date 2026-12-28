@@ -243,7 +243,8 @@ def test_row_audit_counts_rows_and_samples_those_without_links():
     audit = {}
     extract_links(JS_PAGE, "https://xerc.gov.in/orders/list.php", audit)
     assert audit["rows"] == 7 and audit["with_doc"] == 5
-    assert "Order awaited" in audit["rowless"][0] and "toggle" in audit["rowless"][1]
+    # 28-Dec: a row with nothing clickable ("Order awaited") is not a missed link; a row with a script link is
+    assert audit["missed"] == 1 and "toggle" in audit["rowless"][0]
 
 
 def test_listing_gap_uses_audit_and_ignores_shared_pdfs():
@@ -259,8 +260,12 @@ def test_listing_gap_uses_audit_and_ignores_shared_pdfs():
     assert listing_gaps(rep) == []
     rep.page_rows["https://jserc.org/dailyorder.aspx"] = {"rows": 20, "with_doc": 12, "rowless": ["<tr>..</tr>"]}
     g = listing_gaps(rep)
-    assert g == [{"page": "https://jserc.org/dailyorder.aspx", "expected": 20, "found": 12,
+    assert g == [{"page": "https://jserc.org/dailyorder.aspx", "expected": 20, "found": 12, "missed": None,
                   "rows_without_link": ["<tr>..</tr>"]}]
+    # 28-Dec: the 8 rows without a document had nothing clickable (a case-status table): not a gap
+    rep.page_rows["https://jserc.org/dailyorder.aspx"] = {"rows": 20, "with_doc": 12, "linked": 0, "missed": 0,
+                                                          "rowless": []}
+    assert listing_gaps(rep) == []
 
 
 # -- 8. a learned page that now 404s is forgotten at once ----------------------------------------------

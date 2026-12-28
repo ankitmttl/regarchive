@@ -628,8 +628,9 @@ def listing_gaps(rep: CrawlReport | None) -> list[dict]:
     # or of two rows sharing one PDF (both made the serial-range count overstate gaps: JSERC 2881 vs 1306).
     audited = getattr(rep, "page_rows", {}) or {}
     for page, a in audited.items():
-        if a["rows"] >= 10 and a["with_doc"] < 0.95 * a["rows"]:
-            gaps.append({"page": page, "expected": a["rows"], "found": a["with_doc"],
+        # rows with nothing clickable (case-status tables) or with links to other pages are not gaps
+        if a["rows"] >= 10 and a.get("missed", a["rows"] - a["with_doc"]) >= max(1, 0.05 * a["rows"]):
+            gaps.append({"page": page, "expected": a["rows"], "found": a["with_doc"], "missed": a.get("missed"),
                          "rows_without_link": a.get("rowless", [])[:3]})
     for page, serials in by_page.items():
         if page in audited:

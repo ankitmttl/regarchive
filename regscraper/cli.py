@@ -156,11 +156,11 @@ def main(argv: list[str] | None = None) -> int:
             pages = {}
             for url, body in saved:
                 audit = rep.page_rows.get(url, {})
-                gap = audit.get("rows", 0) > audit.get("with_doc", 0)
+                gap = audit.get("missed", 0) > 0
                 if gap or a.all_pages:
                     name = hashlib.sha1(url.encode()).hexdigest()[:10] + ".html"
                     (out / name).write_bytes(body[:1_500_000])
-                    pages[url] = {"file": name, **{k: audit.get(k) for k in ("rows", "with_doc")}}
+                    pages[url] = {"file": name, **{k: audit.get(k) for k in ("rows", "with_doc", "linked", "missed")}}
             summary[c.code] = {"pages_ok": rep.pages_ok, "pages_failed": rep.pages_failed,
                                "documents": len(rep.candidates), "errors": dict(rep.errors),
                                "seeds_failed": rep.seeds_failed, "gap_pages": pages,

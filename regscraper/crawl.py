@@ -150,7 +150,7 @@ def _unwrap_viewer(url: str) -> str:
 def _audit_rows(soup, doc_tags: set, audit: dict) -> None:
     """Numbered table rows (first cell a serial) on this page: which carry a document link, and a few
     trimmed samples of those that don't, so a listing gap can be diagnosed from health.json."""
-    with_doc, total, rowless = set(), set(), []
+    with_doc, total, rowless, linked, missed = set(), set(), [], set(), set()
     for tr in soup.find_all("tr"):
         cells = tr.find_all(["td", "th"], recursive=False)
         if len(cells) < 2:
@@ -162,9 +162,19 @@ def _audit_rows(soup, doc_tags: set, audit: dict) -> None:
         total.add(n)
         if any(id(t) in doc_tags for t in tr.find_all(["a", "area", "iframe", "embed", "button", "span", "div", "img"])):
             with_doc.add(n)
-        elif len(rowless) < 5:
-            rowless.append(re.sub(r"\s+", " ", str(tr))[:600])
-    audit.update(rows=len(total), with_doc=len(with_doc), rowless=rowless)
+            continue
+        # a row whose link leads to another page (a year page, a case page) or off the site is not a missed
+        # document; a row with something clickable that yielded nothing is (onclick, form buttons, odd hrefs).
+        # 28-Dec: TGERC's year index and KERC's case-status table were flagged as gaps by mere row counting.
+        clickable = tr.find_all(lambda t: t.name in ("button", "input") or t.get("onclick")
+                                or (t.name == "a" and (t.get("href") or "").strip().lower().startswith(("javascript", "#"))))
+        if any(t.name == "a" and (t.get("href") or "").strip() and t not in clickable for t in tr.find_all("a")):
+            linked.add(n)
+        elif clickable:
+            missed.add(n)
+            if len(rowless) < 5:
+                rowless.append(re.sub(r"\s+", " ", str(tr))[:600])
+    audit.update(rows=len(total), with_doc=len(with_doc), linked=len(linked), missed=len(missed), rowless=rowless)
 
 
 def extract_links(html: str, base: str, audit: dict | None = None) -> tuple[list[tuple[str, str, str]], list[tuple[str, str]]]:
