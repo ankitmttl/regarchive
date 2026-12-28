@@ -22,3 +22,14 @@ def test_probe_saves_gap_pages(tmp_path, monkeypatch):
     (page,) = s["gap_pages"].values()
     assert page["rows"] == 2 and page["with_doc"] == 1
     assert (tmp_path / "p" / "xerc" / page["file"]).read_bytes() == PAGE
+
+
+def test_orders_are_downloaded_before_objection_letters():
+    from regscraper.pipeline import value_rank
+    order = {"found_on": "https://tgerc.telangana.gov.in/commissionorders2022.php", "anchor": "O.P.No.12 of 2022"}
+    rop = {"found_on": "https://tgerc.telangana.gov.in/dailyorders.php", "anchor": "x"}
+    objection = {"found_on": "https://tgerc.telangana.gov.in/x/Objections%20on%20CESS%20Filings.htm", "anchor": "Order copy"}
+    other = {"found_on": "https://x.gov.in/annual-report", "anchor": "Annual report"}
+    assert value_rank(order) == 0 and value_rank(rop) == 0  # "dailyorders" is still an order page
+    assert value_rank(objection) == 3 and value_rank(other) == 2
+    assert value_rank({"found_on": "https://x/petitions.php", "anchor": "Petition 5"}) == 1

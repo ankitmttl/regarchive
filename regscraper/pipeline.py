@@ -339,12 +339,34 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
     return "ocr" if t.ocr else "ok"
 
 
+# What to download first when a queue is longer than a slice (28-Dec: TGERC had 5,181 queued, ~4,600 of them
+# stakeholders' objection letters from public-consultation pages, while 484 commission orders waited behind them).
+_RANK = [
+    (0, re.compile(r"order|judg|regulat|tariff|ruling|decision|notification|gazette", re.I)),
+    (1, re.compile(r"petition|\brop\b|record.of.proceed|daily|hearing|cause.?list|draft|consult|discussion", re.I)),
+    (3, re.compile(r"objection|suggestion|comment|stakeholder|response|reply|rejoinder|annex", re.I)),
+]
+
+
+def value_rank(rec: dict) -> int:
+    """0 = the commission's decisions, 1 = proceedings, 2 = other, 3 = submissions from the public."""
+    where = " ".join((rec.get("found_on") or "", rec.get("context") or "", rec.get("anchor") or ""))
+    rank = 2
+    for r, pat in _RANK:
+        if pat.search(where):
+            rank = min(rank, r) if r < 3 else (3 if rank == 2 else rank)
+    # a page of objections makes everything on it a submission, whatever its anchor says
+    if _RANK[2][1].search(rec.get("found_on") or ""):
+        rank = 3
+    return rank
+
+
 def process_all(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Options,
                 stats: RunStats, deadline: float) -> None:
     by_code = {c.code: c for c in commissions}
     todo = [r for r in arc.pending() if r["commission"] in by_code]
-    # newest first, so the recent orders land before the long backfill tail
-    todo.sort(key=lambda r: (r.get("year_hint") or 0, r.get("discovered", "")), reverse=True)
+    # decisions before proceedings before the public's submissions; within each, newest first
+    todo.sort(key=lambda r: (-value_rank(r), r.get("year_hint") or 0, r.get("discovered", "")), reverse=True)
     # one queue per host so the per-host delay doesn't serialise everything; every host gets a fair
     # share of the run's budget so one big site (CERC) can't starve the rest
     by_host: dict[str, list[dict]] = defaultdict(list)
