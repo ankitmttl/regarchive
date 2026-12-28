@@ -1,33 +1,67 @@
 {
- "run": "2026-12-28 05:14 UTC",
+ "run": "2026-12-28 06:14 UTC",
  "commissions": {
   "merc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 48,
+   "pages_failed": 1,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 762,
+   "new": 762,
+   "processed": 30,
    "ocr": 0,
-   "failed": 0,
-   "errors": {},
-   "archive": {
-    "done": 7
+   "failed": 3,
+   "errors": {
+    "crash": 1,
+    "fetch:http_404": 1,
+    "fetch:too_large": 1
    },
-   "queue": 0,
+   "archive": {
+    "done": 41,
+    "pending": 554,
+    "not_a_document": 173,
+    "duplicate": 2,
+    "failed": 3
+   },
+   "queue": 555,
    "latest_order": "2026-12-21",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://merc.gov.in (robots)"
+   ],
    "flags": [
-    "seeds unverified"
+    "all pages failed (robots\u00d71)",
+    "1 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
+    "seeds unverified",
+    "listing shows 18 rows, 17 links captured",
+    "listing shows 13 rows, 0 links captured"
    ],
    "quality": {
-    "with_date": 100,
-    "with_petition": 0,
+    "with_date": 90,
+    "with_petition": 5,
     "with_text": 100
    },
-   "lag_days_median": 7,
-   "listing_gaps": []
+   "lag_days_median": 98,
+   "listing_gaps": [
+    {
+     "page": "https://www.mahadiscom.in/en/list-of-apios-pios-and-aa-under-right-to-information-act-2005/",
+     "expected": 18,
+     "found": 17,
+     "rows_without_link": [
+      "<tr> <td class=\"text-center\">18</td> <td>Information related to Vigilance and Security Section</td> <td><a aria-label=\"Open link of Information related to Vigilance and Security Section\" href=\"/en/information-related-to-vigilance-and-security-section-2/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>"
+     ]
+    },
+    {
+     "page": "https://www.mahadiscom.in/en/important-links/",
+     "expected": 13,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td class=\"text-center\">1</td> <td>Government Of India</td> <td>india.gov.in</td> <td class=\"text-center\"><a aria-label=\"Open Government Of India website\" href=\"https://www.india.gov.in/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>",
+      "<tr> <td class=\"text-center\">2</td> <td>Ministry Of Power</td> <td>powermin.gov.in</td> <td class=\"text-center\"><a aria-label=\"Open Ministry Of Power website\" href=\"https://powermin.gov.in/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>",
+      "<tr> <td class=\"text-center\">3</td> <td>Government Of Maharashtra</td> <td>maharashtra.gov.in</td> <td class=\"text-center\"><a aria-label=\"Open Government Of Maharashtra website\" href=\"https://www.maharashtra.gov.in/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>"
+     ]
+    }
+   ]
   }
  }
 }
