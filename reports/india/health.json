@@ -1,57 +1,378 @@
 {
- "run": "2026-12-28 07:11 UTC",
+ "run": "2026-12-28 07:50 UTC",
  "commissions": {
-  "merc": {
-   "mode": "shallow",
-   "pages_ok": 10,
-   "pages_failed": 2,
+  "tgerc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 330,
-   "new": 121,
-   "processed": 45,
-   "ocr": 1,
-   "failed": 2,
-   "errors": {
-    "fetch:too_large": 2
-   },
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 200,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
    "archive": {
-    "done": 59,
-    "not_a_document": 778,
+    "done": 490,
+    "pending": 4981,
+    "skipped_old": 11,
     "duplicate": 2,
-    "failed": 2,
-    "pending": 56
+    "failed": 4
    },
-   "queue": 56,
-   "latest_order": "2026-12-21",
-   "seeds_failed": [
-    "https://merc.gov.in (robots)",
-    "https://www.mahadiscom.in/en/petitions-filed-by-msedcl/ (http_404)"
-   ],
+   "queue": 4981,
+   "latest_order": "2026-12-23",
+   "seeds_failed": [],
+   "flags": [],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 82,
+    "with_text": 100
+   },
+   "lag_days_median": 149,
+   "listing_gaps": []
+  },
+  "rerc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 5,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 36,
+    "duplicate": 2,
+    "not_a_document": 75,
+    "pending": 5
+   },
+   "queue": 5,
+   "latest_order": "2023-01-31",
+   "seeds_failed": [],
    "flags": [
-    "all pages failed (robots\u00d71, http_404\u00d71)",
-    "2 seed(s) failed",
-    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
-    "listing shows 13 rows, 0 links captured"
+    "only 56% have an order date \u2013 improve date parsing"
+   ],
+   "quality": {
+    "with_date": 56,
+    "with_petition": 3,
+    "with_text": 100
+   },
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "merc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 40,
+   "ocr": 1,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 106,
+    "not_a_document": 794,
+    "duplicate": 2,
+    "failed": 2
+   },
+   "queue": 0,
+   "latest_order": "2026-12-21",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 63,
+    "with_petition": 72,
     "with_text": 100
    },
    "lag_days_median": 7,
-   "listing_gaps": [
-    {
-     "page": "https://www.mahadiscom.in/en/important-links/",
-     "expected": 13,
-     "found": 0,
-     "rows_without_link": [
-      "<tr> <td class=\"text-center\">1</td> <td>Government Of India</td> <td>india.gov.in</td> <td class=\"text-center\"><a aria-label=\"Open Government Of India website\" href=\"https://www.india.gov.in/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>",
-      "<tr> <td class=\"text-center\">2</td> <td>Ministry Of Power</td> <td>powermin.gov.in</td> <td class=\"text-center\"><a aria-label=\"Open Ministry Of Power website\" href=\"https://powermin.gov.in/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>",
-      "<tr> <td class=\"text-center\">3</td> <td>Government Of Maharashtra</td> <td>maharashtra.gov.in</td> <td class=\"text-center\"><a aria-label=\"Open Government Of Maharashtra website\" href=\"https://www.maharashtra.gov.in/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>"
-     ]
-    }
-   ]
+   "listing_gaps": []
+  },
+  "kerc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 12,
+   "ocr": 3,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 131,
+    "pending": 2929,
+    "failed": 1,
+    "skipped_old": 15,
+    "not_a_document": 45
+   },
+   "queue": 2929,
+   "latest_order": "2026-12-01",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 14\u00d7"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 24,
+    "with_text": 100
+   },
+   "lag_days_median": 213,
+   "listing_gaps": []
+  },
+  "tnerc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 4,
+   "ocr": 4,
+   "failed": 31,
+   "errors": {
+    "fetch:redirect_loop": 31
+   },
+   "archive": {
+    "done": 67,
+    "pending": 2315,
+    "failed": 31,
+    "skipped_old": 22,
+    "duplicate": 47
+   },
+   "queue": 2346,
+   "latest_order": "2026-12-24",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 4\u00d7"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 55,
+    "with_text": 99
+   },
+   "lag_days_median": 205,
+   "listing_gaps": []
+  },
+  "aperc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 32,
+   "ocr": 2,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 479,
+    "pending": 2066,
+    "skipped_old": 12,
+    "duplicate": 34,
+    "not_a_document": 3,
+    "failed": 1
+   },
+   "queue": 2066,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 89,
+    "with_petition": 39,
+    "with_text": 90
+   },
+   "lag_days_median": 245,
+   "listing_gaps": []
+  },
+  "herc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 4,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 24,
+    "not_a_document": 45,
+    "pending": 28,
+    "duplicate": 3
+   },
+   "queue": 28,
+   "latest_order": "2023-01-30",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 25,
+    "with_text": 100
+   },
+   "lag_days_median": null,
+   "listing_gaps": []
+  },
+  "pserc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 200,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 697,
+    "pending": 573
+   },
+   "queue": 573,
+   "latest_order": "2026-12-24",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 98,
+    "with_text": 100
+   },
+   "lag_days_median": 182,
+   "listing_gaps": []
+  },
+  "wberc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 5,
+   "ocr": 5,
+   "failed": 3,
+   "errors": {
+    "fetch:http_403": 3
+   },
+   "archive": {
+    "done": 114,
+    "pending": 1346,
+    "skipped_old": 39,
+    "failed": 4,
+    "duplicate": 2,
+    "not_a_document": 64
+   },
+   "queue": 1349,
+   "latest_order": "2026-12-22",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 3\u00d7"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 68,
+    "with_text": 98
+   },
+   "lag_days_median": 138,
+   "listing_gaps": []
+  },
+  "aerc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 6,
+   "ocr": 3,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 176,
+    "pending": 864,
+    "failed": 1,
+    "duplicate": 11,
+    "skipped_old": 1
+   },
+   "queue": 864,
+   "latest_order": "2026-12-17",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 8\u00d7"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 53,
+    "with_text": 98
+   },
+   "lag_days_median": 194,
+   "listing_gaps": []
+  },
+  "terc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 40
+   },
+   "queue": 0,
+   "latest_order": "2026-08-10",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 92,
+    "with_petition": 42,
+    "with_text": 100
+   },
+   "lag_days_median": 263,
+   "listing_gaps": []
+  },
+  "jercjk": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {},
+   "queue": 0,
+   "latest_order": null,
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {},
+   "lag_days_median": null,
+   "listing_gaps": []
   }
  }
 }
