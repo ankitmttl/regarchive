@@ -1,16 +1,16 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2026-12-28 02:42 UTC · 157 events, 27 on your watchlist_
+_Updated 2026-12-28 11:06 UTC · 157 events, 27 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
 |---|---|---|---|---|
 | 2026-12-28 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/270-MP-2026_191126.pdf) |
-| 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-56-2026-DT-23112026.pdf) |
 | 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-55-2026-DT-20112026.pdf) |
+| 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-56-2026-DT-23112026.pdf) |
 | 2026-12-31 | 17:00 | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796806311_6298f37c5a2cf6e0e2f6.pdf) |
-| 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO_CN-52-2026_DT-19112026.pdf) |
 | 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-54_2026_DT_19112026.pdf) |
 | 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-53_2026_DT_19112026.pdf) |
+| 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO_CN-52-2026_DT-19112026.pdf) |
 | 2027-01-05 |  | CERC | CERC hearing 220/TL/2025 | [source](https://cercind.gov.in/2026/ROP/220-TL-2026_151226.pdf) |
 | 2027-01-12 | 10:30 | CERC | CERC hearing 619/TL/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/619-TL-2026_141226.pdf) |
 | 2027-01-14 | 10:30 | CERC | CERC hearing 637/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/637-MP-2026_151226.pdf) |
@@ -37,13 +37,13 @@ _Updated 2026-12-28 02:42 UTC · 157 events, 27 on your watchlist_
 |---|---|---|---|---|
 | 2026-12-28 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/270-MP-2026_191126.pdf) |
 | 2026-12-29 |  | BERC | BERC hearing CASE 62/2026 | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-62_2026-DT-091226.pdf) |
-| 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-56-2026-DT-23112026.pdf) |
 | 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-55-2026-DT-20112026.pdf) |
+| 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-56-2026-DT-23112026.pdf) |
 | 2026-12-31 |  | DERC | DERC hearing PETITION 48/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2048_2026_0.pdf) |
 | 2026-12-31 | 17:00 | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796806311_6298f37c5a2cf6e0e2f6.pdf) |
-| 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO_CN-52-2026_DT-19112026.pdf) |
 | 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-54_2026_DT_19112026.pdf) |
 | 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-53_2026_DT_19112026.pdf) |
+| 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO_CN-52-2026_DT-19112026.pdf) |
 | 2027-01-05 |  | CERC | CERC hearing 1029/TL/2025 | [source](https://cercind.gov.in/2026/ROP/1029-TL-2025_151226.pdf) |
 | 2027-01-05 |  | CERC | CERC hearing 280/MP/2026 | [source](https://cercind.gov.in/2026/ROP/280-MP-2026_171126.pdf) |
 | 2027-01-05 |  | CERC | CERC hearing 220/TL/2025 | [source](https://cercind.gov.in/2026/ROP/220-TL-2026_151226.pdf) |

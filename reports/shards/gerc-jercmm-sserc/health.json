@@ -1,0 +1,131 @@
+{
+ "run": "2026-12-28 06:44 UTC",
+ "commissions": {
+  "gerc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1047,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1365,
+    "duplicate": 66,
+    "skipped_old": 32,
+    "not_a_document": 80
+   },
+   "queue": 0,
+   "latest_order": "2026-12-29",
+   "seeds_failed": [],
+   "flags": [
+    "listing shows 15 rows, 0 links captured",
+    "listing shows 10 rows, 9 links captured",
+    "TLS fallback used 612\u00d7"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 47,
+    "with_text": 99
+   },
+   "lag_days_median": 157,
+   "listing_gaps": [
+    {
+     "page": "https://gercin.org/news-category",
+     "expected": 15,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td class=\"text-center\" data-label=\"#\"> 1 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6InBQZUdodzZzMklZbW1YWlVVcGM0clE9PSIsInZhbHVlIjoiU1hGcHZ6Wm4vRnU0cEg3blpNR3dVZz09IiwibWFjIjoiZDU5ZWUzZjAwNTJhZjYzYjk2YjBiMzM1YTA2YWIzNGUyNjM4YTc0ZGEwZDM3MzVmYmNiYWVmMGI2NTk2ZmQ3NiIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"MGVCL \u2013 2785/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> MGV",
+      "<tr> <td class=\"text-center\" data-label=\"#\"> 2 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6Im1LK1BXR2lXbUtIbjhqRkV4OEIzRWc9PSIsInZhbHVlIjoicC9HRm9hT200NGc3YktUSWhsTGdVQT09IiwibWFjIjoiMGJhNjIzOTkxNTRiNDVlMTRkYjQ2M2ZiYjIxMWEzMjY1OTJkMDMxM2U3ZDQ0MWMzMjMxMTczZmZiMmFiYmIxZSIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"DGVCL \u2013 2787/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> DGV",
+      "<tr> <td class=\"text-center\" data-label=\"#\"> 3 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6IkVjYUdCYXNKanhhSnYzczU0eGpuSmc9PSIsInZhbHVlIjoieDRPbnMzbGRNMnpld3BIZ0tVZUJqdz09IiwibWFjIjoiY2Y3MzJhNzBlMWFjZGVkNWQ4MjA0YWQyZDRiZTk2YmYyMDgzYmVmYzEyMjc2NTE1MjY0MDc2N2E4MDUzOTEzYSIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"UGVCL \u2013 2784/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> UGV"
+     ]
+    },
+    {
+     "page": "https://gercin.org/regulations/draft_regulations?page=4",
+     "expected": 10,
+     "found": 9,
+     "rows_without_link": [
+      "<tr> <td data-label=\"Sr.No.\" rowspan=\"2\"> 39 </td> <td data-label=\"Regulations\"> <strong> Draft GERC (MYT) (First Amendment) Regulations, 2016 </strong> </td> <td data-label=\"Date\" style=\"white-space: nowrap;\"> 30-08-2016 </td> <td data-label=\"Notification\"> </td> <td class=\"text-center\" data-label=\"Download (English)\"> \u2014 </td> <td class=\"text-center\" data-label=\"Download (Gujarati)\"> \u2014 </td> </tr>"
+     ]
+    }
+   ]
+  },
+  "jercmm": {
+   "mode": "shallow",
+   "pages_ok": 37,
+   "pages_failed": 1,
+   "rendered": 0,
+   "found_this_run": 94,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 92,
+    "failed": 2
+   },
+   "queue": 0,
+   "latest_order": "2026-12-18",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 47 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 96,
+    "with_petition": 3,
+    "with_text": 100
+   },
+   "lag_days_median": 217,
+   "listing_gaps": [
+    {
+     "page": "https://mnerc.mn.gov.in/consumer-grievance-redressal-forum-cgrf/",
+     "expected": 47,
+     "found": 0,
+     "rows_without_link": [
+      "<tr class=\"row-3\"> <td class=\"column-1\">1</td><td class=\"column-2\">CSD-I</td><td class=\"column-3\">JE (Electrical) in the Sub-division</td><td class=\"column-4\">Areas covered by the respective sub-division</td> </tr>",
+      "<tr class=\"row-4\"> <td class=\"column-1\">2</td><td class=\"column-2\">CSD-II</td><td class=\"column-3\">JE (Electrical) in the Sub-division</td><td class=\"column-4\">Areas covered by the respective sub-division</td> </tr>",
+      "<tr class=\"row-5\"> <td class=\"column-1\">3</td><td class=\"column-2\">KSD-I</td><td class=\"column-3\">JE (Electrical) in the Sub-division</td><td class=\"column-4\">Areas covered by the respective sub-division</td> </tr>"
+     ]
+    }
+   ]
+  },
+  "sserc": {
+   "mode": "shallow",
+   "pages_ok": 78,
+   "pages_failed": 2,
+   "rendered": 0,
+   "found_this_run": 170,
+   "new": 0,
+   "processed": 18,
+   "ocr": 14,
+   "failed": 2,
+   "errors": {
+    "crash": 2
+   },
+   "archive": {
+    "done": 81,
+    "duplicate": 72,
+    "pending": 13,
+    "failed": 4
+   },
+   "queue": 15,
+   "latest_order": "2026-09-28",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 12,
+    "with_text": 100
+   },
+   "lag_days_median": 193,
+   "listing_gaps": []
+  }
+ }
+}

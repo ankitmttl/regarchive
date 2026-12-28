@@ -1,0 +1,92 @@
+{
+ "run": "2026-12-28 06:44 UTC",
+ "commissions": {
+  "berc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 189,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 389,
+    "duplicate": 3,
+    "failed": 2,
+    "skipped_old": 1
+   },
+   "queue": 0,
+   "latest_order": "2026-12-16",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 93,
+    "with_petition": 53,
+    "with_text": 99
+   },
+   "lag_days_median": 109,
+   "listing_gaps": []
+  },
+  "apserc": {
+   "mode": "shallow",
+   "pages_ok": 72,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 490,
+   "new": 0,
+   "processed": 95,
+   "ocr": 24,
+   "failed": 8,
+   "errors": {
+    "fetch:too_large": 1,
+    "fetch:http_404": 7
+   },
+   "archive": {
+    "done": 457,
+    "skipped_old": 2,
+    "failed": 20,
+    "duplicate": 11
+   },
+   "queue": 0,
+   "latest_order": "2026-11-11",
+   "seeds_failed": [],
+   "flags": [
+    "listing shows 11 rows, 0 links captured",
+    "listing shows 12 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 89,
+    "with_petition": 10,
+    "with_text": 97
+   },
+   "lag_days_median": 258,
+   "listing_gaps": [
+    {
+     "page": "https://apserc.nic.in/sac.html",
+     "expected": 11,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td>1</td> <td>Chairperson, APSERC</td> <td>Chairperson (Ex-Officio)</td> </tr>",
+      "<tr> <td>2</td> <td>Member (Law), APSERC</td> <td>Member (Ex-Officio)</td> </tr>",
+      "<tr> <td>3</td> <td>Secretary (Legal Metrology &amp; Consumer Affairs, Food &amp; Civil Supplies), Government of Arunachal Pradesh</td> <td>Member (Ex-Officio)</td> </tr>"
+     ]
+    },
+    {
+     "page": "https://apserc.nic.in/important_link.html",
+     "expected": 12,
+     "found": 0,
+     "rows_without_link": [
+      "<tr> <td>1</td> <td><a class=\"clr\" href=\"http://www.forumofregulators.gov.in/\">Forum of Regulators(FOR)</a></td> </tr>",
+      "<tr> <td>2</td> <td><a class=\"clr\" href=\"http://www.cercind.gov.in/serc.html\">State Electricity Regulatory Commissions - Links</a></td> </tr>",
+      "<tr> <td>3</td> <td><a class=\"clr\" href=\"http://mnre.gov.in/\">Ministry of New and Renewable Energy</a></td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}

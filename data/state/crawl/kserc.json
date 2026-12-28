@@ -1,10 +1,10 @@
 {
- "last_crawl": "2026-12-27T22:21:32.555157+00:00",
+ "last_crawl": "2026-12-28T06:44:12.385770+00:00",
  "last_deep": "2026-12-27T13:36:54.673873+00:00",
  "productive": {
   "https://erckerala.org/": {
    "docs": 1157,
-   "last": "2026-12-27"
+   "last": "2026-12-28"
   },
   "https://erckerala.org/acts": {
    "docs": 1,
@@ -12,11 +12,11 @@
   },
   "https://erckerala.org/archives": {
    "docs": 320,
-   "last": "2026-12-27"
+   "last": "2026-12-28"
   },
   "https://erckerala.org/faqpage": {
    "docs": 2,
-   "last": "2026-12-23"
+   "last": "2026-12-28"
   },
   "https://erckerala.org/internship": {
    "docs": 9,
@@ -31,8 +31,8 @@
    "last": "2026-12-27"
   },
   "https://erckerala.org/petitionpage": {
-   "docs": 168,
-   "last": "2026-12-27"
+   "docs": 134,
+   "last": "2026-12-28"
   },
   "https://erckerala.org/policies": {
    "docs": 1,
@@ -52,7 +52,7 @@
   },
   "https://erckerala.org/reports": {
    "docs": 40,
-   "last": "2026-12-20"
+   "last": "2026-12-28"
   },
   "https://erckerala.org/scheduleofhearing": {
    "docs": 37,

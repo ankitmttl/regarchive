@@ -1,5 +1,5 @@
-# Scraper health – 2026-12-27 22:21 UTC
+# Scraper health – 2026-12-28 06:44 UTC
 
 | Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | Parsed % date/petition/text | Lag days | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| cerc | shallow | 55/25 | 0 | 1793 (119 OCR) | 7204 | 22161 | 2026-12-24 | 97/85/100 | 185 | ok |
+| cerc | shallow | 55/25 | 3 | 1655 (73 OCR) | 8859 | 20507 | 2026-12-28 | 97/83/100 | 188 | ok |

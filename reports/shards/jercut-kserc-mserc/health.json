@@ -1,0 +1,120 @@
+{
+ "run": "2026-12-28 06:44 UTC",
+ "commissions": {
+  "kserc": {
+   "mode": "shallow",
+   "pages_ok": 43,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1653,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1764,
+    "duplicate": 359
+   },
+   "queue": 0,
+   "latest_order": "2026-12-28",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 27 rows, 0 links captured"
+   ],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 62,
+    "with_text": 100
+   },
+   "lag_days_median": 191,
+   "listing_gaps": [
+    {
+     "page": "https://erckerala.org/other-ercs",
+     "expected": 27,
+     "found": 0,
+     "rows_without_link": [
+      "<tr><td style=\"text-align: center;\">1</td><td><a href=\"https://cercind.gov.in/index.html\">Central Electricity Regulatory Commission</a></td></tr>",
+      "<tr><td style=\"text-align: center;\">2</td><td><a href=\"https://aperc.gov.in/\">Andhra Pradesh Electricity Regulatory Commission (APERC)</a></td></tr>",
+      "<tr><td style=\"text-align: center;\">3</td><td><a href=\"https://aerc.gov.in/\">Assam Electricity Regulatory Commission (AERC)</a></td></tr>"
+     ]
+    }
+   ]
+  },
+  "mserc": {
+   "mode": "shallow",
+   "pages_ok": 35,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 539,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 423,
+    "failed": 12,
+    "skipped_old": 1,
+    "not_a_document": 81,
+    "duplicate": 19
+   },
+   "queue": 0,
+   "latest_order": "2026-12-11",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 35,
+    "with_text": 100
+   },
+   "lag_days_median": 182,
+   "listing_gaps": []
+  },
+  "jercut": {
+   "mode": "shallow",
+   "pages_ok": 76,
+   "pages_failed": 4,
+   "rendered": 0,
+   "found_this_run": 1609,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1498,
+    "duplicate": 107,
+    "failed": 4
+   },
+   "queue": 0,
+   "latest_order": "2026-12-23",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified",
+    "listing shows 21 rows, 15 links captured"
+   ],
+   "quality": {
+    "with_date": 96,
+    "with_petition": 84,
+    "with_text": 100
+   },
+   "lag_days_median": 210,
+   "listing_gaps": [
+    {
+     "page": "https://jercuts.gov.in/state_advisory_category/minutes-of-meeting/",
+     "expected": 21,
+     "found": 15,
+     "rows_without_link": [
+      "<tr> <td>9</td> <td>Minutes of the 13th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>",
+      "<tr> <td>10</td> <td>Minutes of the 12th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>",
+      "<tr> <td>11</td> <td>Minutes of the 11th State Advisory Committee meeting of JERC held on</td> <!-- <td> --> <!-- </td> --> <!-- <td> --> <!-- </td> --> <td> <a download=\"\" href=\"\"><i aria-hidden=\"true\" class=\"fa fa-download down-icon\"></i></a> <a href=\"\" target=\"_blank\"><i aria-hidden=\"true\" class=\"fa fa-eye fa-2 ml-5\"></i></a> </td> </tr>"
+     ]
+    }
+   ]
+  }
+ }
+}
