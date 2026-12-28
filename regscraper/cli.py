@@ -73,6 +73,10 @@ def main(argv: list[str] | None = None) -> int:
     pl.add_argument("--out", default="probes")
     pl.add_argument("--all-pages", action="store_true", help="save every listing page, not only gaps")
 
+    cp = sub.add_parser("completeness", help="write reports/completeness.md from petition numbering")
+    cp.add_argument("--out", default="reports/completeness.md")
+    cp.add_argument("--since", type=int, default=2022)
+
     k = sub.add_parser("calendar", help="build the regulatory calendar feeds (.ics) and UPCOMING.md")
     k.add_argument("--annual", default="config/calendar_annual.yaml")
     k.add_argument("--out", default="calendar")
@@ -124,6 +128,14 @@ def main(argv: list[str] | None = None) -> int:
             print(textwrap.indent(textwrap.fill(h["title"] or "", 100), "    "))
             print(textwrap.indent(textwrap.fill((h["snip"] or "").replace("\n", " "), 100), "    > "))
             print(f"    {h['url']}\n")
+        return 0
+
+    if a.cmd == "completeness":
+        from .completeness import report
+        codes = [c.code for c in config.load(a.config)]
+        Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(a.out).write_text(report(Archive(a.data).records, codes, range(a.since, dt.date.today().year + 1)))
+        print(f"wrote {a.out}")
         return 0
 
     if a.cmd == "probe-listings":

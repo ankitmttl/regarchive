@@ -145,6 +145,8 @@ jobs:
           PY
       - name: Calendar
         run: python -m regscraper calendar --out calendar --sync-issues || true
+      - name: Completeness (petition numbering)
+        run: python -m regscraper completeness || true
       - name: Commit
         run: |
           git config user.name "regscraper-bot"
