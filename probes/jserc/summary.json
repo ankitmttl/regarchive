@@ -1,0 +1,22 @@
+{
+ "pages_ok": 23,
+ "pages_failed": 7,
+ "documents": 2446,
+ "errors": {
+  "timeout": 1,
+  "http_404": 6
+ },
+ "seeds_failed": [
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JSERC (timeout)"
+ ],
+ "gap_pages": {
+  "https://jserc.org/tariff.aspx": {
+   "file": "5a0d0b1671.html",
+   "rows": 180,
+   "with_doc": 174,
+   "linked": 5,
+   "missed": 1
+  }
+ },
+ "seconds": 43
+}

@@ -1,0 +1,13 @@
+{
+ "pages_ok": 29,
+ "pages_failed": 1,
+ "documents": 4399,
+ "errors": {
+  "timeout": 1
+ },
+ "seeds_failed": [
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=HPERC (timeout)"
+ ],
+ "gap_pages": {},
+ "seconds": 54
+}

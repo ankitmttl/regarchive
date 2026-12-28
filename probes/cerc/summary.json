@@ -1,0 +1,11 @@
+{
+ "pages_ok": 13,
+ "pages_failed": 17,
+ "documents": 6362,
+ "errors": {
+  "http_404": 17
+ },
+ "seeds_failed": [],
+ "gap_pages": {},
+ "seconds": 41
+}

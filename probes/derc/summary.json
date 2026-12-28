@@ -1,0 +1,14 @@
+{
+ "pages_ok": 19,
+ "pages_failed": 2,
+ "documents": 352,
+ "errors": {
+  "timeout": 1,
+  "http_404": 1
+ },
+ "seeds_failed": [
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=DERC (timeout)"
+ ],
+ "gap_pages": {},
+ "seconds": 242
+}
