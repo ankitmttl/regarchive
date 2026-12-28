@@ -271,4 +271,5 @@ commissions:
     ercHub: APSERC
   # JERC J&K and Ladakh: jercjkl.jk.gov.in (its PDFs and notifications.html appear in search results, 25-Dec);
   # robots.txt was unreachable from abroad (the Mac in India should reach it), so it is left unverified.
-  - {code: jercjk, name: JERC J&K and Ladakh,      hosts: [jercjkl.jk.gov.in, www.jercjkl.jk.gov.in],      verified: false, seeds: [https://jercjkl.jk.gov.in/notifications.html, https://jercjkl.jk.gov.in], ercHub: JERC-J&K}
+  # 28-Dec: connections from the hosted runners fail (connect x2, timeout); moved to the India runner.
+  - {code: jercjk, name: JERC J&K and Ladakh,      hosts: [jercjkl.jk.gov.in, www.jercjkl.jk.gov.in],      verified: false, proxy: true, seeds: [https://jercjkl.jk.gov.in/notifications.html, https://jercjkl.jk.gov.in], ercHub: JERC-J&K}
