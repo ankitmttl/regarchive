@@ -99,8 +99,35 @@ def test_merc_takes_msedcl_files_that_name_merc(tmp_path, monkeypatch):
     monkeypatch.setattr(pipeline.ex, "extract_text", lambda *a, **k: T())
     assert pipeline.process_one(rec, arc, F(), NoStore(), pipeline.Options(), True) == "not_relevant"
     assert arc.records["x"]["status"] == "not_a_document"
+    T.text = "Draft prospectus " + "x " * 3000 + " litigation before the Maharashtra Electricity Regulatory Commission"
+    rec3 = dict(rec, id="z", url=rec["url"] + "?3", status="pending", require_head=True)
+    R.body = b"%PDF-1.4 z"
+    assert pipeline.process_one(rec3, arc, F(), NoStore(), pipeline.Options(), True) == "not_relevant"
     T.text = "Before the MAHARASHTRA ELECTRICITY REGULATORY COMMISSION Case No. 68 of 2022 ORDER"
     rec2 = dict(rec, id="y", url=rec["url"] + "?2", status="pending")
     R.body = b"%PDF-1.4 y"
     assert pipeline.process_one(rec2, arc, F(), NoStore(), pipeline.Options(), True) == "ok"
     assert arc.records["y"]["status"] == "done"
+
+
+def test_utility_pages_are_not_rendered(monkeypatch):
+    """A rendered DataTables page shows its first 10 rows; the served HTML has all of them."""
+    from regscraper import crawl as cr
+    from regscraper.config import Seed
+    used = []
+
+    class Resp:
+        content_type, url, insecure = "text/html", "https://portal.mahadiscom.in/p.php", False
+        body = b"<html><a href='/a.pdf'>Case 1 of 2022</a></html>"
+        text = body.decode()
+
+    class F:
+        def render(self, url):
+            used.append("render"); return Resp()
+
+        def get(self, url, **k):
+            used.append("get"); return Resp()
+    c = Commission("merc", "M", frozenset({"merc.gov.in"}), [], 2003, render="always")
+    seed = Seed("https://portal.mahadiscom.in/p.php", 0, frozenset({"portal.mahadiscom.in"}), source="licensee:MSEDCL")
+    rep = cr.crawl(c, F(), seeds=[seed])
+    assert used == ["get"] and any(u.endswith("/a.pdf") for u in rep.candidates)

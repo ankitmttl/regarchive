@@ -146,12 +146,13 @@ commissions:
     licensees:
       - name: MSEDCL
         hosts: [www.mahadiscom.in, mahadiscom.in, portal.mahadiscom.in]
-        require: "MAHARASHTRA\\s+ELECTRICITY\\s+REGULATORY\\s+COMMISSION|\\bMERC\\b"
+        # the document itself must be before MERC (an order, a petition): checked on its opening text only,
+        # since a prospectus or circular that merely mentions MERC is not the commission's record (28-Dec)
+        require: "before\\s+the\\s+(hon.{0,3}ble\\s+)?maharashtra\\s+electricity\\s+regulatory\\s+commission|MERC\\s+order"
+        require_head: true
         seeds:
           - https://portal.mahadiscom.in/custom/petitions-filed-by-msedcl.php
           - https://www.mahadiscom.in/en/petitions-filed-by-msedcl/
-          - https://www.mahadiscom.in/custom/commercial-circulars.php
-          - https://www.mahadiscom.in/en/home/
     gazettes:
       - kind: maharashtra
         section: "10"

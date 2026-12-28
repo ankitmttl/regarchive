@@ -178,7 +178,8 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                 log.exception("a site's crawl crashed; the others' results are kept")
                 continue
             stats.crawl[c.code], stats.mode[c.code] = rep, mode
-            requires = {sd.source: sd.require for sd in c.seeds if sd.require}
+            requires = {sd.source: {"require": sd.require} | ({"require_head": True} if sd.require_head else {})
+                        for sd in c.seeds if sd.require}
             for cand in rep.candidates.values():
                 if (old := arc.get(cand.url)) is not None:
                     enrich_from_listing(old, cand, arc)
@@ -190,7 +191,7 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                     "found_on": cand.found_on, "anchor": cand.anchor, "context": cand.context,
                     "year_hint": y, "status": status, "attempts": 0,
                     "discovered": now.strftime("%Y-%m-%dT%H:%MZ"),
-                } | ({"require": requires[cand.source]} if cand.source in requires else {}))
+                } | requires.get(cand.source, {}))
                 if status == PENDING:
                     stats.new[c.code] += 1
             cst = state.setdefault(c.code, {})
@@ -276,15 +277,18 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
         return f"fetch:{e.kind}"
     require = re.compile(rec["require"], re.I) if rec.get("require") else None
     result = ingest(rec, resp.body, resp.url, resp.content_type, arc, store, opt, insecure=resp.insecure,
-                    require=require)
+                    require=require, require_head=bool(rec.get("require_head")))
     if result == "not_relevant":  # a utility's file that does not name the commission (a tender, a notice)
         rec.update(status=NOT_DOC, error="does not name the commission")
         arc.upsert(rec)
     return result
 
 
+REQUIRE_HEAD_CHARS = 4000  # "opening text": a cover page and the first lines of an order or petition
+
+
 def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archive, store, opt: Options,
-           insecure: bool = False, require: re.Pattern | None = None) -> str:
+           insecure: bool = False, require: re.Pattern | None = None, require_head: bool = False) -> str:
     """Identify, de-duplicate, extract and store one downloaded file. `require`: keep the record only if the
     text matches (a gazette issue carries many departments' notices; only the commission's are archived)."""
     resp_body, resp_url = body, final_url
@@ -312,7 +316,7 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
         except ex.OutOfTime:  # slice ended mid-OCR: try again next slice, without spending an attempt
             rec.update(status=PENDING, attempts=rec["attempts"] - 1)
             return "deferred"
-        if require is not None and not require.search(t.text):
+        if require is not None and not require.search(t.text[:REQUIRE_HEAD_CHARS] if require_head else t.text):
             return "not_relevant"
         head = t.text[:6000]
         od = ex.doc_date(t.text, rec.get("context", "") + " " + rec.get("anchor", ""), year_hint=rec.get("year_hint"))

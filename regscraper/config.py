@@ -20,6 +20,7 @@ class Seed:
     hosts: frozenset[str]
     source: str = "official"  # official | erchub | licensee:<NAME>
     require: str | None = None  # licensee seeds: a document is kept only if its text matches (names the commission)
+    require_head: bool = False  # match only the opening text (the document is before the commission)
     optional: bool = False    # a year page that may not exist (yet); a 404 is not an error
 
 
@@ -77,7 +78,7 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             lhosts = frozenset(h.lower() for h in lic["hosts"])
             for u in lic["seeds"]:
                 seeds.append(Seed(u, int(lic.get("max_depth", 2)), lhosts, source=f"licensee:{lic['name']}",
-                                  require=lic["require"]))
+                                  require=lic["require"], require_head=bool(lic.get("require_head", False))))
         skip = [re.compile(p) for p in d.get("skip", []) + c.get("skip", [])]
         out.append(Commission(
             code=code, name=c["name"], hosts=hosts, seeds=seeds, since_year=since,

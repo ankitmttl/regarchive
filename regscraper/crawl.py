@@ -231,7 +231,9 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
         if c.skipped(url) and url not in seed_urls:
             continue
         try:
-            if c.render == "always":
+            # "always" is about the commission's own site; a utility's or ERC Hub's pages are read as served
+            # (28-Dec: MSEDCL's petitions table holds 73 rows in its HTML; the rendered page shows 10)
+            if c.render == "always" and seed.source == "official":
                 resp = f.render(url)
             else:
                 resp = f.get(url, tls_fallback=c.tls_fallback, limit=15 * 2**20)
@@ -254,7 +256,7 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
         html = resp.text
         audit: dict = {}
         docs, pages = extract_links(html, resp.url, audit)
-        if c.render == "auto" and _looks_js_built(html, len(docs) + len(pages)):
+        if c.render == "auto" and seed.source == "official" and _looks_js_built(html, len(docs) + len(pages)):
             try:
                 resp = f.render(url)
                 rep.rendered += 1
