@@ -1,0 +1,20 @@
+{
+ "pages_ok": 40,
+ "pages_failed": 0,
+ "documents": 1160,
+ "errors": {},
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://www.tnerc.tn.gov.in/website/OtherOrder.aspx": {
+   "file": "79d800fa32.html",
+   "rows": 57,
+   "with_doc": 55
+  },
+  "https://www.tnerc.tn.gov.in/ViewLabs.aspx": {
+   "file": "5cd511d1b5.html",
+   "rows": 10,
+   "with_doc": 0
+  }
+ },
+ "seconds": 96
+}

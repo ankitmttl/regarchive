@@ -1,0 +1,17 @@
+{
+ "pages_ok": 12,
+ "pages_failed": 1,
+ "documents": 130,
+ "errors": {
+  "connect": 1
+ },
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://jercjkl.jk.gov.in/scheduleofhearing.html": {
+   "file": "84bfc7c6fa.html",
+   "rows": 6,
+   "with_doc": 5
+  }
+ },
+ "seconds": 100
+}

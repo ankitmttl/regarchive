@@ -1,0 +1,17 @@
+{
+ "pages_ok": 28,
+ "pages_failed": 12,
+ "documents": 1332,
+ "errors": {
+  "http_404": 12
+ },
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://tgerc.telangana.gov.in/commissionorders.php": {
+   "file": "597dd5460b.html",
+   "rows": 12,
+   "with_doc": 0
+  }
+ },
+ "seconds": 53
+}
