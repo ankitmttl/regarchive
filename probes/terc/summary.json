@@ -1,20 +1,9 @@
 {
- "pages_ok": 40,
+ "pages_ok": 30,
  "pages_failed": 0,
- "documents": 40,
+ "documents": 38,
  "errors": {},
  "seeds_failed": [],
- "gap_pages": {
-  "https://terc.tripura.gov.in/tariff-order": {
-   "file": "24e6691dcd.html",
-   "rows": 9,
-   "with_doc": 8
-  },
-  "https://terc.tripura.gov.in/state-advisory-committee-sac": {
-   "file": "d62a9e17bb.html",
-   "rows": 15,
-   "with_doc": 0
-  }
- },
- "seconds": 61
+ "gap_pages": {},
+ "seconds": 98
 }
