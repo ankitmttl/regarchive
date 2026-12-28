@@ -46,6 +46,9 @@ class Response:
 RENDER_COST = 3 * 2**20  # a rendered page through the proxy, with its images and scripts (estimate)
 
 
+DEAD_AFTER = 3  # consecutive connect timeouts before a host is skipped for the rest of the slice
+
+
 class Fetcher:
     def __init__(self, contact: str = "unset", delay: float = 1.5, timeout: float = 45,
                  max_bytes: int = 100 * 2**20, obey_robots: bool = True,
@@ -74,6 +77,7 @@ class Fetcher:
         # hosts that refused a connection (connect timeout, after urllib3's retries) this slice: fail fast after that.
         # 23-Dec: herc.gov.in spent ~13.5 min of the crawl on three seeds timing out, so 5 sites missed their crawl.
         self._dead: set[str] = set()
+        self._connect_fails: dict[str, int] = {}
         self._meta = threading.Lock()
         self.stats: Counter = Counter()  # "<host> <kind>" -> count
         self._renderer: Renderer | None = None
@@ -181,8 +185,8 @@ class Fetcher:
             self._note(host, "proxy_budget")
             raise FetchError("proxy_budget", "India proxy allowance for this month is used up")
         if host in self._dead:
-            self._note(host, "timeout")
-            raise FetchError("timeout", f"{host} could not be reached earlier in this slice")
+            self._note(host, "skipped_unreachable")
+            raise FetchError("host_unreachable", f"{host} refused connections repeatedly earlier in this slice")
         limit = limit or self.max_bytes
         lock = self._wait_turn(host)
         try:
@@ -208,6 +212,7 @@ class Fetcher:
                             self._note(host, kind)
                             raise FetchError(kind, url)
                         self._note(host, "ok" if verify else "ok_insecure_tls")
+                        self._connect_fails.pop(host, None)
                         return Response(r.url, r.status_code, r.headers.get("Content-Type", "").lower(),
                                         b"".join(chunks), insecure=not verify)
                 except requests.exceptions.SSLError as e:
@@ -221,8 +226,13 @@ class Fetcher:
                     raise FetchError("tls", str(e)[:200]) from e
             raise FetchError("tls", "unreachable")  # pragma: no cover
         except requests.exceptions.ConnectTimeout as e:
+            # one connect timeout used to mark the host dead for the whole slice: every later file of it then
+            # "timed out" without a request and spent an attempt (28-Dec: 515 OERC files failed this way after
+            # a single hiccup). Now it takes three in a row, and a success clears the count.
             with self._meta:
-                self._dead.add(host)
+                self._connect_fails[host] = self._connect_fails.get(host, 0) + 1
+                if self._connect_fails[host] >= DEAD_AFTER:
+                    self._dead.add(host)
             self._note(host, "timeout")
             raise FetchError("timeout", str(e)[:200]) from e
         except requests.exceptions.Timeout as e:

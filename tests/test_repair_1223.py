@@ -186,12 +186,19 @@ def test_unreachable_host_fails_fast(monkeypatch):
                 raise requests.exceptions.ConnectTimeout("Connection to herc.gov.in timed out")
             return _Resp(url)
     monkeypatch.setattr(f, "_session", lambda: S())
-    for u in ("https://herc.gov.in/CurrentYearOrders/1.aspx", "https://herc.gov.in/petition/1.aspx"):
+    # 28-Dec: the host is skipped after DEAD_AFTER connect timeouts in a row (was: after one), and the skip
+    # is a distinct kind that does not spend the file's attempt
+    from regscraper.fetch import DEAD_AFTER
+    urls = [f"https://herc.gov.in/p/{i}.aspx" for i in range(DEAD_AFTER + 1)]
+    for u in urls[:DEAD_AFTER]:
         with _pt.raises(FetchError) as e:
             f.get(u)
         assert e.value.kind == "timeout"
+    with _pt.raises(FetchError) as e:
+        f.get(urls[-1])
+    assert e.value.kind == "host_unreachable"
     assert f.get("https://cercind.gov.in/x.pdf").status == 200
-    assert calls == ["https://herc.gov.in/CurrentYearOrders/1.aspx", "https://cercind.gov.in/x.pdf"]
+    assert calls == urls[:DEAD_AFTER] + ["https://cercind.gov.in/x.pdf"]
 
 
 def test_read_timeout_does_not_mark_host_dead(monkeypatch):

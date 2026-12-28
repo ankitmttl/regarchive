@@ -33,3 +33,46 @@ def test_orders_are_downloaded_before_objection_letters():
     assert value_rank(order) == 0 and value_rank(rop) == 0  # "dailyorders" is still an order page
     assert value_rank(objection) == 3 and value_rank(other) == 2
     assert value_rank({"found_on": "https://x/petitions.php", "anchor": "Petition 5"}) == 1
+
+
+def test_one_connect_timeout_does_not_kill_the_host(monkeypatch):
+    """28-Dec: 515 OERC files 'timed out' without a request after one connect timeout marked the host dead."""
+    import requests
+
+    from regscraper import fetch as fm
+    f = fm.Fetcher(contact="t", delay=0, obey_robots=False)
+    calls = {"n": 0}
+
+    class Ok:
+        status_code, url, headers = 200, "https://h.gov.in/a.pdf", {"Content-Type": "application/pdf"}
+
+        def iter_content(self, n):
+            yield b"%PDF-1.4"
+
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+    def get(url, **k):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise requests.exceptions.ConnectTimeout("slow")
+        return Ok()
+    monkeypatch.setattr(f._session(), "get", get)
+    try:
+        f.get("https://h.gov.in/1.pdf", tls_fallback=False)
+    except fm.FetchError as e:
+        assert e.kind == "timeout"
+    assert f.get("https://h.gov.in/2.pdf", tls_fallback=False).body == b"%PDF-1.4"   # still tried
+    for i in range(fm.DEAD_AFTER):
+        calls["n"] = 0
+        try:
+            f.get(f"https://h.gov.in/x{i}.pdf", tls_fallback=False)
+        except fm.FetchError:
+            pass
+    try:
+        f.get("https://h.gov.in/y.pdf", tls_fallback=False)
+    except fm.FetchError as e:
+        assert e.kind == "host_unreachable"      # skipped without spending the file's attempt

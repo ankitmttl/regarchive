@@ -270,7 +270,7 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
     try:
         resp = f.get(rec["url"], tls_fallback=tls_fallback)
     except FetchError as e:
-        if e.kind == "proxy_budget":  # not the document's fault: try again when the allowance resets
+        if e.kind in ("proxy_budget", "host_unreachable"):  # not the document's fault: try again next slice
             rec["attempts"] -= 1
             return f"fetch:{e.kind}"
         rec.update(status=FAILED, error=e.kind, retryable=e.kind not in ("http_404", "http_410", "robots", "too_large"))
