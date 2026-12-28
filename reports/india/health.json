@@ -1,56 +1,46 @@
 {
- "run": "2026-12-28 06:14 UTC",
+ "run": "2026-12-28 07:11 UTC",
  "commissions": {
   "merc": {
    "mode": "shallow",
-   "pages_ok": 48,
-   "pages_failed": 1,
+   "pages_ok": 10,
+   "pages_failed": 2,
    "rendered": 0,
-   "found_this_run": 762,
-   "new": 762,
-   "processed": 30,
-   "ocr": 0,
-   "failed": 3,
+   "found_this_run": 330,
+   "new": 121,
+   "processed": 45,
+   "ocr": 1,
+   "failed": 2,
    "errors": {
-    "crash": 1,
-    "fetch:http_404": 1,
-    "fetch:too_large": 1
+    "fetch:too_large": 2
    },
    "archive": {
-    "done": 41,
-    "pending": 554,
-    "not_a_document": 173,
+    "done": 59,
+    "not_a_document": 778,
     "duplicate": 2,
-    "failed": 3
+    "failed": 2,
+    "pending": 56
    },
-   "queue": 555,
+   "queue": 56,
    "latest_order": "2026-12-21",
    "seeds_failed": [
-    "https://merc.gov.in (robots)"
+    "https://merc.gov.in (robots)",
+    "https://www.mahadiscom.in/en/petitions-filed-by-msedcl/ (http_404)"
    ],
    "flags": [
-    "all pages failed (robots\u00d71)",
-    "1 seed(s) failed",
+    "all pages failed (robots\u00d71, http_404\u00d71)",
+    "2 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
-    "listing shows 18 rows, 17 links captured",
     "listing shows 13 rows, 0 links captured"
    ],
    "quality": {
-    "with_date": 90,
-    "with_petition": 5,
+    "with_date": 100,
+    "with_petition": 63,
     "with_text": 100
    },
-   "lag_days_median": 98,
+   "lag_days_median": 7,
    "listing_gaps": [
-    {
-     "page": "https://www.mahadiscom.in/en/list-of-apios-pios-and-aa-under-right-to-information-act-2005/",
-     "expected": 18,
-     "found": 17,
-     "rows_without_link": [
-      "<tr> <td class=\"text-center\">18</td> <td>Information related to Vigilance and Security Section</td> <td><a aria-label=\"Open link of Information related to Vigilance and Security Section\" href=\"/en/information-related-to-vigilance-and-security-section-2/\" rel=\"noopener\" target=\"_blank\"><i class=\"fa-solid fa-arrow-up-right-from-square text-danger fs-5\"></i></a></td> </tr>"
-     ]
-    },
     {
      "page": "https://www.mahadiscom.in/en/important-links/",
      "expected": 13,
