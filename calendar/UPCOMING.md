@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2026-12-29 02:49 UTC · 181 events, 26 on your watchlist_
+_Updated 2026-12-29 11:31 UTC · 182 events, 27 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -19,6 +19,7 @@ _Updated 2026-12-29 02:49 UTC · 181 events, 26 on your watchlist_
 | 2027-01-18 |  | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796740184_bbd4bd7f3ea311881e52.pdf) |
 | 2027-01-18 | 11:30 | CSERC | CSERC public hearing | [source](https://cserc.gov.in/Welcome/news_list_download/./upload_news/08-12-2026_17967106371.pdf/2/463//) |
 | 2027-01-21 |  | CERC | CERC hearing 563/MP/2026 | [source](https://cercind.gov.in/2026/ROP/563-MP-2026_111126.pdf) |
+| 2027-01-21 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/43-GT-2018_241226.pdf) |
 | 2027-01-22 |  | MPERC | MPERC public hearing | [source](https://mperc.in/uploads/notice/f91a238133adc50b9277954554901095.pdf) |
 | 2027-01-22 |  | TGERC | TGERC public hearing | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGGENCO%20TrueUp%202025-26%20Revised%20Tariff%202027-28/Public%20Notice%20TGGENCO.pdf) |
 | 2027-01-25 |  | OERC | OERC comments due | [source](https://orierc.org/CuteSoft_Client/writereaddata/upload/TPNODL_OPEN_ACCESS_Pub_Notice_2027_28.PDF) |
@@ -37,25 +38,25 @@ _Updated 2026-12-29 02:49 UTC · 181 events, 26 on your watchlist_
 | 2026-12-29 |  | BERC | BERC hearing CASE 62/2026 | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-62_2026-DT-091226.pdf) |
 | 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-55-2026-DT-20112026.pdf) |
 | 2026-12-30 |  | BERC | BERC comments due | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-56-2026-DT-23112026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 60/2025 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2060%20of%202025.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 42/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2042%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 41/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2041%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 40/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2040%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 39/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2039%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 30/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2030%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 36/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2036%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 48/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2048%20of%202026.pdf) |
 | 2026-12-30 |  | TGERC | TGERC hearing OP 27/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2027%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 26/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2026%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 37/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2037%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing IA 4/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/R.%20P.%20SR.%20No.%2098%20of%202026%20in%20I.%20A.%20No.%204%20of%202026%20in%20O.%20P.%20No.%2024%20of%202020.pdf) |
 | 2026-12-30 |  | TGERC | TGERC hearing OP 25/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2025%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 24/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2024%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 23/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2023%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 26/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2026%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 38/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2038%20of%202026.pdf) |
 | 2026-12-30 |  | TGERC | TGERC hearing OP 22/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2022%20of%202026.pdf) |
 | 2026-12-30 |  | TGERC | TGERC hearing OP 17/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2017%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing IA 4/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/R.%20P.%20SR.%20No.%2098%20of%202026%20in%20I.%20A.%20No.%204%20of%202026%20in%20O.%20P.%20No.%2024%20of%202020.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 48/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2048%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 38/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2038%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 37/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2037%20of%202026.pdf) |
-| 2026-12-30 |  | TGERC | TGERC hearing OP 36/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2036%20of%202026.pdf) |
 | 2026-12-30 |  | TGERC | TGERC hearing OP 22/2020 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/O.%20P.%20No.%2022%20of%202020.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 24/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2024%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 39/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2039%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 41/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2041%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 60/2025 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2060%20of%202025.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 42/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2042%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 23/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2023%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 30/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2030%20of%202026.pdf) |
+| 2026-12-30 |  | TGERC | TGERC hearing OP 40/2026 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/O.%20P.%20No.%2040%20of%202026.pdf) |
 | 2026-12-31 |  | DERC | DERC hearing PETITION 48/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2048_2026_0.pdf) |
 | 2026-12-31 | 17:00 | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796806311_6298f37c5a2cf6e0e2f6.pdf) |
 | 2027-01-05 |  | BERC | BERC public hearing | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-54_2026_DT_19112026.pdf) |
@@ -191,6 +192,7 @@ _Updated 2026-12-29 02:49 UTC · 181 events, 26 on your watchlist_
 | 2027-01-21 |  | CERC | CERC hearing 534/MP/2026 | [source](https://cercind.gov.in/2026/ROP/534-MP-2026_201126.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 478/TT/2026 | [source](https://cercind.gov.in/2026/ROP/478-TT-2026_111126.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 563/MP/2026 | [source](https://cercind.gov.in/2026/ROP/563-MP-2026_111126.pdf) |
+| 2027-01-21 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/43-GT-2018_241226.pdf) |
 | 2027-01-21 | 10:30 | CERC | CERC hearing 115/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/115-MP-2026_171126.pdf) |
 | 2027-01-21 | 11:30 | BERC | BERC hearing CASE 49/2026 | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-49_2026-DT-10122026.pdf) |
 | 2027-01-22 |  | MPERC | MPERC public hearing | [source](https://mperc.in/uploads/notice/f91a238133adc50b9277954554901095.pdf) |

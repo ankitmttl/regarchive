@@ -1,5 +1,5 @@
 {
- "run": "2026-12-28 22:33 UTC",
+ "run": "2026-12-29 07:14 UTC",
  "commissions": {
   "aptel": {
    "mode": "shallow",
@@ -8,28 +8,28 @@
    "rendered": 0,
    "found_this_run": 40189,
    "new": 0,
-   "processed": 1997,
+   "processed": 1992,
    "ocr": 0,
-   "failed": 3,
+   "failed": 1,
    "errors": {
-    "fetch:http_404": 3
+    "fetch:http_404": 1
    },
    "archive": {
-    "done": 5931,
-    "duplicate": 354,
-    "pending": 34263,
-    "failed": 80
+    "done": 7923,
+    "duplicate": 361,
+    "pending": 32263,
+    "failed": 81
    },
-   "queue": 34263,
+   "queue": 32263,
    "latest_order": "2026-12-23",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 7133\u00d7"
+    "TLS fallback used 8434\u00d7"
    ],
    "quality": {
     "with_date": 99,
-    "with_petition": 91,
+    "with_petition": 93,
     "with_text": 100
    },
    "lag_days_median": 162,

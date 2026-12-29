@@ -1,0 +1,66 @@
+{
+ "run": "2026-12-29 07:14 UTC",
+ "commissions": {
+  "derc": {
+   "mode": "shallow",
+   "pages_ok": 80,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 1433,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 3294,
+    "duplicate": 255,
+    "skipped_old": 6,
+    "failed": 23,
+    "not_a_document": 74
+   },
+   "queue": 0,
+   "latest_order": "2026-12-24",
+   "seeds_failed": [],
+   "flags": [],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 56,
+    "with_text": 99
+   },
+   "lag_days_median": 160,
+   "listing_gaps": []
+  },
+  "jserc": {
+   "mode": "shallow",
+   "pages_ok": 64,
+   "pages_failed": 16,
+   "rendered": 0,
+   "found_this_run": 3597,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 2478,
+    "duplicate": 763,
+    "failed": 265,
+    "not_a_document": 88
+   },
+   "queue": 0,
+   "latest_order": "2026-12-14",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 78,
+    "with_text": 99
+   },
+   "lag_days_median": 148,
+   "listing_gaps": []
+  }
+ }
+}

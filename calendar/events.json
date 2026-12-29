@@ -8641,18 +8641,6 @@
  },
  {
   "date": "2026-11-11",
-  "title": "CERC hearing 217/TT/2026: PGCIL Petition for determination of transmission tariff for 2024-29 tariff block from DOCO to 31.3.2029 for Asset-1 1 no",
-  "commission": "cerc",
-  "kind": "hearing",
-  "time": "10:30",
-  "petition": "217/TT/2026",
-  "detail": "PGCIL Petition for determination of transmission tariff for 2024-29 tariff block from DOCO to 31.3.2029 for Asset-1 1 no. 25 MVAr, 220 kV Bus Reactor along with associated bay at Alusteng Sub- station (JKPTCL) & Asset-2 - Laying of cable (800 sq. mm XLPE power cable) between Minamarg and Zojila Top section of Alusteng Drass 220 kV section & 02 nos. 220 kV, 25 MVAR Bus Reactors along with associate",
-  "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
-  "doc_id": "da00f6372878f5af",
-  "seen_at": "2026-05-28"
- },
- {
-  "date": "2026-11-11",
   "title": "CERC hearing 365/TT/2026: PGCIL Petition for determination of tariff for splitting of 400 kV Bus-I & II at 765/400/220 kV Indore S/s into two sect",
   "commission": "cerc",
   "kind": "hearing",
@@ -8671,18 +8659,6 @@
   "time": "10:30",
   "petition": "361/TT/2026",
   "detail": "PGCIL Petition for determination of tariff for One No. 400 kV Line bay at 765/400/220kV Indore (PG) S/s under Implementation of 400kV Line bay at 765/400/220kV Indore (PG) S/s in MP for RE Interconnection.",
-  "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
-  "doc_id": "da00f6372878f5af",
-  "seen_at": "2026-05-28"
- },
- {
-  "date": "2026-11-11",
-  "title": "CERC hearing 87/TT/2019: PGCIL Petition for determination of transmission tariff from DOCO to 31.3.2019 for Asset-1: 1 no. 500MVA 400/220kV Trans",
-  "commission": "cerc",
-  "kind": "hearing",
-  "time": "10:30",
-  "petition": "87/TT/2019",
-  "detail": "PGCIL Petition for determination of transmission tariff from DOCO to 31.3.2019 for Asset-1: 1 no. 500MVA 400/220kV Transformer along with associated bays at NP Kunta Sub-Station, Asset- 2: 02 nos 220kV Line bays (Bay No 210 & 212) at NP Kunta sub-station and Asset-3: 02 nos 220kV Line bays (Bay No 209 & 211) at NP Kunta sub- station under Transmission System for Ultra Mega Solar Park in Anantpur D",
   "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
   "doc_id": "da00f6372878f5af",
   "seen_at": "2026-05-28"
@@ -13093,6 +13069,18 @@
  },
  {
   "date": "2026-12-17",
+  "title": "CERC hearing 217/TT/2026",
+  "commission": "cerc",
+  "kind": "hearing",
+  "time": null,
+  "petition": "217/TT/2026",
+  "detail": "in two weeks, with a copy to the Petitioner, who may file its rejoinder, within two weeks, thereafter. 4. The matter will be listed for further hearing on 17.12.2026. By order",
+  "source": "https://cercind.gov.in/2026/ROP/217-TT-2026_111126.pdf",
+  "doc_id": "418df4a302ec896b",
+  "seen_at": "2026-11-11"
+ },
+ {
+  "date": "2026-12-17",
   "title": "CERC hearing 90/TT/2026",
   "commission": "cerc",
   "kind": "hearing",
@@ -16969,6 +16957,18 @@
  },
  {
   "date": "2027-01-21",
+  "title": "CERC comments due",
+  "commission": "cerc",
+  "kind": "deadline",
+  "time": null,
+  "petition": "43/GT/2018",
+  "detail": "with their written submissions, after serving a copy on the Respondents, on or before 7.1.2027. The Respondents shall file their response thereto, on or before 21.1.2027, after serving a copy on the Petitioner. 5. The Petition shall b",
+  "source": "https://cercind.gov.in/2026/ROP/43-GT-2018_241226.pdf",
+  "doc_id": "3bd56f51e87206c3",
+  "seen_at": "2026-12-24"
+ },
+ {
+  "date": "2027-01-21",
   "title": "CERC hearing 487/TT/2026",
   "commission": "cerc",
   "kind": "hearing",
@@ -18273,6 +18273,18 @@
   "detail": "ith a copy to the Petitioner, who may file their rejoinder, if any, within two weeks, thereafter. 5. The matter will be listed for the hearing on 23.2.2027. By o",
   "source": "https://cercind.gov.in/2026/ROP/95-TT-2026_171226.pdf",
   "doc_id": "f5c28bf44d3c0169",
+  "seen_at": "2026-12-17"
+ },
+ {
+  "date": "2027-02-23",
+  "title": "CERC hearing 87/TT/2019",
+  "commission": "cerc",
+  "kind": "hearing",
+  "time": null,
+  "petition": "87/TT/2019",
+  "detail": "with an advance copy to the Petitioner, who may file its rejoinder, if any, within fifteen days thereafter. 6. The Petition will be listed for hearing on 23.2.2027. By order of t",
+  "source": "https://cercind.gov.in/2026/ROP/87-TT-2019_171226.pdf",
+  "doc_id": "a87127ad0d971168",
   "seen_at": "2026-12-17"
  },
  {
