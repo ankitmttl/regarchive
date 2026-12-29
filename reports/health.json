@@ -1,20 +1,81 @@
 {
  "commissions": {
+  "aerc": {
+   "archive": {
+    "done": 182,
+    "duplicate": 11,
+    "failed": 1,
+    "pending": 858,
+    "skipped_old": 1
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 7\u00d7"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": 194,
+   "latest_order": "2026-12-17",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 2,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 5,
+   "quality": {
+    "with_date": 93,
+    "with_petition": 53,
+    "with_text": 98
+   },
+   "queue": 858,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "aperc": {
+   "archive": {
+    "done": 510,
+    "duplicate": 42,
+    "failed": 1,
+    "not_a_document": 9,
+    "pending": 2021,
+    "skipped_old": 12
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": 245,
+   "latest_order": "2026-12-16",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 3,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 28,
+   "quality": {
+    "with_date": 90,
+    "with_petition": 37,
+    "with_text": 90
+   },
+   "queue": 2021,
+   "rendered": 0,
+   "seeds_failed": []
+  },
   "apserc": {
    "archive": {
-    "done": 362,
-    "duplicate": 6,
-    "failed": 13,
-    "pending": 107,
+    "done": 457,
+    "duplicate": 11,
+    "failed": 20,
     "skipped_old": 2
    },
-   "errors": {
-    "crash": 1,
-    "fetch:http_404": 12
-   },
-   "failed": 13,
+   "errors": {},
+   "failed": 0,
    "flags": [
-    "listing shows 11 rows, 0 links captured",
     "listing shows 12 rows, 0 links captured"
    ],
    "found_this_run": 490,
@@ -22,72 +83,61 @@
    "latest_order": "2026-11-11",
    "listing_gaps": [
     {
-     "expected": 11,
-     "found": 0,
-     "page": "https://apserc.nic.in/sac.html",
-     "rows_without_link": [
-      "<tr> <td>1</td> <td>Chairperson, APSERC</td> <td>Chairperson (Ex-Officio)</td> </tr>",
-      "<tr> <td>2</td> <td>Member (Law), APSERC</td> <td>Member (Ex-Officio)</td> </tr>",
-      "<tr> <td>3</td> <td>Secretary (Legal Metrology &amp; Consumer Affairs, Food &amp; Civil Supplies), Government of Arunachal Pradesh</td> <td>Member (Ex-Officio)</td> </tr>"
-     ]
-    },
-    {
      "expected": 12,
      "found": 0,
+     "missed": 1,
      "page": "https://apserc.nic.in/important_link.html",
      "rows_without_link": [
-      "<tr> <td>1</td> <td><a class=\"clr\" href=\"http://www.forumofregulators.gov.in/\">Forum of Regulators(FOR)</a></td> </tr>",
-      "<tr> <td>2</td> <td><a class=\"clr\" href=\"http://www.cercind.gov.in/serc.html\">State Electricity Regulatory Commissions - Links</a></td> </tr>",
-      "<tr> <td>3</td> <td><a class=\"clr\" href=\"http://mnre.gov.in/\">Ministry of New and Renewable Energy</a></td> </tr>"
+      "<tr> <td>10</td> <td><a class=\"clr\" data-target=\"#myModal2\" data-toggle=\"modal\" href=\"#\">Utilities In The State</a></td> </tr>"
      ]
     }
    ],
    "mode": "shallow",
-   "new": 5,
-   "ocr": 111,
+   "new": 0,
+   "ocr": 0,
    "pages_failed": 0,
    "pages_ok": 72,
-   "processed": 355,
+   "processed": 0,
    "quality": {
-    "with_date": 95,
-    "with_petition": 12,
-    "with_text": 96
+    "with_date": 89,
+    "with_petition": 10,
+    "with_text": 97
    },
-   "queue": 108,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },
   "aptel": {
    "archive": {
-    "done": 3934,
+    "done": 5931,
     "duplicate": 354,
-    "failed": 77,
-    "pending": 36263
+    "failed": 80,
+    "pending": 34263
    },
    "errors": {
-    "fetch:http_404": 30
+    "fetch:http_404": 3
    },
-   "failed": 30,
+   "failed": 3,
    "flags": [
     "seeds unverified",
-    "TLS fallback used 5259\u00d7"
+    "TLS fallback used 7133\u00d7"
    ],
-   "found_this_run": 40204,
+   "found_this_run": 40189,
    "lag_days_median": 162,
    "latest_order": "2026-12-23",
    "listing_gaps": [],
    "mode": "shallow",
-   "new": 7466,
-   "ocr": 9,
-   "pages_failed": 4,
-   "pages_ok": 76,
-   "processed": 1960,
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 6,
+   "pages_ok": 74,
+   "processed": 1997,
    "quality": {
     "with_date": 99,
-    "with_petition": 87,
+    "with_petition": 91,
     "with_text": 100
    },
-   "queue": 36263,
+   "queue": 34263,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -129,33 +179,31 @@
   },
   "cerc": {
    "archive": {
-    "done": 8859,
-    "duplicate": 18,
-    "failed": 371,
-    "pending": 20164,
+    "done": 10857,
+    "duplicate": 20,
+    "failed": 173,
+    "pending": 18378,
     "skipped_old": 219
    },
-   "errors": {
-    "fetch:timeout": 343
-   },
-   "failed": 343,
+   "errors": {},
+   "failed": 0,
    "flags": [],
-   "found_this_run": 24730,
+   "found_this_run": 24746,
    "lag_days_median": 188,
    "latest_order": "2026-12-28",
    "listing_gaps": [],
    "mode": "shallow",
-   "new": 3,
-   "ocr": 73,
+   "new": 16,
+   "ocr": 9,
    "pages_failed": 25,
    "pages_ok": 55,
-   "processed": 1655,
+   "processed": 1998,
    "quality": {
-    "with_date": 97,
-    "with_petition": 83,
+    "with_date": 98,
+    "with_petition": 85,
     "with_text": 100
    },
-   "queue": 20507,
+   "queue": 18523,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -418,221 +466,63 @@
   },
   "gerc": {
    "archive": {
-    "done": 724,
-    "duplicate": 47,
+    "done": 1366,
+    "duplicate": 66,
     "not_a_document": 80,
-    "pending": 660,
     "skipped_old": 32
    },
    "errors": {},
    "failed": 0,
    "flags": [
-    "listing shows 15 rows, 0 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 18 rows, 0 links captured",
-    "listing shows 13 rows, 0 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "listing shows 10 rows, 9 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "listing shows 10 rows, 8 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "listing shows 10 rows, 0 links captured",
-    "TLS fallback used 1027\u00d7"
+    "TLS fallback used 481\u00d7"
    ],
-   "found_this_run": 1546,
-   "lag_days_median": 141,
+   "found_this_run": 1047,
+   "lag_days_median": 157,
    "latest_order": "2026-12-29",
-   "listing_gaps": [
-    {
-     "expected": 15,
-     "found": 0,
-     "page": "https://gercin.org/news-category",
-     "rows_without_link": [
-      "<tr> <td class=\"text-center\" data-label=\"#\"> 1 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6IldzbTg1VTd0aEVBS2YzREY3UkdoMFE9PSIsInZhbHVlIjoicFhsOFJHVFVESCsrSFREbkZIbTRTQT09IiwibWFjIjoiYzUxZGU4MTE2YzNjZjE1ZjY1NjFhMDM3Mjg5MzZmMDZiN2I1MTU5YzI0YjlmM2NlYjdlZjQwOGMxODVjYjEwNCIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"MGVCL \u2013 2785/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> MGV",
-      "<tr> <td class=\"text-center\" data-label=\"#\"> 2 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6IlU2RTZsUmk4ei96SWhHcDdPcVpiYWc9PSIsInZhbHVlIjoicG9ucWt3VlI1WHN5QmtPb0ZpUFNadz09IiwibWFjIjoiNmFiYjYzNTE2ZTJhYjBkOTM0YTVmYWY5ZGRlM2ZiNDkxMGQwODc2MTg1YzVjMTEzMzBmZmMxOGMzZjc1NDlmMCIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"DGVCL \u2013 2787/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> DGV",
-      "<tr> <td class=\"text-center\" data-label=\"#\"> 3 </td> <td data-label=\"Category Title\"> <a class=\"category-title-link\" href=\"https://gercin.org/category/eyJpdiI6IjJYZzdZaFdLUnB2c3RCYmE3dERndkE9PSIsInZhbHVlIjoiZm1NSXFkdVQrNzNHK0cxSjRiNWM0UT09IiwibWFjIjoiZGQ4MTg4MGYyNzRlZGExOGNjNDU2NGExZTUwNDRkNGZmMTNlODI5OTcxNmE4Yjg0ZDNhYjNiZjZiMzUzZjdmNyIsInRhZyI6IiJ9\"> <span class=\"category-title-text\" data-bs-placement=\"top\" data-bs-toggle=\"tooltip\" title=\"UGVCL \u2013 2784/2026 \u2013 Petition for Truing up of FY 2025-26 &amp; Determination of Revised Aggregate Revenue Requirement (ARR) and Tariff for FY 2027-28.\"> UGV"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_member",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">1</td> <td data-label=\"Name\">Chairman</td> <td data-label=\"Designation\">Chairman</td> <td data-label=\"Office Address\">Gujarat Electricity Regulatory Commission,6th Floor, GIFT ONE,Road 5C, Zone 5,GIFT City,Gandhinagar.</td> <td data-label=\"Contact Number\">91 \u2013 79 \u2013 23602011</td> <td data-label=\"Email\">chairman@gercin.org</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">2</td> <td data-label=\"Name\">Member</td> <td data-label=\"Designation\">Member</td> <td data-label=\"Office Address\">Gujarat Electricity Regulatory Commission,6th Floor, GIFT ONE,Road 5C, Zone 5,GIFT City,Gandhinagar.</td> <td data-label=\"Contact Number\">91 \u2013 79 \u2013 23602013</td> <td data-label=\"Email\">member@gercin.org</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">3</td> <td data-label=\"Name\">Member</td> <td data-label=\"Designation\">Member</td> <td data-label=\"Office Address\">Gujarat Electricity Regulatory Commission,6th Floor, GIFT ONE,Road 5C, Zone 5,GIFT City,Gandhinagar.</td> <td data-label=\"Contact Number\">91 \u2013 79 \u2013 23602015</td> <td data-label=\"Email\">member.t@gercin.org</td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_agenda",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">4</td> <td data-label=\"Agenda Title\">20th Meeting of the Co-ordination Forum</td> <td data-label=\"Date\"> 11-07-2018 </td> <td class=\"text-center\" data-label=\"Download\"> \u2014 </td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">9</td> <td data-label=\"Agenda Title\">15th Meeting of State Co-ordination Forum</td> <td data-label=\"Date\"> 06-08-2014 </td> <td class=\"text-center\" data-label=\"Download\"> \u2014 </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/supply_code_review_panel",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">1</td> <td data-label=\"Name\">Dr. A.B. Rathod</td> <td data-label=\"Designation\">Chief Engineer (STU) GETCO</td> <td data-label=\"Designation in Panel\">Chairperson</td> <td data-label=\"Communication Address\">Gujarat Energy Transmission Corporation Limited, Sardar Patel Vidyut Bhavan, 5th Floor, Race Course, Vadodara \u2013 390 007. E-mail: celd@gebmail.com; serc.getco@gebmail.com Mobile: 99252 18526</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">2</td> <td data-label=\"Name\">Shri R.G. Nagariya</td> <td data-label=\"Designation\">Chief Engineer (Project), MGVCL</td> <td data-label=\"Designation in Panel\">Member \u2013 Secretary</td> <td data-label=\"Communication Address\">Madhya Gujarat Vij Company Limited, 5th Floor, Sardar Patel Vidyut Bhavan, Race Course, Vadodara \u2013 390 007. E-mail: ceproj.mgvcl@gebmail.com Mobile: 98796 18463</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">3</td> <td data-label=\"Name\">Shri S.P. Chauhan</td> <td data-label=\"Designation\">Addl. Chief Engineer (O&amp;M), DGVCL</td> <td data-label=\"Designation in Panel\">Member</td> <td data-label=\"Communication Address\">Dakshin Gujarat Vij Company Ltd., \u2018Urja Sadan\u2019, Nana Varachha Road, Kapodara Char Rasta, Surat \u2013 395006. E-mail: aceom.dgvcl@gebmail.com Mobile: 63599 76199</td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/distribution_code_review_panel",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">1</td> <td data-label=\"Name\">GETCO</td> <td data-label=\"Represented By\">Dr. A. J. Chavda</td> <td data-label=\"Designation in Organization\">Chief Engineer, (R &amp; C)</td> <td data-label=\"Designation in Panel\">Chairperson</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">2</td> <td data-label=\"Name\">UGVCL</td> <td data-label=\"Represented By\">Shri J. R. Chaudhari</td> <td data-label=\"Designation in Organization\">Additional Chief Engineer (Technical &amp; Vigilance)</td> <td data-label=\"Designation in Panel\">Member Secretary</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">3</td> <td data-label=\"Name\">MGVCL</td> <td data-label=\"Represented By\">Shri S. S. Taviyad</td> <td data-label=\"Designation in Organization\">Additional Chief Engineer (SD &amp; P)</td> <td data-label=\"Designation in Panel\">Member</td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://gercin.org/orders/tariff_orders?page=31",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">301</td> <td data-label=\"Case No.\">Case No. 252/2003</td> <td data-label=\"Date\">25-06-2004</td> <td data-label=\"Order\">Fuel Price and Power Purchase Adjustment Charges (FPPPA)</td> <td class=\"text-center\" data-label=\"Download PDF\"> \u2014 </td> </tr>"
-     ]
-    },
-    {
-     "expected": 18,
-     "found": 0,
-     "page": "https://gercin.org/electricityact-2003",
-     "rows_without_link": [
-      "<tr><td data-label=\"Sr. No.\" data-scope=\"row\"><span>1</span></td><td class=\"text-center\" data-label=\"First\"><a href=\"https://gercin.org/rti_act_view.aspx?rtiact=4\"><span>Preliminary</span></a></td></tr>",
-      "<tr><td data-label=\"Sr. No.\" data-scope=\"row\"><span>2</span></td><td class=\"text-center\" data-label=\"First\"><a href=\"https://gercin.org/rti_act_view.aspx?rtiact=4\"><span>National Electricity Policy and Plan</span></a></td></tr>",
-      "<tr><td data-label=\"Sr. No.\" data-scope=\"row\"><span>3</span></td><td class=\"text-center\" data-label=\"First\"><a href=\"https://gercin.org/rti_act_view.aspx?rtiact=4\"><span>Generation Of Electricity</span></a></td></tr>"
-     ]
-    },
-    {
-     "expected": 13,
-     "found": 0,
-     "page": "https://gercin.org/gujaratact_2003",
-     "rows_without_link": [
-      "<tr><td data-label=\"Sr. No.\" data-scope=\"row\"><span>1</span></td><td class=\"text-center\" data-label=\"First\"><a href=\"https://gercin.org/rti_act_view.aspx?rtiact=4\"><span>Preliminary</span></a></td></tr>",
-      "<tr><td data-label=\"Sr. No.\" data-scope=\"row\"><span>2</span></td><td class=\"text-center\" data-label=\"First\"><a href=\"https://gercin.org/rti_act_view.aspx?rtiact=4\"><span>Establishment and constitution of commission</span></a></td></tr>",
-      "<tr><td data-label=\"Sr. No.\" data-scope=\"row\"><span>3</span></td><td class=\"text-center\" data-label=\"First\"><a href=\"https://gercin.org/rti_act_view.aspx?rtiact=4\"><span>Functions And Powers of Commission</span></a></td></tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://gercin.org/orders/other_orders?page=5",
-     "rows_without_link": [
-      "<tr> <td class=\"text-center\" data-label=\"Sr. No.\">48</td> <td data-label=\"Case No.\">4/2007</td> <td data-label=\"Date\">20-12-2007</td> <td data-label=\"Order\">Adoption of tariff for the supply of electricity on long term basis obtained under Bid specification No 01/LTPP/2006, 02/LTPP/2006 and 03/LTPP/2006.</td> <td class=\"text-center\" data-label=\"Download PDF\"> \u2014 </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://gercin.org/regulations/draft_regulations?page=4",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr.No.\" rowspan=\"2\"> 39 </td> <td data-label=\"Regulations\"> <strong> Draft GERC (MYT) (First Amendment) Regulations, 2016 </strong> </td> <td data-label=\"Date\" style=\"white-space: nowrap;\"> 30-08-2016 </td> <td data-label=\"Notification\"> </td> <td class=\"text-center\" data-label=\"Download (English)\"> \u2014 </td> <td class=\"text-center\" data-label=\"Download (Gujarati)\"> \u2014 </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://gercin.org/regulatory_affairs/cgrf_meeting/cgrf_agenda?page=2",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">14</td> <td data-label=\"Agenda Title\">13th Meeting of Consumer Grievances Redressal Forum</td> <td data-label=\"Date\"> 20-12-2012 </td> <td class=\"text-center\" data-label=\"Download\"> \u2014 </td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">15</td> <td data-label=\"Agenda Title\">AGENDA FOR THE 12TH MEETING OF CONSUMER GRIEVANCES REDRESSAL FORUMS</td> <td data-label=\"Date\"> 04-08-2012 </td> <td class=\"text-center\" data-label=\"Download\"> \u2014 </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_member?page=2",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">11</td> <td data-label=\"Name\">Managing Director</td> <td data-label=\"Designation\">Managing Director</td> <td data-label=\"Office Address\">Madhya Gujarat Vij Company Ltd. Sardar Patel Vidyut Bhavan, Race Course, Vadodara.</td> <td data-label=\"Contact Number\">0265 -2356824</td> <td data-label=\"Email\">md.mgvcl@gebmail.com</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">12</td> <td data-label=\"Name\">Chairman</td> <td data-label=\"Designation\">Chairman</td> <td data-label=\"Office Address\">Dakshin Gujarat Vij Company Ltd. Kapodara Char Rasta, Varachha Road, Surat.</td> <td data-label=\"Contact Number\">0265 -2339148</td> <td data-label=\"Email\">da.guvnl@gebmail.com</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">13</td> <td data-label=\"Name\">Managing Director</td> <td data-label=\"Designation\">Managing Director</td> <td data-label=\"Office Address\">Dakshin Gujarat Vij Company Ltd. Kapodara Char Rasta, Varachha Road, Surat.</td> <td data-label=\"Contact Number\">0261 -2506102</td> <td data-label=\"Email\">md.dgvcl@gebmail.com</td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 9,
-     "page": "https://gercin.org/regulatory_affairs/state_advisory_committee_meeting/sacm_agenda?page=2",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">15</td> <td data-label=\"Agenda Title\">14th Meeting of the State Advisory Committee</td> <td data-label=\"Date\"> 26-11-2011 </td> <td class=\"text-center\" data-label=\"Download\"> \u2014 </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/supply_code_review_panel?page=2",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">11</td> <td data-label=\"Name\">Shri Anil Rabadia</td> <td data-label=\"Designation\">Dy. General Manager, MPSEZ Utilities Ltd. (MUL)</td> <td data-label=\"Designation in Panel\">Member</td> <td data-label=\"Communication Address\">MPSEZ Utilities Ltd., 2ndFloor, Adani House, Adani Ports and Special economic Zone Ltd. (APSEZL), Navinal Island, Nr. Dhrub, Mundra,Kutch \u2013 370421. E-mail: anilb.rabadia@adani.com Mobile:96876 60309</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">12</td> <td data-label=\"Name\">Shri D.K. Hazra</td> <td data-label=\"Designation\">Executive Engineer (Electrical), Deendayal Port Authority (DPA)</td> <td data-label=\"Designation in Panel\">Member</td> <td data-label=\"Communication Address\">Deendayal Port Authority, Office of the Executive Engineer, Nirman Building, Ground Floor, New Kandla, Kutch \u2013 370210. E-mail: electricalkandla@gmail.com Mobile: 98252 27048</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">13</td> <td data-label=\"Name\">Shri Jalpesh Panchal</td> <td data-label=\"Designation\">Sr. Manager (Technical), AspenPark Infra Vadodara Private Limited (AIVPL)</td> <td data-label=\"Designation in Panel\">Member</td> <td data-label=\"Communication Address\">AspenPark Infra Vadodara Private Ltd., Survey No. 33 (Old Survey No. 26), Village Pipaliya, Taluka: Waghodia, Dist. \u2013 Vadodara \u2013 391 760. E-mail: jalpesh@aspensez.com Mobile: 97148 77447</td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_member?page=1",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">1</td> <td data-label=\"Name\">Chairman</td> <td data-label=\"Designation\">Chairman</td> <td data-label=\"Office Address\">Gujarat Electricity Regulatory Commission,6th Floor, GIFT ONE,Road 5C, Zone 5,GIFT City,Gandhinagar.</td> <td data-label=\"Contact Number\">91 \u2013 79 \u2013 23602011</td> <td data-label=\"Email\">chairman@gercin.org</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">2</td> <td data-label=\"Name\">Member</td> <td data-label=\"Designation\">Member</td> <td data-label=\"Office Address\">Gujarat Electricity Regulatory Commission,6th Floor, GIFT ONE,Road 5C, Zone 5,GIFT City,Gandhinagar.</td> <td data-label=\"Contact Number\">91 \u2013 79 \u2013 23602013</td> <td data-label=\"Email\">member@gercin.org</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">3</td> <td data-label=\"Name\">Member</td> <td data-label=\"Designation\">Member</td> <td data-label=\"Office Address\">Gujarat Electricity Regulatory Commission,6th Floor, GIFT ONE,Road 5C, Zone 5,GIFT City,Gandhinagar.</td> <td data-label=\"Contact Number\">91 \u2013 79 \u2013 23602015</td> <td data-label=\"Email\">member.t@gercin.org</td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 8,
-     "page": "https://gercin.org/regulatory_affairs/state_co-ordination_forum_meeting/scfm_agenda?page=1",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">4</td> <td data-label=\"Agenda Title\">20th Meeting of the Co-ordination Forum</td> <td data-label=\"Date\"> 11-07-2018 </td> <td class=\"text-center\" data-label=\"Download\"> \u2014 </td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">9</td> <td data-label=\"Agenda Title\">15th Meeting of State Co-ordination Forum</td> <td data-label=\"Date\"> 06-08-2014 </td> <td class=\"text-center\" data-label=\"Download\"> \u2014 </td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/supply_code_review_panel?page=1",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">1</td> <td data-label=\"Name\">Dr. A.B. Rathod</td> <td data-label=\"Designation\">Chief Engineer (STU) GETCO</td> <td data-label=\"Designation in Panel\">Chairperson</td> <td data-label=\"Communication Address\">Gujarat Energy Transmission Corporation Limited, Sardar Patel Vidyut Bhavan, 5th Floor, Race Course, Vadodara \u2013 390 007. E-mail: celd@gebmail.com; serc.getco@gebmail.com Mobile: 99252 18526</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">2</td> <td data-label=\"Name\">Shri R.G. Nagariya</td> <td data-label=\"Designation\">Chief Engineer (Project), MGVCL</td> <td data-label=\"Designation in Panel\">Member \u2013 Secretary</td> <td data-label=\"Communication Address\">Madhya Gujarat Vij Company Limited, 5th Floor, Sardar Patel Vidyut Bhavan, Race Course, Vadodara \u2013 390 007. E-mail: ceproj.mgvcl@gebmail.com Mobile: 98796 18463</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">3</td> <td data-label=\"Name\">Shri S.P. Chauhan</td> <td data-label=\"Designation\">Addl. Chief Engineer (O&amp;M), DGVCL</td> <td data-label=\"Designation in Panel\">Member</td> <td data-label=\"Communication Address\">Dakshin Gujarat Vij Company Ltd., \u2018Urja Sadan\u2019, Nana Varachha Road, Kapodara Char Rasta, Surat \u2013 395006. E-mail: aceom.dgvcl@gebmail.com Mobile: 63599 76199</td> </tr>"
-     ]
-    },
-    {
-     "expected": 10,
-     "found": 0,
-     "page": "https://gercin.org/regulatory_affairs/distribution_code_review_panel?page=1",
-     "rows_without_link": [
-      "<tr> <td data-label=\"Sr. No.\">1</td> <td data-label=\"Name\">GETCO</td> <td data-label=\"Represented By\">Dr. A. J. Chavda</td> <td data-label=\"Designation in Organization\">Chief Engineer, (R &amp; C)</td> <td data-label=\"Designation in Panel\">Chairperson</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">2</td> <td data-label=\"Name\">UGVCL</td> <td data-label=\"Represented By\">Shri J. R. Chaudhari</td> <td data-label=\"Designation in Organization\">Additional Chief Engineer (Technical &amp; Vigilance)</td> <td data-label=\"Designation in Panel\">Member Secretary</td> </tr>",
-      "<tr> <td data-label=\"Sr. No.\">3</td> <td data-label=\"Name\">MGVCL</td> <td data-label=\"Represented By\">Shri S. S. Taviyad</td> <td data-label=\"Designation in Organization\">Additional Chief Engineer (SD &amp; P)</td> <td data-label=\"Designation in Panel\">Member</td> </tr>"
-     ]
-    }
-   ],
-   "mode": "deep",
-   "new": 1132,
-   "ocr": 10,
+   "listing_gaps": [],
+   "mode": "shallow",
+   "new": 1,
+   "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 220,
-   "processed": 644,
+   "pages_ok": 80,
+   "processed": 1,
+   "quality": {
+    "with_date": 93,
+    "with_petition": 47,
+    "with_text": 99
+   },
+   "queue": 0,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "herc": {
+   "archive": {
+    "done": 24,
+    "duplicate": 3,
+    "not_a_document": 45,
+    "pending": 28
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": null,
+   "latest_order": "2023-01-30",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 0,
    "quality": {
     "with_date": 100,
-    "with_petition": 52,
-    "with_text": 98
+    "with_petition": 25,
+    "with_text": 100
    },
-   "queue": 660,
+   "queue": 28,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -717,30 +607,33 @@
    "seeds_failed": []
   },
   "jercjk": {
-   "archive": {},
+   "archive": {
+    "done": 11,
+    "pending": 62
+   },
    "errors": {},
    "failed": 0,
    "flags": [
-    "2 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 0,
-   "lag_days_median": null,
-   "latest_order": null,
+   "found_this_run": 73,
+   "lag_days_median": 361,
+   "latest_order": "2026-08-17",
    "listing_gaps": [],
-   "mode": "skipped_down",
-   "new": 0,
-   "ocr": 0,
+   "mode": "shallow",
+   "new": 73,
+   "ocr": 2,
    "pages_failed": 0,
-   "pages_ok": 1,
-   "processed": 0,
-   "quality": {},
-   "queue": 0,
-   "rendered": 0,
-   "seeds_failed": [
-    "https://jercjkl.jk.gov.in/notifications.html (site_down)",
-    "https://jercjkl.jk.gov.in (site_down)"
-   ]
+   "pages_ok": 6,
+   "processed": 11,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 36,
+    "with_text": 100
+   },
+   "queue": 62,
+   "rendered": 1,
+   "seeds_failed": []
   },
   "jercmm": {
    "archive": {
@@ -750,24 +643,12 @@
    "errors": {},
    "failed": 0,
    "flags": [
-    "seeds unverified",
-    "listing shows 47 rows, 0 links captured"
+    "seeds unverified"
    ],
    "found_this_run": 94,
    "lag_days_median": 217,
    "latest_order": "2026-12-18",
-   "listing_gaps": [
-    {
-     "expected": 47,
-     "found": 0,
-     "page": "https://mnerc.mn.gov.in/consumer-grievance-redressal-forum-cgrf/",
-     "rows_without_link": [
-      "<tr class=\"row-3\"> <td class=\"column-1\">1</td><td class=\"column-2\">CSD-I</td><td class=\"column-3\">JE (Electrical) in the Sub-division</td><td class=\"column-4\">Areas covered by the respective sub-division</td> </tr>",
-      "<tr class=\"row-4\"> <td class=\"column-1\">2</td><td class=\"column-2\">CSD-II</td><td class=\"column-3\">JE (Electrical) in the Sub-division</td><td class=\"column-4\">Areas covered by the respective sub-division</td> </tr>",
-      "<tr class=\"row-5\"> <td class=\"column-1\">3</td><td class=\"column-2\">KSD-I</td><td class=\"column-3\">JE (Electrical) in the Sub-division</td><td class=\"column-4\">Areas covered by the respective sub-division</td> </tr>"
-     ]
-    }
-   ],
+   "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
    "ocr": 0,
@@ -882,6 +763,39 @@
    "rendered": 0,
    "seeds_failed": []
   },
+  "kerc": {
+   "archive": {
+    "done": 138,
+    "failed": 1,
+    "not_a_document": 45,
+    "pending": 2922,
+    "skipped_old": 15
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 7\u00d7"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": 213,
+   "latest_order": "2026-12-01",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 2,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 5,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 24,
+    "with_text": 100
+   },
+   "queue": 2922,
+   "rendered": 0,
+   "seeds_failed": []
+  },
   "kserc": {
    "archive": {
     "done": 1190,
@@ -937,31 +851,40 @@
   },
   "merc": {
    "archive": {
-    "done": 7
+    "done": 109,
+    "duplicate": 2,
+    "failed": 2,
+    "not_a_document": 794
    },
    "errors": {},
    "failed": 0,
    "flags": [
+    "all pages failed (robots\u00d71, http_404\u00d71)",
+    "2 seed(s) failed",
+    "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 330,
    "lag_days_median": 7,
    "latest_order": "2026-12-21",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 2,
+   "pages_ok": 10,
    "processed": 0,
    "quality": {
     "with_date": 100,
-    "with_petition": 0,
+    "with_petition": 70,
     "with_text": 100
    },
    "queue": 0,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://merc.gov.in (robots)",
+    "https://www.mahadiscom.in/en/petitions-filed-by-msedcl/ (http_404)"
+   ]
   },
   "mperc": {
    "archive": {
@@ -1198,28 +1121,16 @@
     "skipped_old": 2
    },
    "errors": {
-    "fetch:timeout": 512
+    "fetch:host_unreachable": 511
    },
-   "failed": 512,
+   "failed": 511,
    "flags": [
-    "seeds unverified",
-    "listing shows 15 rows, 12 links captured"
+    "seeds unverified"
    ],
    "found_this_run": 1231,
    "lag_days_median": 268,
    "latest_order": "2026-12-15",
-   "listing_gaps": [
-    {
-     "expected": 15,
-     "found": 12,
-     "page": "https://orierc.org/ProceduralRegulations.aspx",
-     "rows_without_link": [
-      "<tr> <td>10.</td> <td>Regulation for imposing fines and charge for non-compliance or isolation on part of generating companies, licensees, or other persons</td> <td><a href=\"http://www.orierc.org/Orders/regulations/fines.htm\" target=\"_blank\">Download</a></td> </tr>",
-      "<tr> <td>13.</td> <td>Commission's Grievance Handling Procedure</td> <td><a href=\"http://www.orierc.org/Orders/procedures/grievance.htm\" target=\"_blank\">Download</a></td> </tr>",
-      "<tr> <td>15.</td> <td>OERC (Method of Recruitment and Conditions of service of Officers and Staff) Regulations, 1997</td> <td><a href=\"http://www.orierc.org/Orders/regulations/service.htm\" target=\"_blank\">Download</a></td> </tr>"
-     ]
-    }
-   ],
+   "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
    "ocr": 0,
@@ -1235,48 +1146,208 @@
    "rendered": 0,
    "seeds_failed": []
   },
-  "sserc": {
+  "pserc": {
    "archive": {
-    "duplicate": 43,
-    "failed": 4,
-    "pending": 86
+    "done": 1269,
+    "failed": 1
    },
    "errors": {
-    "crash": 2,
-    "fetch:http_404": 2
+    "fetch:http_404": 1
    },
-   "failed": 4,
+   "failed": 1,
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 133,
-   "lag_days_median": null,
-   "latest_order": null,
+   "found_this_run": 0,
+   "lag_days_median": 182,
+   "latest_order": "2026-12-24",
    "listing_gaps": [],
-   "mode": "deep",
-   "new": 133,
-   "ocr": 21,
-   "pages_failed": 1,
-   "pages_ok": 61,
-   "processed": 86,
-   "quality": {},
-   "queue": 88,
+   "mode": null,
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 369,
+   "quality": {
+    "with_date": 99,
+    "with_petition": 98,
+    "with_text": 100
+   },
+   "queue": 0,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "rerc": {
+   "archive": {
+    "done": 36,
+    "duplicate": 2,
+    "not_a_document": 75,
+    "pending": 5
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified",
+    "only 56% have an order date \u2013 improve date parsing"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": null,
+   "latest_order": "2023-01-31",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 0,
+   "quality": {
+    "with_date": 56,
+    "with_petition": 3,
+    "with_text": 100
+   },
+   "queue": 5,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "sserc": {
+   "archive": {
+    "done": 87,
+    "duplicate": 72,
+    "failed": 9,
+    "pending": 2
+   },
+   "errors": {
+    "crash": 7
+   },
+   "failed": 7,
+   "flags": [
+    "seeds unverified"
+   ],
+   "found_this_run": 170,
+   "lag_days_median": 193,
+   "latest_order": "2026-09-28",
+   "listing_gaps": [],
+   "mode": "shallow",
+   "new": 0,
+   "ocr": 5,
+   "pages_failed": 2,
+   "pages_ok": 78,
+   "processed": 8,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 13,
+    "with_text": 100
+   },
+   "queue": 5,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "terc": {
+   "archive": {
+    "done": 40
+   },
+   "errors": {},
+   "failed": 0,
+   "flags": [
+    "seeds unverified"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": 263,
+   "latest_order": "2026-08-10",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 0,
+   "quality": {
+    "with_date": 92,
+    "with_petition": 42,
+    "with_text": 100
+   },
+   "queue": 0,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "tgerc": {
+   "archive": {
+    "done": 1019,
+    "duplicate": 2,
+    "failed": 5,
+    "pending": 4451,
+    "skipped_old": 11
+   },
+   "errors": {
+    "fetch:too_large": 1
+   },
+   "failed": 1,
+   "flags": [],
+   "found_this_run": 0,
+   "lag_days_median": 173,
+   "latest_order": "2026-12-23",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 2,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 351,
+   "quality": {
+    "with_date": 99,
+    "with_petition": 89,
+    "with_text": 100
+   },
+   "queue": 4451,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "tnerc": {
+   "archive": {
+    "done": 162,
+    "duplicate": 144,
+    "failed": 31,
+    "pending": 2123,
+    "skipped_old": 22
+   },
+   "errors": {
+    "fetch:redirect_loop": 10
+   },
+   "failed": 10,
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 97\u00d7"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": 134,
+   "latest_order": "2026-12-24",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 3,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 95,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 53,
+    "with_text": 99
+   },
+   "queue": 2123,
    "rendered": 0,
    "seeds_failed": []
   },
   "uerc": {
    "archive": {
-    "done": 2292,
-    "duplicate": 49,
+    "done": 2396,
+    "duplicate": 53,
     "failed": 8,
-    "not_a_document": 74,
-    "pending": 108
+    "not_a_document": 74
    },
    "errors": {
-    "fetch:http_403": 3,
-    "fetch:http_404": 1
+    "fetch:http_403": 3
    },
-   "failed": 4,
+   "failed": 3,
    "flags": [
     "seeds unverified"
    ],
@@ -1286,16 +1357,16 @@
    "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
-   "ocr": 100,
+   "ocr": 8,
    "pages_failed": 0,
    "pages_ok": 80,
-   "processed": 969,
+   "processed": 104,
    "quality": {
     "with_date": 97,
-    "with_petition": 36,
+    "with_petition": 35,
     "with_text": 99
    },
-   "queue": 111,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -1319,16 +1390,52 @@
    "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
-   "ocr": 7,
+   "ocr": 0,
    "pages_failed": 0,
    "pages_ok": 8,
-   "processed": 16,
+   "processed": 0,
    "quality": {
     "with_date": 100,
     "with_petition": 71,
     "with_text": 100
    },
-   "queue": 2,
+   "queue": 0,
+   "rendered": 0,
+   "seeds_failed": []
+  },
+  "wberc": {
+   "archive": {
+    "done": 124,
+    "duplicate": 2,
+    "failed": 4,
+    "not_a_document": 65,
+    "pending": 1335,
+    "skipped_old": 39
+   },
+   "errors": {
+    "fetch:http_403": 3
+   },
+   "failed": 3,
+   "flags": [
+    "seeds unverified",
+    "TLS fallback used 3\u00d7"
+   ],
+   "found_this_run": 0,
+   "lag_days_median": 141,
+   "latest_order": "2026-12-22",
+   "listing_gaps": [],
+   "mode": null,
+   "new": 0,
+   "ocr": 4,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 8,
+   "quality": {
+    "with_date": 100,
+    "with_petition": 65,
+    "with_text": 98
+   },
+   "queue": 1336,
    "rendered": 0,
    "seeds_failed": []
   }
