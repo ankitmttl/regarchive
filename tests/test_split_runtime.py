@@ -47,3 +47,16 @@ def test_india_runner_codes_match_config():
     if not m:  # the public repo has no India runner workflow
         return
     assert set(m.group(1).split(",")) == {c.code for c in load(root / "config/commissions.yaml") if c.proxy}
+
+
+def test_plan_step_python_not_in_nested_heredoc():
+    # bash 3.2 (macOS) brace-expanded a dict comprehension inside `<(python3 - <<'EOF' ...)` on 27-Dec
+    import pathlib
+    import yaml
+    wf = pathlib.Path(__file__).parent.parent / ".github/workflows/scrape.yml"
+    jobs = yaml.safe_load(wf.read_text())["jobs"]
+    if "scrape" not in jobs:
+        return
+    plan = next((s for s in jobs["scrape"]["steps"] if s.get("id") == "plan"), None)
+    if plan:
+        assert "<(python3 - <<" not in plan["run"]

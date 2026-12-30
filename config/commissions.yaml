@@ -221,7 +221,17 @@ commissions:
     ercHub: UERC
   - {code: mperc,  name: Madhya Pradesh ERC,       hosts: [mperc.in, www.mperc.in],                        verified: false, seeds: [https://mperc.in], ercHub: MPERC}
   - {code: cserc,  name: Chhattisgarh State ERC,   hosts: [cserc.gov.in, www.cserc.gov.in],                verified: false, seeds: [https://cserc.gov.in], ercHub: CSERC}
-  - {code: oerc,   name: Odisha ERC,               hosts: [orierc.org, www.orierc.org],                    verified: false, seeds: [https://orierc.org], ercHub: OERC}
+  # OERC: the crawl reached tariff petitions and notices but not orders (2026 coverage 16%, 23-Dec). Its case
+  # lists (Final_Cases.aspx, Info_Without_CaseNo.aspx) are POST forms; each case's own page is a plain GET page
+  # that links the final order as http://www.orierc.org/ORDERS\<year>\C-<n>-<year>.PDF (http times out; https
+  # serves it). Seen from the India runner 29-Dec (fetch-pages 52506084725); robots.txt is 404.
+  - code: oerc
+    name: Odisha ERC
+    hosts: [orierc.org, www.orierc.org]
+    verified: false
+    seeds: [https://orierc.org]
+    case_pages: {url: "https://www.orierc.org/Info_With_CaseNo.aspx?caseno={n}/{year}", per_slice: 60}
+    ercHub: OERC
   - {code: jserc,  name: Jharkhand State ERC,      hosts: [jserc.org, www.jserc.org],                      verified: false, seeds: [https://jserc.org], ercHub: JSERC}
   # BERC: 70 pages from the homepage gave only annual reports (8 docs, 23-Dec). Orders are Joomla listings
   # (/orders/daily-orders, 25 rows a page, ~70 pages) whose rows open a page that embeds the PDF only through

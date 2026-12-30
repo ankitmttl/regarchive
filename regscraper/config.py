@@ -39,6 +39,10 @@ class Commission:
     skip: list[re.Pattern] = field(default_factory=list)
     proxy: bool = False       # geo-blocked abroad: fetch through the India proxy (INDIA_PROXY) when set
     gazettes: list = field(default_factory=list)  # gazette.GazetteSource: state e-Gazettes carrying its notices
+    # one page per case, "...?caseno={n}/{year}" (29-Dec: OERC lists its cases only through POST forms, but
+    # each case's own page is a plain GET page linking its orders); numbers come from the archive's citations
+    case_pages: str = ""
+    case_per_slice: int = 60
 
     def skipped(self, url: str) -> bool:
         return any(p.search(url) for p in self.skip)
@@ -88,6 +92,8 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             max_pages=int(c.get("max_pages", d.get("max_pages", 400))),
             max_depth=depth, skip=skip, proxy=bool(c.get("proxy", False)),
             gazettes=[_gazette(g) for g in c.get("gazettes", [])],
+            case_pages=(c.get("case_pages") or {}).get("url", ""),
+            case_per_slice=int((c.get("case_pages") or {}).get("per_slice", 60)),
         ))
     return out
 

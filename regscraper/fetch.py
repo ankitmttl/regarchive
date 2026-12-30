@@ -77,6 +77,7 @@ class Fetcher:
         # hosts that refused a connection (connect timeout, after urllib3's retries) this slice: fail fast after that.
         # 23-Dec: herc.gov.in spent ~13.5 min of the crawl on three seeds timing out, so 5 sites missed their crawl.
         self._dead: set[str] = set()
+        self._https: set[str] = set()   # hosts whose http:// links only work as https:// (29-Dec: OERC)
         self._connect_fails: dict[str, int] = {}
         self._meta = threading.Lock()
         self.stats: Counter = Counter()  # "<host> <kind>" -> count
@@ -174,7 +175,25 @@ class Fetcher:
 
     # -- public -----------------------------------------------------------
     def get(self, url: str, tls_fallback: bool = True, limit: int | None = None) -> Response:
-        return self._get(url, tls_fallback=tls_fallback, check_robots=True, limit=limit)
+        # An http:// link whose port 80 no longer answers is tried once as https:// (29-Dec: OERC's case pages
+        # link orders as http://www.orierc.org/ORDERS/...; http timed out, https served them). After one
+        # success, later http:// links of that host go straight to https for the rest of the slice.
+        host = urlsplit(url).netloc.lower()
+        if url.startswith("http://") and host in self._https:
+            url = "https://" + url[7:]
+        try:
+            return self._get(url, tls_fallback=tls_fallback, check_robots=True, limit=limit)
+        except FetchError as e:
+            if not url.startswith("http://") or e.kind not in ("timeout", "connect"):
+                raise
+            try:
+                r = self._get("https://" + url[7:], tls_fallback=tls_fallback, check_robots=True, limit=limit)
+            except FetchError:
+                raise e from None
+            with self._meta:
+                self._https.add(host)
+            log.info("%s: http:// unreachable, using https:// for the rest of this slice", host)
+            return r
 
     def _get(self, url: str, tls_fallback: bool, check_robots: bool, limit: int | None) -> Response:
         host = urlsplit(url).netloc.lower()

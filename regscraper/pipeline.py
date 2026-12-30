@@ -100,7 +100,9 @@ def learned_seeds(st: dict, configured: set[str]) -> list[str]:
 
 def learn_after_crawl(c: Commission, rep: CrawlReport, st: dict, now: dt.datetime) -> None:
     today = now.strftime("%Y-%m-%d")
-    yields = Counter(cand.found_on for cand in rep.candidates.values() if cand.source == "official")
+    case_prefix = c.case_pages.split("{")[0] if getattr(c, "case_pages", "") else None
+    yields = Counter(cand.found_on for cand in rep.candidates.values() if cand.source == "official"
+                     and not (case_prefix and cand.found_on.startswith(case_prefix)))  # case pages: own rota
     prod = st.setdefault("productive", {})
     for page, n in yields.items():
         prod[page] = {"docs": n, "last": today}
@@ -130,6 +132,66 @@ def learn_after_crawl(c: Commission, rep: CrawlReport, st: dict, now: dt.datetim
         st["render"] = "always"
 
 
+# ------------------------------------------------------------------ case pages (29-Dec: OERC)
+CASE_REVISIT_DAYS = 30  # a case page without a final order yet is looked at again after this
+
+
+def _case_key_re(tpl: str) -> re.Pattern:
+    pat = re.escape(tpl).replace(re.escape("{n}"), r"(?P<n>\d+)").replace(re.escape("{year}"), r"(?P<y>\d{4})")
+    return re.compile("^" + pat + "$")
+
+
+def case_seeds(c: Commission, arc: Archive, st: dict, today: dt.date) -> list[Seed]:
+    """Up to case_per_slice case pages not yet seen with a final order, newest year and highest number first.
+    A year's range is 1..the highest case number the archive cites for it; years with no citation use the
+    median of the known highs."""
+    if not c.case_pages:
+        return []
+    from .completeness import _key
+    highs: dict[tuple[str, int], int] = {}
+    series = Counter()
+    for r in arc.records.values():
+        if r.get("commission") != c.code:
+            continue
+        for p in r.get("petitions") or []:
+            k = _key(p)
+            if k:
+                s, y, n = k
+                series[s] += 1
+                if n < 2000:
+                    highs[(s, y)] = max(highs.get((s, y), 0), n)
+    if not series:
+        return []
+    main = series.most_common(1)[0][0]
+    by_year = {y: n for (s, y), n in highs.items() if s == main}
+    known = sorted(by_year.values())
+    default = known[len(known) // 2]
+    seen = st.get("cases", {})
+    out = []
+    for y in range(today.year, c.since_year - 1, -1):
+        for n in range(by_year.get(y, default), 0, -1):
+            v = seen.get(f"{n}/{y}")
+            if v and (v.get("order") or (today - dt.date.fromisoformat(v["seen"])).days < CASE_REVISIT_DAYS):
+                continue
+            out.append(Seed(c.case_pages.format(n=n, year=y), 0, c.hosts, optional=True))
+            if len(out) >= c.case_per_slice:
+                return out
+    return out
+
+
+def note_case_visits(c: Commission, rep: CrawlReport, st: dict, today: dt.date) -> None:
+    """Remember which case pages loaded and whether they linked a final order."""
+    if not c.case_pages:
+        return
+    rx = _case_key_re(c.case_pages)
+    final = {cand.found_on for cand in rep.candidates.values() if "FINAL" in (cand.context or "").upper()}
+    cases = st.setdefault("cases", {})
+    for url in rep.visited:
+        if m := rx.match(url):
+            k = f"{int(m['n'])}/{m['y']}"
+            cases[k] = {"seen": today.isoformat(), "order": url in final or cases.get(k, {}).get("order", False)}
+
+
 # ------------------------------------------------------------------ crawl phase
 
 def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Options, stats: RunStats,
@@ -148,14 +210,16 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
             rep.seeds_failed = [f"{s.url} (site_down)" for s in c.seeds if s.source == "official"][:3]
             return c, rep, "skipped_down"
         tune_before_crawl(c, st)
+        cases = case_seeds(c, arc, st, now.date())  # their own page allowance, after the listings
         last = st.get("last_deep")
         deep = opt.force_deep or not last or (now - dt.datetime.fromisoformat(last)).days >= DEEP_EVERY_DAYS
         if deep:
-            rep = crawl(c, f, deadline=deadline)
+            rep = crawl(c, f, max_pages=c.max_pages + len(cases), seeds=c.seeds + cases, deadline=deadline)
         else:
             # shallow: configured seeds plus every page that has produced documents before
             seeds = c.seeds + [Seed(u, 1, c.hosts) for u in learned_seeds(st, {s.url for s in c.seeds})]
-            rep = crawl(c, f, max_pages=SHALLOW_PAGES, max_depth=1, seeds=seeds, deadline=deadline)
+            rep = crawl(c, f, max_pages=SHALLOW_PAGES + len(cases), max_depth=1, seeds=seeds + cases,
+                        deadline=deadline)
         return c, rep, "deep" if deep else "shallow"
 
     # least recently crawled first, and no new site is started once the crawl phase is out of time:
@@ -202,6 +266,7 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                 continue
             cst.pop("down_since", None)
             learn_after_crawl(c, rep, cst, now)
+            note_case_visits(c, rep, cst, now.date())
             if mode == "deep" and rep.pages_ok > 0:
                 cst["deep_tries"] = cst.get("deep_tries", 0) + 1 if rep.stopped_early else 0
                 if not rep.stopped_early or cst["deep_tries"] >= DEEP_MAX_TRIES:
@@ -530,6 +595,29 @@ def backfill_copies(arc: Archive, f: Fetcher, store, deadline: float, codes: set
     return stored
 
 
+def requeue_backslash_urls(arc: Archive) -> int:
+    """Records found before "\\" in a link's path was read as "/" (29-Dec: OERC's case-status orders timed out,
+    MSERC's true-up orders gave 404) go back in the queue under the corrected address; the old record is kept
+    as a duplicate so its id is not re-created. Returns how many were re-queued."""
+    from .crawl import normalise
+    n = 0
+    for rec in list(arc.records.values()):
+        url = rec.get("url") or ""
+        if "\\" not in url.partition("?")[0] or rec.get("status") not in (FAILED, PENDING):
+            continue
+        good = normalise(url)
+        if doc_id(good) not in arc.records:
+            new = {k: v for k, v in rec.items() if k not in ("error", "retryable", "last_try", "final_url")}
+            new.update(id=doc_id(good), url=good, status=PENDING, attempts=0)
+            arc.upsert(new)
+            n += 1
+        rec.update(status=DUPLICATE, note=f"backslash link, re-queued as {good}")
+        arc.upsert(rec)
+    if n:
+        log.info("re-queued %d documents linked with backslashes", n)
+    return n
+
+
 def requeue_in_scope(arc: Archive, commissions: list[Commission]) -> int:
     """Documents skipped as older than since_year go back in the queue once since_year is lowered (2023 -> 2003
     on 27-Dec, to cover everything since the Electricity Act, 2003). The queue is newest first, so recent
@@ -737,6 +825,7 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
     reparse_stale(arc)
     requeue_unextracted_zips(arc)
     requeue_in_scope(arc, commissions)
+    requeue_backslash_urls(arc)
     recheck_erchub_html(arc)
     to_crawl = commissions
     if opt.no_crawl:

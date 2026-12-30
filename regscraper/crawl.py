@@ -61,6 +61,7 @@ class CrawlReport:
     candidates: dict[str, Candidate] = field(default_factory=dict)
     page_rows: dict[str, dict] = field(default_factory=dict)  # page -> {rows, with_doc, rowless}
     stopped_early: bool = False  # hit the time limit with pages still queued
+    visited: set = field(default_factory=set)  # pages that loaded
 
 
 def official_site_down(rep: CrawlReport) -> bool:
@@ -91,8 +92,15 @@ def _context(a) -> str:
     return ""
 
 
+def _slashes(url: str) -> str:
+    """"\\" read as "/" before the query, as browsers do for http(s) (WHATWG URL standard). OERC, MSERC and
+    TNERC link files as ORDERS\\2025\\C-118-2025.PDF (29-Dec)."""
+    head, sep, query = url.partition("?")
+    return head.replace("\\", "/") + sep + query
+
+
 def normalise(url: str) -> str:
-    url, _ = urldefrag(url.strip())
+    url, _ = urldefrag(_slashes(url.strip()))
     parts = urlsplit(url)
     # spaces are common in gov.in file names
     return parts._replace(netloc=parts.netloc.lower(), path=parts.path.replace(" ", "%20")).geturl()
@@ -199,7 +207,7 @@ def extract_links(html: str, base: str, audit: dict | None = None) -> tuple[list
         href = href.strip()
         if not href or href.startswith(("mailto:", "tel:", "javascript:", "#", "data:")):
             continue
-        url = _unwrap_viewer(normalise(urljoin(base, href)))
+        url = _unwrap_viewer(normalise(urljoin(base, _slashes(href))))
         if urlsplit(url).scheme not in ("http", "https"):
             continue
         anchor = _clean(a.get_text(" ", strip=True) or a.get("title", ""), 300)
@@ -263,6 +271,7 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
             rep.official_ok += seed.source == "official"
             continue
 
+        rep.visited.add(url)
         html = resp.text
         audit: dict = {}
         docs, pages = extract_links(html, resp.url, audit)
