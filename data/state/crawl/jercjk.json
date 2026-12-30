@@ -1,30 +1,46 @@
 {
- "down_since": "2026-12-27T22:21:33.747412+00:00",
  "last_attempt": "2026-12-28T06:44:29.380848+00:00",
- "last_crawl": "2026-12-27T13:36:58.408905+00:00",
+ "last_crawl": "2026-12-30T17:26:48.987233+00:00",
  "last_deep": "2026-12-27T13:36:58.408905+00:00",
  "productive": {
   "https://jercjkl.jk.gov.in/": {
    "docs": 11,
-   "last": "2026-12-28"
+   "last": "2026-12-30"
+  },
+  "https://jercjkl.jk.gov.in/acts.html": {
+   "docs": 6,
+   "last": "2026-12-30"
   },
   "https://jercjkl.jk.gov.in/draftregulations.html": {
    "docs": 2,
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "https://jercjkl.jk.gov.in/notifications.html": {
    "docs": 26,
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "https://jercjkl.jk.gov.in/otherorders.html": {
    "docs": 12,
-   "last": "2026-12-28"
+   "last": "2026-12-30"
+  },
+  "https://jercjkl.jk.gov.in/regulations.html": {
+   "docs": 56,
+   "last": "2026-12-30"
+  },
+  "https://jercjkl.jk.gov.in/scheduleofhearing.html": {
+   "docs": 1,
+   "last": "2026-12-30"
+  },
+  "https://jercjkl.jk.gov.in/stateadvisorycommittee.html": {
+   "docs": 2,
+   "last": "2026-12-30"
   },
   "https://jercjkl.jk.gov.in/tarifforders.html": {
    "docs": 22,
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   }
  },
+ "render": "always",
  "seed_fails": {
   "https://jercjkl.jk.gov.in": 0,
   "https://jercjkl.jk.gov.in/notifications.html": 0

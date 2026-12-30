@@ -1,10 +1,10 @@
 {
- "last_crawl": "2026-12-27T15:12:53.202241+00:00",
+ "last_crawl": "2026-12-30T17:26:48.987233+00:00",
  "last_deep": "2026-12-27T15:12:53.202241+00:00",
  "productive": {
   "https://tgerc.telangana.gov.in/": {
-   "docs": 24,
-   "last": "2026-12-27"
+   "docs": 26,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/Archive.php": {
    "docs": 11,
@@ -16,7 +16,7 @@
   },
   "https://tgerc.telangana.gov.in/Regulation%20Archive.php": {
    "docs": 28,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/SoP%20Analysis.php": {
    "docs": 13,
@@ -27,12 +27,12 @@
    "last": "2026-12-27"
   },
   "https://tgerc.telangana.gov.in/arrfilings.php": {
-   "docs": 31,
-   "last": "2026-12-27"
+   "docs": 17,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/arrfilingsarchive.php": {
-   "docs": 90,
-   "last": "2026-12-27"
+   "docs": 91,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/cgrf.php": {
    "docs": 4,
@@ -48,51 +48,51 @@
   },
   "https://tgerc.telangana.gov.in/commissionorders2015.php": {
    "docs": 22,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2016.php": {
    "docs": 37,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2017.php": {
    "docs": 33,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2018.php": {
    "docs": 86,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2019.php": {
    "docs": 19,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2020.php": {
    "docs": 26,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2021.php": {
    "docs": 73,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2022.php": {
    "docs": 94,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2023.php": {
    "docs": 63,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2024.php": {
    "docs": 55,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2025.php": {
    "docs": 10,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/commissionorders2026.php": {
-   "docs": 40,
-   "last": "2026-12-27"
+   "docs": 41,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/consumeradvocacy.php": {
    "docs": 1,
@@ -104,19 +104,19 @@
   },
   "https://tgerc.telangana.gov.in/currentyearorders.php": {
    "docs": 100,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/dailyorders.php": {
    "docs": 210,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/draft.php": {
-   "docs": 53,
-   "last": "2026-12-27"
+   "docs": 47,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/earliertarifforders.php": {
-   "docs": 38,
-   "last": "2026-12-27"
+   "docs": 41,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/energyconservation.php": {
    "docs": 1,
@@ -124,7 +124,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2016-17/OBJ/allobj.htm": {
    "docs": 27,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2016-17/OBJ/tsnpdclobj.htm": {
    "docs": 13,
@@ -132,7 +132,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2016-17/OBJ/tsspdclobj.htm": {
    "docs": 42,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2017-18/RST/OBJ/TSNPDCLobj17-18.htm": {
    "docs": 18,
@@ -140,7 +140,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2017-18/RST/OBJ/TSSP&NPobj17-18.htm": {
    "docs": 23,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2017-18/RST/OBJ/TSSPDCLobj17-18.htm": {
    "docs": 18,
@@ -212,7 +212,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/CESS/OBJECTIONS/Objections%20on%20CESS%20Filings.htm": {
    "docs": 490,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/DISCOMS/ARR%20Filings/OBJECTIONS/Objections%20on%20DISCOMS%20Filings.htm": {
    "docs": 11,
@@ -240,7 +240,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/DISCOMS/TGDISCOMS%20RST%20Filings%20FY%202025-26/OBJECTIONS/Objections%20on%20TGSPDCL%20RST%20Filings.htm": {
    "docs": 52,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/DISCOMS/TGDISCOMS%20RST%20Filings%20FY%202025-26/OBJECTIONS/Objections%20on%20both%20DISCOMS%20RST%20Filings.htm": {
    "docs": 22,
@@ -352,19 +352,19 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGDISCOMS/RST/CESS/Objections/CESS%20Objections.htm": {
    "docs": 43,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGDISCOMS/RST/TGNPDCL/Objections/TGNPDCL%20Objections.htm": {
-   "docs": 55,
-   "last": "2026-12-27"
+   "docs": 49,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGDISCOMS/RST/TGNPDCL/TGNPDCL%20Filing.htm": {
    "docs": 3,
    "last": "2026-12-27"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGDISCOMS/RST/TGSPDCL/Objections/TGSPDCL%20Objections.htm": {
-   "docs": 74,
-   "last": "2026-12-27"
+   "docs": 80,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGDISCOMS/RST/TGSPDCL/TGSPDCL%20Filings.htm": {
    "docs": 3,
@@ -420,7 +420,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%202024-25/CSS%20Objections/CSS%20Objections.htm": {
    "docs": 25,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%202024-25/CSSnoticeupload/index.htm": {
    "docs": 14,
@@ -428,7 +428,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%20fresh%20determination%20(HC)%202004-05%20to%202014-15/CSS%20objections/CSS%20Objections.htm": {
    "docs": 23,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/CSS%20fresh%20determination%20(HC)%202004-05%20to%202014-15/index.htm": {
    "docs": 9,
@@ -520,7 +520,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/PMKUSUM%20COMP%20A%20GST%20IA%204%20in%20OP%20No%2024%20of%202020/comments%20and%20suggestions%20PMKUSUM%20COMP%20A%20GST.htm": {
    "docs": 507,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/TGGENCO/Add%20Capital%20Cost/Add%20Capital%20Cost%20Filings.htm": {
    "docs": 9,
@@ -540,7 +540,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/TGNPDCL%20Petition/comments%20and%20suggestions/comments%20and%20suggestions.htm": {
    "docs": 57,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/TGNPDCL%20TGSPDCL%20OP%20NO%2014%20AND%2015/comments%20and%20suggestions%20O.P.No%2014.htm": {
    "docs": 3,
@@ -552,11 +552,11 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/Other%20Filings/2025-26/TGRPDCL/comments%20and%20suggestions/comments%20and%20suggestions.htm": {
    "docs": 60,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2020/Rep%20Consumers/index.htm": {
    "docs": 40,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2024/09.12.2024/ROP%2009.12.2024.htm": {
    "docs": 14,
@@ -588,7 +588,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2025/ROP%2007.10.2025/ROP%2007.10.2025.htm": {
    "docs": 28,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2025/ROP%2008.04.2025/ROP%2008.04.2025.htm": {
    "docs": 18,
@@ -604,11 +604,11 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2025/ROP%2012.03.2025/ROP%2012.03.2025.htm": {
    "docs": 23,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2025/ROP%2012.06.2025/ROP%2012.06.2025.htm": {
    "docs": 31,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2025/ROP%2012.08.2025/ROP%2012.08.2025.htm": {
    "docs": 12,
@@ -648,7 +648,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2025/ROP%2025.04.2025/ROP%2025.04.2025.htm": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2025/ROP%2026.11.2025/ROP%2026.11.2025.htm": {
    "docs": 12,
@@ -672,11 +672,11 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2002.04.2026/ROP%2002.04.2026.htm": {
    "docs": 23,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2005.11.2026/ROP%2005.11.2026.html": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2007.07.2026/ROP%2007.07.2026.html": {
    "docs": 19,
@@ -688,27 +688,27 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2008.12.2026/ROP%2008.12.2026.html": {
    "docs": 25,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2009.10.2026/ROP%2009.10.2026.html": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2010.03.2026/ROP%2010.03.2026.htm": {
    "docs": 27,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2010.06.2026/ROP%2010.06.2026.html": {
    "docs": 26,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2011.05.2026/ROP%2011.05.2026.htm": {
    "docs": 26,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2016.09.2026/ROP%2016.09.2026.html": {
    "docs": 23,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2017.11.2026/ROP%2017.11.2026.html": {
    "docs": 22,
@@ -720,7 +720,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.06.2026/ROP%2023.06.2026.html": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/ROP%2023.12.2026.html": {
    "docs": 14,
@@ -736,7 +736,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2026.05.2026/ROP%2026.05.2026.html": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2027.01.2026/ROP%2027.01.2026.htm": {
    "docs": 6,
@@ -752,15 +752,15 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2018-19/ARR2018-19/TSNPDCLobjindex.htm": {
    "docs": 34,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2018-19/ARR2018-19/TSSPDCLobjindex.htm": {
    "docs": 34,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2018-19/ARR2018-19/TSSPNPcomonobjindex.htm": {
    "docs": 26,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2018-19/CESS/CESSobjindex.htm": {
    "docs": 1,
@@ -768,19 +768,19 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2022-23/CESSfinal/Cess%20Objection.htm": {
    "docs": 39,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2022-23/SP%20and%20NPfinal/SP&NPfinal.htm": {
    "docs": 37,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2022-23/TSNPDCLfinal/TSNPDCLObj.htm": {
    "docs": 53,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2022-23/TSSPDCLfinal/spdcl%20objections%20final%2005022022.htm": {
    "docs": 151,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/CESS/CESS%20OBJECTIONS.htm": {
    "docs": 13,
@@ -788,7 +788,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/CESS/Replies/CESS%20replies.htm": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/DISCOMS%20replies.htm": {
    "docs": 4,
@@ -796,19 +796,19 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/NPDCL%20DB/NPDCL%20Objections.htm": {
    "docs": 32,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/NPDCL%20RST/NPDCL%20rst%20Objections.htm": {
    "docs": 44,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/SPDCL%20DB/SPDCL%20DB%20Objections.htm": {
    "docs": 50,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/SPDCL%20RST/SPDCL%20rstObjections.htm": {
    "docs": 64,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/2024/TGGENCO/Replies/genco%20replies.htm": {
    "docs": 7,
@@ -828,7 +828,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/ARR%20Objection%2022-23/Both%20SP%20&%20NP/ARR%20Objections.htm": {
    "docs": 58,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/Objections%20Received/ARR%20Objection%2022-23/CESS/ARR%20Objections.htm": {
    "docs": 6,
@@ -892,7 +892,7 @@
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/PPA/2025/amendment%20to%20model%20solar%20ppa-reg%20imported%20ene/OBJECTIONS/Objections%20on%20ppa.htm": {
    "docs": 57,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/file_upload/uploads/PPA/2025/amendment%20to%20model%20solar%20ppa-reg%20imported%20ene/OBJECTIONS/Objections%20on%20solar%20ppa.htm": {
    "docs": 1,
@@ -979,8 +979,8 @@
    "last": "2026-12-27"
   },
   "https://tgerc.telangana.gov.in/final.php": {
-   "docs": 55,
-   "last": "2026-12-27"
+   "docs": 56,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/hearingschedule.php": {
    "docs": 1,
@@ -1000,15 +1000,15 @@
   },
   "https://tgerc.telangana.gov.in/otherfilings.php": {
    "docs": 37,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/policies&guidelines.php": {
-   "docs": 25,
-   "last": "2026-12-27"
+   "docs": 26,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/publicnotices.php": {
-   "docs": 270,
-   "last": "2026-12-27"
+   "docs": 291,
+   "last": "2026-12-30"
   },
   "https://tgerc.telangana.gov.in/reports.php": {
    "docs": 9,

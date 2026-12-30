@@ -1,163 +1,163 @@
 {
- "deep_tries": 1,
- "last_crawl": "2026-12-27T15:12:53.202241+00:00",
+ "deep_tries": 2,
+ "last_crawl": "2026-12-30T17:26:48.987233+00:00",
  "last_deep": "2026-12-17T12:09:02.190669+00:00",
  "productive": {
   "https://kerc.karnataka.gov.in/": {
-   "docs": 63,
-   "last": "2026-12-27"
+   "docs": 64,
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/100/court-orders-2014/kn": {
    "docs": 50,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/101/court-orders-2013/kn": {
    "docs": 38,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/102/tariff-order-2006/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/103/tariff-order-2005/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/104/court-order-2012/kn": {
    "docs": 41,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/105/court-order-2011/kn": {
    "docs": 45,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/106/court-order-2010/kn": {
    "docs": 41,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/107/court-orders-2009/kn": {
    "docs": 30,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/108/court-orders-2008/kn": {
    "docs": 8,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/109/court-orders-2007/kn": {
    "docs": 16,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/110/court-orders-2006/en": {
    "docs": 16,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/111/court-orders-2005/kn": {
    "docs": 18,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/112/court-orders-2004/kn": {
    "docs": 35,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/113/court-orders-2003/kn": {
    "docs": 34,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/114/ombudsman-order-2023/kn": {
    "docs": 30,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/115/ombudsman-orders-2022/kn": {
    "docs": 19,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/116/ombudsman-order-2021/kn": {
    "docs": 17,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/117/ombudsman-order-2020/kn": {
    "docs": 21,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/118/ombudsman-orders-2019/kn": {
    "docs": 62,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/119/ombudsman-order-2018/kn": {
    "docs": 31,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/120/ombudsman-order-2017/kn": {
    "docs": 19,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/121/ombudsman-order-2016/kn": {
    "docs": 39,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/122/ombudsman-order-2015/kn": {
    "docs": 33,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/123/ombudsman-order-2014/kn": {
    "docs": 37,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/124/ombudsman-order-2013/en": {
    "docs": 34,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/125/ombudsman-order-2012/kn": {
    "docs": 29,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/126/ombudsman-order-2011/kn": {
    "docs": 26,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/127/ombudsman-order-2010/kn": {
    "docs": 32,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/128/ombudsman-order-2009/kn": {
    "docs": 15,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/129/ombudsman-order-2008/kn": {
    "docs": 16,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/130/ombudsman-order-2007/en": {
    "docs": 23,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/131/ombudsman-order-2006/kn": {
    "docs": 16,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/132/court-order-2024/en": {
    "docs": 20,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/133/tariff-order-2024/kn": {
    "docs": 16,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/137/petitions-data-2024/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/138/active-petitions-/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/139/sine-die-petitions/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/140/petitions-disposed/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/142/current-guidelines/en": {
    "docs": 6,
@@ -165,39 +165,39 @@
   },
   "https://kerc.karnataka.gov.in/143/tariff-order-2025/en": {
    "docs": 29,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/144/petition-disposed-2025/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/145/disposed-petition-year-wise/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/146/petition-data-2025/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/147/annual-performance-review-2025/kn": {
    "docs": 22,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/147/annual-performance-review-2026/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/148/petition-data-2026/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/149/petition-disposed-in-2026/en": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/150/transmission-licensee-petition/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/20/head-office/kn": {
    "docs": 5,
@@ -205,19 +205,19 @@
   },
   "https://kerc.karnataka.gov.in/27/regulations/en": {
    "docs": 1,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/27/regulations/kn": {
    "docs": 168,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/28/draft-regulations/kn": {
    "docs": 28,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/29/repealed-regulations/kn": {
    "docs": 51,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/32/about-us/kn": {
    "docs": 5,
@@ -253,7 +253,7 @@
   },
   "https://kerc.karnataka.gov.in/41/fuel-cost-adjustment-charges-%28fac%29/en": {
    "docs": 49,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/41/fuel-cost-adjustment-charges-%28fac%29/kn": {
    "docs": 1,
@@ -261,7 +261,11 @@
   },
   "https://kerc.karnataka.gov.in/42/miscellaneous-orders/kn": {
    "docs": 134,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
+  },
+  "https://kerc.karnataka.gov.in/48/discussion-papers/en": {
+   "docs": 31,
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/48/discussion-papers/kn": {
    "docs": 31,
@@ -269,7 +273,7 @@
   },
   "https://kerc.karnataka.gov.in/49/ombudsman-orders/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/50/regulations/kn": {
    "docs": 5,
@@ -281,127 +285,127 @@
   },
   "https://kerc.karnataka.gov.in/52/license/kn": {
    "docs": 25,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/57/tariff-orders-2012/en": {
    "docs": 19,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/59/tariff-orders-2011/en": {
    "docs": 12,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/60/tariff-orders-2013/en": {
    "docs": 30,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/61/tariff-order-2014/en": {
    "docs": 28,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/62/tariff-order-2015/en": {
    "docs": 25,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/63/tariff-order-2016/en": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/64/tariff-order-2017/en": {
    "docs": 24,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/65/tariff-order-2018/en": {
    "docs": 25,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/66/tariff-order-2019/en": {
    "docs": 20,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/67/tariff-order-2020/en": {
    "docs": 21,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/68/tariff-order-2021/en": {
    "docs": 31,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/69/tariff-order-2022/en": {
    "docs": 26,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/70/court-orders/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/73/generic-tariff-orders/kn": {
    "docs": 83,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/76/public-hearing-notice/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/79/court-hearing-notices/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/84/tariff-order-2023/en": {
    "docs": 11,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/86/tariff-orders-2010/en": {
    "docs": 42,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/87/tariff-orders-2009/en": {
    "docs": 30,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/88/tariff-orders-2008/en": {
    "docs": 25,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/90/court-order-2023/en": {
    "docs": 179,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/91/court-orders-2022/kn": {
    "docs": 124,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/92/court-order-2021/kn": {
    "docs": 105,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/93/court-order-2020/kn": {
    "docs": 75,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/94/court-orders-2019/kn": {
    "docs": 83,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/95/court-orders-2018/en": {
    "docs": 147,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/96/tariff-order/Kn": {
    "docs": 6,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/97/court-orders-2017/kn": {
    "docs": 77,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/98/court-orders-2016/en": {
    "docs": 60,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/99/court-orders-2015/en": {
    "docs": 37,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/events/kn": {
    "docs": 5,
@@ -409,11 +413,11 @@
   },
   "https://kerc.karnataka.gov.in/new-page/Regulations%20kannada/kn": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   },
   "https://kerc.karnataka.gov.in/uploads/38001676623975": {
    "docs": 5,
-   "last": "2026-12-27"
+   "last": "2026-12-30"
   }
  },
  "seed_fails": {
