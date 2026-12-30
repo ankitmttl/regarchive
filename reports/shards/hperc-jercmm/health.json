@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29 20:01 UTC",
+ "run": "2026-12-30 06:39 UTC",
  "commissions": {
   "hperc": {
    "mode": "shallow",
@@ -7,8 +7,8 @@
    "pages_failed": 1,
    "rendered": 0,
    "found_this_run": 4571,
-   "new": 1,
-   "processed": 1,
+   "new": 0,
+   "processed": 0,
    "ocr": 0,
    "failed": 0,
    "errors": {},

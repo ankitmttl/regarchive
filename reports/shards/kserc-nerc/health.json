@@ -1,12 +1,12 @@
 {
- "run": "2026-12-29 20:01 UTC",
+ "run": "2026-12-30 06:37 UTC",
  "commissions": {
   "kserc": {
    "mode": "shallow",
-   "pages_ok": 44,
+   "pages_ok": 43,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1853,
+   "found_this_run": 1722,
    "new": 0,
    "processed": 0,
    "ocr": 0,

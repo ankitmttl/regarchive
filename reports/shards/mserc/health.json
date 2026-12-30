@@ -1,0 +1,37 @@
+{
+ "run": "2026-12-30 06:36 UTC",
+ "commissions": {
+  "mserc": {
+   "mode": "shallow",
+   "pages_ok": 35,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 539,
+   "new": 0,
+   "processed": 2,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 425,
+    "failed": 10,
+    "duplicate": 21,
+    "skipped_old": 1,
+    "not_a_document": 81
+   },
+   "queue": 0,
+   "latest_order": "2026-12-11",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 35,
+    "with_text": 100
+   },
+   "lag_days_median": 182,
+   "listing_gaps": []
+  }
+ }
+}
