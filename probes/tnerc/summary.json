@@ -1,9 +1,423 @@
 {
- "pages_ok": 30,
+ "pages_ok": 60,
  "pages_failed": 0,
- "documents": 1158,
+ "documents": 2130,
  "errors": {},
  "seeds_failed": [],
- "gap_pages": {},
- "seconds": 84
+ "gap_pages": {
+  "https://www.tnerc.tn.gov.in/website/CaseOrders.aspx": {
+   "file": "836b41eef3.html",
+   "rows": 85,
+   "with_doc": 85,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/TariffOrders.aspx": {
+   "file": "dc3ea2ae77.html",
+   "rows": 17,
+   "with_doc": 17,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/OtherOrder.aspx": {
+   "file": "79d800fa32.html",
+   "rows": 57,
+   "with_doc": 55,
+   "linked": 2,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/": {
+   "file": "d25a1287e9.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=TNERC": {
+   "file": "1d538adfd9.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/View.aspx?typeID=DR&type=Draft%20Regulation": {
+   "file": "3ce053c3e8.html",
+   "rows": 16,
+   "with_doc": 16,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in": {
+   "file": "abcfd4b3f0.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/CaseOrders.aspx?type=CO": {
+   "file": "681be6ff74.html",
+   "rows": 85,
+   "with_doc": 85,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/ViewHearing.aspx?category=C": {
+   "file": "ef61818fc5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/DailyOrders.aspx?type=DO": {
+   "file": "e86218b1f4.html",
+   "rows": 57,
+   "with_doc": 57,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/TariffOrders.aspx?type=TO": {
+   "file": "d62481a4a1.html",
+   "rows": 17,
+   "with_doc": 17,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/OtherOrders.aspx?type=other": {
+   "file": "27a5e80539.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/CaseOrders.aspx?type=Omborder": {
+   "file": "0f7ed60ec5.html",
+   "rows": 85,
+   "with_doc": 85,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/viewHearingOMB.aspx": {
+   "file": "4a9beca2d6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/Appealproc.htm": {
+   "file": "028ce34282.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/profile.aspx": {
+   "file": "227acef371.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/CaseOrders.aspx?type=TO": {
+   "file": "d75468da00.html",
+   "rows": 85,
+   "with_doc": 85,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/index.aspx": {
+   "file": "0016bf21cc.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/ViewDR.aspx": {
+   "file": "7d7a93ef09.html",
+   "rows": 16,
+   "with_doc": 16,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/ViewHearing.aspx": {
+   "file": "93e4cebd44.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/CaseOrdersOMB.aspx": {
+   "file": "e0c706d356.html",
+   "rows": 102,
+   "with_doc": 102,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/AdjOrders.aspx": {
+   "file": "e126aa176e.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/website/ViewHearingAdj.aspx": {
+   "file": "e16830f1ef.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/website/DailyOrdersAdj.aspx": {
+   "file": "9d7a285d1d.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/profile.aspx": {
+   "file": "6a0fbe254e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/ViewDR.aspx": {
+   "file": "72fc7579f5.html",
+   "rows": 16,
+   "with_doc": 16,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/Regulation.aspx": {
+   "file": "cb2c015552.html",
+   "rows": 261,
+   "with_doc": 261,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/CaseOrders.aspx": {
+   "file": "2f1db57927.html",
+   "rows": 85,
+   "with_doc": 85,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/ViewHearing.aspx": {
+   "file": "a8736e0f51.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/TariffOrders.aspx": {
+   "file": "0802db7896.html",
+   "rows": 17,
+   "with_doc": 17,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/OtherOrders.aspx": {
+   "file": "9b870887a7.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/CaseOrdersOMB.aspx": {
+   "file": "abe1308d2d.html",
+   "rows": 102,
+   "with_doc": 102,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/viewHearingOMB.aspx": {
+   "file": "6409c60623.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/Appealproc.htm": {
+   "file": "2cb7ea069d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/AdjOrders.aspx": {
+   "file": "f8260e4468.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/ViewHearingAdj.aspx": {
+   "file": "11d45a051f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.tnerc.tn.gov.in/DailyOrdersAdj.aspx": {
+   "file": "a53c221499.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/DailyOrders.aspx": {
+   "file": "536050c6f0.html",
+   "rows": 57,
+   "with_doc": 57,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/ViewLabs.aspx": {
+   "file": "5cd511d1b5.html",
+   "rows": 10,
+   "with_doc": 0,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/otherOrders.aspx": {
+   "file": "7d96cd26cc.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/OtherOrder.aspx": {
+   "file": "0d20e84ddc.html",
+   "rows": 57,
+   "with_doc": 55,
+   "linked": 2,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/ViewCase.aspx": {
+   "file": "4c2c2cb6c1.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://www.tnerc.tn.gov.in/ViewCaseSum.aspx": {
+   "file": "457127d544.html",
+   "rows": 11,
+   "with_doc": 0,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/profile.aspx": {
+   "file": "41fa916056.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://tnerc.tn.gov.in/ViewDR.aspx": {
+   "file": "34b3c1e178.html",
+   "rows": 16,
+   "with_doc": 16,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/Regulation.aspx": {
+   "file": "7613aa99a6.html",
+   "rows": 261,
+   "with_doc": 261,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/CaseOrders.aspx": {
+   "file": "25ed5da7f0.html",
+   "rows": 85,
+   "with_doc": 85,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/ViewHearing.aspx": {
+   "file": "10bcd870d7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://tnerc.tn.gov.in/TariffOrders.aspx": {
+   "file": "ecee5c15d8.html",
+   "rows": 17,
+   "with_doc": 17,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/OtherOrders.aspx": {
+   "file": "e86e5763e5.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/CaseOrdersOMB.aspx": {
+   "file": "cf7c51638d.html",
+   "rows": 102,
+   "with_doc": 102,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/viewHearingOMB.aspx": {
+   "file": "57acf1c55a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://tnerc.tn.gov.in/Appealproc.htm": {
+   "file": "13247b90fd.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://tnerc.tn.gov.in/AdjOrders.aspx": {
+   "file": "119b8e2fc0.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/ViewHearingAdj.aspx": {
+   "file": "648d59afe7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://tnerc.tn.gov.in/DailyOrdersAdj.aspx": {
+   "file": "a9ffff244a.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/DailyOrders.aspx": {
+   "file": "818a3a5dc1.html",
+   "rows": 57,
+   "with_doc": 57,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/ViewLabs.aspx": {
+   "file": "b697a76c3d.html",
+   "rows": 10,
+   "with_doc": 0,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://tnerc.tn.gov.in/otherOrders.aspx": {
+   "file": "6dabece34b.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  }
+ },
+ "seconds": 137
 }

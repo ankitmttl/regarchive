@@ -1,9 +1,430 @@
 {
- "pages_ok": 30,
+ "pages_ok": 60,
  "pages_failed": 0,
- "documents": 677,
+ "documents": 1071,
  "errors": {},
  "seeds_failed": [],
- "gap_pages": {},
- "seconds": 137
+ "gap_pages": {
+  "https://kerc.karnataka.gov.in/": {
+   "file": "f4a6f6ead0.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=KERC": {
+   "file": "1b4e5e21fc.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://kerc.karnataka.gov.in/147/annual-performance-review-2025/kn": {
+   "file": "1c03573213.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/27/regulations/kn": {
+   "file": "888cbdbc5f.html",
+   "rows": 16,
+   "with_doc": 16,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/28/draft-regulations/kn": {
+   "file": "9929fcaf16.html",
+   "rows": 33,
+   "with_doc": 33,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/29/repealed-regulations/kn": {
+   "file": "15c2191f9d.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/48/discussion-papers/kn": {
+   "file": "4508e07bd2.html",
+   "rows": 28,
+   "with_doc": 28,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/138/active-petitions-/en": {
+   "file": "7f78e1d13b.html",
+   "rows": 65,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/139/sine-die-petitions/kn": {
+   "file": "2a60163696.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/145/disposed-petition-year-wise/en": {
+   "file": "2aa78d1444.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/137/petitions-data-2024/en": {
+   "file": "975816d103.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/146/petition-data-2025/en": {
+   "file": "6199c3bca3.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/148/petition-data-2026/en": {
+   "file": "84758a403d.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/96/tariff-order/Kn": {
+   "file": "09ba5396a0.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/73/generic-tariff-orders/kn": {
+   "file": "9040cf6d81.html",
+   "rows": 80,
+   "with_doc": 79,
+   "linked": 7,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/42/miscellaneous-orders/kn": {
+   "file": "a8a44b51af.html",
+   "rows": 144,
+   "with_doc": 144,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/70/court-orders/kn": {
+   "file": "8cb0a268d0.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/79/court-hearing-notices/kn": {
+   "file": "bd4a1d011a.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/150/transmission-licensee-petition/kn": {
+   "file": "2e175e9365.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/76/public-hearing-notice/kn": {
+   "file": "f8dad2c12c.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/49/ombudsman-orders/kn": {
+   "file": "9afde33c13.html",
+   "rows": 21,
+   "with_doc": 5,
+   "linked": 21,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/52/license/kn": {
+   "file": "100a34df07.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/147/annual-performance-review-2025/en": {
+   "file": "597527eb90.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/27/regulations/en": {
+   "file": "5caf467076.html",
+   "rows": 17,
+   "with_doc": 17,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/KERC%20(Compliance%20Audit)%20Regulations,%202016": {
+   "file": "e858ff3fbb.html",
+   "rows": 5,
+   "with_doc": 5,
+   "linked": 5,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/new-page/Regulations%20kannada/kn": {
+   "file": "6f4f830fe9.html",
+   "rows": 5,
+   "with_doc": 5,
+   "linked": 5,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/28/draft-regulations/en": {
+   "file": "264f174f4d.html",
+   "rows": 33,
+   "with_doc": 33,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/29/repealed-regulations/en": {
+   "file": "8ca1288f0a.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/48/discussion-papers/en": {
+   "file": "1cbbe681a2.html",
+   "rows": 28,
+   "with_doc": 28,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/138/active-petitions-/kn": {
+   "file": "730b52f709.html",
+   "rows": 65,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/139/sine-die-petitions/en": {
+   "file": "fccd54e845.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/96/tariff-order/en": {
+   "file": "9872026103.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/41/fuel-cost-adjustment-charges-%28fac%29/en": {
+   "file": "82429a3a9e.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/73/generic-tariff-orders/en": {
+   "file": "273879ae4f.html",
+   "rows": 80,
+   "with_doc": 79,
+   "linked": 7,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/42/miscellaneous-orders/en": {
+   "file": "d1c3acf14b.html",
+   "rows": 144,
+   "with_doc": 144,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/70/court-orders/en": {
+   "file": "3320410adc.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/79/court-hearing-notices/en": {
+   "file": "3c1fda0891.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/145/disposed-petition-year-wise/kn": {
+   "file": "54f3ee88cc.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/140/petitions-disposed/en": {
+   "file": "9761356a23.html",
+   "rows": 67,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/144/petition-disposed-2025/en": {
+   "file": "efc125437b.html",
+   "rows": 73,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/149/petition-disposed-in-2026/en": {
+   "file": "b3c2e92690.html",
+   "rows": 61,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/137/petitions-data-2024/kn": {
+   "file": "35b82ca08f.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/146/petition-data-2025/kn": {
+   "file": "179627b4ba.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/148/petition-data-2026/kn": {
+   "file": "c73df62583.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/96/tariff-order/Knen": {
+   "file": "2404f10094.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/147/annual-performance-review-2026/en": {
+   "file": "27ff74e2fd.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/143/tariff-order-2025/en": {
+   "file": "4265774c78.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/133/tariff-order-2024/kn": {
+   "file": "3444d0e813.html",
+   "rows": 9,
+   "with_doc": 8,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/84/tariff-order-2023/en": {
+   "file": "b7955faebb.html",
+   "rows": 9,
+   "with_doc": 5,
+   "linked": 9,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/69/tariff-order-2022/en": {
+   "file": "d3e258bde9.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/68/tariff-order-2021/en": {
+   "file": "ac230075c0.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/67/tariff-order-2020/en": {
+   "file": "f2d21f9c84.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/66/tariff-order-2019/en": {
+   "file": "d6f8bec525.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/65/tariff-order-2018/en": {
+   "file": "dd8afbb181.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/64/tariff-order-2017/en": {
+   "file": "037935bc56.html",
+   "rows": 9,
+   "with_doc": 8,
+   "linked": 7,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/63/tariff-order-2016/en": {
+   "file": "276cfcad61.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/62/tariff-order-2015/en": {
+   "file": "fe96f9b64a.html",
+   "rows": 8,
+   "with_doc": 8,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/61/tariff-order-2014/en": {
+   "file": "84422fda76.html",
+   "rows": 7,
+   "with_doc": 7,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/60/tariff-orders-2013/en": {
+   "file": "64959f28a4.html",
+   "rows": 7,
+   "with_doc": 7,
+   "linked": 6,
+   "missed": 0
+  },
+  "https://kerc.karnataka.gov.in/57/tariff-orders-2012/en": {
+   "file": "fd2456fe87.html",
+   "rows": 6,
+   "with_doc": 6,
+   "linked": 6,
+   "missed": 0
+  }
+ },
+ "seconds": 219
 }
