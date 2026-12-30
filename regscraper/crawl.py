@@ -7,7 +7,7 @@ import re
 import time
 from collections import Counter
 from dataclasses import dataclass, field
-from urllib.parse import parse_qs, urldefrag, urljoin, urlsplit
+from urllib.parse import parse_qs, urldefrag, urlencode, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
@@ -234,7 +234,9 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
     heap: list = []
     order = 0
     for s in seeds if seeds is not None else c.seeds:
-        heapq.heappush(heap, (0, order, normalise(s.url), 0, s))
+        # a form seed's key carries its fields, so each year of one listing is its own page
+        key = normalise(s.url) + ("#" + urlencode(sorted(s.form.items())) if s.form else "")
+        heapq.heappush(heap, (0, order, key, 0, s))
         order += 1
     seed_urls = {normalise(s.url) for s in (seeds if seeds is not None else c.seeds) if not s.optional}
 
@@ -251,7 +253,9 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
         try:
             # "always" is about the commission's own site; a utility's or ERC Hub's pages are read as served
             # (28-Dec: MSEDCL's petitions table holds 73 rows in its HTML; the rendered page shows 10)
-            if c.render == "always" and seed.source == "official":
+            if seed.form and depth == 0:
+                resp = f.post_form(url.split("#")[0], seed.form, tls_fallback=c.tls_fallback)
+            elif c.render == "always" and seed.source == "official":
                 resp = f.render(url)
             else:
                 resp = f.get(url, tls_fallback=c.tls_fallback, limit=15 * 2**20)
@@ -275,7 +279,7 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
         html = resp.text
         audit: dict = {}
         docs, pages = extract_links(html, resp.url, audit)
-        if c.render == "auto" and seed.source == "official" and _looks_js_built(html, len(docs) + len(pages)):
+        if c.render == "auto" and seed.source == "official" and not seed.form and _looks_js_built(html, len(docs) + len(pages)):
             try:
                 resp = f.render(url)
                 rep.rendered += 1

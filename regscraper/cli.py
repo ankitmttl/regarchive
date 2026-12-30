@@ -151,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
             for old in out.glob("*.html"):
                 old.unlink()
             saved = []
-            orig_get, orig_render = f.get, f.render
+            orig_get, orig_render, orig_post = f.get, f.render, f.post_form
 
             def keep(resp, _c=c, _out=out, _saved=saved):
                 # every HTML page is kept in memory by URL; gaps are written once the audit is known
@@ -160,11 +160,14 @@ def main(argv: list[str] | None = None) -> int:
                 return resp
             f.get = lambda url, *x, **k: keep(orig_get(url, *x, **k))
             f.render = lambda url, *x, **k: keep(orig_render(url, *x, **k))
+            f.post_form = lambda url, *x, **k: keep(orig_post(url, *x, **k))
             t0 = _time.monotonic()
             try:
-                rep = _crawl(c, f, max_pages=a.pages, deadline=_time.monotonic() + a.minutes * 60)
+                # year forms too, so a probe shows past years' listings (30-Dec: TNERC)
+                rep = _crawl(c, f, max_pages=a.pages + len(c.form_seeds), seeds=c.seeds + c.form_seeds,
+                             deadline=_time.monotonic() + a.minutes * 60)
             finally:
-                f.get, f.render = orig_get, orig_render
+                f.get, f.render, f.post_form = orig_get, orig_render, orig_post
             pages = {}
             for url, body in saved:
                 audit = rep.page_rows.get(url, {})

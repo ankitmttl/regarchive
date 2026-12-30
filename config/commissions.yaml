@@ -173,6 +173,14 @@ commissions:
       - https://www.tnerc.tn.gov.in/website/TariffOrders.aspx
       - https://www.tnerc.tn.gov.in/website/OtherOrder.aspx
       - https://www.tnerc.tn.gov.in
+    # These listings show the current year only; a ddYear select + Search post the page back for earlier years
+    # (probe 52801306373, 30-Dec: 2022 coverage 0/100). Options: CaseOrders/TariffOrders 2002-, CaseOrdersOMB
+    # 2004-, DailyOrders 2010-.
+    year_forms:
+      - {url: "https://www.tnerc.tn.gov.in/website/CaseOrders.aspx", field: ddYear, submit: {btnUpdate: Search}}
+      - {url: "https://www.tnerc.tn.gov.in/website/TariffOrders.aspx", field: ddYear, submit: {btnUpdate: Search}}
+      - {url: "https://www.tnerc.tn.gov.in/website/CaseOrdersOMB.aspx", field: ddYear, submit: {btnUpdate: Search}, since: 2004}
+      - {url: "https://www.tnerc.tn.gov.in/website/DailyOrders.aspx?type=DO", field: ddYear, submit: {btnUpdate: Search}, since: 2010}
     ercHub: TNERC
   - {code: aperc,  name: Andhra Pradesh ERC,       hosts: [aperc.gov.in, www.aperc.gov.in],                verified: false, proxy: true, seeds: [https://aperc.gov.in], ercHub: APERC}
   # KSERC's pages link PDFs on dev.erckerala.org/api/storage/... (seen in a browser, 19-Dec).

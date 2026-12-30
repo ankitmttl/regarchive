@@ -22,6 +22,9 @@ class Seed:
     require: str | None = None  # licensee seeds: a document is kept only if its text matches (names the commission)
     require_head: bool = False  # match only the opening text (the document is before the commission)
     optional: bool = False    # a year page that may not exist (yet); a 404 is not an error
+    # a listing that shows other years only after its search form is submitted (30-Dec: TNERC's CaseOrders.aspx
+    # shows 2026; 2003-2025 need ddYear=<year> posted back): the fields to post, besides the page's hidden ones
+    form: dict | None = None
 
 
 @dataclass
@@ -43,6 +46,7 @@ class Commission:
     # each case's own page is a plain GET page linking its orders); numbers come from the archive's citations
     case_pages: str = ""
     case_per_slice: int = 60
+    form_seeds: list = field(default_factory=list)  # year_forms: one Seed per past year and listing (deep crawls)
 
     def skipped(self, url: str) -> bool:
         return any(p.search(url) for p in self.skip)
@@ -83,6 +87,10 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             for u in lic["seeds"]:
                 seeds.append(Seed(u, int(lic.get("max_depth", 2)), lhosts, source=f"licensee:{lic['name']}",
                                   require=lic["require"], require_head=bool(lic.get("require_head", False))))
+        form_seeds = [Seed(yf["url"], 0, hosts, optional=True,
+                           form={yf["field"]: str(y)} | {k: str(v) for k, v in (yf.get("submit") or {}).items()})
+                      for yf in c.get("year_forms", [])
+                      for y in range(this_year - 1, max(since, int(yf.get("since", since))) - 1, -1)]
         skip = [re.compile(p) for p in d.get("skip", []) + c.get("skip", [])]
         out.append(Commission(
             code=code, name=c["name"], hosts=hosts, seeds=seeds, since_year=since,
@@ -94,6 +102,7 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             gazettes=[_gazette(g) for g in c.get("gazettes", [])],
             case_pages=(c.get("case_pages") or {}).get("url", ""),
             case_per_slice=int((c.get("case_pages") or {}).get("per_slice", 60)),
+            form_seeds=form_seeds,
         ))
     return out
 

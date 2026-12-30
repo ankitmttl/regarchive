@@ -214,11 +214,16 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
         last = st.get("last_deep")
         deep = opt.force_deep or not last or (now - dt.datetime.fromisoformat(last)).days >= DEEP_EVERY_DAYS
         if deep:
-            rep = crawl(c, f, max_pages=c.max_pages + len(cases), seeds=c.seeds + cases, deadline=deadline)
+            forms = c.form_seeds  # every past year's listing, once a deep cycle (past years change little)
+            rep = crawl(c, f, max_pages=c.max_pages + len(cases) + len(forms), seeds=c.seeds + forms + cases,
+                        deadline=deadline)
         else:
             # shallow: configured seeds plus every page that has produced documents before
             seeds = c.seeds + [Seed(u, 1, c.hosts) for u in learned_seeds(st, {s.url for s in c.seeds})]
-            rep = crawl(c, f, max_pages=SHALLOW_PAGES + len(cases), max_depth=1, seeds=seeds + cases,
+            # last year's listings still gain late orders; older years wait for the deep crawl
+            forms = [s for s in c.form_seeds if str(now.year - 1) in s.form.values()]
+            rep = crawl(c, f, max_pages=SHALLOW_PAGES + len(cases) + len(forms), max_depth=1,
+                        seeds=seeds + forms + cases,
                         deadline=deadline)
         return c, rep, "deep" if deep else "shallow"
 

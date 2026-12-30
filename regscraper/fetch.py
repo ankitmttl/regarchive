@@ -276,6 +276,47 @@ class Fetcher:
         finally:
             self._done(host, lock)
 
+    def post_form(self, url: str, fields: dict, tls_fallback: bool = True) -> Response:
+        """Load a listing page, then submit its (first) form with the page's hidden fields plus `fields`, as a
+        browser does when a year is picked and Search pressed (ASP.NET postback). Public search forms only: no
+        login, no captcha. The response's url carries the fields as a fragment, so each year is its own page."""
+        from bs4 import BeautifulSoup
+        first = self.get(url, tls_fallback=tls_fallback)
+        soup = BeautifulSoup(first.text, "lxml")
+        form = soup.find("form")
+        if form is None:
+            raise FetchError("no_form", url)
+        data = {i["name"]: i.get("value", "") for i in form.find_all("input", attrs={"type": "hidden"})
+                if i.get("name")}
+        data.update(fields)
+        action = urllib.parse.urljoin(first.url, form.get("action") or first.url)
+        host = urlsplit(action).netloc.lower()
+        if not self.allowed(action):
+            self._note(host, "robots_disallowed")
+            raise FetchError("robots", action)
+        verify = not (first.insecure or host in self._bad_tls)
+        lock = self._wait_turn(host)
+        try:
+            r = self._session().post(action, data=data, timeout=self.timeout, verify=verify,
+                                     proxies=self.proxies_for(action), headers={"Referer": first.url})
+        except requests.exceptions.Timeout as e:
+            self._note(host, "timeout")
+            raise FetchError("timeout", str(e)[:200]) from e
+        except requests.exceptions.RequestException as e:
+            self._note(host, "connect")
+            raise FetchError("connect", str(e)[:200]) from e
+        finally:
+            self._done(host, lock)
+        self._charge_proxy(action, len(r.content))
+        if r.status_code >= 400:
+            kind = f"http_{r.status_code}" if r.status_code < 500 else "http_5xx"
+            self._note(host, kind)
+            raise FetchError(kind, action)
+        self._note(host, "ok_form")
+        tag = urllib.parse.urlencode(sorted(fields.items()))
+        return Response(f"{r.url.split('#')[0]}#{tag}", r.status_code, r.headers.get("Content-Type", "").lower(),
+                        r.content, insecure=not verify)
+
     def render(self, url: str) -> Response:
         """Fetch through a headless browser (for pages built by JavaScript)."""
         if not self.allowed(url):
