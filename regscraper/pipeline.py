@@ -245,7 +245,8 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
             requires = {sd.source: {"require": sd.require} | ({"require_head": True} if sd.require_head else {})
                         for sd in c.seeds if sd.require}
             for cand in rep.candidates.values():
-                if (old := arc.get(cand.url)) is not None:
+                alias = arc.get_alias(cand.url)  # a failed variant doesn't hide a new one
+                if (old := arc.get(cand.url) or (alias if alias and alias["status"] != FAILED else None)) is not None:
                     enrich_from_listing(old, cand, arc)
                     continue
                 y = discovered_year(cand.url, cand.anchor, cand.context)
@@ -618,6 +619,32 @@ def requeue_backslash_urls(arc: Archive) -> int:
     return n
 
 
+def dedupe_alias_pending(arc: Archive) -> int:
+    """Queued files that are another record's file under a www./http(s) variant become duplicates (30-Dec:
+    TNERC's queue held each file twice, via tnerc.tn.gov.in and www.tnerc.tn.gov.in). An archived copy wins;
+    otherwise the https, then www., then earliest-found variant stays queued. Returns how many were dropped."""
+    from .store import alias_key
+    groups = defaultdict(list)
+    for r in arc.records.values():
+        if r.get("status") in (DONE, PENDING):
+            groups[(r.get("commission"), alias_key(r["url"]))].append(r)
+    n = 0
+    for recs in groups.values():
+        if len(recs) < 2 or not any(r["status"] == PENDING for r in recs):
+            continue
+        recs.sort(key=lambda r: (r["status"] != DONE, not r["url"].startswith("https://"),
+                                 "://www." not in r["url"], r.get("discovered") or ""))
+        keep = recs[0]
+        for r in recs[1:]:
+            if r["status"] == PENDING:
+                r.update(status=DUPLICATE, note=f"same file as {keep['url']}")
+                arc.upsert(r)
+                n += 1
+    if n:
+        log.info("dropped %d queued files that another record already holds under a www./https variant", n)
+    return n
+
+
 def requeue_in_scope(arc: Archive, commissions: list[Commission]) -> int:
     """Documents skipped as older than since_year go back in the queue once since_year is lowered (2023 -> 2003
     on 27-Dec, to cover everything since the Electricity Act, 2003). The queue is newest first, so recent
@@ -826,6 +853,7 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
     requeue_unextracted_zips(arc)
     requeue_in_scope(arc, commissions)
     requeue_backslash_urls(arc)
+    dedupe_alias_pending(arc)
     recheck_erchub_html(arc)
     to_crawl = commissions
     if opt.no_crawl:

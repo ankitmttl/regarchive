@@ -7,6 +7,7 @@ import json
 import sqlite3
 import threading
 from pathlib import Path
+from urllib.parse import urlsplit
 
 PENDING, DONE, FAILED, OLD, NOT_DOC, DUPLICATE = "pending", "done", "failed", "skipped_old", "not_a_document", "duplicate"
 MAX_ATTEMPTS = 4
@@ -14,6 +15,13 @@ MAX_ATTEMPTS = 4
 
 def doc_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:16]
+
+
+def alias_key(url: str) -> tuple[str, str, str]:
+    """The same file under www./bare host and http/https (30-Dec: TNERC links every file from both
+    tnerc.tn.gov.in and www.tnerc.tn.gov.in, so half its 2,123-file queue was the other half again)."""
+    s = urlsplit(url)
+    return s.netloc.lower().removeprefix("www."), s.path, s.query
 
 
 class Archive:
@@ -33,14 +41,25 @@ class Archive:
                     self.records[r["id"]] = r
         self.by_sha = {r["sha256"]: r["id"] for r in self.records.values()
                        if r.get("sha256") and r.get("status") == DONE}
+        self.by_alias: dict[tuple, str] = {}
+        for r in sorted(self.records.values(), key=lambda r: r.get("status") != DONE):
+            if r.get("status") != DUPLICATE:
+                self.by_alias.setdefault(alias_key(r["url"]), r["id"])
 
     # -- records -----------------------------------------------------------
     def get(self, url: str) -> dict | None:
         return self.records.get(doc_id(url))
 
+    def get_alias(self, url: str) -> dict | None:
+        """Another record of the same file under a www./http(s) variant of this url."""
+        rid = self.by_alias.get(alias_key(url))
+        return self.records.get(rid) if rid and rid != doc_id(url) else None
+
     def upsert(self, rec: dict) -> None:
         with self._lock:
             self.records[rec["id"]] = rec
+            if rec.get("status") != DUPLICATE:
+                self.by_alias.setdefault(alias_key(rec["url"]), rec["id"])
             if rec.get("status") == DONE and rec.get("sha256"):
                 self.by_sha.setdefault(rec["sha256"], rec["id"])
 

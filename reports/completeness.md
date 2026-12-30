@@ -6,7 +6,7 @@ highest petition number seen that year (or, for running numbers, the numbers cit
 | Commission | Series | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|---|
 | cerc | PETITION | 89% (312/349) | 91% (321/353) | 93% (438/472) | 95% (853/902) | 82% (482/588) |
-| aptel | APL | 0% (2/466) | 2% (16/769) | 1% (4/521) | 2% (5/299) | – |
+| aptel | APL | 3% (14/476) | 3% (24/932) | 1% (6/521) | 5% (21/400) | 6% (20/329) |
 | derc | PETITION | 95% (70/74) | 98% (50/51) | 93% (62/67) | 93% (65/70) | 87% (46/53) |
 | gerc | PETITION | 88% (7/8) | 100% (10/10) | 100% (23/23) | 97% (34/35) | 99% (80/81) |
 | tgerc | OP | 4% (3/78) | 11% (4/35) | 61% (20/33) | 97% (74/76) | 100% (45/45) |
@@ -32,7 +32,7 @@ highest petition number seen that year (or, for running numbers, the numbers cit
 | terc | PETITION | – | – | 100% (1/1) | 8% (2/25) | 25% (2/8) |
 | nerc | no numbered cases found | – | – | – | – | – |
 | jercmm | no numbered cases found | – | – | – | – | – |
-| jercut | PETITION | 24% (23/95) | 18% (22/122) | 7% (9/127) | 22% (36/167) | 14% (27/193) |
+| jercut | PETITION | 100% (22/22) | 71% (22/31) | 100% (9/9) | 90% (36/40) | 84% (27/32) |
 | sserc | PETITION | 100% (1/1) | – | 100% (1/1) | – | 100% (1/1) |
 | apserc | PETITION | – | 33% (3/9) | 45% (5/11) | 25% (7/28) | 17% (4/23) |
 | jercjk | PETITION | – | – | – | 21% (3/14) | 7% (1/15) |
