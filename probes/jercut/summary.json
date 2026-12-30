@@ -1,13 +1,272 @@
 {
- "pages_ok": 29,
- "pages_failed": 1,
- "documents": 927,
+ "pages_ok": 38,
+ "pages_failed": 3,
+ "documents": 1237,
  "errors": {
+  "http_5xx": 2,
   "timeout": 1
  },
- "seeds_failed": [
-  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JERC-UTs (timeout)"
- ],
- "gap_pages": {},
- "seconds": 49
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://jercuts.gov.in/": {
+   "file": "3551e50095.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JERC-UTs": {
+   "file": "8e4f2fe10d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://jercuts.gov.in/public_notice_category/general/": {
+   "file": "d2547ec79b.html",
+   "rows": 34,
+   "with_doc": 34,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/andaman_nicobar/": {
+   "file": "2bbf11881b.html",
+   "rows": 23,
+   "with_doc": 23,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/chandigarh/": {
+   "file": "22f905b2e1.html",
+   "rows": 30,
+   "with_doc": 30,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/dadra_nagar_haveli/": {
+   "file": "c492b8ddde.html",
+   "rows": 38,
+   "with_doc": 38,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/daman_diu/": {
+   "file": "1c016943d6.html",
+   "rows": 26,
+   "with_doc": 26,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/goa/": {
+   "file": "1a045003b0.html",
+   "rows": 23,
+   "with_doc": 23,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/lakshadweep/": {
+   "file": "82c8bb3a08.html",
+   "rows": 20,
+   "with_doc": 20,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/puducherry/": {
+   "file": "b61fdbe979.html",
+   "rows": 43,
+   "with_doc": 43,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category/dadra-and-nagar-haveli-daman-and-diu/": {
+   "file": "1177bbb49e.html",
+   "rows": 3,
+   "with_doc": 3,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_andaman_nico/": {
+   "file": "9a2eb30ce4.html",
+   "rows": 87,
+   "with_doc": 87,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_chandigarh/": {
+   "file": "08e553043b.html",
+   "rows": 78,
+   "with_doc": 78,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_dadra_haveli/": {
+   "file": "baaabaf27e.html",
+   "rows": 117,
+   "with_doc": 117,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_daman_diu/": {
+   "file": "11bc61237f.html",
+   "rows": 65,
+   "with_doc": 65,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_goa/": {
+   "file": "e3a6c52b18.html",
+   "rows": 76,
+   "with_doc": 76,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_lakshadweep/": {
+   "file": "fc91182ac2.html",
+   "rows": 38,
+   "with_doc": 38,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/ord_misc_puducheery/": {
+   "file": "05cc2f2ff1.html",
+   "rows": 81,
+   "with_doc": 81,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_misc/dadra-and-nagar-haveli-daman-and-diu/": {
+   "file": "b0067d080f.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/order_ppa_andaman_nico/": {
+   "file": "cc435fa619.html",
+   "rows": 53,
+   "with_doc": 53,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_chandigarh/": {
+   "file": "9373fe16bf.html",
+   "rows": 38,
+   "with_doc": 38,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_dadra_haveli/": {
+   "file": "072634af15.html",
+   "rows": 48,
+   "with_doc": 48,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_daman_diu/": {
+   "file": "78cba39b74.html",
+   "rows": 21,
+   "with_doc": 21,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_goa/": {
+   "file": "34092a443b.html",
+   "rows": 27,
+   "with_doc": 27,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_lakshadweep/": {
+   "file": "30a251befe.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/ord_ppa_puducherry/": {
+   "file": "7c8f2c87cc.html",
+   "rows": 35,
+   "with_doc": 35,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/order_category_ppa/dadra-and-nagar-haveli-daman-and-diu/": {
+   "file": "a4c5f08db7.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/interim-order/": {
+   "file": "3524e93cb3.html",
+   "rows": 100,
+   "with_doc": 99,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/regulations_catagory/draft_regulations/": {
+   "file": "ce3a71a55f.html",
+   "rows": 27,
+   "with_doc": 27,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/current-regulation/": {
+   "file": "7758761e7d.html",
+   "rows": 29,
+   "with_doc": 29,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/regulations_catagory/consolidated_regulations/": {
+   "file": "d5da88080c.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/regulations_catagory/repealed/": {
+   "file": "4c2ec8660f.html",
+   "rows": 6,
+   "with_doc": 6,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/petitions_category/aptel-petitions/": {
+   "file": "1d57a62128.html",
+   "rows": 100,
+   "with_doc": 100,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/petitions_category/jerc_petitions/": {
+   "file": "dc73d96729.html",
+   "rows": 207,
+   "with_doc": 205,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://jercuts.gov.in/regulatory-compliance-and-monitoring/": {
+   "file": "7ede899a87.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://jercuts.gov.in/abstract-of-regulatory-information/": {
+   "file": "329e7cde4d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://jercuts.gov.in/whats-new/": {
+   "file": "9b42c6516b.html",
+   "rows": 43,
+   "with_doc": 43,
+   "linked": 0,
+   "missed": 0
+  }
+ },
+ "seconds": 260
 }

@@ -1,9 +1,411 @@
 {
- "pages_ok": 30,
- "pages_failed": 0,
- "documents": 240,
- "errors": {},
+ "pages_ok": 59,
+ "pages_failed": 1,
+ "documents": 3812,
+ "errors": {
+  "http_404": 1
+ },
  "seeds_failed": [],
- "gap_pages": {},
- "seconds": 64
+ "gap_pages": {
+  "https://aptel.gov.in/en": {
+   "file": "03c3d863a6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://aptel.gov.in/en/about-aptel": {
+   "file": "131fe1950e.html",
+   "rows": 2,
+   "with_doc": 0,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://aptel.gov.in/en/upload-documents/short-matters-court-i-29122026": {
+   "file": "1d9c507f75.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://aptel.gov.in/en/upload-documents/short-matters-court-ii-29122026": {
+   "file": "1fa7b7ecf6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://aptel.gov.in/en/upload-documents/list-finals-court-ii-29122026": {
+   "file": "d7d9efc154.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://aptel.gov.in/en/upload-documents/list-finals-court-i-29122026": {
+   "file": "4f8460c13f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/new-updates": {
+   "file": "83c8e0fec3.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/orders-and-judgements": {
+   "file": "383db6fe32.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/case-information-and-court-services": {
+   "file": "015fc72b14.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/judges-s-rosters": {
+   "file": "bdfdb03eac.html",
+   "rows": 11,
+   "with_doc": 11,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive": {
+   "file": "f00071b174.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=0": {
+   "file": "3953b7585e.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=1": {
+   "file": "ed964e314c.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=2": {
+   "file": "ad3a7797dd.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=3": {
+   "file": "d16ecc4205.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=4": {
+   "file": "d1e8d46901.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=5": {
+   "file": "6d559cdad1.html",
+   "rows": 15,
+   "with_doc": 14,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=6": {
+   "file": "7f6d82ece9.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=7": {
+   "file": "9667bfc51c.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=8": {
+   "file": "96c55d4fcb.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=10": {
+   "file": "904f28c8be.html",
+   "rows": 6,
+   "with_doc": 5,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/dailyorder": {
+   "file": "df30de1bdb.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/page/daily-ordersjudgements": {
+   "file": "142d3a9992.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/casestatusapi": {
+   "file": "5086e85333.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/archive-judges-s-rosters": {
+   "file": "db7707d348.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=0": {
+   "file": "93bbec4a05.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=1": {
+   "file": "d1e5da7a18.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=2": {
+   "file": "724d783342.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=3": {
+   "file": "9d4f37bd14.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=4": {
+   "file": "0cf21b4a1c.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=5": {
+   "file": "98ca74a872.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=6": {
+   "file": "2c8e213fcb.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=7": {
+   "file": "f354d4e3bd.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=8": {
+   "file": "6e8d5842b0.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates-archive?page=12": {
+   "file": "ae603a91fd.html",
+   "rows": 7,
+   "with_doc": 7,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/new-updates?page=9": {
+   "file": "400e0a5547.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/dailyorder/tab2": {
+   "file": "57c63302e7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/dailyorder/tab3": {
+   "file": "9bf2a1e0e1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/dailyorder/tab4": {
+   "file": "cf98916a27.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/page/daily-orders-02092019-06112019": {
+   "file": "377f4949ce.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/page/daily-orders-26062019-31082019": {
+   "file": "7a01f9c48b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/old-judgement-data": {
+   "file": "efdc8be995.html",
+   "rows": 177,
+   "with_doc": 177,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/judgementorder": {
+   "file": "d792210823.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/casestatusapi/tab2": {
+   "file": "4ce004daac.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/casestatusapi/tab3": {
+   "file": "3e7d81c914.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/casestatusapi/tab4": {
+   "file": "4bc491d0d9.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/en/archive-judges-s-rosters?page=0": {
+   "file": "6654f9dd7b.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/archive-judges-s-rosters?page=1": {
+   "file": "ed677c2944.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/en/archive-judges-s-rosters?page=2": {
+   "file": "62c3bc8ea8.html",
+   "rows": 4,
+   "with_doc": 4,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/old_website/": {
+   "file": "56c0110002.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/old_website/Judgesroster2017.html": {
+   "file": "c794718d8c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/old_website/Freshcase2019.html": {
+   "file": "9276b43baa.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/old_website/judgementnew7.html": {
+   "file": "e1372e20e3.html",
+   "rows": 80,
+   "with_doc": 80,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/old_website/Dailyorder19.html": {
+   "file": "ddd3274b41.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/old_website/d_panda1.html": {
+   "file": "7d34a920a5.html",
+   "rows": 3,
+   "with_doc": 3,
+   "linked": 0,
+   "missed": 0
+  },
+  "http://aptel.gov.in/old_website/hearing%20dates.html": {
+   "file": "b294ebd771.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "http://aptel.gov.in/old_website/indexmore.html": {
+   "file": "3d551c5fa6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  }
+ },
+ "seconds": 109
 }
