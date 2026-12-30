@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29 07:14 UTC",
+ "run": "2026-12-29 20:01 UTC",
  "commissions": {
   "hperc": {
    "mode": "shallow",
@@ -7,20 +7,20 @@
    "pages_failed": 1,
    "rendered": 0,
    "found_this_run": 4571,
-   "new": 0,
-   "processed": 0,
+   "new": 1,
+   "processed": 1,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 4393,
+    "done": 4394,
     "failed": 23,
     "duplicate": 37,
     "skipped_old": 19,
     "not_a_document": 97
    },
    "queue": 0,
-   "latest_order": "2026-12-23",
+   "latest_order": "2026-12-29",
    "seeds_failed": [],
    "flags": [
     "seeds unverified"

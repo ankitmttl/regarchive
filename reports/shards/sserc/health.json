@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29 07:14 UTC",
+ "run": "2026-12-29 20:01 UTC",
  "commissions": {
   "sserc": {
    "mode": "shallow",
@@ -8,8 +8,8 @@
    "rendered": 0,
    "found_this_run": 170,
    "new": 0,
-   "processed": 4,
-   "ocr": 4,
+   "processed": 2,
+   "ocr": 2,
    "failed": 0,
    "errors": {},
    "archive": {

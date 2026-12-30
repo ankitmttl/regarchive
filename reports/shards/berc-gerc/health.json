@@ -1,5 +1,5 @@
 {
- "run": "2026-12-29 07:14 UTC",
+ "run": "2026-12-29 20:01 UTC",
  "commissions": {
   "gerc": {
    "mode": "shallow",
@@ -7,13 +7,13 @@
    "pages_failed": 0,
    "rendered": 0,
    "found_this_run": 1047,
-   "new": 0,
-   "processed": 0,
+   "new": 2,
+   "processed": 2,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1366,
+    "done": 1368,
     "duplicate": 66,
     "skipped_old": 32,
     "not_a_document": 80
@@ -22,7 +22,7 @@
    "latest_order": "2026-12-29",
    "seeds_failed": [],
    "flags": [
-    "TLS fallback used 480\u00d7"
+    "TLS fallback used 439\u00d7"
    ],
    "quality": {
     "with_date": 93,
