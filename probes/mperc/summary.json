@@ -1,13 +1,290 @@
 {
- "pages_ok": 29,
- "pages_failed": 1,
- "documents": 957,
- "errors": {
-  "timeout": 1
+ "pages_ok": 43,
+ "pages_failed": 0,
+ "documents": 960,
+ "errors": {},
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://mperc.in/": {
+   "file": "56b0ff5bdf.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=MPERC": {
+   "file": "f295a99397.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/former-chairperson-and-members-of-the-commission": {
+   "file": "d655365e43.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/discussion-paper": {
+   "file": "373de0ccff.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/regulation?type=current": {
+   "file": "08d9bd04fd.html",
+   "rows": 10,
+   "with_doc": 10,
+   "linked": 2,
+   "missed": 0
+  },
+  "https://mperc.in/regulation?type=repealed": {
+   "file": "2b2ca107f6.html",
+   "rows": 22,
+   "with_doc": 21,
+   "linked": 3,
+   "missed": 0
+  },
+  "https://mperc.in/page/cea-cerc-regulations": {
+   "file": "4e7c4be7eb.html",
+   "rows": 1,
+   "with_doc": 0,
+   "linked": 1,
+   "missed": 0
+  },
+  "https://mperc.in/page/guidelines-issued-by-the-commission": {
+   "file": "14f42338f7.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/page/practice-directions-issued-by-the-commission": {
+   "file": "2a4d4f9caa.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/page/mp-electricity-supply-code-2021": {
+   "file": "e722482639.html",
+   "rows": 7,
+   "with_doc": 7,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/page/archive-of-publication-of-achievements-of-distribution-performance-standards": {
+   "file": "a6df7abed7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/petition?status=Pending": {
+   "file": "8ec725e2f2.html",
+   "rows": 30,
+   "with_doc": 1,
+   "linked": 29,
+   "missed": 0
+  },
+  "https://mperc.in/petition?status=Disposed": {
+   "file": "c609b0e17b.html",
+   "rows": 45,
+   "with_doc": 45,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/page/other-orders-issued-by-the-commission": {
+   "file": "dab3236b9d.html",
+   "rows": 27,
+   "with_doc": 27,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/page/tariff-orders-issued-by-mperc": {
+   "file": "54ab077e29.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/distribution-tariff-orders": {
+   "file": "4f191c8921.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/mpidc-pithampur-tariff-orders": {
+   "file": "010439921f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/mpidc-mohasa-babai-tariff-orders-2": {
+   "file": "69a0438f74.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/generation-tariff-orders-2": {
+   "file": "309c46521f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/transmission-tariff-orders-2": {
+   "file": "75e026f11e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/non-conventional-energy-tariff-orders-2": {
+   "file": "5e3b3cf981.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/orders-in-smpno-45-2024": {
+   "file": "77bf230d41.html",
+   "rows": 77,
+   "with_doc": 77,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/page/electricity-ombudsman-hearing-schedule-2": {
+   "file": "b6e65bf1e7.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/eo_orders": {
+   "file": "d5db4280c2.html",
+   "rows": 51,
+   "with_doc": 51,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://mperc.in/page/daily-orders-issued-by-electricity-ombudsman": {
+   "file": "0637ecef27.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/hearings": {
+   "file": "9823fb337d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/page/guidelines-for-attending-virtual-hearing": {
+   "file": "07ad15b575.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices?notice_position=4": {
+   "file": "feb5f52884.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices?notice_position=9": {
+   "file": "672faf0cbf.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices?notice_position=7": {
+   "file": "7394793b68.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices": {
+   "file": "ad56575555.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/210": {
+   "file": "4a38c38616.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/243": {
+   "file": "d6d99a43c2.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/244": {
+   "file": "ab5da6771e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/242": {
+   "file": "4941af7097.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/230": {
+   "file": "3ef11ccd78.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/227": {
+   "file": "6408485fc7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/212": {
+   "file": "8d5a9f11b2.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/209": {
+   "file": "869d781676.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://mperc.in/notices/view/177": {
+   "file": "2821056634.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  }
  },
- "seeds_failed": [
-  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=MPERC (timeout)"
- ],
- "gap_pages": {},
- "seconds": 40
+ "seconds": 545
 }

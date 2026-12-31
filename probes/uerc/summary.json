@@ -1,13 +1,430 @@
 {
- "pages_ok": 29,
- "pages_failed": 1,
- "documents": 756,
- "errors": {
-  "timeout": 1
+ "pages_ok": 60,
+ "pages_failed": 0,
+ "documents": 1834,
+ "errors": {},
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://uerc.uk.gov.in/document-category/tariff-orders/": {
+   "file": "004e0c3f52.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/current-regulation-2024/": {
+   "file": "905405546b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/daily-orders-2/": {
+   "file": "d7df94dac6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders/": {
+   "file": "4f6b86b89d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/petitions-2/": {
+   "file": "203a2ad0bd.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/draft-documts-archive/": {
+   "file": "f73034ce18.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=UERC": {
+   "file": "5f1050a87a.html",
+   "rows": 50,
+   "with_doc": 50,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://uerc.uk.gov.in/": {
+   "file": "19576aa1ec.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/content-category/powers-of-the-commission/": {
+   "file": "e653f5efee.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/content-category/functions-of-the-commission/": {
+   "file": "739b0c5d61.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/content-category/the-commission-its-officers/": {
+   "file": "a6bea7e688.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/electricity-act-2003/": {
+   "file": "73e9e525ab.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/consolidated-regulations/": {
+   "file": "07ef73a5f7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/repealed-regulations-uerc/": {
+   "file": "644bfc44a6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/tariff-orders/": {
+   "file": "f2b01ac421.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/ombudsman-orders/": {
+   "file": "513bf6c772.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/stakeholders/": {
+   "file": "589f3fdd2a.html",
+   "rows": 5,
+   "with_doc": 0,
+   "linked": 5,
+   "missed": 0
+  },
+  "https://uerc.uk.gov.in/licenses/": {
+   "file": "63a2529e0c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/tariff-orders/page/2/": {
+   "file": "c028f3a967.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/tariff-orders/page/3/": {
+   "file": "0517295a5f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/tariff-orders/page/4/": {
+   "file": "945b9d98dd.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/daily-order-2025/": {
+   "file": "02428c7617.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2025-en/": {
+   "file": "8a4f300aee.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2024-en-daily-orders/": {
+   "file": "3753a0b1b2.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2023-en-daily-orders/": {
+   "file": "a6b3b66d1a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2022-en-daily-orders/": {
+   "file": "0bb4b0aafa.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2021-en-daily-orders/": {
+   "file": "6c4155d2ea.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2020-en-daily-orders/": {
+   "file": "4eb6eba57f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2019-en-daily-orders/": {
+   "file": "9a6e54a07b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2018-en-daily-orders/": {
+   "file": "23d2fad8f4.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2017-en-daily-orders/": {
+   "file": "bb7fa4ef4c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2016-en-daily-orders/": {
+   "file": "ca9fb0d207.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2015-en-daily-orders/": {
+   "file": "047f3c2e0d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2014-en-daily-orders/": {
+   "file": "b783ea9386.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/document-category/2013-en-daily-orders/": {
+   "file": "ed29dd9d86.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2026/": {
+   "file": "1406ca3f1b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2025-table/": {
+   "file": "15d4cb1e98.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2024/": {
+   "file": "c24fe68490.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2023/": {
+   "file": "5bcc9d4b40.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2022/": {
+   "file": "772c50a88c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2021/": {
+   "file": "ac5d5abc1d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2020/": {
+   "file": "0a9c54f88b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2019/": {
+   "file": "1c04dc86e1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2018/": {
+   "file": "935c713233.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2017/": {
+   "file": "2bb5783324.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2016/": {
+   "file": "22dcb7a709.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2015/": {
+   "file": "17061e7c7c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2014/": {
+   "file": "0ab5db439d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2013/": {
+   "file": "9c0f7905c0.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2012/": {
+   "file": "5925484965.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2011/": {
+   "file": "830f38ca5d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2010/": {
+   "file": "310652e080.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2009/": {
+   "file": "3abfe1c7f4.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2008/": {
+   "file": "e664ada78e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2007/": {
+   "file": "59ff580d25.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2006/": {
+   "file": "9807ea26eb.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2005/": {
+   "file": "3c730f230f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2004/": {
+   "file": "7e2b308280.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/miscellaneous-orders-2003/": {
+   "file": "ba66108c66.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://uerc.uk.gov.in/petitions-for-the-year-2026-27/": {
+   "file": "de3a21ff3b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  }
  },
- "seeds_failed": [
-  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=UERC (timeout)"
- ],
- "gap_pages": {},
- "seconds": 42
+ "seconds": 122
 }
