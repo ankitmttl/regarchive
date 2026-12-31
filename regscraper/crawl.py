@@ -339,11 +339,19 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
             if durl not in rep.candidates:
                 rep.candidates[durl] = Candidate(durl, c.code, resp.url, anchor, ctx, seed.source)
 
+        # the listing's own older pages keep its depth (seed.pager), however deep the seed may go
+        if seed.pager:
+            for purl, _a in pages:
+                if purl not in seen and urlsplit(purl).netloc in seed.hosts and re.search(seed.pager, purl):
+                    heapq.heappush(heap, (depth, order, purl, depth, seed))
+                    order += 1
         limit_depth = seed.max_depth if max_depth is None else min(max_depth, seed.max_depth)
         if depth >= limit_depth:
             continue
         for purl, anchor in pages:
             if purl in seen or urlsplit(purl).netloc not in seed.hosts or c.skipped(purl):
+                continue
+            if seed.pager and re.search(seed.pager, purl):
                 continue
             hinted = bool(FOLLOW_HINT.search(purl) or FOLLOW_HINT.search(anchor) or PAGER_TEXT.match(anchor))
             # Unhinted links are only explored near the seed, so the budget goes to listing pages.

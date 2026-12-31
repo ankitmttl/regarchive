@@ -28,6 +28,9 @@ class Seed:
     form_id: str = ""         # which form on the page (id or data-drupal-selector); "" = the first one
     recent: bool = False      # a form seed shallow crawls post too (last year / the last two months)
     form_ajax: bool = False   # submit as the page's Drupal AJAX button does (results come back as JSON commands)
+    # a listing's own pagination (31-Dec: Nagaland Gazette egazette-latest/page/N/): links matching it keep the
+    # page's depth, so the items of every older page stay one hop from a listing page
+    pager: str | None = None
 
 
 @dataclass
@@ -92,7 +95,8 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             lhosts = frozenset(h.lower() for h in lic["hosts"])
             for u in lic["seeds"]:
                 seeds.append(Seed(u, int(lic.get("max_depth", 2)), lhosts, source=f"licensee:{lic['name']}",
-                                  require=lic["require"], require_head=bool(lic.get("require_head", False))))
+                                  require=lic["require"], require_head=bool(lic.get("require_head", False)),
+                                  pager=lic.get("pager")))
         form_seeds = [Seed(yf["url"], 0, hosts, optional=True, form_id=yf.get("form_id", ""),
                            form_ajax=bool(yf.get("ajax", False)),
                            recent=y == this_year - 1,
