@@ -109,16 +109,15 @@
   },
   "aptel": {
    "archive": {
-    "done": 17339,
-    "duplicate": 435,
+    "done": 18580,
+    "duplicate": 452,
     "failed": 1066,
-    "pending": 22752
+    "pending": 21494
    },
    "errors": {
-    "fetch:http_403": 2,
-    "fetch:http_404": 17
+    "fetch:http_403": 2
    },
-   "failed": 19,
+   "failed": 2,
    "flags": [
     "seeds unverified"
    ],
@@ -131,13 +130,13 @@
    "ocr": 0,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1219,
+   "processed": 1241,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 22754,
+   "queue": 21496,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -174,16 +173,14 @@
   },
   "cerc": {
    "archive": {
-    "done": 21635,
-    "duplicate": 39,
+    "done": 22093,
+    "duplicate": 40,
     "failed": 194,
-    "pending": 7584,
+    "pending": 7125,
     "skipped_old": 219
    },
-   "errors": {
-    "fetch:http_404": 1
-   },
-   "failed": 1,
+   "errors": {},
+   "failed": 0,
    "flags": [],
    "found_this_run": 0,
    "lag_days_median": 185,
@@ -191,32 +188,30 @@
    "listing_gaps": [],
    "mode": null,
    "new": 0,
-   "ocr": 18,
+   "ocr": 31,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 651,
+   "processed": 458,
    "quality": {
     "with_date": 99,
     "with_petition": 89,
     "with_text": 100
    },
-   "queue": 7729,
+   "queue": 7270,
    "rendered": 0,
    "seeds_failed": []
   },
   "cserc": {
    "archive": {
     "done": 1611,
-    "duplicate": 3314,
-    "failed": 133,
-    "not_a_document": 86,
-    "pending": 38
+    "duplicate": 3365,
+    "failed": 120,
+    "not_a_document": 86
    },
    "errors": {
-    "fetch:request_error": 13,
-    "fetch:too_large": 7
+    "fetch:request_error": 3
    },
-   "failed": 20,
+   "failed": 3,
    "flags": [
     "seeds unverified"
    ],
@@ -235,7 +230,7 @@
     "with_petition": 69,
     "with_text": 99
    },
-   "queue": 54,
+   "queue": 3,
    "rendered": 0,
    "seeds_failed": []
   },

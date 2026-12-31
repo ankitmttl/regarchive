@@ -8041,6 +8041,18 @@
  },
  {
   "date": "2026-11-19",
+  "title": "CERC hearing 101/MP/2010",
+  "commission": "cerc",
+  "kind": "hearing",
+  "time": null,
+  "petition": "101/MP/2010",
+  "detail": "No. 101/MP/2010 Page 1 of 2 3. The Petition will be listed for hearing on 19.11.2026 By order of t",
+  "source": "https://cercind.gov.in/2026/ROP/101-MP-2010_081026.pdf",
+  "doc_id": "3241debba7e006f0",
+  "seen_at": "2026-10-09"
+ },
+ {
+  "date": "2026-11-19",
   "title": "CERC hearing 538/AT/2026",
   "commission": "cerc",
   "kind": "hearing",
@@ -8563,18 +8575,6 @@
   "time": "10:30",
   "petition": "IA 84/2024",
   "detail": "pertaining to the Scheduled Delivery Date (SDD) and illegal recovery of liquidated damages by the Respondent from the Petitioner under the Power Purchase Agreement dated 27.11.2013( Interlocutory application for directions).",
-  "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
-  "doc_id": "da00f6372878f5af",
-  "seen_at": "2026-05-28"
- },
- {
-  "date": "2026-11-20",
-  "title": "CERC hearing 101/MP/2010: PGCIL Petition under Regulations 12, \"Power to remove difficulties\" & Regulations 13 \"Power to Relax\" of the CERC (Terms",
-  "commission": "cerc",
-  "kind": "hearing",
-  "time": "10:30",
-  "petition": "101/MP/2010",
-  "detail": "PGCIL Petition under Regulations 12, \"Power to remove difficulties\" & Regulations 13 \"Power to Relax\" of the CERC (Terms and Conditions of Tariff) Regulations, 2004, on account of additional cost incurred owing to revision of scale of pay for Executives from 1.1.2007 to 31.3.2009 consequent to implementation of the revision w.e.f. 1.1.2007 as details in the petition (Remand matter)",
   "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
   "doc_id": "da00f6372878f5af",
   "seen_at": "2026-05-28"
