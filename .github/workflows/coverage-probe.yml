@@ -25,7 +25,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: robots diag (utilities, gazettes)
         run: |
-          for u in https://dhbvn.org.in https://www.uhbvn.org.in https://hvpn.org.in https://egazetteharyana.gov.in https://energy.rajasthan.gov.in https://jaipurdiscom.com https://egazette.rajasthan.gov.in https://www.tatapower.com https://www.adanielectricity.com https://www.bestundertaking.com https://dpnagaland.gov.in https://power.nagaland.gov.in https://printingnstationery.nagaland.gov.in https://www.mahadiscom.in https://ercindia.org; do echo "=== $u"; curl -sS -L -m 30 -A "regscraper (contact@ingroenergy.com)" -o /tmp/r.txt -w "HTTP %{http_code} %{url_effective} %{content_type}\n" "$u/robots.txt" || true; head -c 1500 /tmp/r.txt; echo; echo "--- home"; curl -sS -L -m 30 -A "Mozilla/5.0" -o /tmp/h.html -w "HTTP %{http_code} %{url_effective}\n" "$u/" || true; grep -io "<title>[^<]*" /tmp/h.html | head -1; done
+          UA="regscraper (contact@ingroenergy.com)"
+          echo "=== tatapower pdf-sitemap"; curl -sS -L -m 60 -A "$UA" https://www.tatapower.com/pdf-sitemap.xml -o /tmp/ps.xml -w "HTTP %{http_code} %{size_download}\n" || true
+          grep -o "<loc>[^<]*" /tmp/ps.xml | sed 's/<loc>//' | wc -l
+          grep -o "<loc>[^<]*" /tmp/ps.xml | sed 's/<loc>//' | grep -iE "merc|petition|tariff|regulat|true-?up|mtr|order" | head -80
+          echo "=== tatapower sitemap-index"; curl -sS -L -m 60 -A "$UA" https://www.tatapower.com/sitemap-index.xml | grep -o "<loc>[^<]*" | head -40
+          curl -sS -L -m 60 -A "$UA" https://www.tatapower.com/sitemap.xml | grep -o "<loc>[^<]*" | grep -iE "regulat|tariff|merc|petition" | head -40
+          echo "=== best home links"; curl -sS -L -m 60 -A "Mozilla/5.0" https://www.bestundertaking.com/ -o /tmp/b.html; grep -oiE 'href="[^"]+"[^>]*>[^<]{0,80}' /tmp/b.html | grep -iE "merc|tariff|petition|regulat|electric|order" | head -60
+          echo "=== best robots"; curl -sS -m 30 -A "$UA" https://www.bestundertaking.com/robots.txt | head -40
+          echo "=== dhbvn home links"; curl -sS -L -m 60 -A "Mozilla/5.0" https://dhbvn.org.in/web/portal/home -o /tmp/d.html; grep -oiE 'href="[^"]+"[^>]*>[^<]{0,80}' /tmp/d.html | grep -iE "herc|tariff|petition|regulat|arr|order" | head -40
           exit 0
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
