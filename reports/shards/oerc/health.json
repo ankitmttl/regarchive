@@ -1,15 +1,15 @@
 {
- "run": "2026-12-31 19:16 UTC",
+ "run": "2026-12-31 20:01 UTC",
  "commissions": {
   "oerc": {
-   "mode": "shallow",
-   "pages_ok": 127,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1310,
-   "new": 60,
-   "processed": 60,
-   "ocr": 3,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {

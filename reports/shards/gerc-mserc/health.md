@@ -1,6 +1,6 @@
-# Scraper health – 2026-12-31 16:15 UTC
+# Scraper health – 2026-12-31 20:01 UTC
 
 | Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | Parsed % date/petition/text | Lag days | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| gerc | – | 0/0 | 0 | 0 (0 OCR) | 1375 | 0 | 2026-12-31 | 93/47/99 | 148 | ok |
+| gerc | – | 0/0 | 0 | 0 (0 OCR) | 1375 | 0 | 2026-12-31 | 93/48/99 | 148 | ok |
 | mserc | – | 0/0 | 0 | 0 (0 OCR) | 425 | 0 | 2026-12-11 | 94/35/100 | 182 | seeds unverified |

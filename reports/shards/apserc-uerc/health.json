@@ -1,12 +1,12 @@
 {
- "run": "2026-12-31 19:16 UTC",
+ "run": "2026-12-31 20:01 UTC",
  "commissions": {
   "uerc": {
-   "mode": "shallow",
-   "pages_ok": 80,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 2353,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -33,11 +33,11 @@
    "listing_gaps": []
   },
   "apserc": {
-   "mode": "shallow",
-   "pages_ok": 72,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 490,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -52,26 +52,14 @@
    "queue": 0,
    "latest_order": "2026-11-11",
    "seeds_failed": [],
-   "flags": [
-    "listing shows 12 rows, 0 links captured"
-   ],
+   "flags": [],
    "quality": {
     "with_date": 89,
     "with_petition": 40,
     "with_text": 97
    },
    "lag_days_median": 258,
-   "listing_gaps": [
-    {
-     "page": "https://apserc.nic.in/important_link.html",
-     "expected": 12,
-     "found": 0,
-     "missed": 1,
-     "rows_without_link": [
-      "<tr> <td>10</td> <td><a class=\"clr\" data-target=\"#myModal2\" data-toggle=\"modal\" href=\"#\">Utilities In The State</a></td> </tr>"
-     ]
-    }
-   ]
+   "listing_gaps": []
   }
  }
 }

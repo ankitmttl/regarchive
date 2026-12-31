@@ -75,28 +75,16 @@
    },
    "errors": {},
    "failed": 0,
-   "flags": [
-    "listing shows 12 rows, 0 links captured"
-   ],
-   "found_this_run": 490,
+   "flags": [],
+   "found_this_run": 0,
    "lag_days_median": 258,
    "latest_order": "2026-11-11",
-   "listing_gaps": [
-    {
-     "expected": 12,
-     "found": 0,
-     "missed": 1,
-     "page": "https://apserc.nic.in/important_link.html",
-     "rows_without_link": [
-      "<tr> <td>10</td> <td><a class=\"clr\" data-target=\"#myModal2\" data-toggle=\"modal\" href=\"#\">Utilities In The State</a></td> </tr>"
-     ]
-    }
-   ],
-   "mode": "shallow",
+   "listing_gaps": [],
+   "mode": null,
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 72,
+   "pages_ok": 0,
    "processed": 0,
    "quality": {
     "with_date": 89,
@@ -109,36 +97,35 @@
   },
   "aptel": {
    "archive": {
-    "done": 32651,
-    "duplicate": 559,
-    "failed": 1473,
+    "done": 33872,
+    "duplicate": 617,
+    "failed": 1477,
     "not_a_document": 1,
-    "pending": 6908
+    "pending": 5625
    },
    "errors": {
-    "fetch:http_404": 1
+    "fetch:http_404": 4
    },
-   "failed": 1,
+   "failed": 4,
    "flags": [
-    "seeds unverified",
-    "TLS fallback used 1216\u00d7"
+    "seeds unverified"
    ],
-   "found_this_run": 40127,
+   "found_this_run": 0,
    "lag_days_median": 162,
    "latest_order": "2026-12-23",
    "listing_gaps": [],
-   "mode": "shallow",
+   "mode": null,
    "new": 0,
    "ocr": 0,
-   "pages_failed": 5,
-   "pages_ok": 75,
-   "processed": 1140,
+   "pages_failed": 0,
+   "pages_ok": 0,
+   "processed": 1221,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 6908,
+   "queue": 5625,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -208,35 +195,35 @@
   "cserc": {
    "archive": {
     "done": 1699,
-    "duplicate": 3928,
-    "failed": 138,
+    "duplicate": 4076,
+    "failed": 147,
     "not_a_document": 86,
-    "pending": 166
+    "pending": 9
    },
    "errors": {
     "fetch:request_error": 2,
-    "fetch:too_large": 3
+    "fetch:too_large": 9
    },
-   "failed": 5,
+   "failed": 11,
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 1415,
+   "found_this_run": 0,
    "lag_days_median": 195,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": "shallow",
-   "new": 360,
+   "mode": null,
+   "new": 0,
    "ocr": 0,
-   "pages_failed": 9,
-   "pages_ok": 72,
+   "pages_failed": 0,
+   "pages_ok": 0,
    "processed": 0,
    "quality": {
     "with_date": 96,
     "with_petition": 70,
     "with_text": 99
    },
-   "queue": 168,
+   "queue": 11,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -732,15 +719,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 2846,
+   "found_this_run": 0,
    "lag_days_median": 163,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": "shallow",
+   "mode": null,
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 80,
+   "pages_ok": 0,
    "processed": 0,
    "quality": {
     "with_date": 94,
@@ -787,34 +774,36 @@
    "archive": {
     "done": 44,
     "duplicate": 1,
-    "failed": 89
+    "failed": 89,
+    "not_a_document": 6,
+    "pending": 59
    },
    "errors": {},
    "failed": 0,
    "flags": [
-    "all pages failed (robots\u00d713)",
+    "site unreachable (robots\u00d713, connect\u00d74) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
     "13 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
     "only 66% have an order date \u2013 improve date parsing",
     "TLS fallback used 1\u00d7"
    ],
-   "found_this_run": 0,
+   "found_this_run": 23,
    "lag_days_median": 136,
    "latest_order": "2026-09-17",
    "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 13,
-   "pages_ok": 1,
+   "pages_failed": 17,
+   "pages_ok": 30,
    "processed": 0,
    "quality": {
     "with_date": 66,
     "with_petition": 0,
     "with_text": 86
    },
-   "queue": 0,
+   "queue": 59,
    "rendered": 0,
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",
@@ -845,16 +834,16 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 1310,
+   "found_this_run": 0,
    "lag_days_median": 229,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": "shallow",
-   "new": 60,
-   "ocr": 3,
+   "mode": null,
+   "new": 0,
+   "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 127,
-   "processed": 60,
+   "pages_ok": 0,
+   "processed": 0,
    "quality": {
     "with_date": 94,
     "with_petition": 61,

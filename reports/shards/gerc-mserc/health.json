@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 16:15 UTC",
+ "run": "2026-12-31 20:01 UTC",
  "commissions": {
   "gerc": {
    "mode": null,
@@ -24,7 +24,7 @@
    "flags": [],
    "quality": {
     "with_date": 93,
-    "with_petition": 47,
+    "with_petition": 48,
     "with_text": 99
    },
    "lag_days_median": 148,
