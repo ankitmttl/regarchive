@@ -1,5 +1,5 @@
 {
- "pages_ok": 76,
+ "pages_ok": 39,
  "pages_failed": 0,
  "documents": 0,
  "errors": {},
@@ -21,529 +21,270 @@
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-12-01&op=Submit&to_date=2026-12-31": {
    "file": "be7a3a5266.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 710,
+   "with_doc": 0,
+   "linked": 710,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-11-01&op=Submit&to_date=2026-11-30": {
    "file": "130dd775e8.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 539,
+   "with_doc": 0,
+   "linked": 539,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-10-01&op=Submit&to_date=2026-10-31": {
    "file": "8f69158216.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 746,
+   "with_doc": 0,
+   "linked": 746,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-09-01&op=Submit&to_date=2026-09-30": {
    "file": "8939272a1e.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 803,
+   "with_doc": 0,
+   "linked": 803,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-08-01&op=Submit&to_date=2026-08-31": {
    "file": "cbb768328d.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 729,
+   "with_doc": 0,
+   "linked": 729,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-07-01&op=Submit&to_date=2026-07-31": {
    "file": "8e4179e36f.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 866,
+   "with_doc": 0,
+   "linked": 866,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-06-01&op=Submit&to_date=2026-06-30": {
    "file": "afccaf5a71.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 16,
+   "with_doc": 0,
+   "linked": 16,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-05-01&op=Submit&to_date=2026-05-31": {
    "file": "803aef67b8.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 951,
+   "with_doc": 0,
+   "linked": 951,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-04-01&op=Submit&to_date=2026-04-30": {
    "file": "3fe5e40f88.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 910,
+   "with_doc": 0,
+   "linked": 910,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-03-01&op=Submit&to_date=2026-03-31": {
    "file": "e70ced70cf.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 824,
+   "with_doc": 0,
+   "linked": 824,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-02-01&op=Submit&to_date=2026-02-28": {
    "file": "967a0b711d.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 800,
+   "with_doc": 0,
+   "linked": 800,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2026-01-01&op=Submit&to_date=2026-01-31": {
    "file": "0e69fff392.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 790,
+   "with_doc": 0,
+   "linked": 790,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-12-01&op=Submit&to_date=2025-12-31": {
    "file": "fa2964003e.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 666,
+   "with_doc": 0,
+   "linked": 666,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-11-01&op=Submit&to_date=2025-11-30": {
    "file": "cdc38d8a2d.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 764,
+   "with_doc": 0,
+   "linked": 764,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-10-01&op=Submit&to_date=2025-10-31": {
    "file": "c1281d6dd4.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 480,
+   "with_doc": 0,
+   "linked": 480,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-09-01&op=Submit&to_date=2025-09-30": {
    "file": "fd286dc54e.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 701,
+   "with_doc": 0,
+   "linked": 701,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-08-01&op=Submit&to_date=2025-08-31": {
    "file": "a9e3b7e508.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 814,
+   "with_doc": 0,
+   "linked": 814,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-07-01&op=Submit&to_date=2025-07-31": {
    "file": "d81ae4a201.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 812,
+   "with_doc": 0,
+   "linked": 812,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-06-01&op=Submit&to_date=2025-06-30": {
    "file": "32f0c80d6a.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 2,
+   "with_doc": 0,
+   "linked": 2,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-05-01&op=Submit&to_date=2025-05-31": {
    "file": "38abe69c7a.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 770,
+   "with_doc": 0,
+   "linked": 770,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-04-01&op=Submit&to_date=2025-04-30": {
    "file": "414bdc9f12.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 930,
+   "with_doc": 0,
+   "linked": 930,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-03-01&op=Submit&to_date=2025-03-31": {
    "file": "bdfd28755c.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 674,
+   "with_doc": 0,
+   "linked": 674,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-02-01&op=Submit&to_date=2025-02-28": {
    "file": "f8f5a7dbaa.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1020,
+   "with_doc": 0,
+   "linked": 1020,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2025-01-01&op=Submit&to_date=2025-01-31": {
    "file": "ce12129f98.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1205,
+   "with_doc": 0,
+   "linked": 1205,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-12-01&op=Submit&to_date=2024-12-31": {
    "file": "ece39e5b5b.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 852,
+   "with_doc": 0,
+   "linked": 852,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-11-01&op=Submit&to_date=2024-11-30": {
    "file": "b3e1a29294.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1193,
+   "with_doc": 0,
+   "linked": 1193,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-10-01&op=Submit&to_date=2024-10-31": {
    "file": "4823ccdf07.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1248,
+   "with_doc": 0,
+   "linked": 1248,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-09-01&op=Submit&to_date=2024-09-30": {
    "file": "191ba3ee49.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 958,
+   "with_doc": 0,
+   "linked": 958,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-08-01&op=Submit&to_date=2024-08-31": {
    "file": "273af02d8a.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1481,
+   "with_doc": 0,
+   "linked": 1481,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-07-01&op=Submit&to_date=2024-07-31": {
    "file": "1ef01b122d.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1855,
+   "with_doc": 0,
+   "linked": 1855,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-06-01&op=Submit&to_date=2024-06-30": {
    "file": "27148a82aa.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 2,
+   "with_doc": 0,
+   "linked": 2,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-05-01&op=Submit&to_date=2024-05-31": {
    "file": "5a04f3cb66.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1283,
+   "with_doc": 0,
+   "linked": 1283,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-04-01&op=Submit&to_date=2024-04-30": {
    "file": "4b25c9c71f.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1157,
+   "with_doc": 0,
+   "linked": 1157,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-03-01&op=Submit&to_date=2024-03-31": {
    "file": "ae9a4c13ee.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1067,
+   "with_doc": 0,
+   "linked": 1067,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-02-01&op=Submit&to_date=2024-02-29": {
    "file": "646c902a12.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1334,
+   "with_doc": 0,
+   "linked": 1334,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2024-01-01&op=Submit&to_date=2024-01-31": {
    "file": "b08c7754d1.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 1204,
+   "with_doc": 0,
+   "linked": 1204,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-12-01&op=Submit&to_date=2023-12-31": {
    "file": "06cdb81fba.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 811,
+   "with_doc": 0,
+   "linked": 811,
+   "missed": 0
   },
   "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-11-01&op=Submit&to_date=2023-11-30": {
    "file": "8006ddc3af.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-10-01&op=Submit&to_date=2023-10-31": {
-   "file": "57bbc43b89.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-09-01&op=Submit&to_date=2023-09-30": {
-   "file": "db21072b57.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-08-01&op=Submit&to_date=2023-08-31": {
-   "file": "c0d246ec6d.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-07-01&op=Submit&to_date=2023-07-31": {
-   "file": "ef80d95173.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-06-01&op=Submit&to_date=2023-06-30": {
-   "file": "2c64993af8.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-05-01&op=Submit&to_date=2023-05-31": {
-   "file": "99ca44d7d5.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-04-01&op=Submit&to_date=2023-04-30": {
-   "file": "89582c40c9.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-03-01&op=Submit&to_date=2023-03-31": {
-   "file": "24ef76bc1b.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-02-01&op=Submit&to_date=2023-02-28": {
-   "file": "f5ea49cc26.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2023-01-01&op=Submit&to_date=2023-01-31": {
-   "file": "62f4d2a182.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-12-01&op=Submit&to_date=2022-12-31": {
-   "file": "1c1c73e184.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-11-01&op=Submit&to_date=2022-11-30": {
-   "file": "3878605d27.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-10-01&op=Submit&to_date=2022-10-31": {
-   "file": "62174d0e0e.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-09-01&op=Submit&to_date=2022-09-30": {
-   "file": "e51f2206e4.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-08-01&op=Submit&to_date=2022-08-31": {
-   "file": "0c466ca119.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-07-01&op=Submit&to_date=2022-07-31": {
-   "file": "8bd38fc438.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-06-01&op=Submit&to_date=2022-06-30": {
-   "file": "f51d7a3e9d.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-05-01&op=Submit&to_date=2022-05-31": {
-   "file": "a82f99ae2a.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-04-01&op=Submit&to_date=2022-04-30": {
-   "file": "0ffddd303e.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-03-01&op=Submit&to_date=2022-03-31": {
-   "file": "8b59edbf57.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-02-01&op=Submit&to_date=2022-02-28": {
-   "file": "c735d76cac.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2022-01-01&op=Submit&to_date=2022-01-31": {
-   "file": "e9971d81aa.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-12-01&op=Submit&to_date=2021-12-31": {
-   "file": "3c6ff4caa7.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-11-01&op=Submit&to_date=2021-11-30": {
-   "file": "d5ced7060f.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-10-01&op=Submit&to_date=2021-10-31": {
-   "file": "ea678ef0f1.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-09-01&op=Submit&to_date=2021-09-30": {
-   "file": "a0883cb28c.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-08-01&op=Submit&to_date=2021-08-31": {
-   "file": "3a5df1ef39.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-07-01&op=Submit&to_date=2021-07-31": {
-   "file": "dcfeea0663.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-06-01&op=Submit&to_date=2021-06-30": {
-   "file": "d234925c2c.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-05-01&op=Submit&to_date=2021-05-31": {
-   "file": "87d9a3a3dd.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-04-01&op=Submit&to_date=2021-04-30": {
-   "file": "d8ec2f5c2e.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-03-01&op=Submit&to_date=2021-03-31": {
-   "file": "568f6ee8c9.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-02-01&op=Submit&to_date=2021-02-28": {
-   "file": "0973a1c5c2.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2021-01-01&op=Submit&to_date=2021-01-31": {
-   "file": "7cd3301180.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2020-12-01&op=Submit&to_date=2020-12-31": {
-   "file": "e32aff4bc3.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2020-11-01&op=Submit&to_date=2020-11-30": {
-   "file": "1ae1526df4.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://aptel.gov.in/en/dailyorder/tab3#from_date=2020-10-01&op=Submit&to_date=2020-10-31": {
-   "file": "d1720216d1.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
+   "rows": 761,
+   "with_doc": 0,
+   "linked": 761,
+   "missed": 0
   }
  },
- "seconds": 243
+ "seconds": 242
 }
