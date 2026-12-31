@@ -11,5 +11,6 @@
     "repair-1231-sources (diagnostic only, 31-Dec 17:30; not a repair in progress)",
     "repair-0101-nagaland (merged 31-Dec 18:40)",
     "repair-0101-tatapower (diagnostic only, 31-Dec 22:35; not a repair in progress)"
-  ]
+  ],
+  "in_progress": "2026-12-31T23:24:00Z"
 }
