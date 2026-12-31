@@ -157,6 +157,16 @@ commissions:
         seeds:
           - https://portal.mahadiscom.in/custom/petitions-filed-by-msedcl.php
           - https://www.mahadiscom.in/en/petitions-filed-by-msedcl/
+      # BEST (Mumbai licensee) lists MERC's orders on it and on TPC-G, its MYT petitions and MERC's FAC approvals
+      # on regulatory-matters.asp (31-Dec, hosted runner: robots.txt has content-signal comments only, no rules).
+      # The page links the whole site, so only the page itself is read (depth 0).
+      - name: BEST
+        hosts: [www.bestundertaking.com, bestundertaking.com]
+        require: "before\\s+the\\s+(hon.{0,3}ble\\s+)?maharashtra\\s+electricity\\s+regulatory\\s+commission|MERC\\s+order"
+        require_head: true
+        max_depth: 0
+        seeds:
+          - https://www.bestundertaking.com/regulatory-matters.asp
     gazettes:
       - kind: maharashtra
         section: "10"
