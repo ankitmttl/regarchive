@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2026-12-31 12:30 UTC · 196 events, 27 on your watchlist_
+_Updated 2026-12-31 13:15 UTC · 199 events, 28 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -30,6 +30,7 @@ _Updated 2026-12-31 12:30 UTC · 196 events, 27 on your watchlist_
 | 2027-01-25 |  | OERC | OERC comments due | [source](https://orierc.org/CuteSoft_Client/writereaddata/upload/TPWODL_OPEN_ACCESS_Pub_Notice_2027_28.PDF) |
 | 2027-01-25 |  | OERC | OERC comments due | [source](https://orierc.org/CuteSoft_Client/writereaddata/upload/TPNODL_PUBLIC_NOTICE_FY_2027_28.PDF) |
 | 2027-01-25 |  | OERC | OERC comments due | [source](https://orierc.org/CuteSoft_Client/writereaddata/upload/TPSODL_OPEN_ACCESS_Pub_Notice_2027_28.PDF) |
+| 2027-01-28 | 11:30 | CSERC | CSERC public hearing | [source](https://cserc.gov.in/Welcome/news_list_download/./upload_news/1798712779.pdf/2/467/8/0) |
 | 2027-01-30 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/153-MP-2026_151226.pdf) |
 
 ## Everything
@@ -101,6 +102,7 @@ _Updated 2026-12-31 12:30 UTC · 196 events, 27 on your watchlist_
 | 2027-01-07 | 10:30 | CERC | CERC hearing 67/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/67-MP-2026_231026.pdf) |
 | 2027-01-07 | 14:30 | CERC | CERC hearing 45/MP/2024 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/45-MP-2024_231026.pdf) |
 | 2027-01-08 |  | GERC | GERC hearing CASE 25/2026 | [source](https://gercin.org/viewdocument/T01CX09SREVSXzI1ODFfMjktMTItMjAyNl81MjIwNzM3) |
+| 2027-01-08 | 10:30 | CERC | CERC hearing 279/MP/2024 | [source](https://cercind.gov.in/2026/ROP/279-MP-2024_191126.pdf) |
 | 2027-01-08 | 11:30 | CSERC | CSERC hearing | [source](https://cserc.gov.in/upload/Proceeding/115-2026_8998_2537.pdf) |
 | 2027-01-08 | 11:30 | CSERC | CSERC hearing PETITION 109/2026 | [source](https://cserc.gov.in/upload/Proceeding/132-2026_1124_2577.pdf) |
 | 2027-01-08 | 11:30 | CSERC | CSERC hearing PETITION 96/2026 | [source](https://cserc.gov.in/upload/Proceeding/115-2026_8998_2537.pdf) |
@@ -177,6 +179,7 @@ _Updated 2026-12-31 12:30 UTC · 196 events, 27 on your watchlist_
 | 2027-01-21 |  | CERC | CERC hearing 478/TT/2026 | [source](https://cercind.gov.in/2026/ROP/478-TT-2026_111126.pdf) |
 | 2027-01-21 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/43-GT-2018_241226.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 563/MP/2026 | [source](https://cercind.gov.in/2026/ROP/563-MP-2026_111126.pdf) |
+| 2027-01-21 |  | CERC | CERC hearing 668/MP/2026 | [source](https://cercind.gov.in/2026/ROP/Dy.931-2026_241226.pdf) |
 | 2027-01-21 |  | TNERC | TNERC hearing DRP 4/2025 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-03122026041220261742.pdf) |
 | 2027-01-21 | 10:30 | CERC | CERC hearing 115/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/115-MP-2026_171126.pdf) |
 | 2027-01-21 | 11:30 | BERC | BERC hearing CASE 49/2026 | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-49_2026-DT-10122026.pdf) |
@@ -203,6 +206,7 @@ _Updated 2026-12-31 12:30 UTC · 196 events, 27 on your watchlist_
 | 2027-01-28 |  | UPERC | UPERC hearing PETITION 2255/2025 | [source](https://www.uperc.org/App_File/Pt-no-2255-59of2025BEPL-08-12-2026-PDF1213202684540PM.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing FILING 281/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
+| 2027-01-28 | 11:30 | CSERC | CSERC public hearing | [source](https://cserc.gov.in/Welcome/news_list_download/./upload_news/1798712779.pdf/2/467/8/0) |
 | 2027-01-29 |  | CERC | CERC hearing 654/GT/2025 | [source](https://cercind.gov.in/2026/ROP/654-GT-2025_261126.pdf) |
 | 2027-01-29 |  | CERC | CERC hearing 79/GT/2025 | [source](https://cercind.gov.in/2026/ROP/79-GT-2025_261126.pdf) |
 | 2027-01-29 |  | CERC | CERC hearing 104/GT/2026 | [source](https://cercind.gov.in/2026/ROP/104-GT-2026_261126.pdf) |

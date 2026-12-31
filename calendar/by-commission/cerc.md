@@ -25,6 +25,7 @@
 | 2027-01-07 | 10:30 | CERC | CERC hearing 1020/MP/2025 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/1020-MP-2025_031126.pdf) |
 | 2027-01-07 | 10:30 | CERC | CERC hearing 67/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/67-MP-2026_231026.pdf) |
 | 2027-01-07 | 14:30 | CERC | CERC hearing 45/MP/2024 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/45-MP-2024_231026.pdf) |
+| 2027-01-08 | 10:30 | CERC | CERC hearing 279/MP/2024 | [source](https://cercind.gov.in/2026/ROP/279-MP-2024_191126.pdf) |
 | 2027-01-12 |  | CERC | CERC hearing 453/MP/2026 | [source](https://cercind.gov.in/2026/ROP/453-MP-2026-Ors_231026.pdf) |
 | 2027-01-12 |  | CERC | CERC hearing 232/MP/2024 | [source](https://cercind.gov.in/2026/ROP/232-MP-2024_061126.pdf) |
 | 2027-01-12 |  | CERC | CERC hearing 113/MP/2025 | [source](https://cercind.gov.in/2026/ROP/113-MP-2025_191126.pdf) |
@@ -61,6 +62,7 @@
 | 2027-01-21 |  | CERC | CERC hearing 478/TT/2026 | [source](https://cercind.gov.in/2026/ROP/478-TT-2026_111126.pdf) |
 | 2027-01-21 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/43-GT-2018_241226.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 563/MP/2026 | [source](https://cercind.gov.in/2026/ROP/563-MP-2026_111126.pdf) |
+| 2027-01-21 |  | CERC | CERC hearing 668/MP/2026 | [source](https://cercind.gov.in/2026/ROP/Dy.931-2026_241226.pdf) |
 | 2027-01-21 | 10:30 | CERC | CERC hearing 115/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/115-MP-2026_171126.pdf) |
 | 2027-01-22 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/227-MP-2015_241226.pdf) |
 | 2027-01-27 |  | CERC | CERC hearing 600/MP/2026 | [source](https://cercind.gov.in/2026/ROP/600-MP-2026_031226.pdf) |
@@ -86,6 +88,7 @@
 | 2027-02-04 |  | CERC | CERC hearing 109/MP/2026 | [source](https://cercind.gov.in/2026/ROP/109.pdf) |
 | 2027-02-04 |  | CERC | CERC hearing 258/MP/2024 | [source](https://cercind.gov.in/2026/ROP/258-MP-2024_061126.pdf) |
 | 2027-02-09 |  | CERC | CERC hearing 153/MP/2026 | [source](https://cercind.gov.in/2026/ROP/153-MP-2026_151226.pdf) |
+| 2027-02-09 |  | CERC | CERC hearing 669/MP/2026 | [source](https://cercind.gov.in/2026/ROP/Dy,929-2026_241226.pdf) |
 | 2027-02-09 | 14:30 | CERC | CERC hearing 67/MP/2021 | [source](https://cercind.gov.in/2026/ROP/67-MP-2021_151226.pdf) |
 | 2027-02-11 |  | CERC | CERC hearing 378/TD/2026 | [source](https://cercind.gov.in/2026/ROP/378-TD-2026_181226.pdf) |
 | 2027-02-11 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/65N.pdf) |
@@ -130,5 +133,6 @@
 | 2027-04-13 |  | CERC | CERC hearing 65/MP/2020 | [source](https://cercind.gov.in/2026/ROP/65N.pdf) |
 | 2027-04-13 |  | CERC | CERC hearing 452/MP/2026 | [source](https://cercind.gov.in/2026/ROP/452-MP-2026_151226.pdf) |
 | 2027-04-13 |  | CERC | CERC hearing 337/MP/2026 | [source](https://cercind.gov.in/2026/ROP/337-MP-2026_171226.pdf) |
+| 2027-04-13 | 10:30 | CERC | CERC hearing 247/MP/2024 | [source](https://cercind.gov.in/2026/ROP/247.pdf) |
 | 2027-04-20 | 10:30 | CERC | CERC hearing 474/TT/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/474.pdf) |
 | 2027-05-07 |  | CERC | CERC hearing 332/MP/2026 | [source](https://cercind.gov.in/2026/ROP/332%20MP%202026_181226.pdf) |

@@ -1,25 +1,25 @@
 {
- "run": "2026-12-31 11:47 UTC",
+ "run": "2026-12-31 12:34 UTC",
  "commissions": {
   "mperc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 2856,
+   "new": 2,
+   "processed": 2,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 3456,
+    "done": 3458,
     "failed": 23,
     "duplicate": 183,
     "skipped_old": 13
    },
    "queue": 0,
-   "latest_order": "2026-12-24",
+   "latest_order": "2026-12-31",
    "seeds_failed": [],
    "flags": [
     "seeds unverified"
@@ -33,11 +33,11 @@
    "listing_gaps": []
   },
   "apserc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 72,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 490,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -52,14 +52,26 @@
    "queue": 0,
    "latest_order": "2026-11-11",
    "seeds_failed": [],
-   "flags": [],
+   "flags": [
+    "listing shows 12 rows, 0 links captured"
+   ],
    "quality": {
     "with_date": 89,
     "with_petition": 40,
     "with_text": 97
    },
    "lag_days_median": 258,
-   "listing_gaps": []
+   "listing_gaps": [
+    {
+     "page": "https://apserc.nic.in/important_link.html",
+     "expected": 12,
+     "found": 0,
+     "missed": 1,
+     "rows_without_link": [
+      "<tr> <td>10</td> <td><a class=\"clr\" data-target=\"#myModal2\" data-toggle=\"modal\" href=\"#\">Utilities In The State</a></td> </tr>"
+     ]
+    }
+   ]
   }
  }
 }

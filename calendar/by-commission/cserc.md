@@ -15,6 +15,7 @@
 | 2027-01-20 | 11:30 | CSERC | CSERC hearing PETITION 49/2026 | [source](https://cserc.gov.in/upload/Proceeding/60-2026_1866_2613.pdf) |
 | 2027-01-20 | 11:30 | CSERC | CSERC hearing | [source](https://cserc.gov.in/upload/Proceeding/108-2026_5851_2611.pdf) |
 | 2027-01-20 | 11:30 | CSERC | CSERC hearing | [source](https://cserc.gov.in/upload/Proceeding/60-2026_1866_2613.pdf) |
+| 2027-01-28 | 11:30 | CSERC | CSERC public hearing | [source](https://cserc.gov.in/Welcome/news_list_download/./upload_news/1798712779.pdf/2/467/8/0) |
 | 2027-02-10 | 11:30 | CSERC | CSERC hearing PETITION 124/2026 | [source](https://cserc.gov.in/upload/Proceeding/147-2026_8072_2629.pdf) |
 | 2027-02-10 | 11:30 | CSERC | CSERC hearing PETITION 114/2026 | [source](https://cserc.gov.in/upload/Proceeding/141-2026_5814_2630.pdf) |
 | 2027-02-10 | 11:30 | CSERC | CSERC hearing PETITION 115/2026 | [source](https://cserc.gov.in/upload/Proceeding/143-2026_4548_2632.pdf) |
