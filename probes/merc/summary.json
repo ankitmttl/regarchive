@@ -1,0 +1,15 @@
+{
+ "pages_ok": 8,
+ "pages_failed": 2,
+ "documents": 303,
+ "errors": {
+  "robots": 1,
+  "http_404": 1
+ },
+ "seeds_failed": [
+  "https://merc.gov.in (robots)",
+  "https://www.mahadiscom.in/en/petitions-filed-by-msedcl/ (http_404)"
+ ],
+ "gap_pages": {},
+ "seconds": 29
+}
