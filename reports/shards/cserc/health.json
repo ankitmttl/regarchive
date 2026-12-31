@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 09:28 UTC",
+ "run": "2026-12-31 10:17 UTC",
  "commissions": {
   "cserc": {
    "mode": null,
@@ -10,10 +10,8 @@
    "new": 0,
    "processed": 0,
    "ocr": 0,
-   "failed": 1,
-   "errors": {
-    "fetch:request_error": 1
-   },
+   "failed": 0,
+   "errors": {},
    "archive": {
     "done": 1611,
     "duplicate": 3367,
