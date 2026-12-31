@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 6
+PARSER_VERSION = 7
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -38,7 +38,7 @@ CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b"
 # D.R.P.No.8 of 2024 / P.P.A.P.No.1 of 2025 / M.P.No.6 of 2025 (TNERC; D.R.P. must not read as R.P.)
 SERC_PET = re.compile(
     r"\b(D\.\s?R\.\s?P\.?|P\.\s?P\.\s?A\.\s?P\.?|M\.\s?P\.(?=\s*No)|Petition|Case|O\.\s?P\.?|OP|Appeal|APL|I\.\s?A\.?|IA|R\.\s?P\.?|Review Petition|Execution Petition|"
-    r"E\.\s?P\.?|Suo[- ]?Motu(?: Petition)?|SMP|Misc(?:ellaneous|\.)?\s*Appl(?:ication|n)?\.?|C\.?\s?M\.?\s?A\.?|"
+    r"E\.\s?P\.?|Suo[- ]?Mot[ou](?: Petition)?|SMP|Misc(?:ellaneous|\.)?\s*Appl(?:ication|n)?\.?|C\.?\s?M\.?\s?A\.?|"
     r"M\.\s?A\.?|(?:MA|Filing|P\.)(?=\s*No))\s*(?:No\.?|Nos\.?|Number)?\s*[:.\-–]{0,3}\s*"
     r"(\d{1,5})\s*(?:of|/)\s*((?:19|20)\d{2}(?:\s*-\s*\d{2})?)",
     re.I,
@@ -47,6 +47,21 @@ SERC_PET = re.compile(
 # "MP-04 ot 2025" (OCR). Upper-case series only, and the number must be followed by its year, so "12/MP/2025"
 # (CERC) and "TP (R) - 53 / 25 - 26" (WBERC) are left to their own patterns.
 SERIES_PET = re.compile(r"\b(TP|MP|SMP|RP|EP)\s*[-–]?\s*(\d{1,3})\s*(?:[Oo][FfTt]|[-–/])\s*((?:19|20)\d{2})\b(?!\s*[-–/]\s*\d)")
+# A clubbed range (31-Dec, MPERC): "Clubbed Suo Moto Petitions No. 48 to 112 of 2025", listing row "SMP 48 to 112/2025",
+# "Petition Nos. 6 to 8 of 2019". Every number of the range is one case; only "to", only ascending, at most 150.
+PET_RANGE = re.compile(
+    r"\b(Suo[- ]?Mot[ou](?: Petitions?)?|SMPs?|Petitions?|P\.)\s*(?:Nos?\.?)?\s*[:.\-–]{0,3}\s*"
+    r"(\d{1,4})\s+to\s+(\d{1,4})\s*(?:of|/)\s*((?:19|20)\d{2})\b", re.I)
+RANGE_MAX = 150
+
+
+def _kind(label: str) -> str:
+    """A case label as one word: "Suo Moto Petitions" -> SUOMOTUPETITION, "P." -> PETITION, "SMPs" -> SMP."""
+    k = re.sub(r"[\s.]", "", label).upper().replace("MOTO", "MOTU")
+    k = re.sub(r"(PETITION|SMP)S$", r"\1", k)
+    return PET_ALIASES.get(k, k)
+
+
 # WBERC style: "CASE NO. OA – 567 / 26 – 27", "Case No: APR(R)-56/26-27", "TP (R) - 53 / 25 - 26" (financial-year suffix).
 # Taken only after "Case(s) No" in the text, or as a whole cell of the listing row ("| OA-567/26-27 |").
 _WB = r"([A-Z]{2,6})\s*(\(\s*R\s*\))?\s*[-–]\s*(\d{1,4})\s*/\s*(\d{2})\s*[-–]\s*(\d{2})"
@@ -180,8 +195,7 @@ def petitions(text: str) -> list[str]:
             seen.add(p)
             out.append(p)
     for m in SERC_PET.finditer(text):
-        kind = re.sub(r"[\s.]", "", m.group(1)).upper()
-        kind = PET_ALIASES.get(kind, kind)
+        kind = _kind(m.group(1))
         p = f"{kind} {int(m.group(2))}/{re.sub(r'\s', '', m.group(3))}"
         if p not in seen:
             seen.add(p)
@@ -196,7 +210,19 @@ def petitions(text: str) -> list[str]:
         if p not in seen:
             seen.add(p)
             out.append(p)
-    return out[:12]
+    out = out[:12]
+    # a clubbed range names every case it disposes of, so it is kept whole beyond the usual 12
+    for m in PET_RANGE.finditer(text):
+        a, b = int(m.group(2)), int(m.group(3))
+        if not a < b <= a + RANGE_MAX:
+            continue
+        kind = _kind(m.group(1))
+        for n in range(a, b + 1):
+            p = f"{kind} {n}/{m.group(4)}"
+            if p not in seen:
+                seen.add(p)
+                out.append(p)
+    return out
 
 
 # A listing row whose second cell is a bare case number: "80 | 192/2026 | 18-11-2026 | ...", "7 | 07/RAIPUR/2026 | ..."

@@ -18,14 +18,18 @@ PREFIXED = re.compile(r"^([A-Z][A-Z .()-]{0,24}?)\s*(\d{1,5})/(\d{4})$")  # PETI
 
 RUNNING = {"jercut"}   # petition numbers never reset at the new year (see completeness())
 APPELLATE = {"aptel"}  # an appeal is this body's own case (30-Dec): "APPEAL 277/2024" = "APL 277/2024"
+# labels numbered in the commission's petition series (31-Dec: MPERC's suo motu petitions SMP 48-113/2025 sit
+# between P.No. 47 and 114/2025; SMP 36/2024 beside P.No. 43/2024)
+SAME_SERIES = {"mperc": {"SMP": "PETITION", "SUOMOTUPETITION": "PETITION", "SUO-MOTUPETITION": "PETITION"}}
 
 
-def _key(p: str, appellate: bool = False) -> tuple[str, int, int] | None:
+def _key(p: str, appellate: bool = False, alias: dict | None = None) -> tuple[str, int, int] | None:
     p = p.strip().upper()
     if m := CERC_STYLE.match(p):
         return "PETITION", int(m.group(2)), int(m.group(1))
     if m := PREFIXED.match(p):
         series = re.sub(r"\s+", " ", m.group(1)).strip()
+        series = (alias or {}).get(series, series)
         if appellate and series in ("APPEAL", "APL"):
             return "APL", int(m.group(3)), int(m.group(2))
         if series in ("IA", "I.A.", "APPEAL", "RA", "R.P.", "RP"):
@@ -60,14 +64,15 @@ def year_high(cited: list[int]) -> int:
     return cited[-1]
 
 
-def completeness(recs: list[dict], years: range, appellate: bool = False, running: bool = False) -> dict:
+def completeness(recs: list[dict], years: range, appellate: bool = False, running: bool = False,
+                 alias: dict | None = None) -> dict:
     """{year: {"series", "highest", "with_document", "coverage"}} for the commission's main case series."""
     seen = defaultdict(set)    # (series, year) -> numbers cited anywhere
     owned = defaultdict(set)   # (series, year) -> numbers with a document of their own
     for r in recs:
         if r.get("status") != DONE:
             continue
-        keys = [k for k in (_key(p, appellate) for p in r.get("petitions") or []) if k]
+        keys = list(dict.fromkeys(k for k in (_key(p, appellate, alias) for p in r.get("petitions") or []) if k))
         for s, y, n in keys:
             seen[(s, y)].add(n)
         # the document's own case: its first petition, or any petition of the year it was issued (or the year
@@ -121,7 +126,8 @@ def report(arc_records: dict, codes: list[str], years: range) -> str:
              "| Commission | Series | " + " | ".join(str(y) for y in years) + " |",
              "|---|---|" + "---|" * len(years)]
     for c in codes:
-        res = completeness(by.get(c, []), years, appellate=c in APPELLATE, running=c in RUNNING)
+        res = completeness(by.get(c, []), years, appellate=c in APPELLATE, running=c in RUNNING,
+                           alias=SAME_SERIES.get(c))
         cells = [f"{res[y]['coverage']:.0%} ({res[y]['with_document']}/{res[y]['expected']})" if y in res else "–" for y in years]
         series = next(iter(res.values()))["series"] if res else "no numbered cases found"
         lines.append(f"| {c} | {series} | " + " | ".join(cells) + " |")
