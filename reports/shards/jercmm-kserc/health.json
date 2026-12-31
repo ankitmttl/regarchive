@@ -1,10 +1,10 @@
 {
- "run": "2026-12-31 06:04 UTC",
+ "run": "2026-12-31 06:52 UTC",
  "commissions": {
   "kserc": {
-   "mode": "shallow",
+   "mode": "skipped_down",
    "pages_ok": 1,
-   "pages_failed": 10,
+   "pages_failed": 0,
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
@@ -19,20 +19,11 @@
    "queue": 0,
    "latest_order": "2026-12-28",
    "seeds_failed": [
-    "https://www.erckerala.org (render_failed)",
-    "https://www.erckerala.org/orderpage (render_failed)",
-    "https://erckerala.org/ (render_failed)",
-    "https://erckerala.org/archives (render_failed)",
-    "https://erckerala.org/regulationspage (render_failed)",
-    "https://erckerala.org/stateadvisory (render_failed)",
-    "https://erckerala.org/state_coordination (render_failed)",
-    "https://erckerala.org/acts (render_failed)",
-    "https://erckerala.org/petitionpage (render_failed)",
-    "https://erckerala.org/pressrelease (render_failed)"
+    "https://www.erckerala.org (site_down)",
+    "https://www.erckerala.org/orderpage (site_down)"
    ],
    "flags": [
-    "all pages failed (render_failed\u00d710)",
-    "10 seed(s) failed",
+    "2 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
