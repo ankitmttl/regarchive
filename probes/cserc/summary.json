@@ -1,7 +1,7 @@
 {
  "pages_ok": 63,
  "pages_failed": 0,
- "documents": 2208,
+ "documents": 2694,
  "errors": {},
  "seeds_failed": [],
  "gap_pages": {
@@ -28,44 +28,44 @@
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new#cmbYear=2025&cmdShow=Show": {
    "file": "021c0105e4.html",
-   "rows": 135,
-   "with_doc": 68,
-   "linked": 67,
+   "rows": 106,
+   "with_doc": 93,
+   "linked": 13,
    "missed": 0
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new#cmbYear=2024&cmdShow=Show": {
    "file": "87dfcb4c35.html",
-   "rows": 135,
-   "with_doc": 68,
-   "linked": 67,
+   "rows": 108,
+   "with_doc": 96,
+   "linked": 12,
    "missed": 0
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new#cmbYear=2023&cmdShow=Show": {
    "file": "d23c797acb.html",
-   "rows": 135,
-   "with_doc": 68,
-   "linked": 67,
+   "rows": 106,
+   "with_doc": 93,
+   "linked": 13,
    "missed": 0
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new#cmbYear=2022&cmdShow=Show": {
    "file": "e7dde76d12.html",
-   "rows": 135,
-   "with_doc": 68,
-   "linked": 67,
+   "rows": 102,
+   "with_doc": 87,
+   "linked": 15,
    "missed": 0
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new#cmbYear=2021&cmdShow=Show": {
    "file": "132501a298.html",
-   "rows": 135,
-   "with_doc": 68,
-   "linked": 67,
+   "rows": 75,
+   "with_doc": 61,
+   "linked": 14,
    "missed": 0
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new#cmbYear=2020&cmdShow=Show": {
    "file": "00641a92ec.html",
-   "rows": 135,
-   "with_doc": 68,
-   "linked": 67,
+   "rows": 44,
+   "with_doc": 32,
+   "linked": 12,
    "missed": 0
   },
   "https://cserc.gov.in/Welcome/show_order_passed_in_petition": {
@@ -447,5 +447,5 @@
    "missed": 0
   }
  },
- "seconds": 137
+ "seconds": 142
 }
