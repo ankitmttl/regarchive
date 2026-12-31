@@ -212,6 +212,18 @@ commissions:
       - https://herc.gov.in/Regulation/1.aspx
       - https://herc.gov.in
     ercHub: HERC
+    # HERC's own site closed by the commission: its licensees publish what they file before it. UHBVN's
+    # herc-petition page (31-Dec, hosted runner) lists its ARR/APR/true-up, FSA and additional-surcharge petitions
+    # (2014-2026) under /staticContent/documents/. Its robots.txt answers HTTP 500, so the host is held by the robots
+    # policy (RFC 9309) until it answers or 30 days pass; the page links the whole site, so depth 0.
+    licensees:
+      - name: UHBVN
+        hosts: [www.uhbvn.org.in, uhbvn.org.in]
+        require: "before\\s+the\\s+(hon.{0,3}ble\\s+)?haryana\\s+electricity\\s+regulatory\\s+commission|HERC\\s+order"
+        require_head: true
+        max_depth: 0
+        seeds:
+          - https://www.uhbvn.org.in/web/portal/herc-petition
   # PSERC's homepage loaded as 1 page with no documents from the Mac (20-Dec). Its petition registers are
   # yearly pages (pages/Petitions<year>.html, seen in search results on both pserc.gov.in and
   # pserc.punjab.gov.in, 21-Dec); links on them not yet seen in a browser, so still unverified. 23-Dec: the 2025
@@ -293,7 +305,24 @@ commissions:
   - {code: aerc,   name: Assam ERC,                hosts: [aerc.gov.in, www.aerc.gov.in],                  verified: false, proxy: true, seeds: [https://aerc.gov.in], ercHub: AERC}
   - {code: mserc,  name: Meghalaya State ERC,      hosts: [mserc.gov.in, www.mserc.gov.in],                verified: false, seeds: [https://mserc.gov.in], ercHub: MSERC}
   - {code: terc,   name: Tripura ERC,              hosts: [terc.tripura.gov.in],                           verified: false, proxy: true, seeds: [https://terc.tripura.gov.in], ercHub: TERC}
-  - {code: nerc,   name: Nagaland ERC,             hosts: [nerc.org.in, www.nerc.org.in],                  verified: false, seeds: [https://www.nerc.org.in], ercHub: NERC}
+  # NERC: nerc.org.in's robots.txt is "User-agent: * / Disallow: /", so its own pages are not crawled. Its
+  # regulations and notifications take effect on publication in the Nagaland Gazette: the Department of Printing &
+  # Stationery posts each fortnightly issue as a page with one PDF (govtpress.nagaland.gov.in/egazette-<date>/,
+  # listed on egazette-latest/; robots.txt: WordPress default, only /wp-admin/ disallowed; 31-Dec, hosted runner).
+  # An issue carries every department's notices, so it is kept only if its text names the commission.
+  - code: nerc
+    name: Nagaland ERC
+    hosts: [nerc.org.in, www.nerc.org.in]
+    verified: false
+    seeds: [https://www.nerc.org.in]
+    ercHub: NERC
+    licensees:
+      - name: Nagaland Gazette
+        hosts: [govtpress.nagaland.gov.in]
+        require: "nagaland\\s+electricity\\s+regulatory\\s+commission"
+        max_depth: 1
+        seeds:
+          - https://govtpress.nagaland.gov.in/egazette-latest/
   - {code: jercmm, name: JERC Manipur and Mizoram, hosts: [mnerc.mn.gov.in, jerc.mizoram.gov.in],          verified: false, seeds: [https://mnerc.mn.gov.in, http://www.jerc.mizoram.gov.in], ercHub: JERC-M&M}
   - {code: jercut, name: JERC Goa and UTs,         hosts: [jercuts.gov.in, www.jercuts.gov.in],            verified: false, seeds: [https://jercuts.gov.in], ercHub: JERC-UTs}
   # SSERC: sserc.org (http only; files under /pdf/others/). Listing pages not inspected yet (25-Dec).
