@@ -1,0 +1,2414 @@
+
+
+
+      
+
+
+      
+
+
+      <!DOCTYPE html>
+<html lang="en">
+   <head>
+      <link
+      href="https://cserc.gov.in/HeaderPollicyFiles/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      #speechControlCard {
+        position: fixed;
+        bottom: 15px;
+        right: 15px;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 10px;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+        border: 1px solid #ececec;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      #speechControlCard:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+      }
+
+      /* Dropdown */
+      #languageSelector {
+        padding: 4px 10px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #4a148c;
+        border: 1px solid #d0d0d0;
+        border-radius: 8px;
+        background-color: #fff;
+        cursor: pointer;
+        outline: none;
+        appearance: none;
+        background-image: url('data:image/svg+xml;utf8,<svg fill="%234a148c" height="14" viewBox="0 0 24 24" width="14" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+        background-repeat: no-repeat;
+        background-position: right 8px center;
+        background-size: 12px;
+        transition: all 0.3s ease;
+        min-width: 80px;
+      }
+
+      #languageSelector:hover {
+        background-color: #f3e9ff;
+        border-color: #a084dc;
+      }
+
+      /* Custom dropdown option styles (works in Chrome/Edge) */
+      #languageSelector option {
+        background-color: #ffffff;
+        color: #4a148c;
+        border-radius: 6px;
+      }
+
+      /* On open - simulated with focus */
+      #languageSelector:focus {
+        background-color: #f9f6ff;
+        border-color: #8e44ad;
+      }
+
+      /* Toggle Button */
+      #speechToggleBtn {
+        background-color: #fce4ec;
+        border: none;
+        padding: 6px;
+        border-radius: 50%;
+        cursor: pointer;
+        transition: background 0.3s ease;
+      }
+
+      #speechToggleBtn:hover {
+        background-color: #f8bbd0;
+      }
+
+      /* Icon */
+      #speechIcon {
+        width: 22px;
+        height: 22px;
+        transition: transform 0.3s ease;
+      }
+
+      #speechToggleBtn:hover #speechIcon {
+        transform: rotate(15deg);
+      }
+
+      /* ✅ Responsive: smaller on mobile */
+      @media (max-width: 576px) {
+        #speechControlCard {
+          bottom: 10px;
+          right: 10px;
+          padding: 5px 8px;
+          gap: 6px;
+        }
+
+        #languageSelector {
+          font-size: 12px;
+          padding: 3px 8px;
+        }
+
+        #speechIcon {
+          width: 20px;
+          height: 20px;
+        }
+      }
+    </style>
+      <style>
+            .submenu1
+            {
+                  display: none;
+                  width: 200px;
+
+            }
+            .submenu1 ul li
+            {
+                  height: 38px;
+                  font-size: 16px;
+
+                  
+            }
+
+
+            .hoverme:hover .submenu1
+            {
+               position: absolute;
+               display: block;
+               margin-top:-39px ;
+               margin-left: 190px;
+              background-color: #2b4c99;
+            }
+    </style>
+
+      <meta charset="utf-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+      <meta name="format-detection" content="telephone=no" />
+      <meta name="description" content="">
+      <meta name="author" content="">
+      <!-- <link rel="apple-touch-icon" href="https://cserc.gov.in/NICassets/images/favicon/apple-touch-icon.png"> -->
+      <link rel="icon" href="https://cserc.gov.in/NICassets/images/favicon/favicon.png">
+      <title>Chhattisgarh State Electricity Regulatory Commission</title>
+      <!-- Custom styles for this template -->
+      <link href="https://cserc.gov.in/NICassets/css/base.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/NICassets/css/base-responsive.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/NICassets/css/grid.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/NICassets/css/font.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/NICassets/css/font-awesome.min.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/NICassets/css/flexslider.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/NICassets/css/megamenu.css" rel="stylesheet" media="all" />
+      <link href="https://cserc.gov.in/NICassets/css/print.css" rel="stylesheet" media="print" />
+      <!-- Theme styles for this template -->
+      <link href="https://cserc.gov.in/NICassets/css/megamenu.css" rel="stylesheet" media="all" />
+      <link href="https://cserc.gov.in/theme/css/site.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/theme/css/site-responsive.css" rel="stylesheet" media="all">
+      <link href="https://cserc.gov.in/theme/css/ma5gallery.css" rel="stylesheet" type="text/css">
+      <link href="https://cserc.gov.in/theme/css/print.css" rel="stylesheet" type="text/css" media="print">
+
+      <!-- from old theme -->
+      <link rel="stylesheet" href="https://cserc.gov.in/asset/css/bootstrap.css">
+      <link rel="stylesheet" href="https://cserc.gov.in/asset/css/bootstrap.min.css" >
+      
+  
+      <!-- <link rel="stylesheet" href="https://cserc.gov.in/asset/css/fonts.css"> -->
+
+      <!-- end -->
+      <!-- HTML5 shiv and Respond.js IE8 support of HTML5 elements and media queries -->
+      <!--[if lt IE 9]>
+      <script src="https://cserc.gov.in/NICassets/js/html5shiv.js"></script>
+      <script src="https://cserc.gov.in/NICassets/js/respond.min.js"></script>
+      <![endif]-->
+      <!-- Custom JS for this template -->
+      <noscript>
+         <link href="https://cserc.gov.in/theme/css/no-js.css" type="text/css" rel="stylesheet">
+      </noscript>
+      
+   </head>
+   <body>
+      <div id="fb-root"></div>
+      <header>
+         <h1 style="display: none;">Header</h1>
+         <div class="region region-header-top">
+            <div id="block-cmf-content-header-region-block" class="block block-cmf-content first last odd">
+               <noscript class="no_scr">"JzavaScript is a standard programming language that is included to provide interactive features, Kindly enable Javascript in your browser. For details visit help page"
+               </noscript>
+               <div class="wrapper common-wrapper">
+                  <div class="container common-container four_content top-header">
+                    <!--  <div class="common-left clearfix">
+                       
+                     </div> -->
+                     <div class="common-right clearfix">
+
+                        <ul id="header-nav">
+                                                      <li class="ico-skip cf"><span class="responsive_go_hindi" lang="hi"><a style="font-weight: bold; font-size: 14px;"  href="https://cserc.gov.in/Welcome/langauge/hi" role="link">हिन्दी &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </a></span></li>
+                                                   <li class="ico-skip cf"><a href="#skipCont" style="font-weight: bold; font-size: 14px;"  title="">Skip to main content</a>
+                           </li>
+                           <!-- <li class="ico-site-search cf">
+                              <a href="javascript:void(0);" id="toggleSearch" title="Site Search">
+                              <img class="top" src="https://cserc.gov.in/NICassets/images/ico-site-search.png" alt="Site Search" /></a>
+                              <div class="search-drop both-search">
+                                 <div class="google-find">
+                                    <form method="get" action="http://www.google.com/search" target="_blank">
+                                       <label for="search_key_g" class="notdisplay">Search</label>
+                                       <input type="text" name="q" value="" id="search_key_g"/> 
+                                       <input type="submit" value="Search" class="submit" /> 
+                                       <div >
+                                          <input type="radio" name="sitesearch" value="" id="the_web"/> 
+                                          <label for="the_web">The Web</label> 
+                                          <input type="radio" name="sitesearch" value="india.gov.in" checked id="the_domain"/> <label for="the_domain"> INDIA.GOV.IN</label>
+                                       </div>
+                                    </form>
+                                 </div>
+                                 <div class="find">
+                                    <form name="searchForm" action="">
+                                       <label for="search_key" class="notdisplay">Search</label>
+                                       <input type="text" name="search_key" id="search_key" onKeyUp="autoComplete()" autocomplete="off" required />
+                                       <input type="submit" value="Search" class="bttn-search"/>
+                                    </form>
+                                    <div id="auto_suggesion"></div>
+                                 </div>
+                              </div>
+                           </li> -->
+                           <!-- <li class="ico-accessibility cf">
+                              <a href="javascript:void(0);" id="toggleAccessibility" title="Accessibility Dropdown" role="link">
+                              <img class="top" src="https://cserc.gov.in/NICassets/images/ico-accessibility.png" alt="Accessibility Dropdown" />
+                              </a>
+                              <ul style="visibility: hidden;">
+                                 <li> <a onClick="set_font_size(&#39;increase&#39;)" title="Increase font size" href="javascript:void(0);" role="link">A<sup>+</sup>
+                                    </a> 
+                                 </li>
+                                 <li> <a onClick="set_font_size()" title="Reset font size" href="javascript:void(0);" role="link">A<sup>&nbsp;</sup></a> </li>
+                                 <li> <a onClick="set_font_size(&#39;decrease&#39;)" title="Decrease font size" href="javascript:void(0);" role="link">A<sup>-</sup></a> </li>
+                                 <li> <a href="javascript:void(0);" class="high-contrast dark" title="High Contrast" role="link">A</a> </li>
+                                 <li> <a href="javascript:void(0);" class="high-contrast light" title="Normal Contrast" style="display: none;" role="link">A</a> </li>
+                              </ul>
+                           </li> -->
+                          <!--  <li class="ico-social cf">
+                              <a href="javascript:void(0);" id="toggleSocial" title="Social Medias">
+                              <img class="top" src="https://cserc.gov.in/NICassets/images/ico-social.png" alt="Social Medias" /></a>
+                              <ul>
+                                 <li>
+                                    <a target="_blank" title="External Link that opens in a new window" href="http://www.facebook.com/">
+                                    <img alt="Facebook Page" src="https://cserc.gov.in/NICassets/images/ico-facebook.png">
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <a target="_blank" title="External Link that opens in a new window" href="http://www.twitter.com/">
+                                    <img alt="Twitter Page" src="https://cserc.gov.in/NICassets/images/ico-twitter.png">
+                                    </a>
+                                 </li>
+                                 <li>
+                                    <a target="_blank" title="External Link that opens in a new window" href="http://www.youtube.com/">
+                                    <img alt="youtube Page" src="https://cserc.gov.in/NICassets/images/ico-youtube.png">
+                                    </a>
+                                 </li>
+                              </ul>
+                           </li>-->
+                           <li class="ico-sitemap cf"><a href="https://cserc.gov.in/Welcome/site_map" title="Sitemap">
+                              <img class="top" src="https://cserc.gov.in/NICassets/images/ico-sitemap.png" alt="Sitemap" /></a>
+                           </li> 
+                           <!-- <li class="hindi cmf_lan d-hide">
+                              <label class="de-lag">
+                                 <span>Language</span>
+                                 <select title="Select Language">
+                                    <option>English</option>
+                                    <option>हिन्दी</option>
+                                 </select>
+                              </label>
+                           </li> -->
+                           <li class="hindi cmf_lan m-hide">
+                              <a href="javascript:;" title="Select Language">Language</a> 
+                              <ul>
+                                 <li><a target="_blank" href="" lang="hi" class="alink" title="Click here for हिन्दी version.">हिन्दी</a></li>
+                              </ul>
+                           </li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <p id="scroll" style="display: none;"><span></span></p>
+         </div>
+         <!--Top-Header Section end-->
+         <section class="wrapper header-wrapper">
+            <div class="container common-container four_content  header-container">
+               
+                  <a href="https://cserc.gov.in/Welcome/index" title="Home" rel="home" class="header__logo" id="logo">
+                     <img style="width: 85%" class="national_emblem" src="https://cserc.gov.in/asset/images/cserc_banner12.png" alt="national emblem" >
+
+                     <!-- cserc_banner_hindi -->
+                     <!-- <p>
+                                        
+                        <span> Chhattisgarh State Electricity Regulatory Commission</span>
+                     </p> -->
+                  </a>
+               
+               <div class="header-right clearfix">
+                  <div class="right-content clearfix">
+                     <div class="float-element">
+                       <a target="_blank"  href="https://cserc.gov.in/asset/doc/RTI.pdf">
+            <img class="responsive" style="width: 120px; height:40px" class="rti" style="margin-top:10px;" src="https://cserc.gov.in/asset/images/rti.jpg">
+            </a>
+            <br>
+            <a target="_blank" href="https://www.india.gov.in/">
+            <img style="margin-top: 4px; height: 30px" src="https://cserc.gov.in/asset/images/gov_of_india.jpg">
+            </a>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+         <!--/.header-wrapper-->
+         <section class="wrapper megamenu-wraper">
+            <div class="container common-container four_content">
+               <p class="showhide"><em></em><em></em><em></em></p>
+               <nav class="main-menu clearfix" id="main_menu" style="">
+                  <ul class="nav-menu">
+                     <li class="nav-item"> <a href="https://cserc.gov.in/Welcome/index" class="home"><i class="fa fa-home"></i></a> </li>
+            
+                     <li class="nav-item"> <a href="#">About Us</a>
+                        <div class="sub-nav">
+                        <ul class="sub-nav-group">
+                           <li class="hoverme"><a href="https://cserc.gov.in/Welcome/about_us/1">Constitution </a>
+                              
+                           </li>
+                           <li><a href="https://cserc.gov.in/Welcome/about_us/2">Function </a></li>
+                           <li><a href="https://cserc.gov.in/Welcome/about_us/3">Mission Statement </a></li>
+                           <li><a href="https://cserc.gov.in/Welcome/about_us/4">Annual Report </a></li>
+                           <li class="hoverme"><a href="https://cserc.gov.in/Welcome/about_us/5">Other </a>
+                           
+                           </li>
+                        </ul>            
+                        </div>
+                     </li>
+            
+                     <li class="nav-item"> <a href="#">Hearing </a> 
+                        <div class="sub-nav">
+                        <ul class="sub-nav-group">
+                           <li><a href="https://cserc.gov.in/Welcome/all_hearing_schedule">Hearing On Petition </a></li>
+                           <li><a href="https://cserc.gov.in/Welcome/public_hearing_list">Public Hearing </a></li>
+                        </ul>
+                        </div>
+                     </li>
+            
+                     <li class="nav-item"><a href="https://cserc.gov.in/Welcome/login"> Petition e-filing </a>
+                        
+                     </li>
+                     
+                     <li class="nav-item"><a href="#" > Acts & Regulation </a>
+                        <div class="sub-nav">
+                        <ul class="sub-nav-group">
+                           <li><a href="https://cserc.gov.in/Welcome/show_acts">Acts & Policies </a></li>
+                           
+                          
+
+                          <li class="hoverme">
+                                        <a href="#">Regulations</a>
+                                        <div class="submenu1">
+                              <ul >
+                                               <li><a style="font-size: 100%;" href="https://cserc.gov.in/Welcome/show_notified_regulation">Individual Regulation </a></li>
+                                               <li><a style="font-size: 100%;" href="https://cserc.gov.in/Welcome/show_con_regulation">Consolidated Regulation </a></li>
+                                               
+                          <li><a href="https://cserc.gov.in/Welcome/show_draft_regulation">Draft Regulation </a></li>
+                          <li><a href="https://cserc.gov.in/Welcome/show_repeal_regulation_archive">Repeal_Regulation </a></li>
+                                            </ul>
+                                 </div>
+                                        
+                                    </li>
+
+                        </ul>
+                        </div>
+                     </li>
+                     
+                     <li class="nav-item"><a style="color:#FFF">Orders</a>
+                        <div class="sub-nav">
+                        <ul class="sub-nav-group">
+                            <li><a href="https://cserc.gov.in/Welcome/show_tariff_orders">Tariff Order </a></li>
+                            <li><a href="https://cserc.gov.in/Welcome/show_order_passed_in_petition_new">Order Passed In Petitions </a></li>
+                            <li><a href="https://cserc.gov.in/Welcome/show_other_orders">Other Orders </a></li>
+                            <li><a href="https://cserc.gov.in/Welcome/consumer_affairs/6">Ombudsman Orders </a></li>
+                        </ul>
+                        </div>
+                     </li>
+            
+                     <li class="nav-item"><a href="https://cserc.gov.in/Welcome/Petition_fees">Petition Fees</a></li>
+                     <li class="nav-item"><a style="color:#FFF">Consumer Affairs</a>
+                        <div class="sub-nav">
+                        <ul class="sub-nav-group">
+                            <li><a href="https://cserc.gov.in/Welcome/consumer_affairs/1">Electricity Ombudsman </a></li>
+                            
+                            <li><a href="https://cserc.gov.in/Welcome/sop_schedule">SOP Schedule </a></li>
+                            
+                            
+                            
+
+
+                                        <li class="hoverme">
+                                        <a href="#">CGRF</a>
+                                        <div class="submenu1">
+                              <ul >
+                                               <li><a href="https://cserc.gov.in/Welcome/cgrf/1/184">CGRF Raipur </a></li>
+                            <li><a href="https://cserc.gov.in/Welcome/cgrf/1/185">CGRF Bilaspur </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/186">CGRF Jagdalpur </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/187">CGRF Raigarh JSL </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/348">CGRF Rajnandgaon </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/349">CGRF Durg </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/350">CGRF Bhilai BSP (D) </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/352">CGRF Ambikapur </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/354">CGRF Raipur Rural </a></li>
+                             <li><a href="https://cserc.gov.in/Welcome/cgrf/1/353">CGRF Raigarh CSPDCL </a></li>
+                                            </ul>
+                                 </div>
+                                        
+                                    </li>
+                                    <li><a href="https://cserc.gov.in/Welcome/CGRF_Application">Online Complaint </a></li>
+                        </ul>
+                        </div>
+                     </li>
+                     
+                     <li class="nav-item"><a style="color:#FFF">Archive</a>
+                        <div class="sub-nav">
+                        <ul class="sub-nav-group">
+                            <li><a href="https://cserc.gov.in/Welcome/tender_list_archive">Tender </a></li>
+                            <li><a href="https://cserc.gov.in/Welcome/show_news_archive">Other Docs </a></li>
+                            <!-- <li><a href="">Study Reports </a></li> -->
+                        </ul>
+                        </div>
+                     </li>
+                     <li class="nav-item"><a href="https://cserc.gov.in/Welcome/show_tender">Tender </a></li>
+                     
+                     
+                  </ul>
+                  </nav>
+               <nav class="main-menu clearfix" id="overflow_menu">
+                  <ul class="nav-menu clearfix">
+                  </ul>
+               </nav>
+            </div>
+            <style type="text/css">
+               body ~ .sub-nav {
+               right: 0
+               }
+            </style>
+         </section>
+      </header>
+
+      <!-- 🌐 Floating Speech Controls -->
+    <div id="speechControlCard">
+      <select id="languageSelector">
+        <option value="hi-IN" selected>हिंदी</option>
+        <option value="en-US">English</option>
+      </select>
+      <button
+        onclick="toggleSpeech()"
+        id="speechToggleBtn"
+        title="Enable/Disable Speech"
+      >
+        <img
+          id="speechIcon"
+          src="https://cdn-icons-png.flaticon.com/512/1828/1828843.png"
+          alt="Speech Toggle"
+        />
+      </button>
+    </div>
+  <script>
+      let speechEnabled = false; // ✅ OFF by default
+      let currentLang = "hi-IN"; // ✅ Hindi default
+
+      document.addEventListener("DOMContentLoaded", () => {
+        document
+          .getElementById("languageSelector")
+          .addEventListener("change", function () {
+            currentLang = this.value;
+          });
+
+        // ✅ Hover to speak for text elements
+        document
+          .querySelectorAll("p, span, a, button, label, h1, h2, h3, h4, h5, h6,li,b")
+          .forEach((el) => {
+            el.addEventListener("mouseenter", () => {
+              const text = el.innerText.trim();
+              if (text) speakText(text);
+            });
+          });
+
+        // ✅ Hover for input placeholders
+        document.querySelectorAll("input, textarea").forEach((el) => {
+          el.addEventListener("mouseenter", () => {
+            const text = el.placeholder || el.name;
+            if (text) speakText(text);
+          });
+        });
+
+        // ✅ Speak selected text
+        document.addEventListener("mouseup", () => {
+          const selectedText = window.getSelection().toString().trim();
+          if (selectedText.length > 0) speakText(selectedText);
+        });
+      });
+
+      function toggleSpeech() {
+        speechEnabled = !speechEnabled;
+        document.getElementById("speechIcon").src = speechEnabled
+          ? "https://cdn-icons-png.flaticon.com/512/724/724715.png" // ON
+          : "https://cdn-icons-png.flaticon.com/512/1828/1828843.png"; // OFF
+      }
+
+      function speakText(text) {
+        if (!speechEnabled || !window.speechSynthesis || !text) return;
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = currentLang;
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(utterance);
+      }
+    </script>
+<script src="https://cserc.gov.in/asset/js/gijgo.min.js" type="text/javascript"></script>
+<link href="https://cserc.gov.in/asset/css/gijgo.min.css" rel="stylesheet" type="text/css" />
+<div class="container-fluid">
+   <div class="row">
+      <div class="col-md-12" >
+         <div class="panel panel-primary">
+            <div class="panel-heading">Orders passed in petition Before June 2020</div>
+            <div class="panel-body" style="overflow-x:auto;">
+                <a style="float: left;font-weight: bold" href="https://cserc.gov.in/Welcome/show_order_passed_in_petition_new">Order passed in petitions from june 2020</a>
+                <form method="post" action="https://cserc.gov.in/Welcome/find_order_old">
+  <table class="table table-bordered table table-striped">
+    <tr>
+        <td>Keyword</td>
+      <td><input type="text" name="txt_search" placeholder="Please enter keyword" class="form-control" required="true"></td>
+      <td><input type="submit" value="Search" name="btnSubmit" class="btn btn-primary" onclick="return confirm('Are you sure want to search (it will take 5 to 10 minutes) ?');"></td>
+      
+    </tr>
+       
+       
+         
+       
+     </table>
+  <!-- list end -->
+        </form>    
+              <form method="post" action="https://cserc.gov.in/Welcome/show_order_passed_in_petition">
+              <table class="table table-bordered table table-striped" >
+      <tbody><tr>
+        <td align="center"  bgcolor="#bce8f1" rowspan="2">
+        <font color="#31708f" face="Verdana" size="2"><b>Year</b></font></td>
+        <td align="center"  bgcolor="#bce8f1" rowspan="2">
+        <font color="#31708f" face="Verdana" size="2"><b>Subject</b></font></td>
+        <td align="center"  bgcolor="#bce8f1" rowspan="2">
+        <font color="#31708f" face="Verdana" size="2"><b>Petition No</b></font></td>
+        <td align="center"  bgcolor="#bce8f1" rowspan="2">
+        <font color="#31708f" face="Verdana" size="2"><b>Parties</b></font></td>        
+        <td align="center"  bgcolor="#bce8f1" colspan="3">
+        <font color="#31708f" face="Verdana" size="2"><b>Order&nbsp; Date</b></font></td>
+        
+      </tr>
+      <tr>
+        <td align="center"  bgcolor="#bce8f1">
+        <font color="#31708f" face="Verdana" size="2"><b>From</b></font></td>
+        <td align="center"  bgcolor="#bce8f1">
+        <font color="#31708f" face="Verdana" size="2"><b>To </b></font></td>
+        <td align="center"  bgcolor="#bce8f1">
+        </td>
+      </tr>
+      <tr>
+        <td align="center" bgcolor="#bce8f1">
+        <select name="cmbYear"  class="form-control">
+        <option value="">-- All  --</option>
+        <option  value="2020" selected>2020</option>
+        <option   value="2019">2019</option>
+        <option   value="2018">2018</option>
+        <option   value="2017">2017</option>
+        <option selected  value="2016">2016</option
+          ><option  value="2015">2015</option>
+          <option  value="2014">2014</option>
+          <option  value="2013">2013</option>
+          <option  value="2012">2012</option>
+          <option  value="2011">2011</option>
+          <option  value="2010">2010</option>
+          <option  value="2009">2009</option>
+          <option  value="2008">2008</option>
+          <option  value="2007">2007</option>
+          <option  value="2006">2006</option>
+          <option  value="2005">2005</option>
+          <option  value="2004">2004</option>        </select>
+        </td>
+
+        <td align="center"  bgcolor="#bce8f1">
+        <input type="text" name="txtSubject" value=""  class="form-control"></td>
+
+        <td align="center"  bgcolor="#bce8f1">
+        <input type="text" name="txt_petition_no" value=""  class="form-control"></td>
+        <td align="center"  bgcolor="#bce8f1">
+        <input type="text" name="txtPartyName" value=""  class="form-control"></td>
+        
+        
+
+        <td align="center"  bgcolor="#bce8f1"><input type="text" name="txtFromDate" id="datepicker6" class="form-control"  value="" readonly> </td>
+        <td align="center"  bgcolor="#bce8f1">
+          <input value="" type="text" name="txtToDate" id="datepicker5" class="form-control" readonly> </td>
+          <script>
+$('#datepicker5').datepicker({
+    uiLibrary: 'bootstrap4',
+});            
+</script>
+          <script>
+$('#datepicker6').datepicker({
+    uiLibrary: 'bootstrap4',
+});            
+</script>
+        
+        <td align="center"  bgcolor="#bce8f1">
+          <input  type="submit" name="cmdShow" value="Show" class="btn btn-primary" > </td>
+      </tr>
+      <tr>
+        <td align="center" bgcolor="#bce8f1" colspan="7">&nbsp;</td>
+      </tr>
+    </tbody></table>
+  </form>
+            <table class="table table-bordered table table-striped" >
+                <thead>
+            
+              <tr style="background-color:#3498db;color:white;">
+                <th style="text-align: center;padding-bottom: 25px">Sno</th>
+                <th style="text-align: center;">Petition No <br>Registration date</th>
+                <th style="text-align: center;width: 250px;padding-bottom: 25px">Parties</th>
+                <th style="text-align: center;padding-bottom: 25px">Subject matter of the Petition</th>
+                <th style="text-align: center;padding-bottom: 25px">Procedeeing</th>
+                <th style="text-align: center; width: 140px">Date Of <br>Disposal/ Order</th>
+                <th style="width: 10px;text-align: center;padding-bottom: 25px">Remark</th>
+                
+                
+              </tr>
+          </thead>
+          <tbody>
+
+                              <tr>
+                <td>1</td>
+                <td ><b style='color:blue'>01/2016</b><br>01-01-2016</td>
+                <td style="text-align: justify;">CSPDCL</td>
+                <td style="text-align: justify;">Petition for approval of provision true up F.Y. 2015, determination of ARR for MYT Control Period (FY 2016-17 to 2020-2021) & determination is of Tariff for FY 2017 and Seething 62 & 64 o the electricity Act. 2003 (T)  
+</td>
+                
+                
+                <td>
+                  01-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/01/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_074654.pdf' target='blank'> Order passed on 30-04-2016<br><a href=' https://cserc.gov.in/upload/petition_order/073019_061738.pdf' target='blank'> Tariff schedule30-04-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>2</td>
+                <td ><b style='color:blue'>02/2016</b><br>01-01-2016</td>
+                <td style="text-align: justify;">CSPTCL</td>
+                <td style="text-align: justify;">Petition for Provisional True up for F.Y. 2015,  Musty Year Tariff for 3rd MYT Control Period (F.Y. 2016-17 to 2020-21) & determine of Transmission Tariff F.Y. 2016-17 (T)</td>
+                
+                
+                <td>
+                  01-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/02/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_083446.pdf' target='blank'> Order passed on 30-04-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>3</td>
+                <td ><b style='color:blue'>03/2016</b><br>01-01-2016</td>
+                <td style="text-align: justify;">CSPGCL</td>
+                <td style="text-align: justify;">Petition for Provisional True up of ARR of Conventional Thermal & Hydro Power Plants for F.Y. 2014-15, Final true up of 1*500 MO Korba West TPP for F.Y. 2013-14 & MYT Petition for F.Y. 2016-17 to 2020-21 (T) </td>
+                
+                
+                <td>
+                  01-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/03/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_092842.pdf' target='blank'> Order passed on 30-04-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>4</td>
+                <td ><b style='color:blue'>04/2016</b><br>01-01-2016</td>
+                <td style="text-align: justify;">SLDC (CSPTCL)</td>
+                <td style="text-align: justify;">Petition for Provisional True up ARR of F.Y. 2014-15 & MYT ARR for 2016-17 to 2020-21 (T)</td>
+                
+                
+                <td>
+                  01-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/04/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_093249.pdf' target='blank'> Order passed on 30-04-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>5</td>
+                <td ><b style='color:blue'>05/2016</b><br>01-01-2016</td>
+                <td style="text-align: justify;">CSPGCL</td>
+                <td style="text-align: justify;">Approval of Capital Investment Plan for the Control Period from F.Y. 2016-17 to 2020-21 (CIP)</td>
+                
+                
+                <td>
+                  01-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/05/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_104553.pdf' target='blank'> Order passed on16-03-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>6</td>
+                <td ><b style='color:blue'>06/2016</b><br>04-01-2016</td>
+                <td style="text-align: justify;">M/s J.K. Lakshmi  Cement Ltd. <br><b style='color:blue'>Vs</b><br>CSPDCL</td>
+                <td style="text-align: justify;">Petition v/s 142 of the E.A. 2003, Regarding non compliance of the Provision of C.G. State Supply Code, 2011 (M)  </td>
+                
+                
+                <td>
+                  04-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/06/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_104659.pdf' target='blank'> Order passed on29-03-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>7</td>
+                <td ><b style='color:blue'>07/2016</b><br>04-01-2016</td>
+                <td style="text-align: justify;">M/s Shri Cement Limited <br><b style='color:blue'>Vs</b><br>CSPDCL</td>
+                <td style="text-align: justify;">Petition under Regulative 13.21 of the C.G. State Supply Code- 2011 for removal of difficulty in the matter of calculative of interest on the Security Deposite lying with CSPDCL (M)</td>
+                
+                
+                <td>
+                  04-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/07/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_104730.pdf' target='blank'> Order Passed on 17-06-2016<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal. 
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>8</td>
+                <td ><b style='color:blue'>08/2016</b><br>13-01-2016</td>
+                <td style="text-align: justify;">M/s C.G. Steel Re-roller Association <br><b style='color:blue'>Vs</b><br>CSPDCL</td>
+                <td style="text-align: justify;">Petition for implementation of the various Tariff order for F.Y. 2012-13, 2014-15 & 2015-16 & segregation of voltage wise and consumer  category  wise actual cost of supply (M) </td>
+                
+                
+                <td>
+                  13-01-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/08/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_104804.pdf' target='blank'> Order passed on 16-11-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>9</td>
+                <td ><b style='color:blue'>09/2016</b><br>09-02-2016</td>
+                <td style="text-align: justify;">M/s Vandana Global Ltd.  <br><b style='color:blue'>Vs</b><br>CSPDCL</td>
+                <td style="text-align: justify;">Petition v/s 86 (i) (f) of the E.A. 2003. Delayed Payment Surcharge (DPS) (D)</td>
+                
+                
+                <td>
+                  09-02-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/09/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_104826.pdf' target='blank'> Order Passed on 03-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>10</td>
+                <td ><b style='color:blue'>10/2016</b><br>17-02-2016</td>
+                <td style="text-align: justify;"> Suo-Motu
+
+ 1- CSPDCL
+
+2- JSPL
+
+3- CREDA, Nodal  Agency  </td>
+                <td style="text-align: justify;"> Non-Compliances of RPO  for the F.Y. 2014-15 (m)
+
+(File No. 89-Compliance RPO -2014 </td>
+                
+                
+                <td>
+                  17-02-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/10/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/073019_062628.pdf' target='blank'> Order passed on locus-standi on 17-05-2017<br><a href=' https://cserc.gov.in/upload/petition_order/072519_104910.pdf' target='blank'> Order passed on 01-03-2018<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>11</td>
+                <td ><b style='color:blue'>11/2016</b><br>01-03-2016</td>
+                <td style="text-align: justify;">M/s Vandana Vidyut Ltd. <br><b style='color:blue'>Vs</b><br>CSPDCL</td>
+                <td style="text-align: justify;">Petition 1586 (i) (f) of the E.A. 2003 to recover late payment surcharge from the respondent CSPDCL for the period between January 2013 to September 2015 as per the PPA (D)</td>
+                
+                
+                <td>
+                  01-03-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/11/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_105035.pdf' target='blank'> Order passed on 03-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>12</td>
+                <td ><b style='color:blue'>12/2016</b><br>01-03-2016</td>
+                <td style="text-align: justify;">सुर्यकान्‍त गुप्‍ता, प्रोपाईटर मेसर्स राजाराम प्रोडक्‍शन<br><b style='color:blue'>Vs</b><br>प्रबंध निदेशक, छ रा वि वितरण कंपनी लिमि एवं प्रबंध निदेशक, छ रा वि पारेषण कं</td>
+                <td style="text-align: justify;">आवेदन पत्र अंतर्गत धारा 86 (1) (K) विद्युत अधिनियम 2003 के अंतर्गत याचिका</td>
+                
+                
+                <td>
+                  01-03-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/12/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_105110.pdf' target='blank'> Order Passed on 20-07-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>13</td>
+                <td ><b style='color:blue'>13/2016</b><br>02-03-2016</td>
+                <td style="text-align: justify;">M/s Ultratech Cement Limited<br><b style='color:blue'>Vs</b><br>CREDA</td>
+                <td style="text-align: justify;">Petition v/s 86 (i) (e) of the E.A. 2003, for appropriate directions to CREDA for the Combined RPO of both Plants of the petition belling unit of a Single legal entity but located  in two ditteral Places in C.G. (M)</td>
+                
+                
+                <td>
+                  02-03-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/13/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_105138.pdf' target='blank'> Order Passed on 28-07-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>14</td>
+                <td ><b style='color:blue'>14/2016</b><br>15-03-2016</td>
+                <td style="text-align: justify;">M/s API Ispat  Power tech (P) Ltd.<br><b style='color:blue'>Vs</b><br>CSPDCL</td>
+                <td style="text-align: justify;">Petition v/s 86 (i) (f) of the E.A. 2003 Seeking a direction from the Commission to Set aside the supplementary  Bill Dt. 20/11/2015, Where by the responded has received  CSS at Full rate for the Year 2013-14 (D)</td>
+                
+                
+                <td>
+                  15-03-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/14/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_105200.pdf' target='blank'> Order Passed on 30-06-2016<br><a href=' https://cserc.gov.in/upload/petition_order/14-11-2025_1763101487.pdf' target='blank'> Order passed on11-11-2025<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>15</td>
+                <td ><b style='color:blue'>15/2016 </b><br>30-03-2016</td>
+                <td style="text-align: justify;">M/s ACME Raipur Solar Power Pvt. Ltd. <br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition U/s 86(1)(e) of the E.A. 2003, and clause 13.21 of the Chhattisgarh State Electricity Supply Code, 2011 </td>
+                
+                
+                <td>
+                  30-03-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/15/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_105235.pdf' target='blank'> Order Passed on 07-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>16</td>
+                <td ><b style='color:blue'>16/2016(M)</b><br>30-03-2016</td>
+                <td style="text-align: justify;">AZURE Power India Pvt. Ltd.<br><b style='color:blue'>Vs</b><br>Chhattisgarh State Power Distribution Co.Ltd., Raipur</td>
+                <td style="text-align: justify;">Petition U/s 86(1)(e) of the E.A. 2003, and clause 13.21 of the Chhattisgarh State Electricity Supply Code, 2011 </td>
+                
+                
+                <td>
+                  30-03-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/16/2016(M)'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072519_105308.pdf' target='blank'> Order passed on 07-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>17</td>
+                <td ><b style='color:blue'>17/2016 </b><br>31-03-2016</td>
+                <td style="text-align: justify;">Chhattisgarh State Power Generation Co. Ltd.</td>
+                <td style="text-align: justify;">Peition for approval of provisional tariff for 2X500 MW Marwa Thermal Power Projects </td>
+                
+                
+                <td>
+                  31-03-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/17/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                                    
+                </td>
+                <td>
+                                      Petition returned to petitioner
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>18</td>
+                <td ><b style='color:blue'>18/2016 </b><br>02-04-2016</td>
+                <td style="text-align: justify;">M/s. JSPL<br><b style='color:blue'>Vs</b><br>Raigarh Ispat Udyog Sangh </td>
+                <td style="text-align: justify;">Caveat Petition </td>
+                
+                
+                <td>
+                  02-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/18/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload' target='blank'> Disposed off on 26-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>19</td>
+                <td ><b style='color:blue'>19/2016</b><br>02-04-2016</td>
+                <td style="text-align: justify;">M/s. JSPL<br><b style='color:blue'>Vs</b><br>M/s. Epic Alloys Steel Pvt. Ltd. and others  </td>
+                <td style="text-align: justify;">Caveat Petition </td>
+                
+                
+                <td>
+                  02-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/19/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload' target='blank'> Disposed off on 26-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>20</td>
+                <td ><b style='color:blue'>20/2016 </b><br>04-04-2016</td>
+                <td style="text-align: justify;">CSPDCL
+(PPA) 
+</td>
+                <td style="text-align: justify;">Petition for approval of back to back long terms power purchase agreement between CSPDCL & CSPTrCL for Procurement of 467.5 MW concessional power  </td>
+                
+                
+                <td>
+                  04-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/20/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_063624.pdf' target='blank'> Order passed on 01-12-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>21</td>
+                <td ><b style='color:blue'>21/2016 </b><br>07-04-2016</td>
+                <td style="text-align: justify;">CSPDCL
+(PPA) 
+</td>
+                <td style="text-align: justify;">Approval of draft power purchase agreement u/s 86(1)(f) of the E.A. , 2003 for purchase of RE power from Biomass based generators under competitive bidding process executed between CSPDCL and Biomass Projects developers.  </td>
+                
+                
+                <td>
+                  07-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/21/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_063652.pdf' target='blank'> Order passed on 04-01-2019<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>22</td>
+                <td ><b style='color:blue'>22/2016(M) </b><br>13-04-2016</td>
+                <td style="text-align: justify;">Suo-Motu </td>
+                <td style="text-align: justify;">RE Tariff  </td>
+                
+                
+                <td>
+                  13-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/22/2016(M) '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_095334.pdf' target='blank'> Order Passed on 06-06-2016<br><a href=' https://cserc.gov.in/upload/petition_order/072619_063721.pdf' target='blank'> Annexure06-06-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>23</td>
+                <td ><b style='color:blue'>23/2016 </b><br>25-04-2016</td>
+                <td style="text-align: justify;">M/s Monnet Ispat & Energy Limited </td>
+                <td style="text-align: justify;">Petition under regulation 44 of the CSERC (Conduct of Business) Regulations, 2009, seeking exemption from RPO to the extent of consuming power form co-generation plant.  </td>
+                
+                
+                <td>
+                  25-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/23/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_063749.pdf' target='blank'> Order Passed on 22-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>24</td>
+                <td ><b style='color:blue'>24/2016</b><br>25-04-2016</td>
+                <td style="text-align: justify;">M/s Rameshwaram Steel & Power Limited </td>
+                <td style="text-align: justify;">Petition under regulation 44 of the CSERC (Conduct of Business) Regulations, 2009, seeking exemption from RPO to the extent of consuming power form co-generation plant.  </td>
+                
+                
+                <td>
+                  25-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/24/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_063831.pdf' target='blank'> Order Passed on22-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>25</td>
+                <td ><b style='color:blue'>25/2016</b><br>25-04-2016</td>
+                <td style="text-align: justify;">CSPDCL (PPA) </td>
+                <td style="text-align: justify;">Approval of draft power purchase agreement u/s 86(1)(f) of the E.A. , 2003 for purchase of RE power from Small Hydel Projects executed between CSPDCL and Small Hydel Projects developers.  </td>
+                
+                
+                <td>
+                  25-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/25/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_100247.pdf' target='blank'> Order Passed on 
+
+ 
+09-02-2017<br><a href=' https://cserc.gov.in/upload/petition_order/073019_063815.pdf' target='blank'> PPA09-02-2017<br><a href=' https://cserc.gov.in/upload/petition_order/073019_063729.pdf' target='blank'> Annexure09-02-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>26</td>
+                <td ><b style='color:blue'>26/2016 </b><br>29-04-2016</td>
+                <td style="text-align: justify;">M/s Real Power Pvt. Ltd. </td>
+                <td style="text-align: justify;">Petition under section 86(1)(f) of the Electricity act, 2003, against with holding partial payment for fixed cost due to revision of advance scheduled for the month of July 2014 and not supplying at least 70% power as per scheduleding . 
+</td>
+                
+                
+                <td>
+                  29-04-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/26/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_063951.pdf' target='blank'> Order Passed on 18-10-2016<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal. 
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>27</td>
+                <td ><b style='color:blue'>27/2016 </b><br>05-05-2016</td>
+                <td style="text-align: justify;">Suo Motu
+
+CSPDCL 
+</td>
+                <td style="text-align: justify;">Miscellaneous charges as per the provisions of  the under section 46 of the Electricity Act, 2003. </td>
+                
+                
+                <td>
+                  05-05-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/27/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064023.pdf' target='blank'> Order Passed on 30-06-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>28</td>
+                <td ><b style='color:blue'>28/2016</b><br>23-05-2016</td>
+                <td style="text-align: justify;">Suo-Motu </td>
+                <td style="text-align: justify;">बयोमॉस से बिजली उत्‍पादकों के टैरिफ बढोत्‍तरी के प्रस्‍ताव पर आपत्ति</td>
+                
+                
+                <td>
+                  23-05-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/28/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064053.pdf' target='blank'> Order passed on 06-03-2018<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>29</td>
+                <td ><b style='color:blue'>29/2016 </b><br>07-06-2016</td>
+                <td style="text-align: justify;">Suo Motu
+
+M/s Bhagwati Power & Steel Pvt. Ltd.</td>
+                <td style="text-align: justify;">In the matter of generation & consumption of power plants in the State, for the year 2014-15. (Captive Status) </td>
+                
+                
+                <td>
+                  07-06-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/29/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064123.pdf' target='blank'> Order Passed on 26-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>30</td>
+                <td ><b style='color:blue'>30/2016 </b><br>07-06-2016</td>
+                <td style="text-align: justify;">Suo-Motu
+M/s Salasar Steel & Power Limited </td>
+                <td style="text-align: justify;">In the matter of generation & consumption of power plants in the State, for the year 2014-15. (Captive Status) </td>
+                
+                
+                <td>
+                  07-06-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/30/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064154.pdf' target='blank'> Order Passed on 26-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>31</td>
+                <td ><b style='color:blue'>31/2016</b><br>07-06-2016</td>
+                <td style="text-align: justify;">Suo-Motu
+
+M/s Jai Balaji Ind. Limited, Durg </td>
+                <td style="text-align: justify;">In the matter of generation & consumption of power plants in the State, for the year 2014-15. (Captive Status) </td>
+                
+                
+                <td>
+                  07-06-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/31/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064222.pdf' target='blank'> Order Passed on 03-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>32</td>
+                <td ><b style='color:blue'>32/2016 </b><br>07-06-2016</td>
+                <td style="text-align: justify;">Suo-Motu
+
+M/s NSPCL unit-II, Bhilai </td>
+                <td style="text-align: justify;">In the matter of generation & consumption of power plants in the State, for the year 2014-15. (Captive Status) </td>
+                
+                
+                <td>
+                  07-06-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/32/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064415.pdf' target='blank'> Order Passed on 06-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>33</td>
+                <td ><b style='color:blue'>33/2016</b><br>07-06-2016</td>
+                <td style="text-align: justify;">Suo-motu
+
+M/s ACB India Pvt. Ltd.  </td>
+                <td style="text-align: justify;">In the matter of generation & consumption of power plants in the State, for the year 2014-15. (Captive Status) </td>
+                
+                
+                <td>
+                  07-06-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/33/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064448.pdf' target='blank'> Order Passed on 26-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>34</td>
+                <td ><b style='color:blue'>34/2016</b><br>16-06-2016</td>
+                <td style="text-align: justify;">Suo-motu
+
+M/s Bhilai Steel Plant (BSP) </td>
+                <td style="text-align: justify;">Non filing of Tariff petition despite direction of the Commission.</td>
+                
+                
+                <td>
+                  16-06-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/34/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload' target='blank'> Disposed off on 06-01-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>35</td>
+                <td ><b style='color:blue'>35/2016 </b><br>02-07-2016</td>
+                <td style="text-align: justify;">M/s C.G. MIni Steel Plant Association <br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Review of the Tariff order date 31.03.2016 & 30.04.2016 passed in P.No. 01 of 2016 (T)</td>
+                
+                
+                <td>
+                  02-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/35/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_071746.pdf' target='blank'> Order Passed on 25-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>36</td>
+                <td ><b style='color:blue'>36/2016</b><br>07-07-2016</td>
+                <td style="text-align: justify;">M/s CG Steel Re-rollers Association <br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Review petition with respect to tariff order date 30.04.2016 in P.No. 01 of 2016 (T) U/s 64(i) (f) of the E.A. 2003 read with relevant rules. </td>
+                
+                
+                <td>
+                  07-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/36/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_071501.pdf' target='blank'> Order Passed on 25-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>37</td>
+                <td ><b style='color:blue'>37/2016</b><br>08-07-2016</td>
+                <td style="text-align: justify;">CSPDCL <br><b style='color:blue'>Vs</b><br>M/s Godwari Power & Ispat Limited. </td>
+                <td style="text-align: justify;">Seeking review of order dataed 06.06.2016 in P. No. 57 of 2015 (D) U/s 86(i)(f) of the E.A. 2003 </td>
+                
+                
+                <td>
+                  08-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/37/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064850.pdf' target='blank'> Order Passed on 01-12-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>38</td>
+                <td ><b style='color:blue'>38/2016 </b><br>12-07-2016</td>
+                <td style="text-align: justify;">M/s Ind Synergy Ltd.   <br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 against the bill raised for minimum contract demand charges for period of Dec. 2013 to April 2016.  </td>
+                
+                
+                <td>
+                  12-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/38/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_064920.pdf' target='blank'> Order passed on 04-05-2018<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal. 
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>39</td>
+                <td ><b style='color:blue'>39/2016 </b><br>13-07-2016</td>
+                <td style="text-align: justify;">Suo-motu  </td>
+                <td style="text-align: justify;">Determinatiion of generic prefrencial tariff FY 2016-17 under regulation 8 of the CSERC (Terms & condition for determination of generic tariff) Regulation 2016. </td>
+                
+                
+                <td>
+                  13-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/39/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_103228.pdf' target='blank'> Order Passed on 08-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>40</td>
+                <td ><b style='color:blue'>40/2016 </b><br>20-07-2016</td>
+                <td style="text-align: justify;">M/s Shri Shyam Warehousing & Power Pvt. Ltd. <br><b style='color:blue'>Vs</b><br>CSPDCL  </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 for payment of late payment surcharge of Rs. 85,60,258/- for the period of May 2013 to March 2016. </td>
+                
+                
+                <td>
+                  20-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/40/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065128.pdf' target='blank'> Order Passed on 06-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>41</td>
+                <td ><b style='color:blue'>41/2016 </b><br>20-07-2016</td>
+                <td style="text-align: justify;">M/s Shanti G.D. Ispat & Power Pvt. Ltd.  <br><b style='color:blue'>Vs</b><br>CSPDCL  </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 for payment of late payment surcharge of Rs. 1,11,96,338/- for the period of September 2012 to March 2016. </td>
+                
+                
+                <td>
+                  20-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/41/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065211.pdf' target='blank'> Order Passed on 06-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>42</td>
+                <td ><b style='color:blue'>42/2016 </b><br>28-07-2016</td>
+                <td style="text-align: justify;">M/s Jindal Power Ltd.  <br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 for payment of delayed payment surcharge on the period of April, May 2013. </td>
+                
+                
+                <td>
+                  28-07-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/42/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065246.pdf' target='blank'> Order Passed on 25-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>43</td>
+                <td ><b style='color:blue'>43/2016</b><br>01-08-2016</td>
+                <td style="text-align: justify;">M/s SKS Ispat & Power Ltd.  <br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003seeking a direction from the Commission to direct CSPDCL to allow refund of surcharge to the petition.  </td>
+                
+                
+                <td>
+                  01-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/43/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload' target='blank'> Withdraw on 02-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>44</td>
+                <td ><b style='color:blue'>44/2016</b><br>05-08-2016</td>
+                <td style="text-align: justify;">CSPDCL </td>
+                <td style="text-align: justify;">Review petition with respect to tariff order 2015-16 dated 06.06.2016 passed in P. No. 22/2016 (M)  </td>
+                
+                
+                <td>
+                  05-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/44/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065347.pdf' target='blank'> Order passed on13-07-2018<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>45</td>
+                <td ><b style='color:blue'>45/2016</b><br>05-08-2016</td>
+                <td style="text-align: justify;">Suo-Motu  </td>
+                <td style="text-align: justify;">Determination of generic preferential tariff for FY 2016-17  </td>
+                
+                
+                <td>
+                  05-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/45/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/041817_111518.pdf' target='blank'> Order Passed on 26-09-2016<br><a href=' https://cserc.gov.in/upload/petition_order/072619_065510.pdf' target='blank'> Annexure 26-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>46</td>
+                <td ><b style='color:blue'>46/2016 </b><br>16-08-2016</td>
+                <td style="text-align: justify;">CSPDCL </td>
+                <td style="text-align: justify;">Approval of draft power purchase agreement under section 86(i)(f) of the Electricity Act, 2003 for purchase of solar power from Rooftop solar power developers for existing and upcoming projects. </td>
+                
+                
+                <td>
+                  16-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/46/2016 '>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065600.pdf' target='blank'> Order passed on 29-05-2018<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>47</td>
+                <td ><b style='color:blue'>47/2016</b><br>12-08-2016</td>
+                <td style="text-align: justify;">M/s API Ispat & Powertech (P) Ltd. 
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 against illegal recovery of POC for the period from 18.02.2015 27.07.2015. </td>
+                
+                
+                <td>
+                  12-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/47/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065834.pdf' target='blank'> Order passed on 05-09-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>48</td>
+                <td ><b style='color:blue'>48/2016</b><br>20-08-2016</td>
+                <td style="text-align: justify;">M/s SKS Ispat & Power Ltd. <br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 for fund of paralled operation charges (POC) recovered by the respondent in addition to payment in firm Power for power exported </td>
+                
+                
+                <td>
+                  20-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/48/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065910.pdf' target='blank'> Order Passed on 20-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>49</td>
+                <td ><b style='color:blue'>49/2016</b><br>27-08-2016</td>
+                <td style="text-align: justify;">Steel Authority of India Ltd., BSP
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL & 
+
+M/s PRAXAIR India Pvt. Ltd.  </td>
+                <td style="text-align: justify;">For finalizing modalities of power supply to PRAXAIR India Pvt. Ltd. from petition captive power plant NSPCL PP-3 at petitioner factory premises. (M)</td>
+                
+                
+                <td>
+                  27-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/49/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_065948.pdf' target='blank'> Order Passed on 22-02-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>50</td>
+                <td ><b style='color:blue'>50/2016</b><br>31-08-2016</td>
+                <td style="text-align: justify;"> M/s Monnet Ispat & Energy Ltd. 
+
+<br><b style='color:blue'>Vs</b><br>Chhattisgarh State Power Distribution Co. Ltd.</td>
+                <td style="text-align: justify;">Petition under Regulation 44 of the CSERC (conduct of Business) 2009 for refund of amount paid to the respondent </td>
+                
+                
+                <td>
+                  31-08-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/50/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                                    
+                </td>
+                <td>
+                                      Withdraw on 09.11.2016
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>51</td>
+                <td ><b style='color:blue'>51/2016</b><br>01-09-2016</td>
+                <td style="text-align: justify;">M/s Monnet Ispat & Energy Ltd., Raigarh </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 against illegal recovery of parallel operation charges (POC) amounting to Rs. 62,70,399/- (D)</td>
+                
+                
+                <td>
+                  01-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/51/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_070017.pdf' target='blank'> Order Passed on08-02-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>52</td>
+                <td ><b style='color:blue'>52/2016</b><br>01-09-2016</td>
+                <td style="text-align: justify;">Chhattisgarh State Power Distribution Company Limited (CSPDCL)</td>
+                <td style="text-align: justify;">Approval of draft power purchase agreement under section 86(i) (f) of Electricity Act, 2003 for purchase of RE power from Biomass based generators where the existing PPA needs to be modified. </td>
+                
+                
+                <td>
+                  01-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/52/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_070429.pdf' target='blank'> Order Passed on 04-01-2019<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>53</td>
+                <td ><b style='color:blue'>53/2016</b><br>01-09-2016</td>
+                <td style="text-align: justify;">M/s Kalindi Power & Steel Ltd. 
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 in the matter of delayed payment surcharge and amendment in PPA </td>
+                
+                
+                <td>
+                  01-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/53/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_070533.pdf' target='blank'> Order Passed on 18-01-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>54</td>
+                <td ><b style='color:blue'>54/2016</b><br>07-09-2016</td>
+                <td style="text-align: justify;">Suo-motu 
+
+M/s Ind Synergy Limited, Raigarh  </td>
+                <td style="text-align: justify;">Captive Power Plant for FY 2011-12 to 2014-15 (M)</td>
+                
+                
+                <td>
+                  07-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/54/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_070605.pdf' target='blank'> Order Passed on13-04-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>55</td>
+                <td ><b style='color:blue'>55/2016</b><br>09-09-2016</td>
+                <td style="text-align: justify;">CREDA 
+
+<br><b style='color:blue'>Vs</b><br>M/s API Ispat & Powertech Pvt. Ltd. & 52 others Respondents  </td>
+                <td style="text-align: justify;">Miscellaneous petitions under section 142 read with section 86 (i) (k) of the Electricity Act, 2003, in the matter of non-compliance of RPO for year 2014-15 (M) </td>
+                
+                
+                <td>
+                  09-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/55/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_070713.pdf' target='blank'> Order passed on 27-04-2018<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>56</td>
+                <td ><b style='color:blue'>56/2016</b><br>09-09-2016</td>
+                <td style="text-align: justify;">NRDA 
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Restoration of Petition No. 55 of 2015 (M) </td>
+                
+                
+                <td>
+                  09-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/56/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/073019_070029.pdf' target='blank'> Order Passed on07-10-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>57</td>
+                <td ><b style='color:blue'>57/2016</b><br>15-09-2016</td>
+                <td style="text-align: justify;">M/s SKY Alloys & Power (P) Ltd. 
+
+<br><b style='color:blue'>Vs</b><br>CSPTCL </td>
+                <td style="text-align: justify;">Petition for unauthorized holding of excess amount collected by the respondent against work of construction of 33 kv pay even after finalization of it's completion report. (M) </td>
+                
+                
+                <td>
+                  15-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/57/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload' target='blank'> Disposed on 29-09-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>58</td>
+                <td ><b style='color:blue'>58/2016</b><br>27-09-2016</td>
+                <td style="text-align: justify;">M/s Shree Cement Ltd. 
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 pertaining to adjudication of dispate on account to wrongful billing of POC by D.L. </td>
+                
+                
+                <td>
+                  27-09-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/58/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_070851.pdf' target='blank'> Order Passed on 01-04-2017<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal. 
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>59</td>
+                <td ><b style='color:blue'>59/2016</b><br>07-10-2016</td>
+                <td style="text-align: justify;">CSPDCL  </td>
+                <td style="text-align: justify;">Review petition with respect to order dated 26.03.2016 in petition no. 101 of 2015 (m), in the matter of capital Investment plants FY 2016-17 to FY 2020-21 </td>
+                
+                
+                <td>
+                  07-10-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/59/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_070925.pdf' target='blank'> Order passed on 04-04-2018<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>60</td>
+                <td ><b style='color:blue'>60/2016</b><br>03-11-2016</td>
+                <td style="text-align: justify;">CSPDCL </td>
+                <td style="text-align: justify;">PROTSAHAN YOJANA 2016 </td>
+                
+                
+                <td>
+                  03-11-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/60/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_071001.pdf' target='blank'> Order Passed on 03-11-2016<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>61</td>
+                <td ><b style='color:blue'>61/2016</b><br>04-11-2016</td>
+                <td style="text-align: justify;">Suryakant Gupta, Proprietor, Solar Power Division,. Rajaram Maj Products 
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL  </td>
+                <td style="text-align: justify;">आवेदन पत्र अंतर्गत धारा 142 विद्युत अधिनियम 2003 के अंतर्गत याचिका प्रस्‍तुत</td>
+                
+                
+                <td>
+                  04-11-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/61/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_071034.pdf' target='blank'> Order Passed on 03-03-2017<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal. 
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>62</td>
+                <td ><b style='color:blue'>62/2016</b><br>18-11-2016</td>
+                <td style="text-align: justify;">M/s Shri Bajrang Power Ispat Ltd.
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Petition under section 86 (i)(f) of the Electricity Act, 2003 "Recovery of delayed payment surcharge" from the respondent for the period May 2012 to October 2014 (D)  </td>
+                
+                
+                <td>
+                  18-11-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/62/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_071113.pdf' target='blank'> Order passed on 05-12-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>63</td>
+                <td ><b style='color:blue'>63/2016</b><br>29-11-2016</td>
+                <td style="text-align: justify;">M/s S.K.S. Ispat Ltd. 
+
+<br><b style='color:blue'>Vs</b><br>CSPDCL </td>
+                <td style="text-align: justify;">Initialing of proceeding under  section 142 & 146 of the Electricity Act, 2003, for non-compliance of Commission order dt. 19.09.2016 in P. No. 99 of 2015 (D) </td>
+                
+                
+                <td>
+                  29-11-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/63/2016'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/petition_order/072619_071150.pdf' target='blank'> Order passed on 01-09-2017<br>                  
+                </td>
+                <td>
+                                      
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>64</td>
+                <td ><b style='color:blue'>64/2016(T)</b><br>14-12-2016</td>
+                <td style="text-align: justify;">CSPDCL </td>
+                <td style="text-align: justify;">Petition for the approval of provisional true up FY 2015-16, determination of ARR of Tariff for 2017-2018 </td>
+                
+                
+                <td>
+                  14-12-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/64/2016(T)'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/042017_053635.pdf' target='blank'> Order Passed on 31-03-2017<br><a href=' https://cserc.gov.in/upload/petition_order/23-09-2025_1758614705.pdf' target='blank'> Order passed on 12-09-2025<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal.
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>65</td>
+                <td ><b style='color:blue'>65/2016(T)</b><br>14-12-2016</td>
+                <td style="text-align: justify;">CSPTCL </td>
+                <td style="text-align: justify;">Petition for provisional true up of ARR of FY 2015-16 alongwith de5termination tariff FY 2017-18</td>
+                
+                
+                <td>
+                  14-12-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/65/2016(T)'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/042017_053910.pdf' target='blank'> Order Passed on 31-03-2017<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal.
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>66</td>
+                <td ><b style='color:blue'>66/2016(T)</b><br>14-12-2016</td>
+                <td style="text-align: justify;">CSPGCL </td>
+                <td style="text-align: justify;">Petition for true up of ARR of conventional thermal  Hydro Power Plants for FY 2015-16</td>
+                
+                
+                <td>
+                  14-12-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/66/2016(T)'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/060717_060900.pdf' target='blank'> Order Passed on31-03-2017<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal.
+                                                </td>
+                
+              </tr>
+                 
+                              <tr>
+                <td>67</td>
+                <td ><b style='color:blue'>67/2016(T)</b><br>14-12-2016</td>
+                <td style="text-align: justify;">CSLDC </td>
+                <td style="text-align: justify;">Petition for the approval of SLDCs provisional true uip of FY 2016 and under section 62  64 of the Electricity act, 2003.</td>
+                
+                
+                <td>
+                  14-12-2016                  <br>
+                  <a target="_blank" href='https://cserc.gov.in/Welcome/petition_proceeding/67/2016(T)'>
+                  See Proceeding
+                  </a>
+                </td>
+
+                <td >
+                  
+                  <a href=' https://cserc.gov.in/upload/upload_regulation/042017_054106.pdf' target='blank'> Order Passed on 31-03-2017<br>                  
+                </td>
+                <td>
+                                      Appeal before Tribunal.
+                                                </td>
+                
+              </tr>
+                 
+                        
+          </tbody>
+        </table>
+        </div>
+         </div>
+      </div>
+   </div>
+</div>
+</div>
+
+
+
+
+            <script>
+                $('#datepicker1').datepicker1({
+                    uiLibrary: 'bootstrap4',
+                    // minDate:new Date()
+                    
+                
+                });
+            </script>
+
+            
+
+
+<script type="text/javascript">
+var $myJQ=jQuery.noConflict();
+$myJQ(document).ready(function() {
+    $myJQ('#table_id').DataTable( {
+        dom: 'Bfrtip',
+        buttons: [
+            'copy', 'csv', 'excel'
+        ]
+    } );
+} );
+</script><footer class="wrapper footer-wrapper" style="font-size: 16px;FONT-WEIGHT: 200;">
+         <div class="footer-top-wrapper">
+            <div class="container common-container four_content footer-top-container" style="font-size: 16px;">
+               <ul>
+                  <li><a href="https://cserc.gov.in/Welcome/discussion_paper">Discussion Paper/Reports</a></li>
+                  <li><a href="https://cserc.gov.in/Welcome/press_release"> Press Release</a></li>
+                  <li><a href="https://cserc.gov.in/Welcome/state_advisory_commitee">State Advisory Committee</a></li>
+                  <li><a href="https://cserc.gov.in/Welcome/rims">RIMS</a></li>
+                  <li><a href="https://cserc.gov.in/Welcome/other_links">Other Link</a></li>
+                  <li><a href="https://cserc.gov.in/Welcome/gallery">Gallery</a></li>
+                  
+                  <li><a href="https://cserc.gov.in/Welcome/contact"> Contact Us</a></li>
+                  <li><a href="https://cserc.gov.in/Welcome/feedback_view">Feedback</a></li>
+                  <li><a href="https://cserc.gov.in/employee/">Empoyee Login</a></li>
+
+               </ul>
+            </div>
+            <div class="container common-container four_content footer-top-container" style="color:#fff; font-size: 16px;">
+               <b>Contact Information :</b> Irrigation Colony
+Shanti Nagar, Raipur (CG.) <br>
+<b>Phone No.</b> 0771-4050792, <b>Fax : 4073553</b>,<b>Email :</b> cserc[dot]sec[dot]cg[at]nic[dot]in
+            </div>
+         </div>
+         <div class="footer-bottom-wrapper">
+            <div class="container common-container four_content footer-bottom-container">
+               <div class="footer-content clearfix">
+                  <div class="col-sm-12">
+                        <div class="col-sm-9">
+                           <div class="copyright-content" style="font-size:12px"> 
+                              Website Content Managed by 
+                     <strong>Chhattisgarh State Electricity Regulatory Commission</strong><span>Designed, Developed and Hosted by 
+                     <a target="_blank" title="NIC, External Link that opens in a new window" href="http://www.nic.in/">
+                     <strong>National Informatics Centre</strong></a><strong> ( NIC )</strong></span>                      
+                  </div>
+                        </div>
+                        <div class="col-sm-3">
+                     <img style="width: 150px; height: 50px; float: left;" src="https://cserc.gov.in/asset/images/niclogo.jpg" >
+                        </div>
+                  </div>
+                  
+                  
+               </div>
+            </div>
+         </div>
+      </footer>
+      <!--/.footer-wrapper-->
+      <script src="https://cserc.gov.in/NICassets/js/jquery-2.1.1.min.js"></script>
+      <script src="https://cserc.gov.in/NICassets/js/jquery-accessibleMegaMenu.js"></script>
+      <script src="https://cserc.gov.in/NICassets/js/framework.js"></script>
+      <script src="https://cserc.gov.in/NICassets/js/jquery.flexslider.js"></script>
+      <script src="https://cserc.gov.in/NICassets/js/font-size.js"></script>
+      <script src="https://cserc.gov.in/NICassets/js/swithcer.js"></script>
+      <script src="https://cserc.gov.in/theme/js/ma5gallery.js"></script>
+      <script src="https://cserc.gov.in/NICassets/js/megamenu.js"></script>
+      <script src="https://cserc.gov.in/theme/js/easyResponsiveTabs.js"></script>
+      <script src="https://cserc.gov.in/theme/js/custom.js"></script>
+   </body>
+   <style type="text/css">
+      .table
+      {
+         font-size: 16px;
+         font-weight: 500;
+      }
+   </style>
+</html>
