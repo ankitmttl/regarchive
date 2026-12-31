@@ -6,5 +6,6 @@
   "finished_branches": [
     "repair-1231-aptel (merged 31-Dec)",
     "repair-1231-robots (diagnostic only, 31-Dec 09:30; not a repair in progress)"
-  ]
+  ],
+  "in_progress": "2026-12-31T10:23:00Z"
 }
