@@ -1,7 +1,7 @@
 {
- "pages_ok": 13,
+ "pages_ok": 65,
  "pages_failed": 2,
- "documents": 10,
+ "documents": 65,
  "errors": {
   "robots": 1,
   "http_404": 1
@@ -10,5 +10,5 @@
   "https://www.nerc.org.in (robots)"
  ],
  "gap_pages": {},
- "seconds": 53
+ "seconds": 232
 }
