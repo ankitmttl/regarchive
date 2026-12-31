@@ -97,16 +97,16 @@
   },
   "aptel": {
    "archive": {
-    "done": 29253,
-    "duplicate": 522,
-    "failed": 1246,
+    "done": 30519,
+    "duplicate": 523,
+    "failed": 1247,
     "not_a_document": 1,
-    "pending": 10570
+    "pending": 9302
    },
    "errors": {
-    "fetch:http_404": 2
+    "fetch:http_404": 1
    },
-   "failed": 2,
+   "failed": 1,
    "flags": [
     "seeds unverified"
    ],
@@ -119,13 +119,13 @@
    "ocr": 0,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1167,
+   "processed": 1266,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 10570,
+   "queue": 9302,
    "rendered": 0,
    "seeds_failed": []
   },

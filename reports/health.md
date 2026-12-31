@@ -11,7 +11,7 @@
 | apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/40/97 | 258 | ok |
 | apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/40/97 | 258 | ok |
 | aptel | deep | 191/6 | 14 | 408 (46 OCR) | 936 | 28520 | 2026-12-21 | 96/59/99 | 163 | seeds unverified; listing shows 15 rows, 14 links captured; listing shows 12 rows, 0 links captured; listing shows 15 rows, 14 links captured; listing shows 15 rows, 14 links captured; TLS fallback used 893× |
-| aptel | – | 0/0 | 0 | 1167 (0 OCR) | 29253 | 10570 | 2026-12-23 | 100/96/100 | 162 | seeds unverified |
+| aptel | – | 0/0 | 0 | 1266 (0 OCR) | 30519 | 9302 | 2026-12-23 | 100/96/100 | 162 | seeds unverified |
 | berc | deep | 399/1 | 380 | 87 (6 OCR) | 24 | 370 | 2026-12-09 | 88/50/100 | 55 | 1 seed(s) failed; seeds unverified |
 | berc | shallow | 79/1 | 0 | 365 (49 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | 1 seed(s) failed; seeds unverified |
 | berc | shallow | 80/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
@@ -70,7 +70,7 @@
 | kerc | deep | 198/0 | 0 | 200 (1 OCR) | 341 | 2710 | 2026-12-01 | 100/53/100 | 213 | seeds unverified; TLS fallback used 212× |
 | kserc | deep | 43/0 | 0 | 1610 (111 OCR) | 1190 | 574 | 2026-12-16 | 98/64/100 | 179 | seeds unverified; listing shows 21 rows, 4 links captured; listing shows 27 rows, 0 links captured |
 | kserc | shallow | 1/14 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | site unreachable (timeout×14) – possible geo-block: mark `proxy: true` in commissions.yaml; 14 seed(s) failed; seeds unverified |
-| kserc | shallow | 1/14 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | site unreachable (timeout×14) – possible geo-block: mark `proxy: true` in commissions.yaml; 14 seed(s) failed; seeds unverified |
+| kserc | shallow | 1/18 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | site unreachable (timeout×18) – possible geo-block: mark `proxy: true` in commissions.yaml; 18 seed(s) failed; seeds unverified |
 | kserc | shallow | 43/0 | 0 | 0 (0 OCR) | 1764 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified; listing shows 27 rows, 0 links captured |
 | kserc | shallow | 43/0 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified |
 | kserc | shallow | 43/0 | 0 | 574 (39 OCR) | 1764 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified; listing shows 21 rows, 4 links captured; listing shows 27 rows, 0 links captured |
