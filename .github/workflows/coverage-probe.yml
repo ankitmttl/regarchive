@@ -23,6 +23,11 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: robots diag
+        run: |
+          for u in https://cis.aptel.gov.in https://aptel.gov.in https://www.erckerala.org https://mnerc.mn.gov.in; do echo "=== $u"; curl -sS -m 40 -A "regscraper (contact@ingroenergy.com)" -D - "$u/robots.txt" | head -60 || true; done
+          python3 -c "import urllib.robotparser as r,urllib.request as q;p=r.RobotFileParser();p.parse(q.urlopen(q.Request('https://cis.aptel.gov.in/robots.txt',headers={'User-Agent':'x'}),timeout=40).read().decode('utf-8','replace').splitlines());print('CAN', p.can_fetch('regscraper','https://cis.aptel.gov.in/aptel/aptelapi/gen_pdf.php?filepath=x'))" || true
+          exit 0
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
