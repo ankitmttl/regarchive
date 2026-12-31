@@ -1,4 +1,4 @@
-# Scraper health – 2026-12-31 20:01 UTC
+# Scraper health – 2026-12-31 20:45 UTC
 
 | Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | Parsed % date/petition/text | Lag days | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|

@@ -97,16 +97,16 @@
   },
   "aptel": {
    "archive": {
-    "done": 33872,
-    "duplicate": 617,
-    "failed": 1477,
-    "not_a_document": 1,
-    "pending": 5625
+    "done": 34749,
+    "duplicate": 619,
+    "failed": 1832,
+    "not_a_document": 2,
+    "pending": 4390
    },
    "errors": {
-    "fetch:http_404": 4
+    "fetch:http_404": 355
    },
-   "failed": 4,
+   "failed": 355,
    "flags": [
     "seeds unverified"
    ],
@@ -119,13 +119,13 @@
    "ocr": 0,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1221,
+   "processed": 877,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 5625,
+   "queue": 4390,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -195,16 +195,12 @@
   "cserc": {
    "archive": {
     "done": 1699,
-    "duplicate": 4076,
-    "failed": 147,
-    "not_a_document": 86,
-    "pending": 9
+    "duplicate": 4087,
+    "failed": 145,
+    "not_a_document": 86
    },
-   "errors": {
-    "fetch:request_error": 2,
-    "fetch:too_large": 9
-   },
-   "failed": 11,
+   "errors": {},
+   "failed": 0,
    "flags": [
     "seeds unverified"
    ],
@@ -223,7 +219,7 @@
     "with_petition": 70,
     "with_text": 99
    },
-   "queue": 11,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -775,35 +771,35 @@
     "done": 44,
     "duplicate": 1,
     "failed": 89,
-    "not_a_document": 6,
-    "pending": 59
+    "not_a_document": 16,
+    "pending": 49
    },
    "errors": {},
    "failed": 0,
    "flags": [
-    "site unreachable (robots\u00d713, connect\u00d74) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "all pages failed (robots\u00d713, http_404\u00d71)",
     "13 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
     "only 66% have an order date \u2013 improve date parsing",
     "TLS fallback used 1\u00d7"
    ],
-   "found_this_run": 23,
+   "found_this_run": 65,
    "lag_days_median": 136,
    "latest_order": "2026-09-17",
    "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 17,
-   "pages_ok": 30,
+   "pages_failed": 14,
+   "pages_ok": 65,
    "processed": 0,
    "quality": {
     "with_date": 66,
     "with_petition": 0,
     "with_text": 86
    },
-   "queue": 59,
+   "queue": 49,
    "rendered": 0,
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",
