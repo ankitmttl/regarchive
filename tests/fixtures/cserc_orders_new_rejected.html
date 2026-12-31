@@ -1,0 +1,226 @@
+<html><body>
+<form method="post" action="https://cserc.gov.in/Welcome/show_order_passed_in_petition_new">
+              <table class="table table-bordered table-hover align-middle mb-0" >
+      <tbody><tr>
+        <td align="center"  style="background:#f4f8fc;" rowspan="2" style="text-align:center;">
+        <font color="#31708f" face="Verdana" size="2"><b>Year</b></font></td>
+        <td align="center"  style="background:#f4f8fc;" rowspan="2" style="text-align:center;" >
+        <font color="#31708f" face="Verdana" size="2"><b>Subject</b></font></td>
+        <td align="center"  style="background:#f4f8fc;" rowspan="2" style="text-align:center;">
+        <font color="#31708f" face="Verdana" size="2"><b>Parties</b></font></td>        
+        <td align="center"  style="background:#f4f8fc;" colspan="2" style="text-align:center;">
+        <font color="#31708f" face="Verdana" size="2"><b>Order&nbsp; Date</b></font></td>
+        <td align="center"  style="background:#f4f8fc;" rowspan="2" style="text-align:center;">
+        <font color="#31708f" face="Verdana" size="2" ><b>Status</b></font></td>
+        <td align="center"  style="background:#f4f8fc;" rowspan="2" style="text-align:center;">&nbsp;
+        </td>
+      </tr>
+      <tr>
+        <td align="center"  style="background:#f4f8fc;" style="text-align:center;">
+        <font color="#31708f" face="Verdana" size="2"><b>From</b></font></td>
+        <td align="center"  style="background:#f4f8fc;" style="text-align:center;">
+        <font color="#31708f" face="Verdana" size="2"><b>To </b></font></td>
+      </tr>
+      <tr>
+        <td align="center" style="background:#f4f8fc;">
+        <!-- <select name="cmbYear"  class="form-control">
+        <option value="all" selected>-- All  --</option>
+        <option  value="2022">2022</option>
+        <option  value="2021">2021</option>
+        <option selected value="2020">2020</option>
+             </select> -->
+             <select name="cmbYear" class="form-control" style="width: 100px" >
+           <option value="all">All</option>
+                       <option value="2026" > 2026            </option>
+                        <option value="2025" > 2025            </option>
+                        <option value="2024" > 2024            </option>
+                        <option value="2023" > 2023            </option>
+                        <option value="2022" > 2022            </option>
+                        <option value="2021" > 2021            </option>
+                        <option value="2020" selected> 2020            </option>
+            
+          </select>
+        </td>
+
+        <td align="center"  style="background:#f4f8fc;">
+        <input type="text" name="txtSubject" value=""  class="form-control">
+        <span style="color: red"></span>
+    </td>
+
+        <td align="center"  style="background:#f4f8fc;">
+        <input type="text" name="txtPartyName" value=""  class="form-control">
+         <span style="color: red"></span>
+    </td>
+        
+        
+        <td align="center"  style="background:#f4f8fc;"><input type="text" name="txtFromDate" id="datepicker6" class="form-control"  value="" readonly> 
+            <span style="color: red"><p>The From Date must be in format "dd-mm-yyyy"</p></span>
+        </td>
+        <td align="center"  style="background:#f4f8fc;">
+          <input value="" type="text" name="txtToDate" id="datepicker5" class="form-control" readonly> 
+          <span style="color: red"><p>The To Date must be in format "dd-mm-yyyy"</p></span>
+      </td>
+          <script>
+$('#datepicker5').datepicker({
+    uiLibrary: 'bootstrap4',
+});            
+</script>
+          <script>
+$('#datepicker6').datepicker({
+    uiLibrary: 'bootstrap4',
+});            
+</script>
+<td align="center" style="background:#f4f8fc;">
+
+    <div class="status-dropdown">
+
+        <button type="button"
+                id="statusDropdownBtn"
+                class="btn btn-outline-secondary w-100 text-start">
+
+            <span id="statusDropdownText">--Select--</span>
+
+            <i class="fa fa-chevron-down float-end mt-1"></i>
+
+        </button>
+
+        <div id="statusOptions" class="status-dropdown-content">
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="1"
+                           class="status-checkbox me-2">
+
+                    Under Process
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="2"
+                           class="status-checkbox me-2">
+
+                    Reserve For Order
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="3"
+                           class="status-checkbox me-2">
+
+                    Order Passed
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="4"
+                           class="status-checkbox me-2">
+
+                    Withdraw
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="5"
+                           class="status-checkbox me-2">
+
+                    Disposed
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="6"
+                           class="status-checkbox me-2">
+
+                    Reject
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="7"
+                           class="status-checkbox me-2">
+
+                    Regulatory Process
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="8"
+                           class="status-checkbox me-2">
+
+                    TVS
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="10"
+                           class="status-checkbox me-2">
+
+                    Dismissed
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="11"
+                           class="status-checkbox me-2">
+
+                    Adjudicating
+                </label>
+
+            
+                <label class="status-option">
+
+                    <input type="checkbox"
+                           name="options[]"
+                           value="12"
+                           class="status-checkbox me-2">
+
+                    Interim order
+                </label>
+
+            
+        </div>
+
+    </div>
+
+</td>
+
+<td align="center"  style="background:#f4f8fc;">
+          <input  type="submit" name="cmdShow" value="Show" class="btn btn-primary" > </td>
+      </tr>
+      <tr>
+        <td align="center" style="background:#f4f8fc;" colspan="7">&nbsp;</td>
+      </tr>
+    </tbody></table>
+  </form>
+<!-- trimmed: rows of the default (2026) list followed -->
+</body></html>

@@ -314,8 +314,7 @@ class Fetcher:
                 (forms[0] if forms else None)
         if form is None:
             raise FetchError("no_form", url)
-        data = {i["name"]: i.get("value", "") for i in form.find_all("input", attrs={"type": "hidden"})
-                if i.get("name")}
+        data = form_controls(form)
         data.update(fields)
         page_action = action = urllib.parse.urljoin(first.url, form.get("action") or first.url)
         headers = {"Referer": first.url}
@@ -473,6 +472,35 @@ def _playwright_proxy(url: str) -> dict:
         out["username"] = urllib.parse.unquote(p.username)
         out["password"] = urllib.parse.unquote(p.password or "")
     return out
+
+
+def form_controls(form) -> dict:
+    """The fields a browser submits with a form (31-Dec: CSERC's year list): hidden and text-like inputs with
+    their values (empty ones too), checked boxes and radios, each select's selected (else first) option and
+    textareas; never buttons, files or passwords. CSERC's CodeIgniter form rejects a post without its empty
+    date fields ("The From Date must be in format dd-mm-yyyy") and then lists the default year for every year."""
+    data: dict = {}
+    for el in form.find_all(["input", "select", "textarea"]):
+        name = el.get("name")
+        if not name or el.has_attr("disabled"):
+            continue
+        if el.name == "input":
+            kind = (el.get("type") or "text").lower()
+            if kind in ("submit", "button", "image", "reset", "file", "password"):
+                continue
+            if kind in ("checkbox", "radio") and not el.has_attr("checked"):
+                continue
+            data.setdefault(name, el.get("value", "on" if kind in ("checkbox", "radio") else ""))
+        elif el.name == "select":
+            opts = el.find_all("option")
+            pick = next((o for o in opts if o.has_attr("selected")), None)
+            if pick is None and opts and not el.has_attr("multiple"):
+                pick = opts[0]
+            if pick is not None:
+                data.setdefault(name, pick.get("value", pick.get_text(strip=True)))
+        else:
+            data.setdefault(name, el.get_text())
+    return data
 
 
 def _ajax_html(body: bytes) -> bytes:
