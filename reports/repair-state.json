@@ -1,15 +1,15 @@
 {
   "note": "Last scrape runs the repair task has handled (scheduled task: regscraper repair after each slice). Updated at the end of every repair.",
-  "regarchive_scrape_run": 53040935064,
+  "regarchive_scrape_run": 53041189509,
   "regscraper_scrape_run": 52986694484,
-  "last_repair": "2026-12-31T21:50:00Z",
+  "last_repair": "2026-12-31T22:42:06Z",
   "finished_branches": [
     "repair-1231-aptel (merged 31-Dec)",
     "repair-1231-robots (diagnostic only, 31-Dec 09:30; not a repair in progress)",
     "repair-1231-cserc (merged 31-Dec 10:50)",
     "repair-1231-utilities (diagnostic only, 31-Dec 12:30; not a repair in progress)",
     "repair-1231-sources (diagnostic only, 31-Dec 17:30; not a repair in progress)",
-    "repair-0101-nagaland (merged 31-Dec 18:40)"
-  ],
-  "in_progress": "2026-12-31T22:24:15Z"
+    "repair-0101-nagaland (merged 31-Dec 18:40)",
+    "repair-0101-tatapower (diagnostic only, 31-Dec 22:35; not a repair in progress)"
+  ]
 }
