@@ -1,17 +1,9 @@
 {
- "pages_ok": 39,
- "pages_failed": 1,
- "documents": 92,
- "errors": {
-  "http_404": 1
- },
+ "pages_ok": 2,
+ "pages_failed": 0,
+ "documents": 1,
+ "errors": {},
  "seeds_failed": [],
- "gap_pages": {
-  "http://www.sserc.org/public-notice/public-hearing-schedule": {
-   "file": "4b6729fb1c.html",
-   "rows": 1,
-   "with_doc": 0
-  }
- },
- "seconds": 43
+ "gap_pages": {},
+ "seconds": 4
 }

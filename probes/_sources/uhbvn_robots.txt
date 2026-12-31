@@ -1,0 +1,1333 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<!DOCTYPE html>
+ 
+ 
+
+
+
+
+
+
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+		
+	
+	
+	
+	
+	
+	
+		
+		
+		
+	
+	
+		
+	
+	
+	
+	
+	
+
+	
+	
+	
+
+	
+	
+	
+
+	
+	
+	
+	
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+
+<html class="ltr" dir="ltr" lang="en-US">
+	<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="user-scalable=0, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height, target-densitydpi=medium-dpi" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Uttar Haryana Bijli Vitran Nigam(UHBVN) - Status</title>
+	
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta content="text/html; charset=UTF-8" http-equiv="content-type" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+<link href="https://www.uhbvn.org.in/RapdrpThemeLogin-theme/images/favicon.ico" rel="Shortcut Icon" />
+
+
+
+
+
+	<link href="https&#x3a;&#x2f;&#x2f;localhost" rel="canonical" />
+
+	
+
+	
+
+		
+
+	
+
+
+
+
+
+<link href="&#x2f;html&#x2f;css&#x2f;main&#x2e;css&#x3f;browserId&#x3d;other&#x26;themeId&#x3d;RapdrpThemeLogin_WAR_RapdrpThemeLogintheme&#x26;minifierType&#x3d;css&#x26;languageId&#x3d;en_US&#x26;b&#x3d;6101&#x26;t&#x3d;1392297251000" rel="stylesheet" type="text/css" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+	// <![CDATA[
+		var Liferay = {
+			Browser: {
+				acceptsGzip: function() {
+					return false;
+				},
+				getMajorVersion: function() {
+					return 0.0;
+				},
+				getRevision: function() {
+					return "";
+				},
+				getVersion: function() {
+					return "";
+				},
+				isAir: function() {
+					return false;
+				},
+				isChrome: function() {
+					return false;
+				},
+				isFirefox: function() {
+					return false;
+				},
+				isGecko: function() {
+					return false;
+				},
+				isIe: function() {
+					return false;
+				},
+				isIphone: function() {
+					return false;
+				},
+				isLinux: function() {
+					return false;
+				},
+				isMac: function() {
+					return false;
+				},
+				isMobile: function() {
+					return false;
+				},
+				isMozilla: function() {
+					return false;
+				},
+				isOpera: function() {
+					return false;
+				},
+				isRtf: function() {
+					return false;
+				},
+				isSafari: function() {
+					return false;
+				},
+				isSun: function() {
+					return false;
+				},
+				isWap: function() {
+					return false;
+				},
+				isWapXhtml: function() {
+					return false;
+				},
+				isWebKit: function() {
+					return false;
+				},
+				isWindows: function() {
+					return false;
+				},
+				isWml: function() {
+					return false;
+				}
+			},
+
+			Data: {
+				isCustomizationView: function() {
+					return false;
+				},
+
+				notices: [
+					null
+
+					
+
+					
+				]
+			},
+
+			ThemeDisplay: {
+				getCDNDynamicResourcesHost: function() {
+					return "";
+				},
+				getCDNHost: function() {
+					return "";
+				},
+				getCompanyId: function() {
+					return "10154";
+				},
+				getCompanyGroupId: function() {
+					return "10192";
+				},
+				getUserId: function() {
+					return "10158";
+				},
+
+				
+
+				getDoAsUserIdEncoded: function() {
+					return "";
+				},
+				getPlid: function() {
+					return "1420901";
+				},
+
+				
+					getLayoutId: function() {
+						return "264";
+					},
+					getLayoutURL: function() {
+						return "/web/portal/homemob";
+					},
+					isPrivateLayout: function() {
+						return "false";
+					},
+					getParentLayoutId: function() {
+						return "0";
+					},
+				
+
+				getScopeGroupId: function() {
+					return "10180";
+				},
+				getScopeGroupIdOrLiveGroupId: function() {
+					return "10180";
+				},
+				getParentGroupId: function() {
+					return "10180";
+				},
+				isImpersonated: function() {
+					return false;
+				},
+				isSignedIn: function() {
+					return false;
+				},
+				getDefaultLanguageId: function() {
+					return "en_US";
+				},
+				getLanguageId: function() {
+					return "en_US";
+				},
+				isAddSessionIdToURL: function() {
+					return false;
+				},
+				isFreeformLayout: function() {
+					return false;
+				},
+				isStateExclusive: function() {
+					return false;
+				},
+				isStateMaximized: function() {
+					return false;
+				},
+				isStatePopUp: function() {
+					return false;
+				},
+				getPathContext: function() {
+					return "";
+				},
+				getPathImage: function() {
+					return "/image";
+				},
+				getPathJavaScript: function() {
+					return "/html/js";
+				},
+				getPathMain: function() {
+					return "/c";
+				},
+				getPathThemeImages: function() {
+					return "https://www.uhbvn.org.in/RapdrpThemeLogin-theme/images";
+				},
+				getPathThemeRoot: function() {
+					return "/RapdrpThemeLogin-theme/";
+				},
+				getURLControlPanel: function() {
+					return "/group/control_panel?doAsGroupId=10180&refererPlid=1420901";
+				},
+				getURLHome: function() {
+					return "https://www.uhbvn.org.in/home";
+				},
+				getSessionId: function() {
+					
+						
+						
+							return "";
+						
+					
+				},
+				getPortletSetupShowBordersDefault: function() {
+					return true;
+				}
+			},
+
+			PropsValues: {
+				NTLM_AUTH_ENABLED: false
+			}
+		};
+
+		var themeDisplay = Liferay.ThemeDisplay;
+
+		
+
+		Liferay.AUI = {
+			getBaseURL: function() {
+				return 'https://www.uhbvn.org.in/html/js/aui/';
+			},
+			getCombine: function() {
+				return true;
+			},
+			getComboPath: function() {
+				return '/combo/?browserId=other&minifierType=&languageId=en_US&b=6101&t=1392297237000&p=/html/js&';
+			},
+			getFilter: function() {
+				
+					
+						return {
+							replaceStr: function(match, fragment, string) {
+								return fragment + 'm=' + (match.split('/html/js')[1] || '');
+							},
+							searchExp: '(\\?|&)/([^&]+)'
+						};
+					
+					
+					
+				
+			},
+			getJavaScriptRootPath: function() {
+				return '/html/js';
+			},
+			getLangPath: function () {
+				return 'aui_lang.jsp?browserId=other&themeId=RapdrpThemeLogin_WAR_RapdrpThemeLogintheme&colorSchemeId=01&minifierType=js&languageId=en_US&b=6101&t=1392297237000';
+			},
+			getRootPath: function() {
+				return '/html/js/aui/';
+			}
+		};
+
+		window.YUI_config = {
+			base: Liferay.AUI.getBaseURL(),
+			comboBase: Liferay.AUI.getComboPath(),
+			fetchCSS: true,
+			filter: Liferay.AUI.getFilter(),
+			root: Liferay.AUI.getRootPath(),
+			useBrowserConsole: false
+		};
+
+		Liferay.authToken = 'Vp6uopKn';
+
+		
+
+		Liferay.currentURL = '\x2frobots\x2etxt';
+		Liferay.currentURLEncoded = '%2Frobots.txt';
+	// ]]>
+</script>
+
+
+	
+		
+			
+				<script src="/html/js/barebone.jsp?browserId=other&amp;themeId=RapdrpThemeLogin_WAR_RapdrpThemeLogintheme&amp;colorSchemeId=01&amp;minifierType=js&amp;minifierBundleId=javascript.barebone.files&amp;languageId=en_US&amp;b=6101&amp;t=1392297237000" type="text/javascript"></script>
+			
+			
+		
+	
+	
+
+
+
+
+<script type="text/javascript">
+	// <![CDATA[
+		
+
+			
+
+			
+		
+
+		
+
+		
+	// ]]>
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link class="lfr-css-file" href="https&#x3a;&#x2f;&#x2f;www&#x2e;uhbvn&#x2e;org&#x2e;in&#x2f;RapdrpThemeLogin-theme&#x2f;css&#x2f;main&#x2e;css&#x3f;browserId&#x3d;other&#x26;themeId&#x3d;RapdrpThemeLogin_WAR_RapdrpThemeLogintheme&#x26;minifierType&#x3d;css&#x26;languageId&#x3d;en_US&#x26;b&#x3d;6101&#x26;t&#x3d;1631341001000" rel="stylesheet" type="text/css" />
+
+
+
+
+
+
+
+
+	<style type="text/css">
+
+		
+
+	</style>
+
+
+
+		
+		
+	
+		<script type="text/javascript" src="https://www.uhbvn.org.in/RapdrpThemeLogin-theme/js/jquery.js"></script>
+		<script type="text/javascript" src="https://www.uhbvn.org.in/RapdrpThemeLogin-theme/js/bootstrap.js"></script>
+		<script type="text/javascript" src="https://www.uhbvn.org.in/RapdrpThemeLogin-theme/js/testquery.js"></script>
+	
+	     
+</head>
+	
+	<body class=" yui3-skin-sam controls-visible guest-site signed-out public-page site">
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+			
+		<div id="wrapper">
+			<header id="banner" role="banner">
+				<div id="header-wrap">
+					<div class="top-bar">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-6 col-md-6 col-sm-12">
+          <ul class="left-menu">
+            <li class="padd-0"><a href="registration">Register</a></li>
+            <li><a href="auth">Login</a></li>
+            <li><a href="https://cgrs.uhbvn.org.in/">Register Complaints</a></li>
+            <li class="border-none"><a href="contact-us">Contact Us</a></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            <li class="border-none"></li>
+            
+            <li class="border-none" style="font-weight:bold"><a target="_blank" href="http://www.saralharyana.gov.in">Antyodaya SARAL Helpline - 1800-2000-023 </a></li>
+            
+          </ul>    
+        </div><!---col-md-6-->
+
+        <div class="col-lg-6 col-md-6 col-sm-12">
+
+
+        </div><!---col-md-6-->
+
+
+      </div><!--row-->
+
+    </div><!----container-fluid-->
+  </div><!---top-bar-->
+  
+  <div class="logo-bar col-lg-12 col-md-12 col-sm-12">
+   <div class="col-lg-6 col-md-6 col-md-6">
+     <div class="logo">
+       <img src="../../RapdrpThemeLogin-theme/images/logo.png" alt="img" class="img img-responsive">
+     </div><!--logo-->
+   </div><!---col-md-6-->
+
+   <div class="col-lg-6 col-md-6 col-sm-12">
+   <ul class="for-text">
+   <li class="color-red" style="font-size: 12px;left: 13px; position: relative;">For No Supply Dial Toll Free -</li>
+   <li class="color-blue" style=" font-size: 14px;position: relative; left: 18px;"><a href="#">1912</a> Or <a href="#">1800-180-1550</a></li>
+   <li class="color-red" style="font-size: 10px; position: relative; left: 29px; color: #a20806;"> <span style="color:#031a73;/* position: relative; *//* left: 12px; */">Email :</span> 1912@uhbvn.org.in </li>
+  
+<li class="color-red" style=" font-size: 10px; position: relative; left: 38px; color: #a20806;"> <span style="color:#031a73;/* position: relative; *//* left: 24px; */"><img src="/RapdrpThemeLogin-theme/images/watsapp2.png" style="width: 15px;
+    height: 15px;
+    position: relative;
+    top: 0px;
+    "></span> 9815961912</li>
+<div class="back-color"><i class="fas fa-phone"></i></div> </ul>
+
+</div><!---col-md-6-->
+
+
+
+
+</div>
+
+			
+<header1>
+<nav id='cssmenu'>
+  
+<!--<div class="logo"><a href="index.php"><img src="../../RapdrpThemeLogin-theme/images/logo.png" class="img img-responsive"/> </a></div>-->
+<div id="head-mobile"></div>
+<div class="button"></div>
+<ul>
+	<li><a href="homemob" class="active">Home</a></li>
+	<li><a href="#">About Us</a>
+		<ul>
+			<li><a href="about-uhbvn">About UHBVN</a> </li>						
+			<li><a href="vision">Vision</a></li>
+			<li><a href="mission">mission</a></li>
+			<li><a href="board-of-directors">Board Of Directors</a></li>
+			<li><a href="organization-structure">Organization Structure</a></li>
+			<li><a href="corporate-presentation">Corporate Presentation</a></li>
+		    <li><a href="annual-financial-reports">Annual Financial Reports</a></li>
+		    <li><a href="corporate-governance">Corporate Governance</a></li>
+		</ul>
+	</li>							
+	<li><a href="#" class="active">Statistics</a>
+		<ul>
+			<li><a href="statistics">General Statistics</a></li>
+			<li><a href="rapdrp-reports">RAPDRP Reports</a></li>
+		</ul>
+	</li> 			
+	<li><a href="#" class="active">Sales Circulars</a>
+		<ul>
+			<li><a href="sales-circular-2019">Commercial</a></li>
+			<li><a href="dsp-circulars-instructions">DSP Circulars</a></li>
+			<li><a href="dst-circulars">DST Circulars</a></li>
+			<li><a href="pd-c-instructions">Planning</a></li>
+			<li><a href="energy-audit">Energy Audit</a></li>																																		  <li><a href="cto">CTO</a></li>
+		</ul>
+	</li>
+	<li><a href="#" class="active">Tariffs</a>
+		<ul>
+			<li><a href="/staticContent/documents/Domestic_Tarrif.pdf">Retail Tariff</a></li>
+			<li><a href="/staticContent/documents/Tariff.pdf">Schedule of Tariff</a></li>
+			<li><a href="/staticContent/documents/circular/SC2019/SC_U_21_2019.pdf">Schedule of Charges</a></li>
+			<li><a href="/staticContent/documents/circular/SC2000/SC_U_12_2000.pdf">Electricity Duty Rate</a></li>
+			<li><a href="/staticContent/documents/circular/SC2018/SI_U_01_2018.pdf">Municipal Tax Rates</a></li>
+			<li><a href="open-access-charges">Open Access Charges</a></li>
+		</ul>
+	</li>
+	<li><a href="#" class="active">Power Supply</a>
+		<ul>
+			<li><a href="power-supply">Power supply schedule</a></li>
+			<li><a href="shutdownoutage">Shutdown Outage</a></li>
+			<li><a href="/staticContent/documents/MMS_IF_22YC.pdf">MTC Schedule</a></li>
+			<li><a href="/staticContent/documents/Energy_Bills_19.pdf">Merit Order</a></li>
+		</ul>
+	</li>
+	<li><a href="#">Tenders</a>
+		<ul>
+			<li><a href="tenderlist_2019">Tender Notices</a></li>
+			<li><a href="technical-spec">Technical Specs</a></li>
+			<li><a href="/staticContent/documents/IWR.pdf">Item wise Rates</a></li>
+			<li><a href="/staticContent/documents/LSREC.pdf">Labor Rates</a></li>
+			<li><a href="/staticContent/documents/Empaneled_Firms.pdf">Empanelled Firms</a></li>
+			<li><a href="metering-firm">Meter Empanelment</a></li>
+		</ul>
+	</li>
+	<li><a href="#">Regulatory</a>
+		<ul>
+			<li><a href="act-policies">Acts & Policies</a></li>
+			<li><a href="herc-petition">HERC Petition</a></li>
+			<li><a href="standard-of-performence-of-uhbvn">Standard of Performance</a></li>
+		</ul>
+	</li>
+	<li><a href="#">Grievances Forum</a>
+		<ul>
+			<li><a href="consumer-grievenaces-redressal-forum">CGRF Members</a></li>
+			<li><a href="cgrf-orders">CGRF Orders</a></li>
+			<li><a href="/staticContent/documents/forum_om.pdf">Regulations</a></li>
+			<li><a href="/staticContent/documents/CGRF_awards/CGRF_Report.pdf">Forum for Redressal of Grievance of Consumers Report for the quarter ending June, 2017</a></li>
+		</ul>
+	</li>
+	<li><a href="#">News & Media</a>
+		<ul>
+			<li><a href="news-media">Press Release</a></li>
+			<li><a href="photo-gallery">Photo Gallery</a></li>
+			<li><a href="video-gallery">Video Gallery</a></li>
+                        <li><a href="https://uhbvn.eeslsmartmeter.in/">Smart Meter Portal</a></li>
+		</ul>
+	</li>
+	<li><a href="#">Employee Corner</a>
+		<ul>
+			<li><a href="online-systems">Online Systems</a></li>
+			<li><a href="transfer-posting-gazetted-2019">Transfer & Posting Orders</a>
+				<ul>
+					<li><a href="transfer-posting-gazetted-2019">Gazetted</a></li>
+					<li><a href="transfer-posting-nongazetted">Non-Gazetted</a></li>
+				</ul>
+			</li>
+			<li><a href="instruction-gm-admin-2019">Instructions</a>
+				<ul>
+					<li><a href="instruction-gm-admin-2019">Admin</a></li>
+					<li><a href="cao-fa">CAO/FA</a></li>
+					<li><a href="finance-office-orders">Financial Advisor (HQ)</a></li>
+				</ul>
+			</li>
+			<li><a href="public-notices">Public Notices</a></li>
+			<li><a href="policies">Policies</a></li>
+			<li><a href="seniority-list">Seniority List</a></li>
+			<li><a href="miscellaneous">Miscellaneous</a></li>
+			<li><a href="haryana-civil-services-rules">Haryana Civil Services Rules</a></li>
+		</ul>
+	</li>
+	<li><a href="career">Recruitment</a></li>
+	<li><a href="contact-us">Contact Us</a></li>
+</ul>
+</nav>
+</header1>
+
+
+<!---responsive-header--->
+
+<div class="menu-bar col-lg-12 col-md-12 col-sm-12">
+
+
+  <div class="col-lg-8 col-md-8 col-sm-12" style="padding-left: 0px;">
+    <div class="menu-style">
+      
+      
+        <ul>
+          <li><a href="home" class="active">Home</a></li>
+          <li><a href="who-we-are">About Us <span class="caret"></span></a>
+            <ul>
+              <li><a href="who-we-are">Profile <span class="pull-right"><i class="fas fa-caret-right"></i></span></a> 
+
+                <ul>
+                  <li><a href="who-we-are">Who We Are</a></li>
+                  <li><a href="aim-goals">Aim &amp; Goals</a></li>
+                </ul>
+              </li>
+              <li><a href="board-of-directors">Board of Directors</a></li>                     
+              
+              <li><a href="corporate-governance">Corporate Governance</a></li>
+
+
+              
+              <li><a href="act-policies">Act &amp; Policies</a>
+
+
+              </li>
+              
+              
+              <li><a href="deptt.-of-power">Deptt. of Power</a>
+              </li>
+              
+              
+              <li><a href="statistics">Statistics<span class="pull-right"><i class="fas fa-caret-right"></i></span></a>
+              <ul>
+                  <li><a href="feederwise">Feederwise Line Losses of All Circles</a></li>
+
+                </ul>
+              
+              </li>
+              
+                 <li><a href="associated-sites">Associated Sites</a>
+
+
+              </li>
+              
+              
+              <li><a href="photo-gallery">Media Gallery<span class="pull-right"><i class="fas fa-caret-right"></i></span></a>
+              <ul>
+                  <li><a href="photo-gallery">Photo Gallery</a></li>
+
+                
+                  <li><a href="video-gallery">Video Gallery</a></li>
+
+                </ul>
+
+
+              </li>
+              <li><a href="news-media">News</a>
+
+
+              </li>
+              
+              <li><a href="contact-us">Contact Us</a>
+
+
+              </li>
+            </ul>
+
+          </li><!---li-->
+        
+<li><a href="consumer-services">Services</a> <span class="caret"></span></a>
+            <ul>
+		<li><a href="online-services">Online Services</a><li>
+		<li><a href="shutdownoutage">Shutdown Outage</a><li>
+              <li><a href="new-connection">Connection Related <span class="pull-right"><i class="fas fa-caret-right"></i></span></a> 
+
+                <ul>
+                  <li><a href="download-forms">Download Forms</a></li>
+                  <li><a href="service-request">Service Request</a></li>
+                </ul>
+              </li>
+              <li><a href="consumer-services">Knowledge Sharing <span class="pull-right"><i class="fas fa-caret-right"></i></span></a> 
+                  <ul>
+                  <li><a href="consumer-services">Consumer Services</a></li>
+                  <li><a href="important-information">Important Information</a></li>
+                  <li><a href="standard-of-performence-of-uhbvn">Std. of Perf. of UHBVN</a></li>
+                </ul>
+              </li>                     
+              
+              
+
+
+              
+              <li><a href="pd-c-instructions">PD & C Instructions</a>
+
+
+              </li>
+              <li><a href="energy-audit">Energy Audit</a>
+
+
+              </li>
+              <li><a href="right-to-information">Right to Information</a>
+
+
+              </li>
+              <li><a href="energy-conservation-tips">Energy Conservation</a>
+
+
+              </li>
+              <li><a href="offices">Locate Nearest Offices<span class="pull-right"><i class="fas fa-caret-right"></i></span></a>
+              
+              <ul>
+                  <li><a href="offices">Offices</a></li>
+                  <li><a href="sub-stations">e-Kiosks</a></li>
+                </ul>
+
+              </li>
+              <li><a href="sales-circular-2019">Sales Circular</a>
+
+
+              </li>
+              <li><a href="herc-petition">HERC Petitions</a></li>
+               <li><a href="power-cut">Power Supply Schedule</a></li>
+             
+              <li><a href="dsp-circulars-instructions">DSP Circulars</a>
+              </li>
+              
+               <li><a href="existing-sales-circulars-on-major-issues">Existing Sales Circulars</a>
+              </li>
+              
+               <li><a href="cto">CTO</a>
+              </li>
+              
+            </ul>
+            
+ </li>
+ 
+ 
+ 
+ 
+          <li><a href="tarriff-charges">Tariff & Charges</a></li>
+          
+          
+          
+      <li><a href="tenders">Tenders</a></li>
+
+
+<li><a href="employee-arena">Employee Corner</a></li>
+            
+                        
+<li><a href="career" class="Career">Career</a></li>  
+
+        </ul>
+      
+    </div><!---menu-style-->
+  </div><!---col-md-8-->  
+  <div class="col-lg-4 col-md-4 col-sm-12 search-area">
+    
+  </div><!--col-4-->
+
+
+</div>
+
+
+  <div class="social-icon col-lg-12 col-md-12 col-sm-12">
+	<div class="col-lg-12 col-md-12 col-sm-12 social-btn" style="padding: 0px">
+		<ul class="social-img">
+			<li>
+				<a href="https://epayment.uhbvn.org.in"><img src="/RapdrpThemeLogin-theme/images/img11.png" /></a>
+				<p>
+					<a href="https://epayment.uhbvn.org.in">Pay Your Bill</a></p>
+			</li>
+			<li>
+				<a href="https://epayment.uhbvn.org.in/b2cviewBillHistory.aspx"><img src="/RapdrpThemeLogin-theme/images/img21.PNG" /></a>
+				<p>
+					<a href="https://epayment.uhbvn.org.in/b2cviewBillHistory.aspx">View Bill</a></p>
+			</li>
+			<li>
+				<a href="https://cgrs.uhbvn.org.in/"><img src="/RapdrpThemeLogin-theme/images/img31.PNG" /></a>
+				<p>
+					<a href="https://cgrs.uhbvn.org.in/">Register Complaints</a></p>
+			</li>
+			<li>
+				<a href="https://epayment.uhbvn.org.in/updateKYC.aspx"><img src="/RapdrpThemeLogin-theme/images/img41.PNG" /></a>
+				<p>
+					<a href="https://epayment.uhbvn.org.in/updateKYC.aspx">Update KYC</a></p>
+			</li>
+			<li>
+				<a href="https://econnection.uhbvn.org.in"><img src="/RapdrpThemeLogin-theme/images/img51.PNG" /></a>
+				<p style="margin-top: -39px;
+    line-height: 11px;">
+					<a href="https://econnection.uhbvn.org.in">New Connection</a></p>
+			</li>
+			<li>
+				<a href="https://solarconnection.uhbvn.org.in/"><img src="/RapdrpThemeLogin-theme/images/img61.PNG" /></a>
+				<p style="    margin-top: -39px;
+    line-height: 12px;">
+					<a href="https://solarconnection.uhbvn.org.in/">Solar Connection</a></p>
+			</li>
+			<li>
+				<a href="https://urjamitra.com/app/DiscomDetailsWithMapOutageLink1.html?sid=30&amp;disid=40&amp;disname=UHBVNL"><img src="/RapdrpThemeLogin-theme/images/view_outage.PNG" /></a>
+				<p>
+					<a href="https://urjamitra.com/app/DiscomDetailsWithMapOutageLink1.html?sid=30&amp;disid=40&amp;disname=UHBVNL">View Outages </a></p>
+			</li>
+			<li>
+				<a href="consumer-info"><img src="/RapdrpThemeLogin-theme/images/img81.PNG" /></a>
+				<p>
+					<a href="consumer-info">My Account</a></p>
+			</li>
+		</ul>
+	</div>
+	<!---col-md-12--></div>
+<!---social-icon-->
+
+<!----end-social-icon-->
+
+<div class="clearfix"></div>
+
+<marquee behavior="scroll" scrollamount="5" style="font-weight: bold;color:#4e034e;top:11px;position: relative;font-size: 14px;"> 
+<a href="/staticContent/uploaded/2021/07_Advt_05_UH_HR_08AF.pdf">Advertisement regarding Engagement of officer for the post of Chief Technology Officer in UHBVNL.</a></marquee>
+
+
+<!--Slider-->
+<div id="myCarousel" class="carousel slide" data-ride="carousel">
+
+  <!-- Indicators -->
+    <ol class="carousel-indicators">
+    <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+    <li data-target="#myCarousel" data-slide-to="1"></li>
+    <li data-target="#myCarousel" data-slide-to="2"></li>
+    <li data-target="#myCarousel" data-slide-to="3"></li>
+    <li data-target="#myCarousel" data-slide-to="4"></li>
+    <li data-target="#myCarousel" data-slide-to="5"></li>
+    <li data-target="#myCarousel" data-slide-to="6"></li>
+    <li data-target="#myCarousel" data-slide-to="7"></li>
+    <li data-target="#myCarousel" data-slide-to="8"></li>
+    <li data-target="#myCarousel" data-slide-to="9"></li>
+	<li data-target="#myCarousel" data-slide-to="10"></li>
+
+     
+  </ol>
+
+  <!-- Wrapper for slides -->
+
+  <div class="carousel-inner" role="listbox">
+
+
+   <div class="item active">
+    <a href="#"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/inconvinecissue_45.png" class="img-responsive"  alt="Second slide"></a>
+  </div>
+
+   <div class="item">
+    <a href="#"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/AC Scheme Website Banner.jpg" class="img-responsive"  alt="Second slide"></a>
+  </div>
+
+   <div class="item">
+    <a href="#"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/sliderestablishment.png" class="img-responsive"  alt="Second slide"></a>
+  </div>
+
+   <div class="item">
+    <a href="#"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/Banner-miss-call2.jpg" class="img-responsive"  alt="Second slide"></a>
+  </div>
+   
+   
+   <div class="item">
+    <a href="https://uhbvn.eeslsmartmeter.in/"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/smartmeternew.png" class="img-responsive"  alt="Second slide"></a>
+  </div>
+   
+   <div class="item">
+    <a href="https://trustbill.uhbvn.org.in"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/trust_reading.png" class="img-responsive"  alt="Second slide"></a>
+  </div>
+   
+   
+   <div class="item">
+    <a href="https://pmkusum.uhbvn.org.in/"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/pmkusum.png" class="img-responsive"  alt="Second slide"></a>
+  </div>
+  
+  
+   <div class="item">
+    <a href="https://econnection.uhbvn.org.in/"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/image1.jpg" class="img-responsive"  alt="Second slide"></a>
+  </div>
+  
+  
+  <div class="item">
+   <a href="https://epayment.uhbvn.org.in/updateKYC.aspx"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/KYC_new.jpg" class="img-responsive"  alt="Second slide"></a>
+  </div>
+  
+  
+<div class="item">
+   <a target="_blank" href="https://www.saralharyana.gov.in"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/Queries_Saral2_UH.jpg" class="img-responsive"  alt="Second slide"></a>
+  </div>
+  
+  
+ <div class="item">
+   <a href="whats-new-latest" target="_blank"><img class="second-slide" src="../../RapdrpThemeLogin-theme/images/whats_new.png" class="img-responsive"  alt="Second slide"></a>
+  </div>
+    
+  
+</div>
+</div>
+
+<!--Slider-->
+
+<div class="slide-icon" style="bottom:35%;right:5px;">
+ <ul class="social-icons">
+    <li><a href="https://www.facebook.com/PowerHaryana"><img src='../../RapdrpThemeLogin-theme/images/Facebook.png' /></a></li>
+    <li><a href="https://www.twitter.com/PowerHaryana"><img src='../../RapdrpThemeLogin-theme/images/Twitter.png' /></a></li>
+    
+</ul>
+ </div>
+  </div>	
+	</header>
+		
+		
+			
+			
+		</div>
+  <!---footer--->
+ <section class="footer">
+   <div class="container-fluid">
+     <div class="row">
+       <div class="col-lg-8 col-md-8 col-sm-12">
+
+        <ul class="footer-text">
+          <li><a href="privacy">Privacy</a></li>
+          <li><a href="act-policies">Act & Policies</a></li>
+          <li><a href="faqs">Help & Faqs</a></li>
+          <li><a href="news-media">News</a></li>
+          <li><a href="associated-sites">Associated</a></li>
+          <li><a href="feedback">Feedback</a></li>
+          <li><a href="sitemap">Sitemap</a></li>
+          <li><a href="contact-us">Contact Us</a></li>
+          <li><a href="whats-new-latest" target="_blank">What's New</a></li>
+          <li class="right-border"> <b><a style="font-size:10.5px" color="black">Visitor's Count: 32,290,781</a></b></li> 
+        </ul>    
+
+      </div><!---col-lg-8-->
+      <div class="col-lg-4 col-md-4 col-sm-12">
+       <p  class="copy-text1"><b>Last updated: 07-09-2021</b></p>
+        <p class="copy-text">&copy 2019 Copyright UHBVN. All Rights Reserved.</p>
+      </div><!---col-md-4-->
+    </div><!--row-->
+  </div>  
+</section>
+
+<!---end-footer--->
+
+  
+  
+  
+  
+
+		
+</html>
+
