@@ -1,0 +1,13 @@
+
+Electricity connectivity for BharatNet network equipment installations shall be
+facilitated by the Power Department, wherever feasible, as per actual meter
+reading and applicabletariff. Power Department Nagaland shall provide a dedicated
+electricity connection. The Smart Meter shall be provided by the Power
+Department free of charges. However, ancillary electrical items required for
+connection of network equipment to the Smart Meter shall be borne under
+BharatNet Project as one-time charges on receipt of Demand Note from Power
+Department. Fixed monthly rent for Smart Meter and time frame for release of New
+Service LT connection shall be as per notification of Nagaland Electricity
+Regulatory Commission (NERC). The composite billing as per actual meter
+reading for all electricity connections shall be made available by Power
+Department, Nagaland, wherever IT billing exists, to enable BharatNet PMA to

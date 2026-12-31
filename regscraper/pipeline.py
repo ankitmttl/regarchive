@@ -364,12 +364,21 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
     result = ingest(rec, resp.body, resp.url, resp.content_type, arc, store, opt, insecure=resp.insecure,
                     require=require, require_head=bool(rec.get("require_head")))
     if result == "not_relevant":  # a utility's file that does not name the commission (a tender, a notice)
+        # a file kept under an earlier filter loses what was derived from it (re-checked by requeue_require_changed)
+        if rec.get("text_path"):
+            (arc.root / rec["text_path"]).unlink(missing_ok=True)
+        for k in _DERIVED:
+            rec.pop(k, None)
         rec.update(status=NOT_DOC, error="does not name the commission")
         arc.upsert(rec)
     return result
 
 
 REQUIRE_HEAD_CHARS = 4000  # "opening text": a cover page and the first lines of an order or petition
+# A file kept only if its whole text names the commission (a gazette issue) is OCR'd this far, not opt.ocr_max_pages:
+# 1-Jan, hosted slice 53016624854: Nagaland Gazette issues are scans of 40-120 pages; with OCR stopping at page 40,
+# 27 of 28 issues were judged "does not name the commission" on their first 40 pages only.
+REQUIRE_OCR_MAX_PAGES = 160
 
 
 def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archive, store, opt: Options,
@@ -397,7 +406,10 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
         tmp.flush()
         path = Path(tmp.name)
         try:
-            t = ex.extract_text(path, kind, ocr=opt.ocr, ocr_max_pages=opt.ocr_max_pages)
+            ocr_max = opt.ocr_max_pages
+            if require is not None and not require_head:
+                ocr_max = max(ocr_max, REQUIRE_OCR_MAX_PAGES)
+            t = ex.extract_text(path, kind, ocr=opt.ocr, ocr_max_pages=ocr_max)
         except ex.OutOfTime:  # slice ended mid-OCR: try again next slice, without spending an attempt
             rec.update(status=PENDING, attempts=rec["attempts"] - 1)
             return "deferred"
@@ -715,6 +727,38 @@ def dedupe_alias_pending(arc: Archive) -> int:
     return n
 
 
+_DERIVED = ("pages", "ocr", "ocr_pages", "notes", "text_chars", "order_date", "petitions", "petition_type",
+            "parsed_v", "kind", "title", "filename", "text_path", "pdf_url", "copy_pending")
+
+
+def requeue_require_changed(arc: Archive, commissions: list[Commission]) -> int:
+    """A source's `require` filter is copied into each record when it is found. When the configured filter
+    changes, its records take the new one, and those it decided (kept, or "does not name the commission") are
+    checked again (1-Jan: the Nagaland Gazette filter kept an issue for a mere mention of NERC and judged the
+    rest on 40 OCR'd pages). Returns how many were re-queued."""
+    want = {(c.code, sd.source): (sd.require, bool(sd.require_head)) for c in commissions for sd in c.seeds
+            if sd.require}
+    n = 0
+    for rec in list(arc.records.values()):
+        cur = want.get((rec.get("commission"), rec.get("source")))
+        if cur is None or (rec.get("require"), bool(rec.get("require_head"))) == cur:
+            continue
+        rec["require"] = cur[0]
+        rec.pop("require_head", None)
+        if cur[1]:
+            rec["require_head"] = True
+        decided = rec.get("status") == DONE or (rec.get("status") == NOT_DOC
+                                                and rec.get("error") == "does not name the commission")
+        if decided:
+            rec.update(status=PENDING, attempts=0)
+            rec.pop("error", None)
+            n += 1
+        arc.upsert(rec)
+    if n:
+        log.info("re-queued %d files to check against their source's changed filter", n)
+    return n
+
+
 def requeue_in_scope(arc: Archive, commissions: list[Commission]) -> int:
     """Documents skipped as older than since_year go back in the queue once since_year is lowered (2023 -> 2003
     on 27-Dec, to cover everything since the Electricity Act, 2003). The queue is newest first, so recent
@@ -931,6 +975,7 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
     reparse_stale(arc)
     requeue_unextracted_zips(arc)
     requeue_in_scope(arc, commissions)
+    requeue_require_changed(arc, commissions)
     requeue_backslash_urls(arc)
     requeue_robots_lifted(arc, f)
     dedupe_alias_pending(arc)

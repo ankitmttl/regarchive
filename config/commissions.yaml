@@ -309,7 +309,11 @@ commissions:
   # regulations and notifications take effect on publication in the Nagaland Gazette: the Department of Printing &
   # Stationery posts each fortnightly issue as a page with one PDF (govtpress.nagaland.gov.in/egazette-<date>/,
   # listed on egazette-latest/; robots.txt: WordPress default, only /wp-admin/ disallowed; 31-Dec, hosted runner).
-  # An issue carries every department's notices, so it is kept only if its text names the commission.
+  # An issue carries every department's notices, so it is kept only if the commission's own notice is in it: its
+  # heading on a line of its own ("NAGALAND ELECTRICITY REGULATORY COMMISSION", "BEFORE THE HON'BLE ...") or its
+  # reference "No. NERC/...". A mention in another department's notice does not count (1-Jan: the 31-Oct-2026
+  # issue was kept for a BharatNet notice saying meter rent is "as per notification of Nagaland Electricity
+  # Regulatory Commission (NERC)").
   - code: nerc
     name: Nagaland ERC
     hosts: [nerc.org.in, www.nerc.org.in]
@@ -319,7 +323,7 @@ commissions:
     licensees:
       - name: Nagaland Gazette
         hosts: [govtpress.nagaland.gov.in]
-        require: "nagaland\\s+electricity\\s+regulatory\\s+commission"
+        require: "(?m)^[\\W\\d_]*(?:before\\s+the\\s+(?:hon.ble\\s+)?)?nagaland\\s+electricity\\s+regulatory\\s+commission(?:\\s*\\(nerc\\))?[\\W_]*$|\\bno\\.?\\s*nerc\\s*/\\s*\\w"
         max_depth: 1
         pager: "/egazette-latest/page/\\d+/"
         seeds:
