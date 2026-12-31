@@ -148,7 +148,10 @@ class Fetcher:
     # a 403 and a timeout alike. Each answer is now classified once, for every host:
     #   200 text                -> its rules (kept on disk as the host's last good copy)
     #   404/410/other 4xx, or a 200 HTML page (soft 404) -> none: everything allowed (RFC 2.3.1.3)
-    #   401/403                 -> forbidden: everything disallowed (an access block is a deliberate signal)
+    #   401/403                 -> none as well: RFC 2.3.1.3 counts every 4xx as "unavailable" (MAY access
+    #       anything). 31-Dec 13:19: aptel.gov.in and www.derc.gov.in answer 403 to /robots.txt while serving
+    #       every order; taking that as disallow-all failed 2,000 APTEL files as `robots`. A real access block
+    #       still stops us: the documents themselves then answer 401/403 and fail as such.
     #   5xx or a network error  -> undefined: "MUST assume complete disallow" (RFC 2.3.1.4). The host is HELD,
     #       not blocked: its files wait in the queue without spending attempts and its links are still queued.
     #       While held, a last good copy is used if there is one (RFC 2.4); with none, after
@@ -181,8 +184,6 @@ class Fetcher:
             r = self._get(key + "/robots.txt", tls_fallback=True, check_robots=False, limit=512 * 1024)
         except FetchError as e:
             m = re.fullmatch(r"http_(\d{3})", e.kind)
-            if m and m.group(1) in ("401", "403"):
-                return "forbidden", f"robots.txt answers HTTP {m.group(1)}"
             if m:
                 return "none", f"robots.txt answers HTTP {m.group(1)}"
             if e.kind in ("out_of_time", "proxy_budget"):
@@ -198,15 +199,14 @@ class Fetcher:
         saved = self._robots_saved(key)
         today = dt.date.today()
         rp, hold = None, None
-        if kind in ("rules", "none", "forbidden"):
+        if saved.get("kind") == "forbidden":   # written by the 31-Dec 12:55 policy (401/403 = disallow): now none
+            saved = {**saved, "kind": "none"}
+        if kind in ("rules", "none"):
             new = {"kind": kind, "checked": today.isoformat()}
             if kind == "rules":
                 new["text"] = text
                 rp = urllib.robotparser.RobotFileParser()
                 rp.parse(text.splitlines())
-            elif kind == "forbidden":
-                rp = urllib.robotparser.RobotFileParser()
-                rp.disallow_all = True
             self._robots_save(key, saved, new)
             note = None
         else:
@@ -219,10 +219,6 @@ class Fetcher:
                 rp = urllib.robotparser.RobotFileParser()
                 rp.parse(saved.get("text", "").splitlines())
                 note = f"{text} since {since}; using the last good copy ({saved.get('checked')})"
-            elif last == "forbidden":
-                rp = urllib.robotparser.RobotFileParser()
-                rp.disallow_all = True
-                note = f"{text} since {since}; last answer was 401/403"
             elif last == "none":
                 note = f"{text} since {since}; earlier there was no robots.txt"
             elif kind == "undefined" and (today - dt.date.fromisoformat(since)).days >= ROBOTS_HOLD_DAYS:
@@ -282,8 +278,6 @@ class Fetcher:
                 if not line.allowance:
                     return f"User-agent: {', '.join(e.useragents)} / Disallow: {line.path}"
                 return None
-        if rp.disallow_all:
-            return "robots.txt answers 401/403 – treated as disallow-all"
         return "disallowed by robots.txt"
 
     # -- public -----------------------------------------------------------

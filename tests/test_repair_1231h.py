@@ -45,8 +45,8 @@ def _f(tmp_path):
     (404, b"", "text/html", "allow"),
     (410, b"", "text/plain", "allow"),
     (200, b"<html>home page</html>", "text/html", "allow"),   # soft 404
-    (403, b"", "text/plain", "disallow"),
-    (401, b"", "text/plain", "disallow"),
+    (403, b"", "text/plain", "allow"),   # RFC 2.3.1.3: any 4xx (see test_repair_1231j)
+    (401, b"", "text/plain", "allow"),
     (500, b"Liferay error", "text/html", "hold"),
     (503, b"", "text/plain", "hold"),
 ])
