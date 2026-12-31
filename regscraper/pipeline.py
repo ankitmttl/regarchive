@@ -159,8 +159,8 @@ def case_seeds(c: Commission, arc: Archive, st: dict, today: dt.date) -> list[Se
     median of the known highs."""
     if not c.case_pages:
         return []
-    from .completeness import _key
-    highs: dict[tuple[str, int], int] = {}
+    from .completeness import _key, year_high
+    cited: dict[tuple[str, int], set[int]] = {}
     series = Counter()
     for r in arc.records.values():
         if r.get("commission") != c.code:
@@ -171,11 +171,11 @@ def case_seeds(c: Commission, arc: Archive, st: dict, today: dt.date) -> list[Se
                 s, y, n = k
                 series[s] += 1
                 if n < 2000:
-                    highs[(s, y)] = max(highs.get((s, y), 0), n)
+                    cited.setdefault((s, y), set()).add(n)
     if not series:
         return []
     main = series.most_common(1)[0][0]
-    by_year = {y: n for (s, y), n in highs.items() if s == main}
+    by_year = {y: year_high(sorted(ns)) for (s, y), ns in cited.items() if s == main}
     known = sorted(by_year.values())
     default = known[len(known) // 2]
     seen = st.get("cases", {})

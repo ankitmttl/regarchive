@@ -34,6 +34,25 @@ def _key(p: str, appellate: bool = False) -> tuple[str, int, int] | None:
     return None
 
 
+def year_high(cited: list[int]) -> int:
+    """The year's highest real case number from the sorted numbers cited for it. A stray huge number (a misread,
+    a diary number) is dropped; so is a short tail of strays above a wide gap (31-Dec: OERC's 2025 cases run
+    1-139, but single citations of 182, 189, 240 and 261 made the year look 261 cases long and sent the case-page
+    rota to ~120 pages that do not exist)."""
+    if not cited:
+        return 0
+    if len(cited) >= 5 and cited[-1] > 3 * cited[int(len(cited) * 0.9) - 1]:
+        cited = [n for n in cited if n <= cited[int(len(cited) * 0.9) - 1]]  # as before 31-Dec
+    if len(cited) >= 10:
+        allow = max(4, len(cited) // 10)  # the tail may hold at most 4 numbers or 10 % of those cited
+        for i in range(len(cited) - allow, len(cited)):  # the lowest wide gap in the tail
+            lo, hi = cited[i - 1], cited[i]
+            # only where the numbers below the gap are densely cited (APTEL's sparse citations are not strays)
+            if hi - lo > max(20, lo // 4) and i >= 0.2 * lo:
+                return lo
+    return cited[-1]
+
+
 def completeness(recs: list[dict], years: range, appellate: bool = False, running: bool = False) -> dict:
     """{year: {"series", "highest", "with_document", "coverage"}} for the commission's main case series."""
     seen = defaultdict(set)    # (series, year) -> numbers cited anywhere
@@ -56,12 +75,7 @@ def completeness(recs: list[dict], years: range, appellate: bool = False, runnin
     for (s, _), ns in seen.items():
         totals[s] += len(ns)
     main = max(totals, key=totals.get)
-    def _hi(cited: list[int]) -> int:
-        # a stray huge number (a misread, a diary number) would make every year look empty
-        return cited[-1] if len(cited) < 5 or cited[-1] <= 3 * cited[int(len(cited) * 0.9) - 1] \
-            else cited[int(len(cited) * 0.9) - 1]
-
-    highs = {y: _hi(sorted(ns)) for (s, y), ns in seen.items() if s == main}
+    highs = {y: year_high(sorted(ns)) for (s, y), ns in seen.items() if s == main}
     out = {}
     for y in years:
         ns = seen.get((main, y), set())
