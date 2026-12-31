@@ -1,0 +1,5 @@
+{
+ "checked": "2026-12-31",
+ "kind": "rules",
+ "text": "# START YOAST BLOCK\r\n# ---------------------------\r\nUser-agent: *\r\nDisallow:\r\n# ---------------------------\r\n# END YOAST BLOCK"
+}

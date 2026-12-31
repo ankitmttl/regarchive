@@ -1,45 +1,45 @@
 {
- "run": "2026-12-30 17:26 UTC",
+ "run": "2026-12-31 14:17 UTC",
  "commissions": {
   "tgerc": {
    "mode": "shallow",
    "pages_ok": 68,
    "pages_failed": 12,
    "rendered": 0,
-   "found_this_run": 4102,
-   "new": 3,
+   "found_this_run": 4103,
+   "new": 1,
    "processed": 3,
-   "ocr": 2,
+   "ocr": 1,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1022,
-    "pending": 4451,
+    "done": 1025,
+    "pending": 4449,
     "skipped_old": 11,
     "duplicate": 2,
     "failed": 5
    },
-   "queue": 4451,
-   "latest_order": "2026-12-28",
+   "queue": 4449,
+   "latest_order": "2026-12-31",
    "seeds_failed": [],
    "flags": [],
    "quality": {
     "with_date": 99,
-    "with_petition": 89,
+    "with_petition": 88,
     "with_text": 100
    },
    "lag_days_median": 173,
    "listing_gaps": []
   },
   "rerc": {
-   "mode": "shallow",
-   "pages_ok": 0,
-   "pages_failed": 2,
+   "mode": "skipped_down",
+   "pages_ok": 1,
+   "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 103,
    "new": 0,
-   "processed": 5,
-   "ocr": 1,
+   "processed": 0,
+   "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
@@ -50,12 +50,12 @@
    "queue": 0,
    "latest_order": "2023-01-31",
    "seeds_failed": [
-    "https://rerc.rajasthan.gov.in/rerc-user-files/tariff-orders (timeout)",
-    "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders (timeout)"
+    "https://rerc.rajasthan.gov.in/rerc-user-files/tariff-orders (site_down)",
+    "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders (site_down)",
+    "https://rerc.rajasthan.gov.in/rerc-user-files/regulations (site_down)"
    ],
    "flags": [
-    "site unreachable (timeout\u00d72) \u2013 possible geo-block: set the INDIA_PROXY secret",
-    "2 seed(s) failed",
+    "3 seed(s) failed",
     "seeds unverified",
     "only 61% have an order date \u2013 improve date parsing"
    ],
@@ -69,22 +69,25 @@
   },
   "merc": {
    "mode": "shallow",
-   "pages_ok": 10,
+   "pages_ok": 11,
    "pages_failed": 2,
    "rendered": 0,
-   "found_this_run": 330,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 464,
+   "new": 133,
+   "processed": 1,
    "ocr": 0,
-   "failed": 0,
-   "errors": {},
-   "archive": {
-    "done": 116,
-    "not_a_document": 794,
-    "duplicate": 2,
-    "failed": 2
+   "failed": 1,
+   "errors": {
+    "fetch:too_large": 1
    },
-   "queue": 0,
+   "archive": {
+    "done": 120,
+    "not_a_document": 799,
+    "duplicate": 2,
+    "failed": 3,
+    "pending": 126
+   },
+   "queue": 126,
    "latest_order": "2026-12-21",
    "seeds_failed": [
     "https://merc.gov.in (robots)",
@@ -98,7 +101,7 @@
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 66,
+    "with_petition": 64,
     "with_text": 100
    },
    "lag_days_median": 7,
@@ -106,67 +109,67 @@
   },
   "kerc": {
    "mode": "deep",
-   "pages_ok": 180,
-   "pages_failed": 1,
+   "pages_ok": 198,
+   "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 2973,
-   "new": 1,
-   "processed": 3,
-   "ocr": 2,
+   "found_this_run": 3117,
+   "new": 0,
+   "processed": 200,
+   "ocr": 1,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 141,
-    "pending": 2920,
+    "done": 341,
+    "pending": 2710,
     "failed": 1,
     "skipped_old": 15,
-    "not_a_document": 45
+    "not_a_document": 55
    },
-   "queue": 2920,
+   "queue": 2710,
    "latest_order": "2026-12-01",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 5\u00d7"
+    "TLS fallback used 212\u00d7"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 23,
-    "with_text": 99
+    "with_petition": 53,
+    "with_text": 100
    },
    "lag_days_median": 213,
    "listing_gaps": []
   },
   "tnerc": {
    "mode": "shallow",
-   "pages_ok": 70,
-   "pages_failed": 10,
+   "pages_ok": 75,
+   "pages_failed": 9,
    "rendered": 0,
-   "found_this_run": 2483,
-   "new": 6,
-   "processed": 123,
-   "ocr": 1,
+   "found_this_run": 2734,
+   "new": 251,
+   "processed": 243,
+   "ocr": 0,
    "failed": 7,
    "errors": {
     "fetch:redirect_loop": 7
    },
    "archive": {
-    "done": 285,
-    "duplicate": 1135,
+    "done": 527,
+    "duplicate": 1143,
     "failed": 38,
-    "pending": 1011,
+    "pending": 1012,
     "skipped_old": 22
    },
-   "queue": 1018,
+   "queue": 1019,
    "latest_order": "2026-12-24",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 179\u00d7"
+    "TLS fallback used 307\u00d7"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 68,
+    "with_petition": 72,
     "with_text": 100
    },
    "lag_days_median": 205,
@@ -177,21 +180,21 @@
    "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1851,
-   "new": 6,
-   "processed": 72,
+   "found_this_run": 1837,
+   "new": 1,
+   "processed": 12,
    "ocr": 2,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 582,
-    "pending": 1954,
+    "done": 594,
+    "pending": 1941,
     "skipped_old": 12,
-    "duplicate": 42,
-    "not_a_document": 10,
+    "duplicate": 43,
+    "not_a_document": 11,
     "failed": 1
    },
-   "queue": 1954,
+   "queue": 1941,
    "latest_order": "2026-12-16",
    "seeds_failed": [],
    "flags": [
@@ -199,45 +202,43 @@
    ],
    "quality": {
     "with_date": 91,
-    "with_petition": 42,
+    "with_petition": 41,
     "with_text": 91
    },
    "lag_days_median": 256,
    "listing_gaps": []
   },
   "herc": {
-   "mode": "shallow",
+   "mode": "skipped_down",
    "pages_ok": 1,
-   "pages_failed": 4,
+   "pages_failed": 0,
    "rendered": 0,
    "found_this_run": 103,
    "new": 0,
-   "processed": 14,
+   "processed": 2,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 38,
-    "not_a_document": 52,
-    "pending": 7,
+    "done": 40,
+    "not_a_document": 53,
+    "pending": 4,
     "duplicate": 3
    },
-   "queue": 7,
+   "queue": 4,
    "latest_order": "2023-01-30",
    "seeds_failed": [
-    "https://herc.gov.in/CurrentYearOrders/1.aspx (timeout)",
-    "https://herc.gov.in/petition/1.aspx (timeout)",
-    "https://herc.gov.in/Regulation/1.aspx (host_unreachable)",
-    "https://herc.gov.in (host_unreachable)"
+    "https://herc.gov.in/CurrentYearOrders/1.aspx (site_down)",
+    "https://herc.gov.in/petition/1.aspx (site_down)",
+    "https://herc.gov.in/Regulation/1.aspx (site_down)"
    ],
    "flags": [
-    "site unreachable (timeout\u00d72, host_unreachable\u00d72) \u2013 possible geo-block: set the INDIA_PROXY secret",
-    "4 seed(s) failed",
+    "3 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 16,
+    "with_petition": 15,
     "with_text": 100
    },
    "lag_days_median": null,
@@ -274,34 +275,99 @@
   },
   "wberc": {
    "mode": "shallow",
-   "pages_ok": 80,
-   "pages_failed": 0,
+   "pages_ok": 1,
+   "pages_failed": 61,
    "rendered": 0,
-   "found_this_run": 1539,
-   "new": 4,
-   "processed": 8,
-   "ocr": 3,
-   "failed": 1,
+   "found_this_run": 103,
+   "new": 0,
+   "processed": 1,
+   "ocr": 1,
+   "failed": 545,
    "errors": {
-    "fetch:http_403": 1
+    "fetch:robots": 545
    },
    "archive": {
-    "done": 132,
-    "pending": 1330,
+    "done": 133,
+    "pending": 784,
     "skipped_old": 39,
-    "failed": 4,
+    "failed": 549,
     "duplicate": 3,
     "not_a_document": 65
    },
-   "queue": 1330,
+   "queue": 784,
    "latest_order": "2026-12-22",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://wberc.gov.in (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=9 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=5 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=8 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=1 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=2 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=3 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=4 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=7 (robots)",
+    "https://wberc.gov.in/tariff-related-order?field_utility_value=All&field_tariff_petition_matter_value=All&body_value=&page=6 (robots)",
+    "https://wberc.gov.in/tariff-related-order (robots)",
+    "https://wberc.gov.in/draft-regulation (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=1 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=10 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=11 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=12 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=13 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=14 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=15 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=2 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=3 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=4 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=5 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=6 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=7 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=8 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=9 (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=16 (robots)",
+    "https://wberc.gov.in/regulations-under-the-electricity-act-2003?body_value=&page=1 (robots)",
+    "https://wberc.gov.in/regulations-under-the-electricity-act-2003 (robots)",
+    "https://wberc.gov.in/ (robots)",
+    "https://wberc.gov.in/other-order (robots)",
+    "https://wberc.gov.in/other-order?title=&field_utility_name_uid=All&field_case_matter_value=&page=17 (robots)",
+    "https://wberc.gov.in/annual-accounts (robots)",
+    "https://wberc.gov.in/annual-reports (robots)",
+    "https://wberc.gov.in/regulations-under-the-electricity-act-2003?body_value=&page=2 (robots)",
+    "https://wberc.gov.in/commisioner-hearing-schedule (robots)",
+    "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=2 (robots)",
+    "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=3 (robots)",
+    "https://wberc.gov.in/notice (robots)",
+    "https://wberc.gov.in/notice?page=1 (robots)",
+    "https://wberc.gov.in/notice?page=2 (robots)",
+    "https://wberc.gov.in/notice?page=4 (robots)",
+    "https://wberc.gov.in/notice?page=5 (robots)",
+    "https://wberc.gov.in/notice?page=6 (robots)",
+    "https://wberc.gov.in/notice?page=7 (robots)",
+    "https://wberc.gov.in/repealed_2003 (robots)",
+    "https://wberc.gov.in/repealed_2003?body_value=&page=1 (robots)",
+    "https://wberc.gov.in/repealed_2003?body_value=&page=2 (robots)",
+    "https://wberc.gov.in/rules-by-goi (robots)",
+    "https://wberc.gov.in/rules-by-wbgov (robots)",
+    "https://wberc.gov.in/suo-moto-order (robots)",
+    "https://wberc.gov.in/suo-moto-order?field_reference_petition_no_value=&body_value=&page=1 (robots)",
+    "https://wberc.gov.in/suo-moto-order?field_reference_petition_no_value=&body_value=&page=2 (robots)",
+    "https://wberc.gov.in/suo-moto-order?field_reference_petition_no_value=&body_value=&page=3 (robots)",
+    "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=4 (robots)",
+    "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=5 (robots)",
+    "https://wberc.gov.in/notice?page=3 (robots)",
+    "https://wberc.gov.in/regulations-under-the-electricity-act-2003?body_value=&page=3 (robots)",
+    "https://wberc.gov.in/commisioner-hearing-schedule?field_petitioner_value=&field_date_value%5Bvalue%5D&field_date_value_1%5Bvalue%5D&body_value=&page=1 (robots)",
+    "https://wberc.gov.in/publication (robots)"
+   ],
    "flags": [
+    "all pages failed (robots\u00d761)",
+    "61 seed(s) failed",
+    "blocked by robots.txt (robots.txt answers 401/403 \u2013 treated as disallow-all) \u2013 needs the site's permission, not a code fix",
     "seeds unverified"
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 63,
+    "with_petition": 62,
     "with_text": 98
    },
    "lag_days_median": 141,
@@ -313,24 +379,24 @@
    "pages_failed": 0,
    "rendered": 0,
    "found_this_run": 1081,
-   "new": 28,
-   "processed": 3,
+   "new": 0,
+   "processed": 1,
    "ocr": 1,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 185,
-    "pending": 883,
+    "done": 186,
+    "pending": 882,
     "failed": 1,
     "duplicate": 11,
     "skipped_old": 1
    },
-   "queue": 883,
+   "queue": 882,
    "latest_order": "2026-12-17",
    "seeds_failed": [],
    "flags": [
     "seeds unverified",
-    "TLS fallback used 85\u00d7"
+    "TLS fallback used 83\u00d7"
    ],
    "quality": {
     "with_date": 94,
@@ -345,41 +411,42 @@
    "pages_ok": 58,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 40,
-   "new": 0,
-   "processed": 0,
-   "ocr": 0,
+   "found_this_run": 46,
+   "new": 7,
+   "processed": 4,
+   "ocr": 1,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 40
+    "done": 44,
+    "pending": 3
    },
-   "queue": 0,
-   "latest_order": "2026-08-10",
+   "queue": 3,
+   "latest_order": "2026-12-31",
    "seeds_failed": [],
    "flags": [
     "seeds unverified"
    ],
    "quality": {
-    "with_date": 92,
-    "with_petition": 42,
+    "with_date": 93,
+    "with_petition": 41,
     "with_text": 100
    },
-   "lag_days_median": 263,
+   "lag_days_median": 260,
    "listing_gaps": []
   },
   "jercjk": {
    "mode": "shallow",
-   "pages_ok": 24,
-   "pages_failed": 1,
-   "rendered": 13,
-   "found_this_run": 138,
-   "new": 63,
-   "processed": 5,
-   "ocr": 2,
+   "pages_ok": 1,
+   "pages_failed": 10,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
    "failed": 3,
    "errors": {
-    "fetch:connect": 3
+    "fetch:robots_unavailable": 3
    },
    "archive": {
     "done": 16,
@@ -390,8 +457,21 @@
    },
    "queue": 119,
    "latest_order": "2026-08-17",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://jercjkl.jk.gov.in/notifications.html (robots)",
+    "https://jercjkl.jk.gov.in (robots)",
+    "https://jercjkl.jk.gov.in/regulations.html (robots)",
+    "https://jercjkl.jk.gov.in/tarifforders.html (robots)",
+    "https://jercjkl.jk.gov.in/otherorders.html (robots)",
+    "https://jercjkl.jk.gov.in/ (robots)",
+    "https://jercjkl.jk.gov.in/acts.html (robots)",
+    "https://jercjkl.jk.gov.in/draftregulations.html (robots)",
+    "https://jercjkl.jk.gov.in/stateadvisorycommittee.html (robots)",
+    "https://jercjkl.jk.gov.in/scheduleofhearing.html (robots)"
+   ],
    "flags": [
+    "all pages failed (robots\u00d710)",
+    "10 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
