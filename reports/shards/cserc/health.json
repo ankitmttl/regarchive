@@ -1,27 +1,27 @@
 {
- "run": "2026-12-31 12:34 UTC",
+ "run": "2026-12-31 13:19 UTC",
  "commissions": {
   "cserc": {
-   "mode": "shallow",
-   "pages_ok": 72,
-   "pages_failed": 9,
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1798,
-   "new": 475,
-   "processed": 88,
-   "ocr": 1,
-   "failed": 5,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 12,
    "errors": {
-    "fetch:too_large": 5
+    "fetch:too_large": 10,
+    "fetch:request_error": 2
    },
    "archive": {
     "done": 1699,
-    "duplicate": 3579,
-    "failed": 123,
-    "not_a_document": 86,
-    "pending": 170
+    "duplicate": 3737,
+    "failed": 135,
+    "not_a_document": 86
    },
-   "queue": 170,
+   "queue": 2,
    "latest_order": "2026-12-31",
    "seeds_failed": [],
    "flags": [

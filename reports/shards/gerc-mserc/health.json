@@ -1,14 +1,14 @@
 {
- "run": "2026-12-31 12:33 UTC",
+ "run": "2026-12-31 13:19 UTC",
  "commissions": {
   "gerc": {
-   "mode": "shallow",
-   "pages_ok": 80,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1047,
-   "new": 5,
-   "processed": 5,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
    "ocr": 0,
    "failed": 0,
    "errors": {},
@@ -21,9 +21,7 @@
    "queue": 0,
    "latest_order": "2026-12-31",
    "seeds_failed": [],
-   "flags": [
-    "TLS fallback used 85\u00d7"
-   ],
+   "flags": [],
    "quality": {
     "with_date": 93,
     "with_petition": 47,
@@ -33,11 +31,11 @@
    "listing_gaps": []
   },
   "mserc": {
-   "mode": "shallow",
-   "pages_ok": 35,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 539,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,

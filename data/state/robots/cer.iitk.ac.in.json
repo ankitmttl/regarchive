@@ -1,0 +1,5 @@
+{
+ "checked": "2026-12-31",
+ "kind": "rules",
+ "text": "User-agent: *\nDisallow: /OnlineLearningTool\nDisallow: /OnlineLearningTool/cbp14\nDisallow: /OnlineLearningTool/grpp3\n\nSitemap: https://cer.iitk.ac.in/sitemap.xml\n"
+}
