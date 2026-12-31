@@ -27,22 +27,10 @@ jobs:
         run: |
           UA="regscraper (contact@ingroenergy.com)"; D=probes/_sources; mkdir -p $D
           g(){ curl -sS -L -m 45 -A "$UA" "$2" -o "$D/$1" -w "$1 %{http_code} %{size_download} %{url_effective}\n" || echo "$1 FAIL"; }
-          g uhbvn_robots.txt https://www.uhbvn.org.in/robots.txt
-          g uhbvn_herc_petition.html https://www.uhbvn.org.in/web/portal/herc-petition
-          g dhbvn_robots.txt https://dhbvn.org.in/robots.txt
-          g hvpn_robots.txt https://hvpn.org.in/robots.txt
-          g hvpn_home.html https://hvpn.org.in/
-          g rajenergy_robots.txt https://energy.rajasthan.gov.in/robots.txt
-          g jvvnl_home.html https://energy.rajasthan.gov.in/jvvnl
-          g rvpn_home.html https://energy.rajasthan.gov.in/rvpnl
-          g rajgazette_robots.txt https://egazette.rajasthan.gov.in/robots.txt
-          g rajgazette_home.html https://egazette.rajasthan.gov.in/
-          g hrgazette_robots.txt https://egazetteharyana.gov.in/robots.txt
-          g hrgazette_home.html https://egazetteharyana.gov.in/
-          g dpnagaland_robots.txt https://dpnagaland.gov.in/robots.txt
-          g dpnagaland_home.html https://dpnagaland.gov.in/
-          g nlgazette_robots.txt https://govtpress.nagaland.gov.in/robots.txt
-          g nlgazette_home.html https://govtpress.nagaland.gov.in/
+          g nlg_latest.html https://govtpress.nagaland.gov.in/egazette-latest/
+          g nlg_issue.html https://govtpress.nagaland.gov.in/egazette-15-december-2026/
+          g nlg_sitemap.xml https://govtpress.nagaland.gov.in/wp-sitemap.xml
+          g nlg_extra.html "https://govtpress.nagaland.gov.in/?s=electricity+regulatory+commission"
           ls -la $D; exit 0
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
