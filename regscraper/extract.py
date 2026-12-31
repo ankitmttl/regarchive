@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 5
+PARSER_VERSION = 6
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -43,6 +43,10 @@ SERC_PET = re.compile(
     r"(\d{1,5})\s*(?:of|/)\s*((?:19|20)\d{2}(?:\s*-\s*\d{2})?)",
     re.I,
 )
+# APSERC style (31-Dec): "Petition No. TP-06 of 2025", "TP- 08 of 2025", "MP-04-2026", "MP 02 of 2025",
+# "MP-04 ot 2025" (OCR). Upper-case series only, and the number must be followed by its year, so "12/MP/2025"
+# (CERC) and "TP (R) - 53 / 25 - 26" (WBERC) are left to their own patterns.
+SERIES_PET = re.compile(r"\b(TP|MP|SMP|RP|EP)\s*[-–]?\s*(\d{1,3})\s*(?:[Oo][FfTt]|[-–/])\s*((?:19|20)\d{2})\b(?!\s*[-–/]\s*\d)")
 # WBERC style: "CASE NO. OA – 567 / 26 – 27", "Case No: APR(R)-56/26-27", "TP (R) - 53 / 25 - 26" (financial-year suffix).
 # Taken only after "Case(s) No" in the text, or as a whole cell of the listing row ("| OA-567/26-27 |").
 _WB = r"([A-Z]{2,6})\s*(\(\s*R\s*\))?\s*[-–]\s*(\d{1,4})\s*/\s*(\d{2})\s*[-–]\s*(\d{2})"
@@ -179,6 +183,11 @@ def petitions(text: str) -> list[str]:
         kind = re.sub(r"[\s.]", "", m.group(1)).upper()
         kind = PET_ALIASES.get(kind, kind)
         p = f"{kind} {int(m.group(2))}/{re.sub(r'\s', '', m.group(3))}"
+        if p not in seen:
+            seen.add(p)
+            out.append(p)
+    for m in SERIES_PET.finditer(text):
+        p = f"{m.group(1)} {int(m.group(2))}/{m.group(3)}"
         if p not in seen:
             seen.add(p)
             out.append(p)
