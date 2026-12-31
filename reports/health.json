@@ -2,44 +2,44 @@
  "commissions": {
   "aerc": {
    "archive": {
-    "done": 182,
+    "done": 185,
     "duplicate": 11,
     "failed": 1,
-    "pending": 858,
+    "pending": 883,
     "skipped_old": 1
    },
    "errors": {},
    "failed": 0,
    "flags": [
     "seeds unverified",
-    "TLS fallback used 7\u00d7"
+    "TLS fallback used 85\u00d7"
    ],
-   "found_this_run": 0,
-   "lag_days_median": 194,
+   "found_this_run": 1081,
+   "lag_days_median": 192,
    "latest_order": "2026-12-17",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
-   "ocr": 2,
+   "mode": "shallow",
+   "new": 28,
+   "ocr": 1,
    "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 5,
+   "pages_ok": 80,
+   "processed": 3,
    "quality": {
-    "with_date": 93,
+    "with_date": 94,
     "with_petition": 53,
     "with_text": 98
    },
-   "queue": 858,
+   "queue": 883,
    "rendered": 0,
    "seeds_failed": []
   },
   "aperc": {
    "archive": {
-    "done": 510,
+    "done": 582,
     "duplicate": 42,
     "failed": 1,
-    "not_a_document": 9,
-    "pending": 2021,
+    "not_a_document": 10,
+    "pending": 1954,
     "skipped_old": 12
    },
    "errors": {},
@@ -47,22 +47,22 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
-   "lag_days_median": 245,
+   "found_this_run": 1851,
+   "lag_days_median": 256,
    "latest_order": "2026-12-16",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
-   "ocr": 3,
+   "mode": "shallow",
+   "new": 6,
+   "ocr": 2,
    "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 28,
+   "pages_ok": 80,
+   "processed": 72,
    "quality": {
-    "with_date": 90,
-    "with_petition": 37,
-    "with_text": 90
+    "with_date": 91,
+    "with_petition": 42,
+    "with_text": 91
    },
-   "queue": 2021,
+   "queue": 1954,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -109,18 +109,18 @@
   },
   "aptel": {
    "archive": {
-    "done": 11881,
-    "duplicate": 409,
-    "failed": 86,
-    "pending": 28260
+    "done": 13879,
+    "duplicate": 410,
+    "failed": 87,
+    "pending": 26260
    },
    "errors": {
-    "fetch:http_404": 4
+    "fetch:http_404": 1
    },
-   "failed": 4,
+   "failed": 1,
    "flags": [
     "seeds unverified",
-    "TLS fallback used 8225\u00d7"
+    "TLS fallback used 8506\u00d7"
    ],
    "found_this_run": 40189,
    "lag_days_median": 162,
@@ -128,16 +128,16 @@
    "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
-   "ocr": 1,
+   "ocr": 0,
    "pages_failed": 6,
    "pages_ok": 74,
-   "processed": 1960,
+   "processed": 1998,
    "quality": {
     "with_date": 100,
     "with_petition": 95,
     "with_text": 100
    },
-   "queue": 28260,
+   "queue": 26260,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -174,33 +174,33 @@
   },
   "cerc": {
    "archive": {
-    "done": 16842,
-    "duplicate": 28,
-    "failed": 184,
-    "pending": 12380,
+    "done": 18832,
+    "duplicate": 34,
+    "failed": 186,
+    "pending": 10399,
     "skipped_old": 219
    },
    "errors": {
-    "fetch:http_404": 5
+    "fetch:http_404": 2
    },
-   "failed": 5,
+   "failed": 2,
    "flags": [],
-   "found_this_run": 24750,
-   "lag_days_median": 188,
-   "latest_order": "2026-12-29",
+   "found_this_run": 24767,
+   "lag_days_median": 185,
+   "latest_order": "2026-12-30",
    "listing_gaps": [],
    "mode": "shallow",
-   "new": 1,
-   "ocr": 9,
+   "new": 17,
+   "ocr": 24,
    "pages_failed": 25,
    "pages_ok": 55,
-   "processed": 1994,
+   "processed": 1992,
    "quality": {
-    "with_date": 98,
+    "with_date": 99,
     "with_petition": 89,
     "with_text": 100
    },
-   "queue": 12525,
+   "queue": 10544,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -212,23 +212,24 @@
     "not_a_document": 86
    },
    "errors": {
-    "fetch:request_error": 11,
-    "fetch:too_large": 13
+    "fetch:host_unreachable": 11
    },
-   "failed": 24,
+   "failed": 11,
    "flags": [
+    "site unreachable (host_unreachable\u00d759, timeout\u00d72) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "61 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 1704,
+   "found_this_run": 100,
    "lag_days_median": 193,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
    "mode": "shallow",
-   "new": 405,
-   "ocr": 1,
-   "pages_failed": 9,
-   "pages_ok": 71,
-   "processed": 1,
+   "new": 0,
+   "ocr": 0,
+   "pages_failed": 61,
+   "pages_ok": 1,
+   "processed": 0,
    "quality": {
     "with_date": 96,
     "with_petition": 69,
@@ -236,7 +237,69 @@
    },
    "queue": 11,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://cserc.gov.in (timeout)",
+    "https://cserc.gov.in/Welcome/show_news_archive (timeout)",
+    "https://cserc.gov.in/Welcome/show_notified_regulation (host_unreachable)",
+    "https://cserc.gov.in/Welcome/cgrf/1/349 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new (host_unreachable)",
+    "https://cserc.gov.in/Welcome/show_tariff_orders (host_unreachable)",
+    "https://cserc.gov.in/Welcome/show_news (host_unreachable)",
+    "https://cserc.gov.in/Welcome/show_order_passed_in_petition (host_unreachable)",
+    "https://cserc.gov.in/Welcome/consumer_affairs/6 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/about_us/1 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/cgrf/1/184 (host_unreachable)",
+    "https://cserc.gov.in/ (host_unreachable)",
+    "https://cserc.gov.in/Welcome/cgrf/1/348 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/cgrf/1/186 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/cgrf/1/350 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/show_other_orders (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/37-2026_2950/21/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/show_acts (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/26-2026_8355/23/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/27-2026_3818/22/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/60-2026_1866/49/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/cgrf/1/185 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/cgrf/1/354 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/133-2026_9642/105/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/51-2026_3173/44/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/61-2026_6666/47/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/58-2026_2339/38/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/95-2026_8956/73/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/137-2025_5361/04/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/63-2026_1090/55/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/73-2026_3624/62/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/77-2026_3868/69/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/80-2026_7653/63/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/82-2026_8975/68/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/94-2026_9285/72/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/108-2026_5851/95/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/23-2026_5713/24/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/24-2026_5729/09/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/33-2026_3500/43/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/42-2026_6450/31/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/62-2026_9374/56/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/64-2026_5943/57/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/76-2026_8991/65/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/78-2026_5517/66/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/79-2026_9265/67/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/81-2026_4371/64/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/85-2026_8518/71/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/99-2026_6475/82/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/103-2026_6215/86/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/104-2026_6881/87/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/105-2026_5115/90/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/17-2026_8463/10/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/18-2026_3875/11/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/59-2026_8190/45/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/75-2026_1884/79/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/89-2026_1037/74/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/90-2026_9638/76/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/92-2026_9085/75/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/94-2026_5698/78/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/file_petition_proceeding/106-2026_8671/83/2026 (host_unreachable)",
+    "https://cserc.gov.in/Welcome/Petition_fees (host_unreachable)"
+   ]
   },
   "derc": {
    "archive": {
@@ -284,7 +347,7 @@
   },
   "gerc": {
    "archive": {
-    "done": 1366,
+    "done": 1370,
     "duplicate": 66,
     "not_a_document": 80,
     "skipped_old": 32
@@ -292,18 +355,18 @@
    "errors": {},
    "failed": 0,
    "flags": [
-    "TLS fallback used 481\u00d7"
+    "TLS fallback used 300\u00d7"
    ],
    "found_this_run": 1047,
-   "lag_days_median": 157,
-   "latest_order": "2026-12-29",
+   "lag_days_median": 151,
+   "latest_order": "2026-12-30",
    "listing_gaps": [],
    "mode": "shallow",
-   "new": 1,
+   "new": 2,
    "ocr": 0,
    "pages_failed": 0,
    "pages_ok": 80,
-   "processed": 1,
+   "processed": 2,
    "quality": {
     "with_date": 93,
     "with_petition": 47,
@@ -315,34 +378,41 @@
   },
   "herc": {
    "archive": {
-    "done": 24,
+    "done": 38,
     "duplicate": 3,
-    "not_a_document": 45,
-    "pending": 28
+    "not_a_document": 52,
+    "pending": 7
    },
    "errors": {},
    "failed": 0,
    "flags": [
+    "site unreachable (timeout\u00d72, host_unreachable\u00d72) \u2013 possible geo-block: set the INDIA_PROXY secret",
+    "4 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 103,
    "lag_days_median": null,
    "latest_order": "2023-01-30",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 0,
+   "pages_failed": 4,
+   "pages_ok": 1,
+   "processed": 14,
    "quality": {
     "with_date": 100,
-    "with_petition": 25,
+    "with_petition": 16,
     "with_text": 100
    },
-   "queue": 28,
+   "queue": 7,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://herc.gov.in/CurrentYearOrders/1.aspx (timeout)",
+    "https://herc.gov.in/petition/1.aspx (timeout)",
+    "https://herc.gov.in/Regulation/1.aspx (host_unreachable)",
+    "https://herc.gov.in (host_unreachable)"
+   ]
   },
   "hperc": {
    "archive": {
@@ -426,31 +496,36 @@
   },
   "jercjk": {
    "archive": {
-    "done": 11,
-    "pending": 62
+    "done": 16,
+    "duplicate": 1,
+    "failed": 3,
+    "pending": 116,
+    "skipped_old": 2
    },
-   "errors": {},
-   "failed": 0,
+   "errors": {
+    "fetch:connect": 3
+   },
+   "failed": 3,
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 73,
-   "lag_days_median": 361,
+   "found_this_run": 138,
+   "lag_days_median": 343,
    "latest_order": "2026-08-17",
    "listing_gaps": [],
    "mode": "shallow",
-   "new": 73,
+   "new": 63,
    "ocr": 2,
-   "pages_failed": 0,
-   "pages_ok": 6,
-   "processed": 11,
+   "pages_failed": 1,
+   "pages_ok": 24,
+   "processed": 5,
    "quality": {
     "with_date": 100,
-    "with_petition": 36,
+    "with_petition": 44,
     "with_text": 100
    },
-   "queue": 62,
-   "rendered": 1,
+   "queue": 119,
+   "rendered": 13,
    "seeds_failed": []
   },
   "jercmm": {
@@ -514,91 +589,65 @@
   },
   "jserc": {
    "archive": {
-    "done": 2471,
-    "duplicate": 673,
-    "failed": 211,
-    "not_a_document": 88,
-    "pending": 151
+    "done": 2478,
+    "duplicate": 763,
+    "failed": 265,
+    "not_a_document": 88
    },
-   "errors": {
-    "fetch:http_404": 119
-   },
-   "failed": 119,
+   "errors": {},
+   "failed": 0,
    "flags": [
-    "seeds unverified",
-    "listing shows 43 rows, 0 links captured",
-    "listing shows 43 rows, 0 links captured"
+    "seeds unverified"
    ],
    "found_this_run": 3597,
    "lag_days_median": 148,
-   "latest_order": "2026-12-11",
-   "listing_gaps": [
-    {
-     "expected": 43,
-     "found": 0,
-     "page": "https://jserc.org/hearing.aspx",
-     "rows_without_link": [
-      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 01</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style64\" width=\"177\"> <strong>Case No.20 of 2025</strong><br/> Jharkhand Renewable Energy Development Agency (JREDA)<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited (JBVNL)</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style65\"> Approval of Feed -in Tariff for Ground Mounted, Canal-top and Floating solar projects having capacity less than 10 MW</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style66\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"c",
-      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 02</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> Execution Case No 01 of 2026 arising out of Suo-moto Case No. 23 of 2025<br/> The Commission on its motion<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited through its Executive Director (C&amp;R), JBVNL</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Hearing on Execution Case No. 01 of 2026 arising out of Suo-motu Case No.23 of 2025</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M",
-      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 03</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> <strong>Execution Case No. 02 of 2026 </strong> <br/> M/s Shah Sponge &amp; Power Limited Versus Jharkhand Bijli Vitran Nigam Limited (JBVNL) &amp; Ors. </td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Implementation of order dated 02.04.2026 passed by Learned Electricity Ombudsman Case No. EOJ/11 of 2024</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"center\" bgcolor"
-     ]
-    },
-    {
-     "expected": 43,
-     "found": 0,
-     "page": "https://www.jserc.org/hearing.aspx",
-     "rows_without_link": [
-      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 01</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style64\" width=\"177\"> <strong>Case No.20 of 2025</strong><br/> Jharkhand Renewable Energy Development Agency (JREDA)<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited (JBVNL)</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style65\"> Approval of Feed -in Tariff for Ground Mounted, Canal-top and Floating solar projects having capacity less than 10 MW</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style66\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"c",
-      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 02</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> Execution Case No 01 of 2026 arising out of Suo-moto Case No. 23 of 2025<br/> The Commission on its motion<br/> Vrs.<br/> Jharkhand Bijli Vitran Nigam Limited through its Executive Director (C&amp;R), JBVNL</td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Hearing on Execution Case No. 01 of 2026 arising out of Suo-motu Case No.23 of 2025</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M",
-      "<tr> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style54\" dir=\"ltr\"> 03</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style56\" width=\"177\"> <strong>Execution Case No. 02 of 2026 </strong> <br/> M/s Shah Sponge &amp; Power Limited Versus Jharkhand Bijli Vitran Nigam Limited (JBVNL) &amp; Ors. </td> <td align=\"center\" bgcolor=\"#EBEBEB\" class=\"auto-style61\"> Implementation of order dated 02.04.2026 passed by Learned Electricity Ombudsman Case No. EOJ/11 of 2024</td> <td align=\"center\" bgcolor=\"#EAEAEA\" class=\"auto-style62\"> 05.01.2027<br/> at 02.00 P.M</td> <td align=\"center\" bgcolor"
-     ]
-    }
-   ],
+   "latest_order": "2026-12-14",
+   "listing_gaps": [],
    "mode": "shallow",
    "new": 0,
-   "ocr": 51,
+   "ocr": 0,
    "pages_failed": 16,
    "pages_ok": 64,
-   "processed": 446,
+   "processed": 0,
    "quality": {
     "with_date": 100,
     "with_petition": 78,
     "with_text": 99
    },
-   "queue": 151,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },
   "kerc": {
    "archive": {
-    "done": 138,
+    "done": 141,
     "failed": 1,
     "not_a_document": 45,
-    "pending": 2922,
+    "pending": 2920,
     "skipped_old": 15
    },
    "errors": {},
    "failed": 0,
    "flags": [
     "seeds unverified",
-    "TLS fallback used 7\u00d7"
+    "TLS fallback used 5\u00d7"
    ],
-   "found_this_run": 0,
+   "found_this_run": 2973,
    "lag_days_median": 213,
    "latest_order": "2026-12-01",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
+   "mode": "deep",
+   "new": 1,
    "ocr": 2,
-   "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 5,
+   "pages_failed": 1,
+   "pages_ok": 180,
+   "processed": 3,
    "quality": {
     "with_date": 100,
-    "with_petition": 24,
-    "with_text": 100
+    "with_petition": 23,
+    "with_text": 99
    },
-   "queue": 2922,
+   "queue": 2920,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -657,7 +706,7 @@
   },
   "merc": {
    "archive": {
-    "done": 109,
+    "done": 116,
     "duplicate": 2,
     "failed": 2,
     "not_a_document": 794
@@ -682,7 +731,7 @@
    "processed": 0,
    "quality": {
     "with_date": 100,
-    "with_petition": 70,
+    "with_petition": 66,
     "with_text": 100
    },
    "queue": 0,
@@ -919,37 +968,33 @@
   },
   "oerc": {
    "archive": {
-    "done": 1041,
-    "duplicate": 318,
+    "done": 1086,
+    "duplicate": 321,
     "failed": 43,
     "not_a_document": 2,
-    "pending": 2,
     "skipped_old": 2
    },
-   "errors": {
-    "crash": 1,
-    "fetch:http_404": 8
-   },
-   "failed": 9,
+   "errors": {},
+   "failed": 0,
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 1256,
-   "lag_days_median": 268,
+   "found_this_run": 1294,
+   "lag_days_median": 229,
    "latest_order": "2026-12-15",
    "listing_gaps": [],
    "mode": "shallow",
-   "new": 17,
-   "ocr": 59,
+   "new": 46,
+   "ocr": 1,
    "pages_failed": 0,
    "pages_ok": 140,
-   "processed": 410,
+   "processed": 45,
    "quality": {
     "with_date": 94,
-    "with_petition": 56,
-    "with_text": 97
+    "with_petition": 57,
+    "with_text": 98
    },
-   "queue": 2,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -958,23 +1003,21 @@
     "done": 1269,
     "failed": 1
    },
-   "errors": {
-    "fetch:http_404": 1
-   },
-   "failed": 1,
+   "errors": {},
+   "failed": 0,
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1270,
    "lag_days_median": 182,
    "latest_order": "2026-12-24",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 369,
+   "pages_ok": 80,
+   "processed": 0,
    "quality": {
     "with_date": 99,
     "with_petition": 98,
@@ -986,35 +1029,39 @@
   },
   "rerc": {
    "archive": {
-    "done": 36,
+    "done": 41,
     "duplicate": 2,
-    "not_a_document": 75,
-    "pending": 5
+    "not_a_document": 75
    },
    "errors": {},
    "failed": 0,
    "flags": [
+    "site unreachable (timeout\u00d72) \u2013 possible geo-block: set the INDIA_PROXY secret",
+    "2 seed(s) failed",
     "seeds unverified",
-    "only 56% have an order date \u2013 improve date parsing"
+    "only 61% have an order date \u2013 improve date parsing"
    ],
    "found_this_run": 0,
    "lag_days_median": null,
    "latest_order": "2023-01-31",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
-   "ocr": 0,
-   "pages_failed": 0,
+   "ocr": 1,
+   "pages_failed": 2,
    "pages_ok": 0,
-   "processed": 0,
+   "processed": 5,
    "quality": {
-    "with_date": 56,
-    "with_petition": 3,
+    "with_date": 61,
+    "with_petition": 2,
     "with_text": 100
    },
-   "queue": 5,
+   "queue": 0,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://rerc.rajasthan.gov.in/rerc-user-files/tariff-orders (timeout)",
+    "https://rerc.rajasthan.gov.in/rerc-user-files/office-orders (timeout)"
+   ]
   },
   "sserc": {
    "archive": {
@@ -1056,15 +1103,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 40,
    "lag_days_median": 263,
    "latest_order": "2026-08-10",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 58,
    "processed": 0,
    "quality": {
     "with_date": 92,
@@ -1077,27 +1124,25 @@
   },
   "tgerc": {
    "archive": {
-    "done": 1019,
+    "done": 1022,
     "duplicate": 2,
     "failed": 5,
     "pending": 4451,
     "skipped_old": 11
    },
-   "errors": {
-    "fetch:too_large": 1
-   },
-   "failed": 1,
+   "errors": {},
+   "failed": 0,
    "flags": [],
-   "found_this_run": 0,
+   "found_this_run": 4102,
    "lag_days_median": 173,
-   "latest_order": "2026-12-23",
+   "latest_order": "2026-12-28",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
+   "mode": "shallow",
+   "new": 3,
    "ocr": 2,
-   "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 351,
+   "pages_failed": 12,
+   "pages_ok": 68,
+   "processed": 3,
    "quality": {
     "with_date": 99,
     "with_petition": 89,
@@ -1109,36 +1154,36 @@
   },
   "tnerc": {
    "archive": {
-    "done": 162,
-    "duplicate": 144,
-    "failed": 31,
-    "pending": 2123,
+    "done": 285,
+    "duplicate": 1135,
+    "failed": 38,
+    "pending": 1011,
     "skipped_old": 22
    },
    "errors": {
-    "fetch:redirect_loop": 10
+    "fetch:redirect_loop": 7
    },
-   "failed": 10,
+   "failed": 7,
    "flags": [
     "seeds unverified",
-    "TLS fallback used 97\u00d7"
+    "TLS fallback used 179\u00d7"
    ],
-   "found_this_run": 0,
-   "lag_days_median": 134,
+   "found_this_run": 2483,
+   "lag_days_median": 205,
    "latest_order": "2026-12-24",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
-   "ocr": 3,
-   "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 95,
+   "mode": "shallow",
+   "new": 6,
+   "ocr": 1,
+   "pages_failed": 10,
+   "pages_ok": 70,
+   "processed": 123,
    "quality": {
     "with_date": 100,
-    "with_petition": 53,
-    "with_text": 99
+    "with_petition": 68,
+    "with_text": 100
    },
-   "queue": 2123,
+   "queue": 1018,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -1208,37 +1253,36 @@
   },
   "wberc": {
    "archive": {
-    "done": 124,
-    "duplicate": 2,
+    "done": 132,
+    "duplicate": 3,
     "failed": 4,
     "not_a_document": 65,
-    "pending": 1335,
+    "pending": 1330,
     "skipped_old": 39
    },
    "errors": {
-    "fetch:http_403": 3
+    "fetch:http_403": 1
    },
-   "failed": 3,
+   "failed": 1,
    "flags": [
-    "seeds unverified",
-    "TLS fallback used 3\u00d7"
+    "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1539,
    "lag_days_median": 141,
    "latest_order": "2026-12-22",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
-   "ocr": 4,
+   "mode": "shallow",
+   "new": 4,
+   "ocr": 3,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 80,
    "processed": 8,
    "quality": {
     "with_date": 100,
-    "with_petition": 65,
+    "with_petition": 63,
     "with_text": 98
    },
-   "queue": 1336,
+   "queue": 1330,
    "rendered": 0,
    "seeds_failed": []
   }

@@ -1,5 +1,5 @@
 {
- "last_crawl": "2026-12-30T06:36:57.270414+00:00",
+ "last_crawl": "2026-12-30T20:21:13.379233+00:00",
  "last_deep": "2026-12-27T13:36:43.995676+00:00",
  "productive": {
   "https://www.derc.gov.in/about-us/organization-structure": {
@@ -1051,11 +1051,11 @@
    "last": "2026-12-30"
   },
   "https://www.derc.gov.in/notices/public-notice?page=12": {
-   "docs": 15,
+   "docs": 12,
    "last": "2026-12-30"
   },
   "https://www.derc.gov.in/notices/public-notice?page=13": {
-   "docs": 19,
+   "docs": 22,
    "last": "2026-12-30"
   },
   "https://www.derc.gov.in/notices/public-notice?page=14": {
@@ -1095,23 +1095,23 @@
    "last": "2026-12-30"
   },
   "https://www.derc.gov.in/notices/public-notice?page=22": {
-   "docs": 19,
-   "last": "2026-12-30"
-  },
-  "https://www.derc.gov.in/notices/public-notice?page=23": {
    "docs": 18,
    "last": "2026-12-30"
   },
-  "https://www.derc.gov.in/notices/public-notice?page=24": {
-   "docs": 13,
-   "last": "2026-12-30"
-  },
-  "https://www.derc.gov.in/notices/public-notice?page=3": {
+  "https://www.derc.gov.in/notices/public-notice?page=23": {
    "docs": 17,
    "last": "2026-12-30"
   },
+  "https://www.derc.gov.in/notices/public-notice?page=24": {
+   "docs": 16,
+   "last": "2026-12-30"
+  },
+  "https://www.derc.gov.in/notices/public-notice?page=3": {
+   "docs": 16,
+   "last": "2026-12-30"
+  },
   "https://www.derc.gov.in/notices/public-notice?page=4": {
-   "docs": 12,
+   "docs": 13,
    "last": "2026-12-30"
   },
   "https://www.derc.gov.in/notices/public-notice?page=5": {

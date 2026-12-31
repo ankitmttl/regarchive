@@ -86,6 +86,7 @@
 | 2027-02-04 |  | CERC | CERC hearing 258/MP/2024 | [source](https://cercind.gov.in/2026/ROP/258-MP-2024_061126.pdf) |
 | 2027-02-09 |  | CERC | CERC hearing 153/MP/2026 | [source](https://cercind.gov.in/2026/ROP/153-MP-2026_151226.pdf) |
 | 2027-02-09 | 14:30 | CERC | CERC hearing 67/MP/2021 | [source](https://cercind.gov.in/2026/ROP/67-MP-2021_151226.pdf) |
+| 2027-02-11 |  | CERC | CERC hearing 378/TD/2026 | [source](https://cercind.gov.in/2026/ROP/378-TD-2026_181226.pdf) |
 | 2027-02-11 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/65N.pdf) |
 | 2027-02-11 |  | CERC | CERC hearing 553/MP/2026 | [source](https://cercind.gov.in/2026/ROP/553-MP-2026_031226.pdf) |
 | 2027-02-11 |  | CERC | CERC hearing 511/MP/2026 | [source](https://cercind.gov.in/2026/ROP/511-MP-2026_141226.pdf) |
