@@ -10,5 +10,6 @@
     "repair-1231-utilities (diagnostic only, 31-Dec 12:30; not a repair in progress)",
     "repair-1231-sources (diagnostic only, 31-Dec 17:30; not a repair in progress)",
     "repair-0101-nagaland (merged 31-Dec 18:40)"
-  ]
+  ],
+  "in_progress": "2026-12-31T21:24:00Z"
 }
