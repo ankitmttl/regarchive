@@ -2,5 +2,6 @@
   "note": "Last scrape runs the repair task has handled (scheduled task: regscraper repair after each slice). Updated at the end of every repair.",
   "regarchive_scrape_run": 52824939537,
   "regscraper_scrape_run": 52813658542,
-  "last_repair": "2026-12-31T04:55:00Z"
+  "last_repair": "2026-12-31T04:55:00Z",
+  "in_progress": "2026-12-31T07:25:00Z"
 }
