@@ -45,10 +45,17 @@ def year_high(cited: list[int]) -> int:
         cited = [n for n in cited if n <= cited[int(len(cited) * 0.9) - 1]]  # as before 31-Dec
     if len(cited) >= 10:
         allow = max(4, len(cited) // 10)  # the tail may hold at most 4 numbers or 10 % of those cited
-        for i in range(len(cited) - allow, len(cited)):  # the lowest wide gap in the tail
+        for i in range(len(cited) - allow, len(cited)):  # the lowest cut in the tail
             lo, hi = cited[i - 1], cited[i]
             # only where the numbers below the gap are densely cited (APTEL's sparse citations are not strays)
-            if hi - lo > max(20, lo // 4) and i >= 0.2 * lo:
+            if i < 0.2 * lo:
+                continue
+            if hi - lo > max(20, lo // 4):  # a wide gap
+                return lo
+            # or a sparse cluster of strays above a narrower gap (31-Dec, slice 52965158502: OERC 2025 cited
+            # 1-139 densely, then 169, 182, 189, 240, 261, 267 – single misreads in June/Sept-2025 orders; 139 -> 169
+            # is not "wide", so 189 stood): the numbers above are cited at under a fifth of the density below
+            if hi - lo > 20 and (len(cited) - i) / (cited[-1] - lo) < 0.2 * (i / lo):
                 return lo
     return cited[-1]
 
