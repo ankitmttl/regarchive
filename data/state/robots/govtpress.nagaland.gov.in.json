@@ -1,0 +1,5 @@
+{
+ "checked": "2026-12-31",
+ "kind": "rules",
+ "text": "User-agent: *\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://govtpress.nagaland.gov.in/wp-sitemap.xml\n"
+}

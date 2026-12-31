@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 17:42 UTC",
+ "run": "2026-12-31 18:26 UTC",
  "commissions": {
   "gerc": {
    "mode": null,
@@ -32,22 +32,23 @@
   },
   "nerc": {
    "mode": "shallow",
-   "pages_ok": 1,
-   "pages_failed": 13,
+   "pages_ok": 23,
+   "pages_failed": 14,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
-   "ocr": 0,
+   "found_this_run": 28,
+   "new": 28,
+   "processed": 1,
+   "ocr": 1,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 44,
+    "done": 45,
     "failed": 89,
-    "duplicate": 1
+    "duplicate": 1,
+    "not_a_document": 27
    },
    "queue": 0,
-   "latest_order": "2026-09-17",
+   "latest_order": "2026-09-18",
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",
     "https://www.nerc.org.in/regulations/regulation-final.html (robots)",
@@ -64,19 +65,19 @@
     "https://www.nerc.org.in/rules/cgrf-ombudsman.html (robots)"
    ],
    "flags": [
-    "all pages failed (robots\u00d713)",
+    "all pages failed (robots\u00d713, http_404\u00d71)",
     "13 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
-    "only 66% have an order date \u2013 improve date parsing",
+    "only 67% have an order date \u2013 improve date parsing",
     "TLS fallback used 1\u00d7"
    ],
    "quality": {
-    "with_date": 66,
+    "with_date": 67,
     "with_petition": 0,
-    "with_text": 86
+    "with_text": 87
    },
-   "lag_days_median": 136,
+   "lag_days_median": 104,
    "listing_gaps": []
   }
  }
