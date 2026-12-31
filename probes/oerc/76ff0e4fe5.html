@@ -1,0 +1,896 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+
+
+<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width; initial-scale=1.0" /><title>
+	Home
+</title><link rel="stylesheet" type="text/css" href="css/Style.css" title="styles1" /><link rel="stylesheet" type="text/css" href="css/Style-black.css" title="styles2" /><link href="assets/css/orange.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.sheetswitch.js" type="text/javascript"></script>
+    <!--Slider start-->
+    <link rel="stylesheet" href="css/responsiveslides.css" />
+    <script src="js/responsiveslides.min.js"></script>
+    <script>
+        // You can also use "$(window).load(function() {"
+        $(function () {
+            $("#slider4").responsiveSlides({
+                auto: true,
+                pager: false,
+                nav: true,
+                speed: 500,
+                namespace: "callbacks",
+                before: function () {
+                    $('.events').append("<li>before event fired.</li>");
+                },
+                after: function () {
+                    $('.events').append("<li>after event fired.</li>");
+                }
+            });
+        });
+    </script>
+    <script type="text/javascript">
+        var myscale = 1;
+        function zoomIn() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) + 10 + '%'
+            myscale = myscale + 0.1
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function zoomOut() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) - 10 + '%'
+            myscale = myscale - 0.1;
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function popupwindow(url, title, w, h) {
+            var left = (screen.width / 2) - (w / 2);
+            var top = (screen.height / 2) - (h / 2);
+            return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=' + w + ', height=' + h + ', top=' + top + ', left=' + left);
+        }
+
+
+        $(document).ready(function () {
+
+            //Check to see if the window is top if not then display button
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 100) {
+                    $('.scrollToTop').fadeIn();
+                } else {
+                    $('.scrollToTop').fadeOut();
+                }
+            });
+
+            //Click event to scroll to top
+            $('.scrollToTop').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+
+        });
+
+    </script>
+    <!--Slider Close-->
+    <!--Font size start-->
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('#incfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) + 2;
+                if (curSize <= 18)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#decfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 2;
+                if (curSize >= 11)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#resetfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 0;
+                if (curSize = 14)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+        });
+    </script>
+    <!--Font size close-->
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            } else {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            }
+        });
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange3').attr('src', 'images/india.png');
+            } else {
+                $('#imgChange3').attr('src', 'images/india.png');
+            }
+        });
+    </script>
+    <script>
+        $(function () {
+            $("#navDemo").bootstrapDropdownOnHover();
+        });
+    </script>
+	
+	
+	
+</head>
+
+
+<body class="innerPanel">
+    <form method="post" action="./" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJOTE5MDMxNTIyD2QWAmYPZBYCAgQPZBYCAhAPZBYGAgUPFgIeC18hSXRlbUNvdW50AgcWDmYPZBYCAgEPFgIeBGhyZWYFFlRhcmlmZl9QX0ZZXzI3XzI4LmFzcHgWAmYPFQEhVGFyaWZmIFByb2NlZWRpbmdzIGZvciBGWSAyMDI3LTI4ZAIBD2QWAgIBDxYCHwEFFlRhcmlmZl9QX0ZZXzI2XzI3LmFzcHgWAmYPFQEhVGFyaWZmIFByb2NlZWRpbmdzIGZvciBGWSAyMDI2LTI3ZAICD2QWAgIBDxYCHwEFFlRhcmlmZl9wX0ZZXzI1XzI2LmFzcHgWAmYPFQEhVGFyaWZmIFByb2NlZWRpbmdzIGZvciBGWSAyMDI1LTI2ZAIDD2QWAgIBDxYCHwEFFlRhcmlmZl9wX0ZZXzI0XzI1LmFzcHgWAmYPFQEhVGFyaWZmIFByb2NlZWRpbmdzIGZvciBGWSAyMDI0LTI1ZAIED2QWAgIBDxYCHwEFFlRhcmlmZl9wX0ZZXzIzXzI0LmFzcHgWAmYPFQEhVGFyaWZmIFByb2NlZWRpbmdzIGZvciBGWSAyMDIzLTI0ZAIFD2QWAgIBDxYCHwEFFlRhcmlmZl9wX0ZZXzIyXzIzLmFzcHgWAmYPFQEhVGFyaWZmIFByb2NlZWRpbmdzIGZvciBGWSAyMDIyLTIzZAIGD2QWAgIBDxYCHwEFFlRhcmlmZl9wX0ZZXzIxXzIyLmFzcHgWAmYPFQEhVGFyaWZmIFByb2NlZWRpbmdzIGZvciBGWSAyMDIxLTIyZAIIDxYCHwACGxY2Zg9kFgICAQ8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvMGFkNGNiM2QtNWFhMC00ZTk5LTgyMjctZGRlZTE4YmMzNGVmLnBkZhYCZg8VAVJJbnZpdGluZyBjb21tZW50cy9zdWdnZXN0aW9ucyBmcm9tIHN0YWtlaG9sZGVycyBvbiBEcmFmdCBPRVJDIFJQTyBSZWd1bGF0aW9ucyAyMDI2ZAIBD2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9iZTVmM2EwNS0yZDBkLTRmMjctYWI3MS1hYzhlNGYyYmJlYWIucGRmFgJmDxUBhgFJbnZpdGluZyBPYmplY3Rpb24vIFN1Z2dlc3Rpb24gb24gZHJhZnQgT0VSQyAoUHJvY3VyZW1lbnQgb2YgRW5lcmd5IGZyb20gUmVuZXdhYmxlIEVuZXJneSBTb3VyY2VzIGFuZCBpdHMgQ29tcGxpYW5jZSkgUmVndWxhdGlvbnMgMjAyNmQCAg9kFgICAQ8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvNzk0NWMxYmEtN2MzNS00NWJkLWE0ZmItZDY0N2MzZmY4MGQ3LnBkZhYCZg8VAXdJbnZpdGluZyBTdWdnZXN0aW9ucy9PYmplY3Rpb25zIG9uIGRyYWZ0IE9FUkMgKEdyaWQgSW50ZXJhY3RpdmUgRGlzdHJpYnV0ZWQgUmVuZXdhYmxlIEVuZXJneSBTb3VyY2VzKSBSZWd1bGF0aW9ucyAyMDI2LmQCAw9kFgICAQ8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvZjEzMzRjZDAtOGM3ZS00ZjUwLTgxNjctNzUyYzk3NTBmZGQ4LnBkZhYCZg8VAVJJbnZpdGluZyBPYmplY3Rpb24vIFN1Z2dlc3Rpb24gb24gRHJhZnQgT0VSQyAoQW5jaWxsYXJ5IFNlcnZpY2VzKSBSZWd1bGF0aW9ucyAyMDI2ZAIED2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9iNTAzMDM4Yy02MGQ1LTQ4YTgtYTAyYS04MzI4YTVkMWY1ODgucGRmFgJmDxUBfUludml0aW5nIE9iamVjdGlvbi8gU3VnZ2VzdGlvbiBvbiBEcmFmdCBPRVJDIChUZXJtcyBhbmQgQ29uZGl0aW9ucyBmb3IgRGV0ZXJtaW5hdGlvbiBvZiBUcmFuc21pc3Npb24gVGFyaWZmKSBSZWd1bGF0aW9ucyAyMDI2ZAIFD2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9mYWE4OWYyNC00MTM0LTQyN2MtOTJhMi0zYjhmZDZiNDRiYTMucGRmFgJmDxUBZ0ludml0aW5nIFN1Z2dlc3Rpb25zL09waW5pb25zIG9uIERyYWZ0IE9FUkMgKEdyaWV2YW5jZXMgUmVkcmVzc2FsIEZvcnVtIGFuZCBPbWJ1ZHNtYW4pIFJlZ3VsYXRpb25zIDIwMjZkAgYPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzYyNDFkNGJhLTU3NDQtNGE2ZS1iMjlhLWNjZDdlMzkzY2U5Ny5wZGYWAmYPFQH/AUludml0aW5nIE9iamVjdGlvbi8gU3VnZ2VzdGlvbiBvbiBwcm9wb3NlZCBPZGlzaGEgRWxlY3RyaWNpdHkgUmVndWxhdG9yeSBDb21taXNzaW9uIChSZW5ld2FibGUgQ29uc3VtcHRpb24gT2JsaWdhdGlvbiBEaXN0cmlidXRlZCBSZW5ld2FibGUgRW5lcmd5IFNvdXJjZXMgYW5kIFJlbmV3YWJsZSBFbmVyZ3kgTGlua2VkIENvbmNlcHRzKSBSZWd1bGF0aW9ucyAyMDI2IHVuZGVyIFNlY3Rpb24gMTgxICgzKSBvZiB0aGUgRWxlY3RyaWNpdHkgQWN0LmQCBw9kFgICAQ8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvYmIzNTI0N2EtZWU2NS00NDk5LWE4MjktMjFkYzcxZjU1MTI0LnBkZhYCZg8VAZACU3R1ZHkgcmVwb3J0IHN1Ym1pdHRlZCBieSBPUFRDTCB0aXRsZWQgJiM4MjIwO1N0dWR5IG9uIFJlbGlhYmlsaXR5IFN1cHBvcnQgU3lzdGVtIGZvciBDR1BzIGFuZCBBZGRpdGlvbmFsIEJ1cmRlbiBCb3JuZSBieSBPUFRDTCYjODIyMTsgcmVnYXJkaW5nIHRoZSBkcmFmdCAmIzgyMjA7T2Rpc2hhIEVsZWN0cmljaXR5IFJlZ3VsYXRvcnkgQ29tbWlzc2lvbiAoR3JpZCBTdXBwb3J0IENoYXJnZXMgZm9yIENhcHRpdmUgR2VuZXJhdGluZyBQbGFudHMpIFJlZ3VsYXRpb25zIDIwMjZkAggPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzgyMDk1ZGM0LThkYTQtNDYzMi05OWVhLWQxNDlmN2EzODA1ZS56aXAWAmYPFQFySW52aXRpbmcgU3VnZ2VzdGlvbnMvIE9waW5pb25zIG9uIERyYWZ0IE9FUkMgKEdyaWQgU3VwcG9ydCBDaGFyZ2VzIGZvciBDYXB0aXZlIEdlbmVyYXRpbmcgUGxhbnRzKSBSZWd1bGF0aW9ucyAyMDI2ZAIJD2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy8zZDBmNDM4MS1kMjg3LTQ5MTUtOTUzNS0yNmM1ZDYyN2E4MTYucGRmFgJmDxUBZkludml0aW5nIFN1Z2dlc3Rpb25zLyBPcGluaW9ucyBvbiBEcmFmdCBPRVJDIChBcHByb3ZhbCBvZiBDYXBpdGFsIEludmVzdG1lbnQgU2NoZW1lcykgUmVndWxhdGlvbnMgMjAyNmQCCg9kFgICAQ8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvOWZmMGNiZjItNGMzYi00NWQxLTlmZjUtMTA2OTNmMTFiNmQ1LnBkZhYCZg8VAW9JbnZpdGluZyBTdWdnZXN0aW9ucy8gT3BpbmlvbnMgb24gRHJhZnQgT0VSQyAoRGlzdHJpYnV0aW9uIExpY2Vuc2VlcyBTdGFuZGFyZHMgb2YgUGVyZm9ybWFuY2UpIFJlZ3VsYXRpb25zIDIwMjVkAgsPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzRlNzA0NjlkLWRmNDgtNDM4Yi1iODE5LWQ0OWIwODJjMWE2OS5wZGYWAmYPFQFZSW52aXRpbmcgU3VnZ2VzdGlvbi9PcGluaW9ucyBvbiAgRHJhZnQgT0VSQyBEaXN0cmlidXRpb24gKENvbmRpdGlvbnMgb2YgU3VwcGx5KSBDb2RlIDIwMjVkAgwPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL2FlNDFkMzBjLTM4YTEtNDg3OS05NTI1LTQ1ODM2ZDgyYzJhMi5wZGYWAmYPFQFySW52aXRpbmcgU3VnZ2VzdGlvbi9PcGluaW9ucyBvbiAgRHJhZnQgT0VSQyAoRGV2aWF0aW9uIFNldHRsZW1lbnQgTWVjaGFuaXNtIGFuZCBSZWxhdGVkIE1hdHRlcnMpIFJlZ3VsYXRpb25zIDIwMjUuZAIND2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9mYjZhYjQ4Yy0yYWUzLTRiOTgtOGQxMi01Yjg5ZTg4NzhjMjYucGRmFgJmDxUBfEludml0aW5nIFN1Z2dlc3Rpb24vT3BpbmlvbnMgb24gdGhlIEFtZW5kbWVudCB0byB0aGUgUmVndWxhdGlvbiAyNyBvZiB0aGUgT0VSQyBEaXN0cmlidXRpb24gKENvbmRpdGlvbnMgb2YgU3VwcGx5KSBDb2RlIDIwMTlkAg4PZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL2E5MDEzMGE2LWNlNzItNDc1Ny1iYTFmLWE5NmZmNTlmZGU0Ny5wZGYWAmYPFQF7SW52aXRpbmcgc3VnZ2VzdGlvbnMvb3BpbmlvbnMgb24gRHJhZnQgIE9FUkMgKFRlcm1zIGFuZCBDb25kaXRpb25zIGZvciBEZXRlcm1pbmF0aW9uIG9mIEdlbmVyYXRpb24gVGFyaWZmKSBSZWd1bGF0aW9ucyAyMDI0ZAIPD2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9mNWVmNTMxMC1mODZmLTQwZWYtYmRiOC01MGM0ZDliZWQyM2QucGRmFgJmDxUBgQFEcmFmdCBPZGlzaGEgRWxlY3RyaWNpdHkgUmVndWxhdG9yeSBDb21taXNzaW9uIChQcm9jdXJlbWVudCBvZiBFbmVyZ3kgZnJvbSBSZW5ld2FibGUgU291cmNlcyBhbmQgaXRzIENvbXBsaWFuY2UpIFJlZ3VsYXRpb25zIDIwMjRkAhAPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzQ1MDEwZWRkLTM5YTMtNDc4MC1iOGE1LTA4ZWZkZDQxMTA4Ni5wZGYWAmYPFQF3RXh0ZW5zaW9uIG9mIHRpbWUgZm9yIHN1Ym1pc3Npb24gb2Ygb2JqZWN0aW9ucyAvIHN1Z2dlc3Rpb25zIG9uIE9FUkMgKEZyYW1ld29yayBmb3IgUmVzb3VyY2UgQWRlcXVhY3kpIFJlZ3VsYXRpb25zIDIwMjRkAhEPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzE1Mzc3MmJlLWM5MDYtNDM1Yi05MjVkLThhZTQ1NDMyMmM3ZC5wZGYWAmYPFQGFAUludml0aW5nIHN1Z2dlc3Rpb24vb3BpbmlvbnMgb24gdGhlIGRyYWZ0IE9kaXNoYSBFbGVjdHJpY2l0eSBSZWd1bGF0b3J5IENvbW1pc3Npb24gKEZyYW1ld29yayBmb3IgUmVzb3VyY2UgQWRlcXVhY3kpIFJlZ3VsYXRpb25zIDIwMjRkAhIPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzhlNjlmYmMyLTljNmYtNDE0OC1iNDI4LWRiNGE3MDk0NDJmZS5wZGYWAmYPFQFvU3VnZ2VzdGlvbi9vcGluaW9ucyBvbiB0aGUgQW1lbmRtZW50IHRvIHRoZSBSZWd1bGF0aW9uIDU3IG9mIE9FUkMgRGlzdHJpYnV0aW9uIChDb25kaXRpb25zIG9mIFN1cHBseSkgQ29kZSAyMDE5ZAITD2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9iODQ1ODlhZi02ODI0LTQ3YmEtOTc1NC1hNmVhZTBlMmNlNGMucGRmFgJmDxUBigFJbnZpdGluZyBzdWdnZXN0aW9uL29waW5pb25zIG9uIHRoZSBkcmFmdCBPZGlzaGEgRWxlY3RyaWNpdHkgUmVndWxhdG9yeSBDb21taXNzaW9uIChEZXRlcm1pbmF0aW9uIG9mIElucHV0IFByaWNlIG9mIENvYWwpIFJlZ3VsYXRpb25zIDIwMjNkAhQPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzRiZWMwZDM5LThhNjgtNDM5Ny1hOGY5LWIzM2Q0NWRlMjU0My5wZGYWAmYPFQGvAUludml0aW5nIFN1Z2dlc3Rpb24vT3BpbmlvbnMgb24gdGhlIEFtZW5kbWVudCB0byB0aGUgUmVndWxhdGlvbiAxMzggKGUpIG9mIHRoZSBPRVJDIERpc3RyaWJ1dGlvbiAoQ29uZGl0aW9ucyBvZiBTdXBwbHkpIENvZGUgMjAxOSB1bmRlciBTZWN0aW9uIDE4MSAoMykgb2YgdGhlIEVsZWN0cmljaXR5IEFjdC5kAhUPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzI0NjBlZmU4LWE2YjAtNDBlMC05NmI1LTY4NmY4MzZhYTBlNi5wZGYWAmYPFQGkAUludml0aW5nIHN1Z2dlc3Rpb24vb3BpbmlvbnMgb24gdGhlIGRyYWZ0IE9kaXNoYSBFbGVjdHJpY2l0eSBSZWd1bGF0b3J5IENvbW1pc3Npb24gKFByb21vdGlvbiBvZiBSZW5ld2FibGUgRW5lcmd5IHRocm91Z2ggR3JlZW4gRW5lcmd5IE9wZW4gQWNjZXNzKSBSZWd1bGF0aW9ucyAyMDIzZAIWD2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9hODQ3NzlmMi00Yjg1LTQ3NzgtYjI2ZC0xMDliZDc5ZGE5YTkucGRmFgJmDxUBaURpc2N1c3Npb24gUGFwZXIgZm9yIGRldGVybWluYXRpb24gb2YgZ2VuZXJpYyB0YXJpZmYgb2YgUmVuZXdhYmxlIHBvd2VyIHByb2plY3QgZm9yIEZZIDIwMjMtMjQgdG8gMjAyNS0yNmQCFw9kFgICAQ8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvNDhkMjU1MmItYjdlZS00MjVmLTljNGEtMmMxZjZmZWM2NmNhLnBkZhYCZg8VAZMBRHJhZnQgT2Rpc2hhIEVsZWN0cmljaXR5IFJlZ3VsYXRvcnkgQ29tbWlzc2lvbiAoUHJvY3VyZW1lbnQgb2YgRW5lcmd5IGZyb20gUmVuZXdhYmxlIFNvdXJjZXMgYW5kIGl0cyBDb21wbGlhbmNlKSBSZWd1bGF0aW9ucyAyMDIxIChGaXJzdCBBbWVuZG1lbnQpZAIYD2QWAgIBDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy8wMjBkMDllYS1mMDA5LTQzMjMtYmZmMi05NWRkMzA5ZDUyNTkucGRmFgJmDxUBT0RyYWZ0IE9FUkMoRGV2aWF0aW9uIFNldHRsZW1lbnQgTWVjaGFuaXNtIGFuZCBSZWxhdGVkIE1hdHRlcnMpIFJlZ3VsYXRpb25zIDIwMjJkAhkPZBYCAgEPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzRiZDQ3ZGMwLWE5MzktNDdmMi05OThlLTI5ZTZmY2YwN2ZiOC5wZGYWAmYPFQFwRHJhZnQgT0VSQyAoVGVybXMgYW5kIENvbmRpdGlvbnMgZm9yIERldGVybWluYXRpb24gb2YgV2hlZWxpbmcgVGFyaWZmIGFuZCBSZXRhaWwgU3VwcGx5IFRhcmlmZikgUmVndWxhdGlvbnMgMjAyMmQCGg9kFgICAQ8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvMDI2ODJmOTMtOGQ2OC00NWZhLTliMDctMmFmZjU0MDY1NGMyLnppcBYCZg8VAUVPRVJDIFRhcmlmZiBCYXNlZCBDb21wZXRpdGl2ZSBCaWRkaW5nIChUQkNCKSBEcmFmdCBDb25zdWx0YXRpb24gUGFwZXJkAgsPFgIfAAIKFhRmD2QWAgICDxYCHwEFFlRhcmlmZl9QX0ZZXzI3XzI4LmFzcHgWAmYPFQEoUXVlcmllcyBvbiB0aGUgQVJSIEZpbGluZyBmb3IgRlkgMjAyNy0yOGQCAQ9kFgICAg8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvY2E3ZmVlZmEtMDRjMy00MDdiLWFiOTYtMGE4NTBmYjJmY2MzLnBkZhYCZg8VAXFUaW1lIEV4dGVuc2lvbiBmb3Igc3VibWlzc2lvbiBvZiBBcHBsaWNhdGlvbiBmb3IgRW5nYWdlbWVudCBvZiBDb25zdW1lciBDb3Vuc2VsIGZvciB0aGUgQVJSIHByb2NlZWRpbmcgRlkgMjAyNy0yOGQCAg9kFgICAg8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvNzQxYTg1MGUtNGYzNS00OWZiLTkxN2MtMmU1ZTQ1NmE5YTg1LnBkZhYCZg8VAacBTm90aWZpY2F0aW9uIHJlZ2FyZGluZyBzZWxlY3Rpb24gb2YgY2FuZGlkYXRlcyBmb3IgcG9zdCBvZiBDb21taXNzaW9uIFNlY3JldGFyeSwgRGlyZWN0b3Igb2YgVGFyaWZmLCBEaXJlY3RvciBvZiBFbmdpbmVlcmluZyBhbmQgRGlyZWN0b3Igb2YgUmVndWxhdG9yeSBBZmZhaXJzIGluIE9FUkNkAgMPZBYCAgIPFgIfAQVBVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzFhY2ZhMGE3LWYyZTUtNGQwMC1iOGMxLTNkMmNmM2VlYmI3Zi56aXAWAmYPFQE2UHVibGljIE5vdGljZSBDYXNlIE5vLiAxMDkgb2YgMjAyNiBhbG9uZyB3aXRoIFBldGl0aW9uZAIED2QWAgICDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy83OWMwODFkZi0xYWY1LTQ2NzUtYjZhZS05ZDE4N2YzMTcxMmYucGRmFgJmDxUBcVRpbWUgRXh0ZW5zaW9uIGZvciBzdWJtaXNzaW9uIG9mIEFwcGxpY2F0aW9uIGZvciBFbmdhZ2VtZW50IG9mIENvbnN1bWVyIENvdW5zZWwgZm9yIHRoZSBBUlIgcHJvY2VlZGluZyBGWSAyMDI3LTI4ZAIFD2QWAgICDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy84ODU3ZmYyZS1mYmE0LTQ3N2EtYjVhNS1iY2I2NzZlMTE3MmUuemlwFgJmDxUBNVB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gNzAgb2YgMjAyNSBhbG9uZyB3aXRoIFBldGl0aW9uZAIGD2QWAgICDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9mM2UxMmRkMy1lYmU0LTRhMDEtYmUzMi02Yzc1OWNhZjdkNTAucGRmFgJmDxUBpAFSZWpvaW5kZXIgQWZmaWRhdml0IG9mIE9FUkMgKFItOCkgIGFzIHBlciBkaXJlY3Rpb25zIGJ5IHRoZSBIb25ibGUgQVBURUwgZGF0ZWQgMTYuMDkuMjAyNiBpbiBPUCBOby4gMSBvZiAyMDI1IChTdW8gTW90byBQcm9jZWVkaW5nIHVuZGVyIFNlY3Rpb24gMTIxIG9mIEVBIHZycy4gRk9SKWQCBw9kFgICAg8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvN2JkOTBhNGYtOWNjOC00MzMzLTg2MzUtZWI0NzhlODU5ODUyLnBkZhYCZg8VAVZBZHZlcnRpc2VtZW50IGZvciBlbmdhZ2VtZW50IG9mIENvbnN1bWVyIENvdW5zZWwgZm9yIHRoZSBBUlIgcHJvY2VlZGluZyBmb3IgRlkgMjAyNy0yOGQCCA9kFgICAg8WAh8BBUFVcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvODJlODlmY2ItOTljNS00YWM0LWFhNDYtMDlhZDVjZmEzMGYxLnBkZhYCZg8VAWRSZXF1ZXN0IGZvciBQcm9wb3NhbCAoUkZQKSBmb3IgRW5nYWdlbWVudCBvZiBBdWRpdCBGaXJtIGZvciBDb25kdWN0aW5nIFNwZWNpYWwgQXVkaXQgb2YgRm91ciBESVNDT01zZAIJD2QWAgICDxYCHwEFQVVwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9hMjA2YTM4Ny0yM2ZhLTRiNTEtOGE4Yy0xOWY5NGU2Nzk0ZGIucGRmFgJmDxUBNFJlc2NoZWR1bGluZyBub3RpY2UgZm9yIGhlYXJpbmcgb24gMXN0IERlY2VtYmVyIDIwMjZkZAT15Z/DrZllgCXOT0+ibqjLW/nmj0kts1Im4UsykybE" />
+
+
+<script src="/ScriptResource.axd?d=o5xRLEv3mLCigJyxllUwUOJq1BNU7kFhLTJeZAB5Y9K88KkzpwozM4y4Vu_tyiJcxyNN-NcoPMYjgGAKzZWdam7LMqcfepp5CpFV_JPO2r9mMMAM_g0m7tWcuPJyVAMUHO8XYPmE3DPUUamO5wJpWQ2&amp;t=f2cd5c5" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+
+    
+
+    <div class="topheader">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 text-left">
+                    <a href="http://orierc.org/OERCOLD/" target="_blank">Go to Old Site</a> &nbsp|&nbsp 
+                    <a href="#main_content">Skip to Main Content</a> &nbsp|&nbsp 
+					<a href="Screen_Reader_Access.aspx">Screen Reader Access</a> &nbsp|&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="decfont">A-</a>&nbsp
+                    <a href="javascript:void(0);" class="fntInc" id="resetfont">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="incfont">A+</a> &nbsp|&nbsp&nbsp 
+					<a href="javascript:void(0);" class="fntInc whlTe styleswitch theme1" rel="styles1">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc black styleswitch theme2" rel="styles2">A</a>&nbsp;</a>
+                </div>
+                <div class="col-lg-5 text-right">
+					<div style="margin-top:2px;">
+						<a href="Login.aspx"><i class="fa fa-user"></i> Login</a> &nbsp|&nbsp 
+						<a href="#"><i class="fa fa-pencil"></i> FAQ</a> &nbsp|&nbsp 
+						<a href="Contact_Us.aspx"><i class="fa fa-phone"></i> Contact Us</a>
+					</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container header">
+        <div class="row">
+            <div class="col-md-6">
+                <a href="http://www.orierc.org/" class="logo">
+                    <img src="images/logo.png" alt="" class="img-responsive digi_logo" id="imgChange2"></a></div>
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-xs-6 col-sm-6 col-md-7">
+                        
+                    </div>
+                    <div class="col-xs-6 col-sm-6 col-md-5">
+                        <div class="odisha_logo">
+                            <img src="images/india.png" alt="" class="img-responsive" id="imgChange3" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navMenu">
+     <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"><i class="fa fa-bars fa-fw"></i></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+    </div>
+    <div id="navbar" class="collapse navbar-collapse">
+      <ul class="nav navbar-nav">
+        <li><a href="Default.aspx"><i class="fa fa-home fa-lg"></i></a></li>
+        <li class="dropdown"> 
+             <a href="#" class="dropdown-toggle" data-toggle="dropdown">About Us<span class="caret"></span></a>
+                <ul class="dropdown-menu">
+                   <li><a href="Organisation.aspx">Organisation</a></li>
+                   <li><a href="Commissioners.aspx">Commissioners</a></li>
+                   <li><a href="Officers_Staff.aspx">Officers & Staff</a></li>
+                   <li><a href="AnnualReport.aspx">Annual Report</a></li>
+                   <li><a href="Vacancies.aspx">Vacancies</a></li>
+                </ul>
+             
+          
+        </li>
+        <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Act/ Policies<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            
+                              <li><a href="acts_state.aspx">State</a>
+                                 
+                              </li>
+							  <li><a href="Central.aspx">Central</a>
+                                 
+                              </li>
+                            
+                            
+                      </ul>
+	            </li>
+                <li><a href="GovtRules.aspx">Govt. Rules</a></li>
+          
+             
+         <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Regulations <span class="caret"></span></a>
+          	<ul class="dropdown-menu">
+                            <li><a href="CurrentRegulations.aspx">Current Regulations</a></li>
+                            <li><a href="DraftRegulations.aspx">Draft Regulations</a></li>
+                            <li><a href="RepealedRegulations.aspx">Repealed Regulations</a></li>
+                            <li><a href="DiscussionPaper.aspx">Discussion Paper</a></li>
+                      </ul>
+ 		  </li>
+          <li class="dropdown"><a>Cases<span class="caret"></span></a>
+              <ul class="dropdown-menu">
+                <li><a href="daily_cause_list.aspx">Cause List</a></li>
+		<!--<li><a href="CauseList.aspx">Cause List</a></li>-->
+                <li><a href="Case_Info.aspx">Case Details with Case No.</a></li>
+				<li><a href="Info_Without_CaseNo.aspx">Case Details without Case No.</a></li>
+                <li><a href="Final_Cases.aspx">Final Cases</a></li>
+              </ul>
+          </li>
+		   <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tariff Orders <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+                            <li><a href="Tariff_OHPC.aspx">OHPC</a></li>
+                            <li><a href="Tariff_OPGC.aspx">OPGC</a></li>
+                            <li><a href="Tariff_GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="Tariff_OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="Tariff_SLDC.aspx">SLDC</a></li>
+                            <li><a href="Distribution_Retail_Supply.aspx">Distribution & Retail Supply</a></li>
+                            
+                      </ul>
+           </li>
+           
+            <li class="dropdown"><a href="Filings.aspx" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Filings<span class="caret"></span></a>
+               <ul class="dropdown-menu">
+                            <li><a href="OHPC.aspx">OHPC</a></li>
+                            <li><a href="OPGC.aspx">OPGC</a></li>
+                            <li><a href="GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="SLDC.aspx">SLDC</a></li>
+                            <li><a href="TPCODL.aspx">TPCODL</a></li>
+                            <li><a href="TPNODL.aspx">TPNODL</a></li>
+                            <li><a href="TPSODL.aspx">TPSODL</a></li>
+                            <li><a href="TPWODL.aspx">TPWODL</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF & OMBUDS<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF</a>
+                                 <ul class="dropdown-menu pull-right">
+                                   <li><a  href="https://www.orierc.org/GRF" target="_blank">GRF</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>  
+                                 </ul>
+                              </li>
+							  <li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">OMBUDS</a>
+                                 <ul class="dropdown-menu pull-left">
+                                   <li><a  href="https://www.orierc.org/OMBUDS/ombudsmanofc.aspx" target="_blank">OMBUDS</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>   
+                                 </ul>
+                              </li>
+					  </ul>
+	            </li> 
+			
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Consumers<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li><a href="https://tpcentralodisha.com/" target="_blank">TPCODL</a></li>
+							<li><a href="http://www.southcoodisha.com/" target="_blank">TPSODL</a></li>
+							<li><a href="http://www.nescoodisha.com/" target="_blank">TPNODL</a></li>
+							<li><a href="http://www.wescoodisha.com/" target="_blank">TPWODL</a></li>
+							<li><a href="#">Grievance Report</a></li>
+							<li><a href="#">Calculate Load</a></li>
+							<li><a href="#">Calculate Bill</a></li>
+							
+							<li><a href="#">Complaints</a></li>
+							<li><a href="useful_info.aspx">Useful Info</a></li>
+					  </ul>
+	            </li> 
+                <li><a href="#">FAQ</a></li>
+            <li><a href="Contact_Us.aspx">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+    </nav>
+   <div id="banner" class="bannerWraper">
+        <div class="callbacks_container">
+            <ul class="rslides" id="slider4">
+                <!--<li> <img src="images/banner-9.jpg" alt=""></li>
+           <li> <img src="images/banner-5.jpg" alt=""></li>
+           <li> <img src="images/banner-7.jpg" alt=""></li>
+           <li> <img src="images/banner-8.jpg" alt=""></li>
+            <li> <img src="images/banner-4.jpg" alt=""></li>
+             <li> <img src="images/banner-5.jpg" alt=""></li>
+            <li> <img src="images/banner-1.jpg" alt="">
+            	<div class="caption">
+          <div class="cap-head">Quote of the day</div>
+          <div class="cap-descri">India's Leading, Odisha's No 1 Training Institute</div>
+          <img src="images/caption-botton.png" alt="" style="margin-bottom:-47px;"> </div>
+                </li>-->
+                <li>
+                    <img src="images/banner-1.jpg" alt=""></li>
+                <li>
+                    <img src="images/banner-2.jpg" alt=""></li>
+                <li>
+                    <img src="images/banner-3.jpg" alt=""></li>
+				<li>
+                    <img src="images/banner-4.jpg" alt=""></li>
+				<li>
+                    <img src="images/banner-5.jpg" alt=""></li>
+            </ul>
+        </div>
+		<div class="latest-marquee" style="padding:0!important;">
+			<div class="container">
+				<div style="float:left; width: 25.5%;">
+					<div style="background:#0669c6; text-align:center; color:#fff; padding: 10px 0;"><strong>LATEST UPDATEs</strong></div>
+				</div>
+				<div style="float:right; width: 73%;">
+             
+					<marquee onmouseover="stop()" onmouseout="start()" style="margin-top: 11px;"> 
+					<!--&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://orierc.org/UploadData/LatestUpdates/6ae8388d-e191-45a8-8fa1-94cbb91c5bf8.pdf" target="_blank">Advertisement for appointment of Consumer Counsel.</a>  &nbsp;&nbsp;&nbsp;&nbsp;|   &nbsp;&nbsp;&nbsp;&nbsp;--!>
+					
+					<img src="/images/new-gif.gif" /> <a href="https://www.orierc.org/Tariff_P_FY_27_28.aspx">Tariff Proceedings for FY 2027-28.</a>
+					
+					
+					</marquee>
+					
+					<!-- <a href="https://www.orierc.org/UploadData/LatestUpdates/45010edd-39a3-4780-b8a5-08efdd411086.pdf" target="_blank">Extension of time for submission of objections / suggestions on OERC (Framework for Resource Adequacy) Regulations, 2024</a>  &nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.orierc.org/Tariff_p_FY_24_25.aspx" target="_blank">Tariff Order for FY 2024-25</a>  &nbsp;&nbsp;&nbsp;&nbsp;|  &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.orierc.org/(S(rmomeoj3g0xrwne2sjmrdw25))/Tariff_p_FY_24_25.aspx">Tariff Proceedings for FY 2024-25</a>
+					<marquee onmouseover="stop()" onmouseout="start()" style="margin-top: 11px;"><a href="https://www.orierc.org/CuteSoft_Client/writereaddata/upload/AppointmentofSecretary.pdf" target="_blank">Advertisement for filling up the post of Commission Secretary on direct recruitment/deputation/contract basis</a> &nbsp;&nbsp;&nbsp;&nbsp;| <a href="https://www.orierc.org/CuteSoft_Client/writereaddata/upload/AdvtforDirEnggandDirTariff.pdf" target="_blank">Advertisement for the Post of Director of Tariff and Director of Engineering</a> &nbsp;&nbsp;&nbsp;&nbsp;| &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.orierc.org/CuteSoft_Client/writereaddata/upload/JuniorConsultantLaw.pdf" target="_blank">Advertisement for the Post of Junior Consultant (Law)</a> &nbsp;&nbsp;&nbsp;&nbsp;| &nbsp;&nbsp;&nbsp;&nbsp;<a href="Tariff_p_FY_22_23.aspx" target="_blank">Tariff Proceedings for FY 2022-23</a></marquee>--!>
+				</div>
+			</div>
+		</div>
+    </div>
+
+    <div class="container" id="main_content">
+      <div class="heading">
+           
+   <span style="margin-left:2%;"></span>   
+   
+   <style>
+	.readmore{
+		background: #ffffff;
+		color: #383838;
+		border: 1px solid #cecece;
+	}
+	.readmore:hover{
+		background:#0669c6;
+	}
+   </style>
+   <!--Banner Start-->
+   
+    <!--Banner End-->
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 site-bg">
+                <h2 style="border-bottom: 0; background: #ca6f1e; padding-left: 10px;" class="my-hover"><a href="daily_cause_list.aspx" style="color: #fff;"><i class="fa  fa-list iconb" style="color:#fff;"></i><span style="font-size: 17px; position: relative; top: -3px; text-decoration: none;">Todays Cases</span></a></h2>
+<!--<h2 style="border-bottom: 0; background: #ca6f1e; padding-left: 10px;" class="my-hover"><a href="CauseList_Today.aspx" style="color: #fff;"><i class="fa  fa-list iconb" style="color:#fff;"></i><span style="font-size: 17px; position: relative; top: -3px;">Todays Cases</span></a></h2>-->
+                <div style="background:#fff; width: 102%; height: 12px; position: relative; left: -2px;"></div>
+				<ul class="list-unstyled lft_site">
+                    <!--<li><a href="UploadData/dailycauselist.pdf" target="_blank">Sequence of Hearing</a></li>-->
+		    <li><a href="licenses.aspx">Licenses</a></li>
+                    <li><a href="Exemption.aspx">Exemptions</a></li>
+                    <li><a href="#">Practice Direction</a></li>
+                    <li><a href="Standards.aspx">Standards</a></li>
+					<li><a href="FormatsandGuildelines.aspx">Formats & Guidelines</a></li>
+                    
+                    <li><a href="Performance_Review.aspx">Performance Review</a></li>
+                    <li><a href="Performance_of_Discoms.aspx">Performance Of Discoms</a></li>
+                    <li><a href="public_notice.aspx">Public Notices</a></li>
+                    <li><a href="PressRelease.aspx">Press Releases</a></li>
+                    <li><a href="http://rtiodisha.gov.in/pa/T1RILzMwLzIwMy8xOQ==" target="_blank">RTI</a></li>
+                    <li><a href="AnnualReport.aspx">Annual Reports</a></li>
+                    <li><a href="State_Advisory_Committee.aspx">State Advisory Committee</a></li>
+                    <li><a href="RenewableEnergy.aspx">Renewable Energy</a></li>
+                    <li><a href="http://forens.in/">Forens</a></li>
+					<li><a href="PENSION/PensionLogin.aspx">Pensioner</a></li>
+                </ul>
+                <div>
+                    <a href="https://www.india.gov.in/" target="_blank">
+                        <img src="images/india-gov.jpg" alt="" title="" class="img-responsive" /></a>
+                    <a href="https://odisha.gov.in/" target="_blank">
+                        <img src="images/odisha-gov.jpg" alt="" title="" class="img-responsive" /></a>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="proceding">
+                    <div class="hedr" style="margin-top:2px; padding:7px 20px 7px 10px;">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <h3 class="my-hover">
+                                    <i class="fa fa-file-text-o"></i><span style="font-size: 17px; top: -2px;">Latest Proceeding / Notification</span></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="height: 321px; overflow: hidden;">
+						<ul class="list-unstyled news_events">
+                       
+                              <li><a href="Tariff_P_FY_27_28.aspx" id="main_content_Rpt_Latest_Regulation_a1_0" style="color:Black;">Tariff Proceedings for FY 2027-28</a></li>
+                           
+                              <li><a href="Tariff_P_FY_26_27.aspx" id="main_content_Rpt_Latest_Regulation_a1_1" style="color:Black;">Tariff Proceedings for FY 2026-27</a></li>
+                           
+                              <li><a href="Tariff_p_FY_25_26.aspx" id="main_content_Rpt_Latest_Regulation_a1_2" style="color:Black;">Tariff Proceedings for FY 2025-26</a></li>
+                           
+                              <li><a href="Tariff_p_FY_24_25.aspx" id="main_content_Rpt_Latest_Regulation_a1_3" style="color:Black;">Tariff Proceedings for FY 2024-25</a></li>
+                           
+                              <li><a href="Tariff_p_FY_23_24.aspx" id="main_content_Rpt_Latest_Regulation_a1_4" style="color:Black;">Tariff Proceedings for FY 2023-24</a></li>
+                           
+                              <li><a href="Tariff_p_FY_22_23.aspx" id="main_content_Rpt_Latest_Regulation_a1_5" style="color:Black;">Tariff Proceedings for FY 2022-23</a></li>
+                           
+                              <li><a href="Tariff_p_FY_21_22.aspx" id="main_content_Rpt_Latest_Regulation_a1_6" style="color:Black;">Tariff Proceedings for FY 2021-22</a></li>
+                           
+						</ul>
+                        
+                    </div>
+					<div class="text-right">
+						<a href="ReadMore_LatestProceed.aspx" class="btn btn-primary readmore" style="margin:0;">Read More</a>
+					</div>
+                </div>
+                <div class="policy" style="margin-top:10px;">
+                    <div class="hedr">
+                        <div class="row">
+                            <div class="col-md-12">
+                                <h3 class="my-hover">
+                                    <i class="fa fa-clipboard"></i><span style="font-size: 17px; top: -2px;">Draft Policies / Discussion Paper</span></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="height: 314px; overflow: hidden;">
+                        
+                        
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/0ad4cb3d-5aa0-4e99-8227-ddee18bc34ef.pdf" id="main_content_Rpt_Draft_Policies_a1_0" target="_blank" style="color:Black;">Inviting comments/suggestions from stakeholders on Draft OERC RPO Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/be5f3a05-2d0d-4f27-ab71-ac8e4f2bbeab.pdf" id="main_content_Rpt_Draft_Policies_a1_1" target="_blank" style="color:Black;">Inviting Objection/ Suggestion on draft OERC (Procurement of Energy from Renewable Energy Sources and its Compliance) Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/7945c1ba-7c35-45bd-a4fb-d647c3ff80d7.pdf" id="main_content_Rpt_Draft_Policies_a1_2" target="_blank" style="color:Black;">Inviting Suggestions/Objections on draft OERC (Grid Interactive Distributed Renewable Energy Sources) Regulations 2026.</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/f1334cd0-8c7e-4f50-8167-752c9750fdd8.pdf" id="main_content_Rpt_Draft_Policies_a1_3" target="_blank" style="color:Black;">Inviting Objection/ Suggestion on Draft OERC (Ancillary Services) Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/b503038c-60d5-48a8-a02a-8328a5d1f588.pdf" id="main_content_Rpt_Draft_Policies_a1_4" target="_blank" style="color:Black;">Inviting Objection/ Suggestion on Draft OERC (Terms and Conditions for Determination of Transmission Tariff) Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/faa89f24-4134-427c-92a2-3b8fd6b44ba3.pdf" id="main_content_Rpt_Draft_Policies_a1_5" target="_blank" style="color:Black;">Inviting Suggestions/Opinions on Draft OERC (Grievances Redressal Forum and Ombudsman) Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/6241d4ba-5744-4a6e-b29a-ccd7e393ce97.pdf" id="main_content_Rpt_Draft_Policies_a1_6" target="_blank" style="color:Black;">Inviting Objection/ Suggestion on proposed Odisha Electricity Regulatory Commission (Renewable Consumption Obligation Distributed Renewable Energy Sources and Renewable Energy Linked Concepts) Regulations 2026 under Section 181 (3) of the Electricity Act.</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/bb35247a-ee65-4499-a829-21dc71f55124.pdf" id="main_content_Rpt_Draft_Policies_a1_7" target="_blank" style="color:Black;">Study report submitted by OPTCL titled &#8220;Study on Reliability Support System for CGPs and Additional Burden Borne by OPTCL&#8221; regarding the draft &#8220;Odisha Electricity Regulatory Commission (Grid Support Charges for Captive Generating Plants) Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/82095dc4-8da4-4632-99ea-d149f7a3805e.zip" id="main_content_Rpt_Draft_Policies_a1_8" target="_blank" style="color:Black;">Inviting Suggestions/ Opinions on Draft OERC (Grid Support Charges for Captive Generating Plants) Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/3d0f4381-d287-4915-9535-26c5d627a816.pdf" id="main_content_Rpt_Draft_Policies_a1_9" target="_blank" style="color:Black;">Inviting Suggestions/ Opinions on Draft OERC (Approval of Capital Investment Schemes) Regulations 2026</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/9ff0cbf2-4c3b-45d1-9ff5-10693f11b6d5.pdf" id="main_content_Rpt_Draft_Policies_a1_10" target="_blank" style="color:Black;">Inviting Suggestions/ Opinions on Draft OERC (Distribution Licensees Standards of Performance) Regulations 2025</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/4e70469d-df48-438b-b819-d49b082c1a69.pdf" id="main_content_Rpt_Draft_Policies_a1_11" target="_blank" style="color:Black;">Inviting Suggestion/Opinions on  Draft OERC Distribution (Conditions of Supply) Code 2025</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/ae41d30c-38a1-4879-9525-45836d82c2a2.pdf" id="main_content_Rpt_Draft_Policies_a1_12" target="_blank" style="color:Black;">Inviting Suggestion/Opinions on  Draft OERC (Deviation Settlement Mechanism and Related Matters) Regulations 2025.</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/fb6ab48c-2ae3-4b98-8d12-5b89e8878c26.pdf" id="main_content_Rpt_Draft_Policies_a1_13" target="_blank" style="color:Black;">Inviting Suggestion/Opinions on the Amendment to the Regulation 27 of the OERC Distribution (Conditions of Supply) Code 2019</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/a90130a6-ce72-4757-ba1f-a96ff59fde47.pdf" id="main_content_Rpt_Draft_Policies_a1_14" target="_blank" style="color:Black;">Inviting suggestions/opinions on Draft  OERC (Terms and Conditions for Determination of Generation Tariff) Regulations 2024</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/f5ef5310-f86f-40ef-bdb8-50c4d9bed23d.pdf" id="main_content_Rpt_Draft_Policies_a1_15" target="_blank" style="color:Black;">Draft Odisha Electricity Regulatory Commission (Procurement of Energy from Renewable Sources and its Compliance) Regulations 2024</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/45010edd-39a3-4780-b8a5-08efdd411086.pdf" id="main_content_Rpt_Draft_Policies_a1_16" target="_blank" style="color:Black;">Extension of time for submission of objections / suggestions on OERC (Framework for Resource Adequacy) Regulations 2024</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/153772be-c906-435b-925d-8ae454322c7d.pdf" id="main_content_Rpt_Draft_Policies_a1_17" target="_blank" style="color:Black;">Inviting suggestion/opinions on the draft Odisha Electricity Regulatory Commission (Framework for Resource Adequacy) Regulations 2024</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/8e69fbc2-9c6f-4148-b428-db4a709442fe.pdf" id="main_content_Rpt_Draft_Policies_a1_18" target="_blank" style="color:Black;">Suggestion/opinions on the Amendment to the Regulation 57 of OERC Distribution (Conditions of Supply) Code 2019</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/b84589af-6824-47ba-9754-a6eae0e2ce4c.pdf" id="main_content_Rpt_Draft_Policies_a1_19" target="_blank" style="color:Black;">Inviting suggestion/opinions on the draft Odisha Electricity Regulatory Commission (Determination of Input Price of Coal) Regulations 2023</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/4bec0d39-8a68-4397-a8f9-b33d45de2543.pdf" id="main_content_Rpt_Draft_Policies_a1_20" target="_blank" style="color:Black;">Inviting Suggestion/Opinions on the Amendment to the Regulation 138 (e) of the OERC Distribution (Conditions of Supply) Code 2019 under Section 181 (3) of the Electricity Act.</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/2460efe8-a6b0-40e0-96b5-686f836aa0e6.pdf" id="main_content_Rpt_Draft_Policies_a1_21" target="_blank" style="color:Black;">Inviting suggestion/opinions on the draft Odisha Electricity Regulatory Commission (Promotion of Renewable Energy through Green Energy Open Access) Regulations 2023</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/a84779f2-4b85-4778-b26d-109bd79da9a9.pdf" id="main_content_Rpt_Draft_Policies_a1_22" target="_blank" style="color:Black;">Discussion Paper for determination of generic tariff of Renewable power project for FY 2023-24 to 2025-26</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/48d2552b-b7ee-425f-9c4a-2c1f6fec66ca.pdf" id="main_content_Rpt_Draft_Policies_a1_23" target="_blank" style="color:Black;">Draft Odisha Electricity Regulatory Commission (Procurement of Energy from Renewable Sources and its Compliance) Regulations 2021 (First Amendment)</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/020d09ea-f009-4323-bff2-95dd309d5259.pdf" id="main_content_Rpt_Draft_Policies_a1_24" target="_blank" style="color:Black;">Draft OERC(Deviation Settlement Mechanism and Related Matters) Regulations 2022</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/4bd47dc0-a939-47f2-998e-29e6fcf07fb8.pdf" id="main_content_Rpt_Draft_Policies_a1_25" target="_blank" style="color:Black;">Draft OERC (Terms and Conditions for Determination of Wheeling Tariff and Retail Supply Tariff) Regulations 2022</a></li>
+                           </ul>
+                           
+                           <ul class="list-unstyled news_events">
+                              <li><a href="UploadData/LatestUpdates/02682f93-8d68-45fa-9b07-2aff540654c2.zip" id="main_content_Rpt_Draft_Policies_a1_26" target="_blank" style="color:Black;">OERC Tariff Based Competitive Bidding (TBCB) Draft Consultation Paper</a></li>
+                           </ul>
+                           
+
+                       
+                    </div>
+					<div class="text-right">
+						<a href="ReadMore_DraftPolicies.aspx" class="btn btn-primary readmore" style="margin:0;">Read More</a>
+					</div>
+                </div>
+                
+                <style type="text/css">
+                    .thumbnail .img-thumbnail 
+                    {
+                        height:80px
+                    }
+                </style>
+            </div> 
+
+           
+            <div class="col-md-4 site-bg">
+                <div class="midbox">
+                    <h2 style="background: #cb4335; color:#fff;" class="my-hover">
+                        <i class="fa  fa-newspaper-o iconb" style="color: #fff;"></i><span style="font-size: 17px; top: -3px;">What’s New</span></h2>
+                        <marquee direction="up" scrollamount="2" onMouseOver="this.stop()" onMouseOut="this.start()" scrolldelay="10" height="285px" style="margin: 12px 5px;">
+                            
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="Tariff_P_FY_27_28.aspx" id="main_content_rpt_news_events_a1_0" target="_blank" style="color:Black;">Queries on the ARR Filing for FY 2027-28</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/ca7feefa-04c3-407b-ab96-0a850fb2fcc3.pdf" id="main_content_rpt_news_events_a1_1" target="_blank" style="color:Black;">Time Extension for submission of Application for Engagement of Consumer Counsel for the ARR proceeding FY 2027-28</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/741a850e-4f35-49fb-917c-2e5e456a9a85.pdf" id="main_content_rpt_news_events_a1_2" target="_blank" style="color:Black;">Notification regarding selection of candidates for post of Commission Secretary, Director of Tariff, Director of Engineering and Director of Regulatory Affairs in OERC</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/1acfa0a7-f2e5-4d00-b8c1-3d2cf3eebb7f.zip" id="main_content_rpt_news_events_a1_3" target="_blank" style="color:Black;">Public Notice Case No. 109 of 2026 along with Petition</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/79c081df-1af5-4675-b6ae-9d187f31712f.pdf" id="main_content_rpt_news_events_a1_4" target="_blank" style="color:Black;">Time Extension for submission of Application for Engagement of Consumer Counsel for the ARR proceeding FY 2027-28</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/8857ff2e-fba4-477a-b5a5-bcb676e1172e.zip" id="main_content_rpt_news_events_a1_5" target="_blank" style="color:Black;">Public Notice Case No. 70 of 2025 along with Petition</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/f3e12dd3-ebe4-4a01-be32-6c759caf7d50.pdf" id="main_content_rpt_news_events_a1_6" target="_blank" style="color:Black;">Rejoinder Affidavit of OERC (R-8)  as per directions by the Honble APTEL dated 16.09.2026 in OP No. 1 of 2025 (Suo Moto Proceeding under Section 121 of EA vrs. FOR)</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/7bd90a4f-9cc8-4333-8635-eb478e859852.pdf" id="main_content_rpt_news_events_a1_7" target="_blank" style="color:Black;">Advertisement for engagement of Consumer Counsel for the ARR proceeding for FY 2027-28</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/82e89fcb-99c5-4ac4-aa46-09ad5cfa30f1.pdf" id="main_content_rpt_news_events_a1_8" target="_blank" style="color:Black;">Request for Proposal (RFP) for Engagement of Audit Firm for Conducting Special Audit of Four DISCOMs</a></li>
+                               </ul>
+                               
+                               <ul class="list-unstyled news_events">
+                                  
+                                  <li><a href="UploadData/LatestUpdates/a206a387-23fa-4b51-8a8c-19f94e6794db.pdf" id="main_content_rpt_news_events_a1_9" target="_blank" style="color:Black;">Rescheduling notice for hearing on 1st December 2026</a></li>
+                               </ul>
+                               
+                        </marquee>
+        
+                    <div align="right">
+                        <a href="ReadMore_NewsEvents.aspx" class="btn btn-default readmore">Read More</a></div>
+                    <hr style="height: 5px; margin-bottom: 1px;">
+                      <h2 style="background: #0669c6; color:#fff;">
+                          <i class="fa  fa-flag iconb" style="color: #fff; font-size: 25px;"></i><span style="color: #fff;font-size: 17px; top: -3px;"> Public Notice</span>
+                      </h2>
+					<p>
+						<ul class="list-unstyled news_events">
+                                  
+                         <li><a href="/public_notice.aspx" style="color:Black;">Public Notices along with Petitions</a></li>
+						 
+
+						 <div align="right"> <a href="public_notice.aspx" class="btn btn-default readmore">Read More</a></div>
+                       </ul>
+					</p>
+					<a href="Odisha-Power-Sector-n-Tariff-for-2019-20.pdf" target="_blank" class="my-hover">
+                      <h2 style="background: #d68910; color:#fff;">
+                          <i class="fa  fa-bolt iconb" style="color: #fff;"></i><span style="color: #fff;font-size: 17px; top: -3px;">Power Sector of Odisha at a Glance</span>
+                      </h2>
+                    </a>
+                    <!-- <div class="photo_glry glry-bg">
+                        <div class="overlay">
+                            <span class="plus"><a href="#" class="btn btn-primary btn-lg">View More</a></span>
+                        </div>
+                    </div> -->
+                    
+                    <h2 style="background: #884ea0; color:#fff;margin-top:5px;" class="my-hover">
+                        <i class="fa  fa-file-image-o iconb" style="color: #fff;"></i><span style="font-size: 17px; top: -3px;">Photo Gallery</span>
+                    </h2>
+                    <div class="photo_glry">
+                        <div class="overlay">
+                           
+                           <span class="plus"><a href="photogallery.aspx" class="btn btn-primary btn-lg">View More</a></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-12" style="padding: 0;">
+                <div class="owl-carousel">
+                    <div class="item">
+                        <a href="https://powermin.nic.in/" target="_blank">
+                            <img src="logos/ministry-of-power-india.jpg" alt="Ministry of Power, Govt. of India" class="img-responsive">
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="http://www.cercind.gov.in/" target="_blank">
+                            <img class="img-responsive" src="logos/Central-Electricity-Regulatory-Commission%20.jpg" alt="Central Electricity Regulatory Commission" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="https://cea.nic.in/" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/Central-Electricity-Authority.jpg"
+                                    alt="Central Electricity Authority (CEA)" />
+                        </a>
+                    </div>          
+                    <div class="item">
+                        <a href="https://www.gridco.co.in/" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/GRIDCO.jpg"
+                                    alt="GRIDCO" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="https://optcl.co.in/" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/OPTCL.jpg"
+                                    alt="OPTCL" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="http://www.ohpcltd.com/" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/OHPC.jpg"
+                                    alt="OHPC" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="https://www.opgc.co.in/" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/OPGC.jpg"
+                                    alt="OPGC" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="https://www.tpcentralodisha.com/" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/TPCODL.jpg"
+                                    alt="TPCODL" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="https://www.tpnodl.com" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/NESCO.jpg"
+                                    alt="NESCO" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="https://www.tpsouthernodisha.com" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/SOUTHCO.jpg"
+                                    alt="SOUTHCO" />
+                        </a>
+                    </div>
+                    <div class="item">
+                        <a href="https://www.tpwesternodisha.com" target="_blank">
+                        <img class="img-responsive"
+                                    src="logos/WESCO.jpg"
+                                    alt="WESCO" />
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+        
+<link href="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" type="text/css" />
+<script type="text/javascript" src="https://owlcarousel2.github.io/OwlCarousel2/assets/owlcarousel/owl.carousel.js"></script>
+<script>
+    $('.owl-carousel').owlCarousel({
+        loop: true,
+        margin: 15,
+        responsiveClass: true,
+        autoplay: true,
+        autoplayTimeout: 2000,
+        autoplayHoverPause: true,
+        responsive: {
+            0: {
+                items: 1,
+                nav: false
+            },
+            600: {
+                items: 3,
+                nav: false
+            },
+            1200: {
+                items: 8,
+                nav: false,
+                loop: true
+            }
+        }
+    })
+</script>
+<style type="text/css">
+.owl-carousel
+{
+    margin-top: 20px;
+}
+.owl-carousel .item img
+{
+    border: solid 1px #ddd;
+}
+.my-hover h2, .my-hover {
+	padding: 0 au
+		
+}
+.my-hover span {
+	font-size: 1.7rem;
+	line-break: 2rem;
+	padding-left: 15px;
+	top: -4px;
+}
+.my-hover > i, .my-hover h2 i, .my-hover > a i {
+	font-size: 2.6rem !important;
+}
+a.my-hover:hover 
+{
+    color: #fff;
+  }
+</style>
+
+      </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="text-right">
+                <a class="scrollToTop" href="#" style="display: inline;"></a>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <h3>
+                        Useful Links</h3>
+                    <hr>
+                      <div class="row">
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="Organisation.aspx">Organisation</a></li>
+                                <li><a href="acts_state.aspx">Act/ Polices</a></li>
+                                <li><a href="CurrentRegulations.aspx">Regulation</a></li>
+                                <li><a href="CauseList.aspx">Cases</a></li>
+                                <li><a href="Tariff_OHPC.aspx">Tarif Orders</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="OHPC.aspx">OHPC</a></li>
+                                <li><a href="RenewableEnergy.aspx">Renewble Energy</a></li>
+                                <li><a href="#">Grievance Report</a></li>
+                                <li><a href="">FAQ</a></li>
+                                <li><a href="Contact_Us.aspx">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3741.1075619823882!2d85.79668671492115!3d20.337174686377104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1908fa5f7c1fed%3A0x23a83d8310bf493b!2sOERC!5e0!3m2!1sen!2sin!4v1585323085007!5m2!1sen!2sin"
+                        width="100%" height="170" frameborder="0" style="border: 0; margin-top: 20px;"
+                        allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                </div>
+                <div class="col-md-4">
+                    <p>
+                        <a href="#"><i class="fa fa-facebook-official socil"></i></a><a href="#"><i class="fa  fa-twitter-square socil">
+                        </i></a><a href="#"><i class="fa fa-rss-square socil"></i></a><a href="#"><i class="fa fa-google-plus-square socil">
+                        </i></a><a href="#"><i class="fa fa-linkedin-square socil"></i></a>
+                    </p>
+                    <p>
+                        No of Visitors: <strong class="powered">15895</strong></p>
+                    <p>
+                        Copyright © 2025 OERC</p>
+                    <p>
+                        Designed & Developed by : <a href="https://luminousinfoways.com/" target="_blank" class="powered">Luminous Infoways</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

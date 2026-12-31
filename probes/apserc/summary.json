@@ -1,0 +1,290 @@
+{
+ "pages_ok": 40,
+ "pages_failed": 0,
+ "documents": 406,
+ "errors": {},
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://apserc.nic.in/orders.html": {
+   "file": "f608e69e41.html",
+   "rows": 18,
+   "with_doc": 18,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/tariff_order_for_licencees.html": {
+   "file": "57db736896.html",
+   "rows": 25,
+   "with_doc": 25,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/regulation.html": {
+   "file": "b0f6c0b82c.html",
+   "rows": 45,
+   "with_doc": 45,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/petitions.html": {
+   "file": "6ffecb2f8d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/archive-petition.html": {
+   "file": "a2690d1eff.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/rop24.html": {
+   "file": "c2aed551cb.html",
+   "rows": 18,
+   "with_doc": 18,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders23.html": {
+   "file": "137cd3ac2f.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=APSERC": {
+   "file": "0940c136c5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/hearing_schedule.html": {
+   "file": "bc8e62e574.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/current-petitions.html": {
+   "file": "583cd5971c.html",
+   "rows": 3,
+   "with_doc": 3,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/public-notice.html": {
+   "file": "b26c6d1839.html",
+   "rows": 61,
+   "with_doc": 61,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/statutory-public-notice.html": {
+   "file": "220b4ede23.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/current-regulation.html": {
+   "file": "15024c660e.html",
+   "rows": 42,
+   "with_doc": 42,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/draft-regulation.html": {
+   "file": "d14bd91a77.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/old-draft.html": {
+   "file": "adafeccdc8.html",
+   "rows": 21,
+   "with_doc": 21,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/repealed-regulation.html": {
+   "file": "24527a9031.html",
+   "rows": 14,
+   "with_doc": 14,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petition.html": {
+   "file": "2ee93140e8.html",
+   "rows": 10,
+   "with_doc": 10,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions25.html": {
+   "file": "d3de2c0d8b.html",
+   "rows": 12,
+   "with_doc": 12,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions24.html": {
+   "file": "25a338c042.html",
+   "rows": 8,
+   "with_doc": 8,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions23.html": {
+   "file": "97b1f40b93.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions22.html": {
+   "file": "bcabe97800.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/disposed-petitions21.html": {
+   "file": "403cbe55be.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/disposed-petitions20.html": {
+   "file": "da421b9b1a.html",
+   "rows": 3,
+   "with_doc": 3,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions19.html": {
+   "file": "70922d2f31.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions18.html": {
+   "file": "813665132b.html",
+   "rows": 4,
+   "with_doc": 4,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions17.html": {
+   "file": "d0f643b892.html",
+   "rows": 3,
+   "with_doc": 3,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions16.html": {
+   "file": "e31943b339.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/disposed-petitions15.html": {
+   "file": "bcdbebf625.html",
+   "rows": 3,
+   "with_doc": 3,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions14.html": {
+   "file": "a3afa1da53.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/disposed-petitions13.html": {
+   "file": "5c2c9fb3b0.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders25.html": {
+   "file": "4b64438676.html",
+   "rows": 16,
+   "with_doc": 16,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders24.html": {
+   "file": "2a8a782e91.html",
+   "rows": 21,
+   "with_doc": 21,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders22.html": {
+   "file": "6e30d5c9b1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/orders21.html": {
+   "file": "397c3422bf.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/orders20.html": {
+   "file": "d2b7fc56ee.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://apserc.nic.in/orders19.html": {
+   "file": "919e8bf8f7.html",
+   "rows": 8,
+   "with_doc": 8,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders18.html": {
+   "file": "c0f1dd2248.html",
+   "rows": 4,
+   "with_doc": 4,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders17.html": {
+   "file": "465b0928c4.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders16.html": {
+   "file": "241ad165d0.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://apserc.nic.in/orders15.html": {
+   "file": "8d618ed927.html",
+   "rows": 2,
+   "with_doc": 2,
+   "linked": 0,
+   "missed": 0
+  }
+ },
+ "seconds": 118
+}

@@ -1,0 +1,696 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+
+
+<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width; initial-scale=1.0" /><title>
+	public_notice
+</title><link rel="stylesheet" type="text/css" href="css/Style.css" title="styles1" /><link rel="stylesheet" type="text/css" href="css/Style-black.css" title="styles2" /><link href="assets/css/orange.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.sheetswitch.js" type="text/javascript"></script>
+    <!--Slider start-->
+    <link rel="stylesheet" href="css/responsiveslides.css" />
+    <script src="js/responsiveslides.min.js"></script>
+    <script>
+        // You can also use "$(window).load(function() {"
+        $(function () {
+            $("#slider4").responsiveSlides({
+                auto: true,
+                pager: false,
+                nav: true,
+                speed: 500,
+                namespace: "callbacks",
+                before: function () {
+                    $('.events').append("<li>before event fired.</li>");
+                },
+                after: function () {
+                    $('.events').append("<li>after event fired.</li>");
+                }
+            });
+        });
+    </script>
+    <script type="text/javascript">
+        var myscale = 1;
+        function zoomIn() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) + 10 + '%'
+            myscale = myscale + 0.1
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function zoomOut() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) - 10 + '%'
+            myscale = myscale - 0.1;
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function popupwindow(url, title, w, h) {
+            var left = (screen.width / 2) - (w / 2);
+            var top = (screen.height / 2) - (h / 2);
+            return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=' + w + ', height=' + h + ', top=' + top + ', left=' + left);
+        }
+
+
+        $(document).ready(function () {
+
+            //Check to see if the window is top if not then display button
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 100) {
+                    $('.scrollToTop').fadeIn();
+                } else {
+                    $('.scrollToTop').fadeOut();
+                }
+            });
+
+            //Click event to scroll to top
+            $('.scrollToTop').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+
+        });
+
+    </script>
+    <!--Slider Close-->
+    <!--Font size start-->
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('#incfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) + 2;
+                if (curSize <= 18)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#decfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 2;
+                if (curSize >= 11)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#resetfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 0;
+                if (curSize = 14)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+        });
+    </script>
+    <!--Font size close-->
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            } else {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            }
+        });
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange3').attr('src', 'images/india.png');
+            } else {
+                $('#imgChange3').attr('src', 'images/india.png');
+            }
+        });
+    </script>
+    <script>
+        $(function () {
+            $("#navDemo").bootstrapDropdownOnHover();
+        });
+    </script>
+	
+	
+	
+</head>
+
+
+<body class="innerPanel">
+    <form method="post" action="./public_notice.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJOTcwNjgxNjMwD2QWAmYPZBYCAgQPZBYEAg4PFgIeB1Zpc2libGVoZAIQD2QWAgIBDxYEHgRNb2RlCyolU3lzdGVtLldlYi5VSS5XZWJDb250cm9scy5MaXRlcmFsTW9kZQEeBFRleHQFknQ8aDI+UHVibGljIE5vdGljZTwvaDI+DQo8aHIgLz4NCjxzdHJvbmc+UHVibGljIE5vdGljZSBDYXNlIGFsb25nIHdpdGggUGV0aXRpb25zPC9zdHJvbmc+DQo8ZGl2IGNsYXNzPSJ0YWJsZS1yZXNwb25zaXZlIj4NCjx0YWJsZSBjbGFzcz0idGFibGUgdGFibGUtc3RyaXBlZCB0YWJsZS1ib3JkZXJlZCI+DQogICAgIDx0aGVhZD4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGg+U3IuIE5vLjwvdGg+DQogICAgICAgICAgICAgPHRoPlRpdGxlPC90aD4NCiAgICAgICAgICAgICA8dGg+RG93bmxvYWRzPC90aD4NCiAgICAgICAgIDwvdHI+DQogICAgIDwvdGhlYWQ+DQogICAgIDx0Ym9keT4NCiAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gMTA5IG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvMWFjZmEwYTctZjJlNS00ZDAwLWI4YzEtM2QyY2YzZWViYjdmLnppcCIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gNzAgb2YgMjAyNSBhbG9uZyB3aXRoIFBldGl0aW9uPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy84ODU3ZmYyZS1mYmE0LTQ3N2EtYjVhNS1iY2I2NzZlMTE3MmUuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiAxMjcgb2YgMjAyNiBhbG9uZyB3aXRoIFBldGl0aW9uPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9hMjJkOGI2Yy1mNjVhLTRlM2MtYWI5Zi1iZGEwOWU5NDc4OGQuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiA5OCBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb248L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzhlNWFhNTUyLWM1MTMtNGUwZC05NTU5LTZjNmJlODhkNWYxMi56aXAiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIENhc2UgTm8uIDkwIG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvZGMwMjkzYTUtNTliNi00MTdhLTk4NTQtNDI5N2ZhZjE3YmE4LnppcCIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gMTIzIG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvNGYwZjdjYmEtNWMyMC00MGU5LTgyNjUtYTk5YTU4ZTJhZWE0LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gMTA4IG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvZTkyODVlMDItNjQ2Zi00NWY3LTgwYWEtOGExNzQwZTE4OTU5LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gMTA3IG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvYmZjODc3NzQtN2VlZi00Zjk5LWIxOTItM2YwYmIzZjQzOWIxLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gMTA2IG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvMmRjOGUwYzgtYzUyMS00ODYzLTllNzItNTAyOGQ1YzhhNGIzLnppcCIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gMTA0IG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvNWY4OGM2ZTQtZjZlYy00YWI4LTlkNzQtODdiOWJiYTFmNWQwLnppcCIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gNjYgb2YgMjAyNiBhbG9uZyB3aXRoIFBldGl0aW9uPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy85ZTNjY2ZjYy03ZGU2LTRkYmQtYWZkOS1iZWQwNmE5ZjRjMzcuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiA2NSBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb248L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzc5MDMzMTI1LTA4MzItNDk0NC1hZjRkLTY3MzMzNzMyYTQxMy5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIENhc2UgTm8uIDY0IG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvOTIzMDQ5MTMtMThhNy00NGMwLWI1NGMtZDc4ODkyNjA2YWEyLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gNjIgb2YgMjAyNiBhbG9uZyB3aXRoIFBldGl0aW9uPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9jMzk3ZjkwMS0zY2JiLTRkYWEtOWE3NC03ZWQ4NWI1MzEwZjUucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiA2MSBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb24gPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy84NGZlY2IzYS1iOGJjLTQ4MDItOTBjOS03ZDBjMzU5MjVlZTEuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiA2MCBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb24gPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy81OWJjZWJmYi03MzA5LTQzMWQtYTkzZS0zNzFmMDg1MjZkOTEuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiAzOSBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb24gPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9lOGVkZjc4Ny0yYmQzLTQ4NDktOWU3Yy03ZmMxYWQ3YTY1NGUuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiAzMCBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb24gPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy83Y2YxZGRkZi0zNWM4LTRmYzMtYTQzYy1mMzU5YmRmNmY3OWIucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiAyOCBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb24gPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9jMmM4OGVmMS0yMmJlLTRlNTgtOWQ3YS1hNTdmZDY3Njc4NTQuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiAwMSBvZiAyMDI2IGFsb25nIHdpdGggUGV0aXRpb248L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzZmYjM3YTM5LTM3ODAtNDZkZi1hNjFkLWQwY2NkMDMyOWI2Mi5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIENhc2UgTm8uIDExIG9mIDIwMjYgYWxvbmcgd2l0aCBQZXRpdGlvbiA8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL2Y1OWRhYWYwLTVmNjQtNDFhMS1iMWY1LWZiOGJmYzIxYjIwNi56aXAiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIENhc2UgTm8uIDEwOCBvZiAyMDI1IGFsb25nIHdpdGggUGV0aXRpb24gPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy8wNWE3OWFlMC0yMjBlLTRjZmUtYTA4My1lNGQ3MWIzYWZjNjcuemlwIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiA3NyBvZiAyMDI1IGFsb25nIHdpdGggUGV0aXRpb248L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0MtNzctMjAyNSBUUENPREwtQ0FQRVggUHJvcG9zYWwgRlkgMjAyNi0yNy5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIENhc2UgTm8uIDc4IG9mIDIwMjUgYWxvbmcgd2l0aCBQZXRpdGlvbjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvQy03OC0yMDI1IFRQU09ETC1DQVBFWCBQZXRpdGlvbiBGWSAyMDI2LTI3LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gODEgb2YgMjAyNSBhbG9uZyB3aXRoIFBldGl0aW9uPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9DLTgxLTIwMjUgVFBOT0RMLUNBUEVYIFByb3Bvc2FsIEZZIDIwMjYtMjcucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBDYXNlIE5vLiA4MiBvZiAyMDI1IGFsb25nIHdpdGggUGV0aXRpb248L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0MtODItMjAyNSBUUFdPREwtQ0FQRVggUHJvcG9zYWwgRlkgMjAyNi0yNy5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIGZvciBDYXNlIE5vIDMzIG9mIDIwMjU8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0MtMzMtMjAyNS5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIGZvciBDYXNlIE5vIDg2IG9mIDIwMjU8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0MtODYtMjAyNS5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIGZvciBDYXNlIE5vIDM3IG9mIDIwMjU8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzg1MmY1MzZhLWY0MjYtNDUzYy05OGI0LTlmZDgwOGZkMzc0My5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIGZvciBDYXNlIE5vLiAyNyBvZiAyMDI1PC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9mODY2YjgxOS1jYzkxLTRjMjctOGY1Yy0zOWZjOThkZmZiZGEucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBmb3IgQ2FzZSBOby4gMDUgb2YgMjAyNTwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvNDZiNTdlNWItOWI4Yi00YjFjLWFhMDktNDZmYTlmYzk0M2VkLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gNDkgb2YgMjAyNCBhbG9uZyB3aXRoIFBldGl0aW9uPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy84ZWE1ZTNhNy1hYWRlLTRmODktYTUzOS0zZjhhMWRlODFiNTEucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBmb3IgQ2FzZSBOby4gNDggb2YgMjAyNCBhbG9uZyB3aXRoIFBldGl0aW9uPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy85N2QyOGFhYy0xYzQxLTRlOTAtYTczZi0wNjRkZDY5MGM3YjUucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPiouPC90ZD4NCiAgICAgICAgICAgICA8dGQ+UHVibGljIE5vdGljZSBvbiBUYXJpZmYgYW5kIHRydWUgdXAgYXBwbGljYXRpb24gb2YgdW5pdHMgMyBhbmQgNCBvZiBPUEdDIEx0ZC48L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzLzdlNTkyZWE0LTJiOTYtNGEzYy1iOGE3LWQ2ZWM1NTA1YmI0Ni56aXAiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5QdWJsaWMgTm90aWNlIGZvciBDYXNlIE5vLiA4MCBvZiAyMDI0PC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL2RhNTYzNjViLTU2OWItNDM5NS04ZGY5LTE5NzNlMTY4YmE1OC5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5RdW90YXRpb24gLyBUZW5kZXIgY2FsbCBub3RpY2UgZm9yIGhpcmluZyBvZiB2ZWhpY2xlczwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9RdW90YXRpb25fZm9yX2hpcmluZ192ZWhpY2xlLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4qLjwvdGQ+DQogICAgICAgICAgICAgPHRkPkludml0aW5nIFN1Z2dlc3Rpb24gb24gcHJvcG9zZWQgT0VSQyBEZXZpYXRpb24gU2V0dGxlbWVudCBNZWNoYW5pc20gYW5kIFJlbGF0ZWQgTWF0dGVycyBSZWd1bGF0aW9ucyAyMDIxIDwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhPjwvYT48YT48L2E+PGEgaHJlZj0iL0N1dGVTb2Z0X0NsaWVudC9DdXRlRWRpdG9yL0RpYWxvZ3MvLi4vLi4vLi4vQ3V0ZVNvZnRfQ2xpZW50L3dyaXRlcmVhZGRhdGEvdXBsb2FkL09FUkMgRGV2aWF0aW9uIFNldHRsZW1lbnQgTWVjaGFuaXNtIGFuZCBSZWxhdGVkIE1hdHRlcnMgUmVndWxhdGlvbnMgMjAyMS5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Ki48L3RkPg0KICAgICAgICAgICAgIDx0ZD5JbnZpdGluZyBTdWdnZXN0aW9uIG9uIHByb3Bvc2VkIE9FUkMgRm9yZWNhc3RpbmcgU2NoZWR1bGluZyBhbmQgRGV2aWF0aW9uIFNldHRsZW1lbnQgb2YgV2luZCA8YnIgLz4NCiAgICAgICAgICAgICBhbmQgU29sYXIgR2VuZXJhdGluZyBTdGF0aW9ucyBhdCB0aGUgU3RhdGUgTGV2ZWwgUmVndWxhdGlvbnMgMjAyMSA8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YT48L2E+PGE+PC9hPjxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9PRVJDIEZTRCBSZWd1bGF0aW9uIDIwMjEucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgIDwvdGJvZHk+DQo8L3RhYmxlPg0KPC9kaXY+DQo8c3Ryb25nPlB1YmxpYyBOb3RpY2UgQ2FzZSBOby4gNTEgb2YgMjAyNSBhbG9uZyB3aXRoIFBldGl0aW9uczwvc3Ryb25nPg0KPGRpdiBjbGFzcz0idGFibGUtcmVzcG9uc2l2ZSI+DQo8dGFibGUgY2xhc3M9InRhYmxlIHRhYmxlLXN0cmlwZWQgdGFibGUtYm9yZGVyZWQiPg0KICAgICA8dGhlYWQ+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRoPlNsIE5vPC90aD4NCiAgICAgICAgICAgICA8dGg+VGl0bGU8L3RoPg0KICAgICAgICAgICAgIDx0aD5Eb3dubG9hZHM8L3RoPg0KICAgICAgICAgPC90cj4NCiAgICAgPC90aGVhZD4NCiAgICAgPHRib2R5Pg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4xPC90ZD4NCiAgICAgICAgICAgICA8dGQ+U3VvLU1vdHUgUHJvY2VlZGluZyBvZiBDYXNlIE5vLiA1MS0yMDI1PC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9TdW8tTW90dS1Qcm9jZWVkaW5nLW9mLUNhc2UtTm8tNTEtMjAyNS5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+MjwvdGQ+DQogICAgICAgICAgICAgPHRkPk5vdGljZSBmb3IgSGVhcmluZzwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvTm90aWNlLWZvci1IZWFyaW5nLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4zPC90ZD4NCiAgICAgICAgICAgICA8dGQ+SW50ZXJpbSBPcmRlciBvZiBDYXNlIE5vLiA1MS0yMDI1PC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9JbnRlcmltLU9yZGVyLW9mLUNhc2UtTm8tNTEtMjAyNS5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+NDwvdGQ+DQogICAgICAgICAgICAgPHRkPlB1YmxpYyBOb3RpY2U8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL1B1YmxpYy1Ob3RpY2UtQ2FzZS01MS0yMDI1LVN1by1Nb3R1LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD41PC90ZD4NCiAgICAgICAgICAgICA8dGQ+Q29tcGxhaW50IG9mIFNyaSBKYWdhbm5hdGggU3BpbnR4IFB2dC4gTHRkLCBCaHViYW5lc3dhcjwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvQ29tcGxhaW50LW9mLVNyaS1KYWdhbm5hdGgtU3BpbnR4LVB2dC1MdGQucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPjY8L3RkPg0KICAgICAgICAgICAgIDx0ZD5Db21wbGFpbnQgb2YgUnVyYWwgV2VsZmFyZSBPcmdhbml6YXRpb24sIEN1dHRhY2s8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0NvbXBsYWludC1vZi1SdXJhbC1XZWxmYXJlLU9yZ2FuaXphdGlvbi5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+NzwvdGQ+DQogICAgICAgICAgICAgPHRkPkNvbXBsYWludCBvZiBTaHJpIEIgQyBKZW5hLCBFeC1NZW1iZXIoT0VSQykgYWxvbmcgd2l0aCBwZXRpdGlvbi48L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0NvbXBsYWludC1vZi1TaHJpLUItQy1KZW5hLUV4LU1lbWJlci1PRVJDLWFsb25nLXdpdGgtcGV0aXRpb24ucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPjg8L3RkPg0KICAgICAgICAgICAgIDx0ZD5Db21wbGFpbnQgb2YgU2hyaSBBIEsgU2FoYW5pLCBSZXRkLiBFbGVjdHJpY2FsIEluc3BlY3RvciwgR29PPC90ZD4NCiAgICAgICAgICAgICA8dGQ+PGEgaHJlZj0iL1VwbG9hZERhdGEvTGF0ZXN0VXBkYXRlcy9Db21wbGFpbnQtb2YtU2hyaS1BSy1TYWhhbmktUmV0ZC1FbGVjdHJpY2FsLUluc3BlY3Rvci1Hb08ucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPjk8L3RkPg0KICAgICAgICAgICAgIDx0ZD5Db21wbGFpbnQgb2YgVGFuYXkgS3VtYXIgTW9haG50eTwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvQ29tcGxhaW50LW9mLVRhbmF5LUt1bWFyLU1vYWhudHkucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+PC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPjEwPC90ZD4NCiAgICAgICAgICAgICA8dGQ+Q29tcGxhaW50IG9mIE0vcy4gVUNDSUw8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0NvbXBsYWludC1vZi1VQ0NJTC5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT48L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+MTE8L3RkPg0KICAgICAgICAgICAgIDx0ZD5Db21wbGFpbnQgb2YgU210LiBCaHVtaXN1dGEgQ2hoYXRyaWE8L3RkPg0KICAgICAgICAgICAgIDx0ZD48YSBocmVmPSIvVXBsb2FkRGF0YS9MYXRlc3RVcGRhdGVzL0NvbXBsYWludC1vZi1TbXQtQmh1bWlzdXRhLUNoaGF0cmlhLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4xMjwvdGQ+DQogICAgICAgICAgICAgPHRkPlJlcGx5IG9mIFRQV09ETDwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvUmVwbHktb2YtVFBXT0RMLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4xMzwvdGQ+DQogICAgICAgICAgICAgPHRkPlJlcGx5IG9mIFRQQ09ETDwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvUmVwbHktb2YtVFBDT0RMLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4xNDwvdGQ+DQogICAgICAgICAgICAgPHRkPlJlcGx5IG9mIFRQTk9ETDwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvUmVwbHktb2YtVFBOT0RMLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4xNTwvdGQ+DQogICAgICAgICAgICAgPHRkPlJlcGx5IG9mIFRQU09ETDwvdGQ+DQogICAgICAgICAgICAgPHRkPjxhIGhyZWY9Ii9VcGxvYWREYXRhL0xhdGVzdFVwZGF0ZXMvUmVwbHktb2YtVFBTT0RMLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPjwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICA8L3Rib2R5Pg0KPC90YWJsZT4NCjwvZGl2Pg0KPGRpdiBzdHlsZT0iZGlzcGxheTpub25lIj5mM2doNTRlaHl4cDNjMXR8Mjc0PC9kaXY+DQo8ZGl2IHN0eWxlPSJkaXNwbGF5Om5vbmUiPmYzZ2g1NGVoeTh8MDAwMEJCQ0NGREI4fFRCTF9NRU5VUEFHRV9NU1R8TVBfQ09OVEVOVHxFMDg5NEQxNi1FNzA2LTQ1MDgtQTY3Mi00MUYwQUZBMzc3RjQ8L2Rpdj4NCjxkaXYgc3R5bGU9ImRpc3BsYXk6bm9uZSI+MnhhNnJmeGhpOHwwMDAwQkJDQ0ZEQjh8VEJMX01FTlVQQUdFX01TVHxNUF9DT05URU5UfEZGMUNGQzE2LUJGMjMtNEJBNC04RDc5LTYxRkQ2NkVDMEVCNDwvZGl2Pg0KZGT2Nk+Iv3SDKXRgV6CmxnM8wssz0t6eJR0ESm19oRsuJA==" />
+
+
+<script src="/ScriptResource.axd?d=o5xRLEv3mLCigJyxllUwUOJq1BNU7kFhLTJeZAB5Y9K88KkzpwozM4y4Vu_tyiJcxyNN-NcoPMYjgGAKzZWdam7LMqcfepp5CpFV_JPO2r9mMMAM_g0m7tWcuPJyVAMUHO8XYPmE3DPUUamO5wJpWQ2&amp;t=f2cd5c5" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="781F8B59" />
+
+    
+
+    <div class="topheader">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 text-left">
+                    <a href="http://orierc.org/OERCOLD/" target="_blank">Go to Old Site</a> &nbsp|&nbsp 
+                    <a href="#main_content">Skip to Main Content</a> &nbsp|&nbsp 
+					<a href="Screen_Reader_Access.aspx">Screen Reader Access</a> &nbsp|&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="decfont">A-</a>&nbsp
+                    <a href="javascript:void(0);" class="fntInc" id="resetfont">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="incfont">A+</a> &nbsp|&nbsp&nbsp 
+					<a href="javascript:void(0);" class="fntInc whlTe styleswitch theme1" rel="styles1">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc black styleswitch theme2" rel="styles2">A</a>&nbsp;</a>
+                </div>
+                <div class="col-lg-5 text-right">
+					<div style="margin-top:2px;">
+						<a href="Login.aspx"><i class="fa fa-user"></i> Login</a> &nbsp|&nbsp 
+						<a href="#"><i class="fa fa-pencil"></i> FAQ</a> &nbsp|&nbsp 
+						<a href="Contact_Us.aspx"><i class="fa fa-phone"></i> Contact Us</a>
+					</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container header">
+        <div class="row">
+            <div class="col-md-6">
+                <a href="http://www.orierc.org/" class="logo">
+                    <img src="images/logo.png" alt="" class="img-responsive digi_logo" id="imgChange2"></a></div>
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-xs-6 col-sm-6 col-md-7">
+                        
+                    </div>
+                    <div class="col-xs-6 col-sm-6 col-md-5">
+                        <div class="odisha_logo">
+                            <img src="images/india.png" alt="" class="img-responsive" id="imgChange3" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navMenu">
+     <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"><i class="fa fa-bars fa-fw"></i></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+    </div>
+    <div id="navbar" class="collapse navbar-collapse">
+      <ul class="nav navbar-nav">
+        <li><a href="Default.aspx"><i class="fa fa-home fa-lg"></i></a></li>
+        <li class="dropdown"> 
+             <a href="#" class="dropdown-toggle" data-toggle="dropdown">About Us<span class="caret"></span></a>
+                <ul class="dropdown-menu">
+                   <li><a href="Organisation.aspx">Organisation</a></li>
+                   <li><a href="Commissioners.aspx">Commissioners</a></li>
+                   <li><a href="Officers_Staff.aspx">Officers & Staff</a></li>
+                   <li><a href="AnnualReport.aspx">Annual Report</a></li>
+                   <li><a href="Vacancies.aspx">Vacancies</a></li>
+                </ul>
+             
+          
+        </li>
+        <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Act/ Policies<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            
+                              <li><a href="acts_state.aspx">State</a>
+                                 
+                              </li>
+							  <li><a href="Central.aspx">Central</a>
+                                 
+                              </li>
+                            
+                            
+                      </ul>
+	            </li>
+                <li><a href="GovtRules.aspx">Govt. Rules</a></li>
+          
+             
+         <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Regulations <span class="caret"></span></a>
+          	<ul class="dropdown-menu">
+                            <li><a href="CurrentRegulations.aspx">Current Regulations</a></li>
+                            <li><a href="DraftRegulations.aspx">Draft Regulations</a></li>
+                            <li><a href="RepealedRegulations.aspx">Repealed Regulations</a></li>
+                            <li><a href="DiscussionPaper.aspx">Discussion Paper</a></li>
+                      </ul>
+ 		  </li>
+          <li class="dropdown"><a>Cases<span class="caret"></span></a>
+              <ul class="dropdown-menu">
+                <li><a href="daily_cause_list.aspx">Cause List</a></li>
+		<!--<li><a href="CauseList.aspx">Cause List</a></li>-->
+                <li><a href="Case_Info.aspx">Case Details with Case No.</a></li>
+				<li><a href="Info_Without_CaseNo.aspx">Case Details without Case No.</a></li>
+                <li><a href="Final_Cases.aspx">Final Cases</a></li>
+              </ul>
+          </li>
+		   <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tariff Orders <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+                            <li><a href="Tariff_OHPC.aspx">OHPC</a></li>
+                            <li><a href="Tariff_OPGC.aspx">OPGC</a></li>
+                            <li><a href="Tariff_GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="Tariff_OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="Tariff_SLDC.aspx">SLDC</a></li>
+                            <li><a href="Distribution_Retail_Supply.aspx">Distribution & Retail Supply</a></li>
+                            
+                      </ul>
+           </li>
+           
+            <li class="dropdown"><a href="Filings.aspx" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Filings<span class="caret"></span></a>
+               <ul class="dropdown-menu">
+                            <li><a href="OHPC.aspx">OHPC</a></li>
+                            <li><a href="OPGC.aspx">OPGC</a></li>
+                            <li><a href="GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="SLDC.aspx">SLDC</a></li>
+                            <li><a href="TPCODL.aspx">TPCODL</a></li>
+                            <li><a href="TPNODL.aspx">TPNODL</a></li>
+                            <li><a href="TPSODL.aspx">TPSODL</a></li>
+                            <li><a href="TPWODL.aspx">TPWODL</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF & OMBUDS<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF</a>
+                                 <ul class="dropdown-menu pull-right">
+                                   <li><a  href="https://www.orierc.org/GRF" target="_blank">GRF</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>  
+                                 </ul>
+                              </li>
+							  <li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">OMBUDS</a>
+                                 <ul class="dropdown-menu pull-left">
+                                   <li><a  href="https://www.orierc.org/OMBUDS/ombudsmanofc.aspx" target="_blank">OMBUDS</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>   
+                                 </ul>
+                              </li>
+					  </ul>
+	            </li> 
+			
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Consumers<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li><a href="https://tpcentralodisha.com/" target="_blank">TPCODL</a></li>
+							<li><a href="http://www.southcoodisha.com/" target="_blank">TPSODL</a></li>
+							<li><a href="http://www.nescoodisha.com/" target="_blank">TPNODL</a></li>
+							<li><a href="http://www.wescoodisha.com/" target="_blank">TPWODL</a></li>
+							<li><a href="#">Grievance Report</a></li>
+							<li><a href="#">Calculate Load</a></li>
+							<li><a href="#">Calculate Bill</a></li>
+							
+							<li><a href="#">Complaints</a></li>
+							<li><a href="useful_info.aspx">Useful Info</a></li>
+					  </ul>
+	            </li> 
+                <li><a href="#">FAQ</a></li>
+            <li><a href="Contact_Us.aspx">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+    </nav>
+   
+
+    <div class="container" id="main_content">
+      <div class="heading">
+           <span style="margin-left:2%;"></span>   <h2>Public Notice</h2>
+<hr />
+<strong>Public Notice Case along with Petitions</strong>
+<div class="table-responsive">
+<table class="table table-striped table-bordered">
+     <thead>
+         <tr>
+             <th>Sr. No.</th>
+             <th>Title</th>
+             <th>Downloads</th>
+         </tr>
+     </thead>
+     <tbody>
+  <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 109 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/1acfa0a7-f2e5-4d00-b8c1-3d2cf3eebb7f.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 70 of 2025 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/8857ff2e-fba4-477a-b5a5-bcb676e1172e.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 127 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/a22d8b6c-f65a-4e3c-ab9f-bda09e94788d.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 98 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/8e5aa552-c513-4e0d-9559-6c6be88d5f12.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 90 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/dc0293a5-59b6-417a-9854-4297faf17ba8.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 123 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/4f0f7cba-5c20-40e9-8265-a99a58e2aea4.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 108 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/e9285e02-646f-45f7-80aa-8a1740e18959.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 107 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/bfc87774-7eef-4f99-b192-3f0bb3f439b1.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 106 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/2dc8e0c8-c521-4863-9e72-5028d5c8a4b3.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 104 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/5f88c6e4-f6ec-4ab8-9d74-87b9bba1f5d0.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 66 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/9e3ccfcc-7de6-4dbd-afd9-bed06a9f4c37.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 65 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/79033125-0832-4944-af4d-67333732a413.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 64 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/92304913-18a7-44c0-b54c-d78892606aa2.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 62 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/c397f901-3cbb-4daa-9a74-7ed85b5310f5.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 61 of 2026 along with Petition </td>
+             <td><a href="/UploadData/LatestUpdates/84fecb3a-b8bc-4802-90c9-7d0c35925ee1.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 60 of 2026 along with Petition </td>
+             <td><a href="/UploadData/LatestUpdates/59bcebfb-7309-431d-a93e-371f08526d91.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 39 of 2026 along with Petition </td>
+             <td><a href="/UploadData/LatestUpdates/e8edf787-2bd3-4849-9e7c-7fc1ad7a654e.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 30 of 2026 along with Petition </td>
+             <td><a href="/UploadData/LatestUpdates/7cf1dddf-35c8-4fc3-a43c-f359bdf6f79b.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 28 of 2026 along with Petition </td>
+             <td><a href="/UploadData/LatestUpdates/c2c88ef1-22be-4e58-9d7a-a57fd6767854.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 01 of 2026 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/6fb37a39-3780-46df-a61d-d0ccd0329b62.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 11 of 2026 along with Petition </td>
+             <td><a href="/UploadData/LatestUpdates/f59daaf0-5f64-41a1-b1f5-fb8bfc21b206.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 108 of 2025 along with Petition </td>
+             <td><a href="/UploadData/LatestUpdates/05a79ae0-220e-4cfe-a083-e4d71b3afc67.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 77 of 2025 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/C-77-2025 TPCODL-CAPEX Proposal FY 2026-27.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 78 of 2025 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/C-78-2025 TPSODL-CAPEX Petition FY 2026-27.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 81 of 2025 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/C-81-2025 TPNODL-CAPEX Proposal FY 2026-27.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 82 of 2025 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/C-82-2025 TPWODL-CAPEX Proposal FY 2026-27.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice for Case No 33 of 2025</td>
+             <td><a href="/UploadData/LatestUpdates/C-33-2025.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice for Case No 86 of 2025</td>
+             <td><a href="/UploadData/LatestUpdates/C-86-2025.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice for Case No 37 of 2025</td>
+             <td><a href="/UploadData/LatestUpdates/852f536a-f426-453c-98b4-9fd808fd3743.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice for Case No. 27 of 2025</td>
+             <td><a href="/UploadData/LatestUpdates/f866b819-cc91-4c27-8f5c-39fc98dffbda.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice for Case No. 05 of 2025</td>
+             <td><a href="/UploadData/LatestUpdates/46b57e5b-9b8b-4b1c-aa09-46fa9fc943ed.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice Case No. 49 of 2024 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/8ea5e3a7-aade-4f89-a539-3f8a1de81b51.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice for Case No. 48 of 2024 along with Petition</td>
+             <td><a href="/UploadData/LatestUpdates/97d28aac-1c41-4e90-a73f-064dd690c7b5.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice on Tariff and true up application of units 3 and 4 of OPGC Ltd.</td>
+             <td><a href="/UploadData/LatestUpdates/7e592ea4-2b96-4a3c-b8a7-d6ec5505bb46.zip" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Public Notice for Case No. 80 of 2024</td>
+             <td><a href="UploadData/LatestUpdates/da56365b-569b-4395-8df9-1973e168ba58.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Quotation / Tender call notice for hiring of vehicles</td>
+             <td><a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/Quotation_for_hiring_vehicle.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Inviting Suggestion on proposed OERC Deviation Settlement Mechanism and Related Matters Regulations 2021 </td>
+             <td><a></a><a></a><a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/OERC Deviation Settlement Mechanism and Related Matters Regulations 2021.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>*.</td>
+             <td>Inviting Suggestion on proposed OERC Forecasting Scheduling and Deviation Settlement of Wind <br />
+             and Solar Generating Stations at the State Level Regulations 2021 </td>
+             <td><a></a><a></a><a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/OERC FSD Regulation 2021.pdf" target="_blank">Download</a></td>
+         </tr>
+     </tbody>
+</table>
+</div>
+<strong>Public Notice Case No. 51 of 2025 along with Petitions</strong>
+<div class="table-responsive">
+<table class="table table-striped table-bordered">
+     <thead>
+         <tr>
+             <th>Sl No</th>
+             <th>Title</th>
+             <th>Downloads</th>
+         </tr>
+     </thead>
+     <tbody>
+         <tr>
+             <td>1</td>
+             <td>Suo-Motu Proceeding of Case No. 51-2025</td>
+             <td><a href="/UploadData/LatestUpdates/Suo-Motu-Proceeding-of-Case-No-51-2025.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>2</td>
+             <td>Notice for Hearing</td>
+             <td><a href="/UploadData/LatestUpdates/Notice-for-Hearing.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>3</td>
+             <td>Interim Order of Case No. 51-2025</td>
+             <td><a href="/UploadData/LatestUpdates/Interim-Order-of-Case-No-51-2025.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>4</td>
+             <td>Public Notice</td>
+             <td><a href="/UploadData/LatestUpdates/Public-Notice-Case-51-2025-Suo-Motu.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>5</td>
+             <td>Complaint of Sri Jagannath Spintx Pvt. Ltd, Bhubaneswar</td>
+             <td><a href="/UploadData/LatestUpdates/Complaint-of-Sri-Jagannath-Spintx-Pvt-Ltd.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>6</td>
+             <td>Complaint of Rural Welfare Organization, Cuttack</td>
+             <td><a href="/UploadData/LatestUpdates/Complaint-of-Rural-Welfare-Organization.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>7</td>
+             <td>Complaint of Shri B C Jena, Ex-Member(OERC) along with petition.</td>
+             <td><a href="/UploadData/LatestUpdates/Complaint-of-Shri-B-C-Jena-Ex-Member-OERC-along-with-petition.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>8</td>
+             <td>Complaint of Shri A K Sahani, Retd. Electrical Inspector, GoO</td>
+             <td><a href="/UploadData/LatestUpdates/Complaint-of-Shri-AK-Sahani-Retd-Electrical-Inspector-GoO.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>9</td>
+             <td>Complaint of Tanay Kumar Moahnty</td>
+             <td><a href="/UploadData/LatestUpdates/Complaint-of-Tanay-Kumar-Moahnty.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>10</td>
+             <td>Complaint of M/s. UCCIL</td>
+             <td><a href="/UploadData/LatestUpdates/Complaint-of-UCCIL.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>11</td>
+             <td>Complaint of Smt. Bhumisuta Chhatria</td>
+             <td><a href="/UploadData/LatestUpdates/Complaint-of-Smt-Bhumisuta-Chhatria.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>12</td>
+             <td>Reply of TPWODL</td>
+             <td><a href="/UploadData/LatestUpdates/Reply-of-TPWODL.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>13</td>
+             <td>Reply of TPCODL</td>
+             <td><a href="/UploadData/LatestUpdates/Reply-of-TPCODL.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>14</td>
+             <td>Reply of TPNODL</td>
+             <td><a href="/UploadData/LatestUpdates/Reply-of-TPNODL.pdf" target="_blank">Download</a></td>
+         </tr>
+         <tr>
+             <td>15</td>
+             <td>Reply of TPSODL</td>
+             <td><a href="/UploadData/LatestUpdates/Reply-of-TPSODL.pdf" target="_blank">Download</a></td>
+         </tr>
+     </tbody>
+</table>
+</div>
+<div style="display:none">f3gh54ehyxp3c1t|274</div>
+<div style="display:none">f3gh54ehy8|0000BBCCFDB8|TBL_MENUPAGE_MST|MP_CONTENT|E0894D16-E706-4508-A672-41F0AFA377F4</div>
+<div style="display:none">2xa6rfxhi8|0000BBCCFDB8|TBL_MENUPAGE_MST|MP_CONTENT|FF1CFC16-BF23-4BA4-8D79-61FD66EC0EB4</div>
+
+      </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="text-right">
+                <a class="scrollToTop" href="#" style="display: inline;"></a>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <h3>
+                        Useful Links</h3>
+                    <hr>
+                      <div class="row">
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="Organisation.aspx">Organisation</a></li>
+                                <li><a href="acts_state.aspx">Act/ Polices</a></li>
+                                <li><a href="CurrentRegulations.aspx">Regulation</a></li>
+                                <li><a href="CauseList.aspx">Cases</a></li>
+                                <li><a href="Tariff_OHPC.aspx">Tarif Orders</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="OHPC.aspx">OHPC</a></li>
+                                <li><a href="RenewableEnergy.aspx">Renewble Energy</a></li>
+                                <li><a href="#">Grievance Report</a></li>
+                                <li><a href="">FAQ</a></li>
+                                <li><a href="Contact_Us.aspx">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3741.1075619823882!2d85.79668671492115!3d20.337174686377104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1908fa5f7c1fed%3A0x23a83d8310bf493b!2sOERC!5e0!3m2!1sen!2sin!4v1585323085007!5m2!1sen!2sin"
+                        width="100%" height="170" frameborder="0" style="border: 0; margin-top: 20px;"
+                        allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                </div>
+                <div class="col-md-4">
+                    <p>
+                        <a href="#"><i class="fa fa-facebook-official socil"></i></a><a href="#"><i class="fa  fa-twitter-square socil">
+                        </i></a><a href="#"><i class="fa fa-rss-square socil"></i></a><a href="#"><i class="fa fa-google-plus-square socil">
+                        </i></a><a href="#"><i class="fa fa-linkedin-square socil"></i></a>
+                    </p>
+                    <p>
+                        No of Visitors: <strong class="powered">15895</strong></p>
+                    <p>
+                        Copyright © 2025 OERC</p>
+                    <p>
+                        Designed & Developed by : <a href="https://luminousinfoways.com/" target="_blank" class="powered">Luminous Infoways</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

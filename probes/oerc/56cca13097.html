@@ -1,0 +1,416 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+
+
+<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width; initial-scale=1.0" /><title>
+	-:: Odisha Electricity Regulatory Commission ::-
+</title><link rel="stylesheet" type="text/css" href="css/Style.css" title="styles1" /><link rel="stylesheet" type="text/css" href="css/Style-black.css" title="styles2" /><link href="assets/css/orange.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.sheetswitch.js" type="text/javascript"></script>
+    <!--Slider start-->
+    <link rel="stylesheet" href="css/responsiveslides.css" />
+    <script src="js/responsiveslides.min.js"></script>
+    <script>
+        // You can also use "$(window).load(function() {"
+        $(function () {
+            $("#slider4").responsiveSlides({
+                auto: true,
+                pager: false,
+                nav: true,
+                speed: 500,
+                namespace: "callbacks",
+                before: function () {
+                    $('.events').append("<li>before event fired.</li>");
+                },
+                after: function () {
+                    $('.events').append("<li>after event fired.</li>");
+                }
+            });
+        });
+    </script>
+    <script type="text/javascript">
+        var myscale = 1;
+        function zoomIn() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) + 10 + '%'
+            myscale = myscale + 0.1
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function zoomOut() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) - 10 + '%'
+            myscale = myscale - 0.1;
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function popupwindow(url, title, w, h) {
+            var left = (screen.width / 2) - (w / 2);
+            var top = (screen.height / 2) - (h / 2);
+            return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=' + w + ', height=' + h + ', top=' + top + ', left=' + left);
+        }
+
+
+        $(document).ready(function () {
+
+            //Check to see if the window is top if not then display button
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 100) {
+                    $('.scrollToTop').fadeIn();
+                } else {
+                    $('.scrollToTop').fadeOut();
+                }
+            });
+
+            //Click event to scroll to top
+            $('.scrollToTop').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+
+        });
+
+    </script>
+    <!--Slider Close-->
+    <!--Font size start-->
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('#incfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) + 2;
+                if (curSize <= 18)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#decfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 2;
+                if (curSize >= 11)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#resetfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 0;
+                if (curSize = 14)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+        });
+    </script>
+    <!--Font size close-->
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            } else {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            }
+        });
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange3').attr('src', 'images/india.png');
+            } else {
+                $('#imgChange3').attr('src', 'images/india.png');
+            }
+        });
+    </script>
+    <script>
+        $(function () {
+            $("#navDemo").bootstrapDropdownOnHover();
+        });
+    </script>
+	
+	
+	
+</head>
+
+
+<body class="innerPanel">
+    <form method="post" action="./ReadMore_NewsEvents.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTY2Nzc5MTI3OA9kFgJmD2QWAgIED2QWAgIODxYCHgdWaXNpYmxlaGRkMteVEXUfCKvTODkGt4C6PU0amwoa3WgQlaU0UpAVY+w=" />
+
+
+<script src="/ScriptResource.axd?d=o5xRLEv3mLCigJyxllUwUOJq1BNU7kFhLTJeZAB5Y9K88KkzpwozM4y4Vu_tyiJcxyNN-NcoPMYjgGAKzZWdam7LMqcfepp5CpFV_JPO2r9mMMAM_g0m7tWcuPJyVAMUHO8XYPmE3DPUUamO5wJpWQ2&amp;t=f2cd5c5" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="A8404050" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="/wEdAALEehwLEQ81V7dnN+blt+WQEwbZkVTLpWF4/7UJF4aYv0h8M04Y0KJ3tXTOBrSUQW4lDL8zSjsy6AvDtVWvUYdo" />
+
+    
+
+    <div class="topheader">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 text-left">
+                    <a href="http://orierc.org/OERCOLD/" target="_blank">Go to Old Site</a> &nbsp|&nbsp 
+                    <a href="#main_content">Skip to Main Content</a> &nbsp|&nbsp 
+					<a href="Screen_Reader_Access.aspx">Screen Reader Access</a> &nbsp|&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="decfont">A-</a>&nbsp
+                    <a href="javascript:void(0);" class="fntInc" id="resetfont">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="incfont">A+</a> &nbsp|&nbsp&nbsp 
+					<a href="javascript:void(0);" class="fntInc whlTe styleswitch theme1" rel="styles1">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc black styleswitch theme2" rel="styles2">A</a>&nbsp;</a>
+                </div>
+                <div class="col-lg-5 text-right">
+					<div style="margin-top:2px;">
+						<a href="Login.aspx"><i class="fa fa-user"></i> Login</a> &nbsp|&nbsp 
+						<a href="#"><i class="fa fa-pencil"></i> FAQ</a> &nbsp|&nbsp 
+						<a href="Contact_Us.aspx"><i class="fa fa-phone"></i> Contact Us</a>
+					</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container header">
+        <div class="row">
+            <div class="col-md-6">
+                <a href="http://www.orierc.org/" class="logo">
+                    <img src="images/logo.png" alt="" class="img-responsive digi_logo" id="imgChange2"></a></div>
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-xs-6 col-sm-6 col-md-7">
+                        
+                    </div>
+                    <div class="col-xs-6 col-sm-6 col-md-5">
+                        <div class="odisha_logo">
+                            <img src="images/india.png" alt="" class="img-responsive" id="imgChange3" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navMenu">
+     <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"><i class="fa fa-bars fa-fw"></i></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+    </div>
+    <div id="navbar" class="collapse navbar-collapse">
+      <ul class="nav navbar-nav">
+        <li><a href="Default.aspx"><i class="fa fa-home fa-lg"></i></a></li>
+        <li class="dropdown"> 
+             <a href="#" class="dropdown-toggle" data-toggle="dropdown">About Us<span class="caret"></span></a>
+                <ul class="dropdown-menu">
+                   <li><a href="Organisation.aspx">Organisation</a></li>
+                   <li><a href="Commissioners.aspx">Commissioners</a></li>
+                   <li><a href="Officers_Staff.aspx">Officers & Staff</a></li>
+                   <li><a href="AnnualReport.aspx">Annual Report</a></li>
+                   <li><a href="Vacancies.aspx">Vacancies</a></li>
+                </ul>
+             
+          
+        </li>
+        <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Act/ Policies<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            
+                              <li><a href="acts_state.aspx">State</a>
+                                 
+                              </li>
+							  <li><a href="Central.aspx">Central</a>
+                                 
+                              </li>
+                            
+                            
+                      </ul>
+	            </li>
+                <li><a href="GovtRules.aspx">Govt. Rules</a></li>
+          
+             
+         <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Regulations <span class="caret"></span></a>
+          	<ul class="dropdown-menu">
+                            <li><a href="CurrentRegulations.aspx">Current Regulations</a></li>
+                            <li><a href="DraftRegulations.aspx">Draft Regulations</a></li>
+                            <li><a href="RepealedRegulations.aspx">Repealed Regulations</a></li>
+                            <li><a href="DiscussionPaper.aspx">Discussion Paper</a></li>
+                      </ul>
+ 		  </li>
+          <li class="dropdown"><a>Cases<span class="caret"></span></a>
+              <ul class="dropdown-menu">
+                <li><a href="daily_cause_list.aspx">Cause List</a></li>
+		<!--<li><a href="CauseList.aspx">Cause List</a></li>-->
+                <li><a href="Case_Info.aspx">Case Details with Case No.</a></li>
+				<li><a href="Info_Without_CaseNo.aspx">Case Details without Case No.</a></li>
+                <li><a href="Final_Cases.aspx">Final Cases</a></li>
+              </ul>
+          </li>
+		   <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tariff Orders <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+                            <li><a href="Tariff_OHPC.aspx">OHPC</a></li>
+                            <li><a href="Tariff_OPGC.aspx">OPGC</a></li>
+                            <li><a href="Tariff_GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="Tariff_OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="Tariff_SLDC.aspx">SLDC</a></li>
+                            <li><a href="Distribution_Retail_Supply.aspx">Distribution & Retail Supply</a></li>
+                            
+                      </ul>
+           </li>
+           
+            <li class="dropdown"><a href="Filings.aspx" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Filings<span class="caret"></span></a>
+               <ul class="dropdown-menu">
+                            <li><a href="OHPC.aspx">OHPC</a></li>
+                            <li><a href="OPGC.aspx">OPGC</a></li>
+                            <li><a href="GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="SLDC.aspx">SLDC</a></li>
+                            <li><a href="TPCODL.aspx">TPCODL</a></li>
+                            <li><a href="TPNODL.aspx">TPNODL</a></li>
+                            <li><a href="TPSODL.aspx">TPSODL</a></li>
+                            <li><a href="TPWODL.aspx">TPWODL</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF & OMBUDS<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF</a>
+                                 <ul class="dropdown-menu pull-right">
+                                   <li><a  href="https://www.orierc.org/GRF" target="_blank">GRF</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>  
+                                 </ul>
+                              </li>
+							  <li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">OMBUDS</a>
+                                 <ul class="dropdown-menu pull-left">
+                                   <li><a  href="https://www.orierc.org/OMBUDS/ombudsmanofc.aspx" target="_blank">OMBUDS</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>   
+                                 </ul>
+                              </li>
+					  </ul>
+	            </li> 
+			
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Consumers<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li><a href="https://tpcentralodisha.com/" target="_blank">TPCODL</a></li>
+							<li><a href="http://www.southcoodisha.com/" target="_blank">TPSODL</a></li>
+							<li><a href="http://www.nescoodisha.com/" target="_blank">TPNODL</a></li>
+							<li><a href="http://www.wescoodisha.com/" target="_blank">TPWODL</a></li>
+							<li><a href="#">Grievance Report</a></li>
+							<li><a href="#">Calculate Load</a></li>
+							<li><a href="#">Calculate Bill</a></li>
+							
+							<li><a href="#">Complaints</a></li>
+							<li><a href="useful_info.aspx">Useful Info</a></li>
+					  </ul>
+	            </li> 
+                <li><a href="#">FAQ</a></li>
+            <li><a href="Contact_Us.aspx">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+    </nav>
+   
+
+    <div class="container" id="main_content">
+      <div class="heading">
+          
+<div>
+<div>
+ <h1>What's New</h1>
+ 
+</div>
+    <div>
+        
+        <div id="main_content_Panel_WhatsNew">
+	
+        <span><style type='text/css'>#main_content_Panel1 th {text-align:center;}</style><table id='tbl_WhatsNew' class='table table-bordered table-striped'><tr><th>S.L No.</th><th>Title</th><th>Download</th></tr><tr><td>1</td><td>Queries on the ARR Filing for FY 2027-28</td><td><a href=Tariff_P_FY_27_28.aspx target='_blank'>Download</a></td></tr><tr><td>2</td><td>Time Extension for submission of Application for Engagement of Consumer Counsel for the ARR proceeding FY 2027-28</td><td><a href=UploadData/LatestUpdates/ca7feefa-04c3-407b-ab96-0a850fb2fcc3.pdf target='_blank'>Download</a></td></tr><tr><td>3</td><td>Notification regarding selection of candidates for post of Commission Secretary, Director of Tariff, Director of Engineering and Director of Regulatory Affairs in OERC</td><td><a href=UploadData/LatestUpdates/741a850e-4f35-49fb-917c-2e5e456a9a85.pdf target='_blank'>Download</a></td></tr><tr><td>4</td><td>Public Notice Case No. 109 of 2026 along with Petition</td><td><a href=UploadData/LatestUpdates/1acfa0a7-f2e5-4d00-b8c1-3d2cf3eebb7f.zip target='_blank'>Download</a></td></tr><tr><td>5</td><td>Time Extension for submission of Application for Engagement of Consumer Counsel for the ARR proceeding FY 2027-28</td><td><a href=UploadData/LatestUpdates/79c081df-1af5-4675-b6ae-9d187f31712f.pdf target='_blank'>Download</a></td></tr><tr><td>6</td><td>Public Notice Case No. 70 of 2025 along with Petition</td><td><a href=UploadData/LatestUpdates/8857ff2e-fba4-477a-b5a5-bcb676e1172e.zip target='_blank'>Download</a></td></tr><tr><td>7</td><td>Rejoinder Affidavit of OERC (R-8)  as per directions by the Honble APTEL dated 16.09.2026 in OP No. 1 of 2025 (Suo Moto Proceeding under Section 121 of EA vrs. FOR)</td><td><a href=UploadData/LatestUpdates/f3e12dd3-ebe4-4a01-be32-6c759caf7d50.pdf target='_blank'>Download</a></td></tr><tr><td>8</td><td>Advertisement for engagement of Consumer Counsel for the ARR proceeding for FY 2027-28</td><td><a href=UploadData/LatestUpdates/7bd90a4f-9cc8-4333-8635-eb478e859852.pdf target='_blank'>Download</a></td></tr><tr><td>9</td><td>Request for Proposal (RFP) for Engagement of Audit Firm for Conducting Special Audit of Four DISCOMs</td><td><a href=UploadData/LatestUpdates/82e89fcb-99c5-4ac4-aa46-09ad5cfa30f1.pdf target='_blank'>Download</a></td></tr><tr><td>10</td><td>Rescheduling notice for hearing on 1st December 2026</td><td><a href=UploadData/LatestUpdates/a206a387-23fa-4b51-8a8c-19f94e6794db.pdf target='_blank'>Download</a></td></tr><tr><td>11</td><td>Cancellation of Request for Proposal (RFP) for Engagement of Audit Firm for Conducting Special Audit of Four DISCOMs</td><td><a href=UploadData/LatestUpdates/276be109-e5f3-4f9a-aeb1-e808c936b526.pdf target='_blank'>Download</a></td></tr><tr><td>12</td><td>Inviting comments/suggestions from stakeholders on Draft OERC RPO Regulations 2026</td><td><a href=UploadData/LatestUpdates/16ccad78-6517-4244-8d1d-9f1aa3cca545.pdf target='_blank'>Download</a></td></tr><tr><td>13</td><td>Public Notice Case No. 127 of 2026 along with Petition</td><td><a href=UploadData/LatestUpdates/a22d8b6c-f65a-4e3c-ab9f-bda09e94788d.zip target='_blank'>Download</a></td></tr><tr><td>14</td><td>Public Notice Case No. 98 of 2026 along with Petition</td><td><a href=UploadData/LatestUpdates/8e5aa552-c513-4e0d-9559-6c6be88d5f12.zip target='_blank'>Download</a></td></tr><tr><td>15</td><td>Public Notice Case No. 90 of 2026 along with Petition</td><td><a href=UploadData/LatestUpdates/dc0293a5-59b6-417a-9854-4297faf17ba8.zip target='_blank'>Download</a></td></tr></table></span>
+</div>
+        
+        <div style="float:right">
+    <input type="submit" name="ctl00$main_content$Button1" value="Archive" id="main_content_Button1" class="btn-success" />
+        </div>
+    </div>
+    </div>
+
+      </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="text-right">
+                <a class="scrollToTop" href="#" style="display: inline;"></a>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <h3>
+                        Useful Links</h3>
+                    <hr>
+                      <div class="row">
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="Organisation.aspx">Organisation</a></li>
+                                <li><a href="acts_state.aspx">Act/ Polices</a></li>
+                                <li><a href="CurrentRegulations.aspx">Regulation</a></li>
+                                <li><a href="CauseList.aspx">Cases</a></li>
+                                <li><a href="Tariff_OHPC.aspx">Tarif Orders</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="OHPC.aspx">OHPC</a></li>
+                                <li><a href="RenewableEnergy.aspx">Renewble Energy</a></li>
+                                <li><a href="#">Grievance Report</a></li>
+                                <li><a href="">FAQ</a></li>
+                                <li><a href="Contact_Us.aspx">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3741.1075619823882!2d85.79668671492115!3d20.337174686377104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1908fa5f7c1fed%3A0x23a83d8310bf493b!2sOERC!5e0!3m2!1sen!2sin!4v1585323085007!5m2!1sen!2sin"
+                        width="100%" height="170" frameborder="0" style="border: 0; margin-top: 20px;"
+                        allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                </div>
+                <div class="col-md-4">
+                    <p>
+                        <a href="#"><i class="fa fa-facebook-official socil"></i></a><a href="#"><i class="fa  fa-twitter-square socil">
+                        </i></a><a href="#"><i class="fa fa-rss-square socil"></i></a><a href="#"><i class="fa fa-google-plus-square socil">
+                        </i></a><a href="#"><i class="fa fa-linkedin-square socil"></i></a>
+                    </p>
+                    <p>
+                        No of Visitors: <strong class="powered">15895</strong></p>
+                    <p>
+                        Copyright © 2025 OERC</p>
+                    <p>
+                        Designed & Developed by : <a href="https://luminousinfoways.com/" target="_blank" class="powered">Luminous Infoways</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

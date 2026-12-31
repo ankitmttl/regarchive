@@ -1,0 +1,590 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+
+
+<head><meta charset="utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width; initial-scale=1.0" /><title>
+	Tariff_SLDC
+</title><link rel="stylesheet" type="text/css" href="css/Style.css" title="styles1" /><link rel="stylesheet" type="text/css" href="css/Style-black.css" title="styles2" /><link href="assets/css/orange.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/jquery-1.11.3.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.sheetswitch.js" type="text/javascript"></script>
+    <!--Slider start-->
+    <link rel="stylesheet" href="css/responsiveslides.css" />
+    <script src="js/responsiveslides.min.js"></script>
+    <script>
+        // You can also use "$(window).load(function() {"
+        $(function () {
+            $("#slider4").responsiveSlides({
+                auto: true,
+                pager: false,
+                nav: true,
+                speed: 500,
+                namespace: "callbacks",
+                before: function () {
+                    $('.events').append("<li>before event fired.</li>");
+                },
+                after: function () {
+                    $('.events').append("<li>after event fired.</li>");
+                }
+            });
+        });
+    </script>
+    <script type="text/javascript">
+        var myscale = 1;
+        function zoomIn() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) + 10 + '%'
+            myscale = myscale + 0.1
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function zoomOut() {
+            var Page = document.getElementById('Body');
+            var zoom = parseInt(Page.style.zoom) - 10 + '%'
+            myscale = myscale - 0.1;
+            var zoom1 = "scale(" + myscale + ")"
+            Page.style.zoom = zoom;
+            Page.style.MozTransform = zoom1;
+            Page.style.MozTransformOrigin = "0 0";
+            return false;
+        }
+
+        function popupwindow(url, title, w, h) {
+            var left = (screen.width / 2) - (w / 2);
+            var top = (screen.height / 2) - (h / 2);
+            return window.open(url, title, 'toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=' + w + ', height=' + h + ', top=' + top + ', left=' + left);
+        }
+
+
+        $(document).ready(function () {
+
+            //Check to see if the window is top if not then display button
+            $(window).scroll(function () {
+                if ($(this).scrollTop() > 100) {
+                    $('.scrollToTop').fadeIn();
+                } else {
+                    $('.scrollToTop').fadeOut();
+                }
+            });
+
+            //Click event to scroll to top
+            $('.scrollToTop').click(function () {
+                $('html, body').animate({ scrollTop: 0 }, 800);
+                return false;
+            });
+
+        });
+
+    </script>
+    <!--Slider Close-->
+    <!--Font size start-->
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('#incfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) + 2;
+                if (curSize <= 18)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#decfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 2;
+                if (curSize >= 11)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+
+            $('#resetfont').click(function () {
+                curSize = parseInt($('.innerPanel').css('font-size')) - 0;
+                if (curSize = 14)
+                    $('.innerPanel').css('font-size', curSize);
+            });
+        });
+    </script>
+    <!--Font size close-->
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange2').attr('src', 'images/logo2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            } else {
+                $('#imgChange2').attr('src', 'images/logo.png');
+            }
+        });
+    </script>
+    <script type="text/javascript">
+        $(function () {
+            $(".theme1").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india.png');
+            });
+
+            $(".theme2").on("click", function () {
+                $('#imgChange3').attr('src', 'images/india2.png');
+            });
+            var c = readCookie('style');
+            if (c == 'styles2') {
+                $('#imgChange3').attr('src', 'images/india.png');
+            } else {
+                $('#imgChange3').attr('src', 'images/india.png');
+            }
+        });
+    </script>
+    <script>
+        $(function () {
+            $("#navDemo").bootstrapDropdownOnHover();
+        });
+    </script>
+	
+	
+	
+</head>
+
+
+<body class="innerPanel">
+    <form method="post" action="./Tariff_SLDC.aspx" id="form1">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJOTcwNjgxNjMwD2QWAmYPZBYCAgQPZBYEAg4PFgIeB1Zpc2libGVoZAIQD2QWAgIBDxYEHgRNb2RlCyolU3lzdGVtLldlYi5VSS5XZWJDb250cm9scy5MaXRlcmFsTW9kZQEeBFRleHQFtUE8aDI+U0xEQzwvaDI+DQo8aHIgLz4NCjx0YWJsZSBjbGFzcz0idGFibGUgdGFibGUtYm9yZGVyZWQiPg0KICAgICA8dGJvZHk+DQogPHRyPg0KICAgICAgICAgICAgIDx0ZD5DQVNFIE5PLiAxMTkvMjAyNSA8L3RkPg0KICAgICAgICAgICAgIDx0ZD5BZ2dyZWdhdGUgUmV2ZW51ZSBSZXF1aXJlbWVudCAmIEZlZXMgYW5kIE9wZXJhdGluZyBDaGFyZ2VzwqAgZm9yIHRoZSBGWSAyMDI2LTI3KE0vcyBTTERDKTwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIDxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9TTERDX1RBUklGRl9PUkRFUl9GWV8yMDI2LTI3LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD5DQVNFIE5PLiA5Mi8yMDI0PC90ZD4NCiAgICAgICAgICAgICA8dGQ+QWdncmVnYXRlIFJldmVudWUgUmVxdWlyZW1lbnQgJiBGZWVzIGFuZCBPcGVyYXRpbmcgQ2hhcmdlc8KgIGZvciB0aGUgRlkgMjAyNS0yNihNL3MgU0xEQyk8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvU0xEQ19UQVJJRkZfT1JERVJfRllfMjAyNS0yNi5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Q0FTRSBOTy4gMTE0LzIwMjM8L3RkPg0KICAgICAgICAgICAgIDx0ZD5BZ2dyZWdhdGUgUmV2ZW51ZSBSZXF1aXJlbWVudCAmIEZlZXMgYW5kIE9wZXJhdGluZyBDaGFyZ2VzwqAgZm9yIHRoZSBGWSAyMDI0LTI1KE0vcyBTTERDKTwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIDxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9TTERDX1RBUklGRl9PUkRFUl9GWV8yMDI0LTI1LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD5DQVNFIE5PLiA3Ny8yMDIyPC90ZD4NCiAgICAgICAgICAgICA8dGQ+QW5udWFsIFJldmVudWUgUmVxdWlyZW1lbnQgYW5kIFRhcmlmZiBmb3IgdGhlIEZZIDIwMjMtMjQgKE0vcyBTTERDKS48L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvU0xEQ19UQVJJRkZfT1JERVJfRllfMjAyMy0yNC5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Q0FTRSBOTy4gMTA2LzIwMjE8L3RkPg0KICAgICAgICAgICAgIDx0ZD5Bbm51YWwgUmV2ZW51ZSBSZXF1aXJlbWVudCBhbmQgVGFyaWZmIGZvciB0aGUgRlkgMjAyMi0yMyAoTS9zIFNMREMpLjwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIDxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9TTERDX1RhcmlmZl9PcmRlcl9GWV8yMDIyLTIzLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD5DQVNFIE5PLiA3NC8yMDIwPC90ZD4NCiAgICAgICAgICAgICA8dGQ+QW5udWFsIFJldmVudWUgUmVxdWlyZW1lbnQgYW5kIFRhcmlmZiBmb3IgdGhlIEZZIDIwMjEtMjIgKE0vcyBTTERDKS48L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvU0xEQy1UYXJpZmYtT3JkZXItRlktMjAyMS0yMi5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+Q0FTRSBOTy4gNzMvMjAxOTwvdGQ+DQogICAgICAgICAgICAgPHRkPkFubnVhbCBSZXZlbnVlIFJlcXVpcmVtZW50IGFuZCBUYXJpZmYgZm9yIHRoZSBGWSAyMDIwLTIxIChNL3MgU0xEQykuPC90ZD4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgPGEgaHJlZj0iL0N1dGVTb2Z0X0NsaWVudC9DdXRlRWRpdG9yL0RpYWxvZ3MvLi4vLi4vLi4vQ3V0ZVNvZnRfQ2xpZW50L3dyaXRlcmVhZGRhdGEvdXBsb2FkL1NMREMtVGFyaWZmLU9yZGVyLUZZLTIwMjAtMjEucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+DQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIENBU0UgTk8uIDcyLzIwMTgNCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICBBbm51YWwgRmVlIGFuZCBPcGVyYXRpbmcgQ2hhcmdlcyBmb3IgU3RhdGUgTG9hZCBEZXNwYXRjaCBDZW50cmUgKFNMREMpIGZvciBGWSAyMDE5LTIwLg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIDxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9DQVNFIE5PLiA3MiBvZiAyMDE4LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICBDQVNFIE5PLiA3OC8yMDE3DQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgQW5udWFsIEZlZSBhbmQgT3BlcmF0aW5nIENoYXJnZXMgZm9yIFN0YXRlIExvYWQgRGVzcGF0Y2ggQ2VudHJlIChTTERDKSBmb3IgRlkgMjAxOC0xOS4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvU0xEQ19UYXJpZmZfT3JkZXJfRllfMjAxOC0xOS5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgQ0FTRSBOTy4gNjUvMjAxNg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIEFubnVhbCBGZWUgYW5kIE9wZXJhdGluZyBDaGFyZ2VzIGZvciBTdGF0ZSBMb2FkIERlc3BhdGNoIENlbnRyZSAoU0xEQykgZm9yIEZZIDIwMTctMTguDQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgPGEgaHJlZj0iL0N1dGVTb2Z0X0NsaWVudC9DdXRlRWRpdG9yL0RpYWxvZ3MvLi4vLi4vLi4vQ3V0ZVNvZnRfQ2xpZW50L3dyaXRlcmVhZGRhdGEvdXBsb2FkL1NMRENfVGFyaWZmX09yZGVyXzIwMTctMTgucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+DQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIENBU0UgTk8uIDU2LzIwMTUNCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICBBbm51YWwgRmVlIGFuZCBPcGVyYXRpbmcgQ2hhcmdlcyBmb3IgU3RhdGUgTG9hZCBEZXNwYXRjaCBDZW50cmUNCiAgICAgICAgICAgICAoU0xEQykgZm9yIEZZIDIwMTYtMTcNCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvU0xEQyBUYXJpZmYgT3JkZXIgMjAxNi0xNy5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgQ0FTRSBOTy4gNjYvMjAxNA0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIEFubnVhbCBGZWUgYW5kIE9wZXJhdGluZyBDaGFyZ2VzIGZvciBTdGF0ZSBMb2FkIERlc3BhdGNoIENlbnRyZSAoU0xEQykgZm9yIEZZIDIwMTUtMTYNCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvU0xEQyBUYXJpZmYgb3JkZXIgMjAxNS0xNi5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgQ0FTRSBOTy4gODIvMjAxMw0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIEFubnVhbCBGZWUgYW5kIE9wZXJhdGluZyBDaGFyZ2VzIGZvciBTdGF0ZSBMb2FkIERlc3BhdGNoIENlbnRyZSAoU0xEQykgZm9yIEZZIDIwMTQtMTUNCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvU0xEQ19PcmRlcl8yMDE0XzE1LnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICBDQVNFIE5PLjEwMy8yMDEyDQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgQW5udWFsIEZlZSBhbmQgT3BlcmF0aW5nIENoYXJnZXMgZm9yIFN0YXRlIExvYWQgRGVzcGF0Y2ggQ2VudHJlIChTTERDKSBmb3IgRlkgMjAxMy0xNA0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIDxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9GaW5hbF9TTERDX09yZGVyXzIwMTNfMTQucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+DQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIENBU0UgTk8uOTcvMjAxMQ0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIEFubnVhbCBGZWUgYW5kIE9wZXJhdGluZyBDaGFyZ2VzIGZvciBTdGF0ZSBMb2FkIERlc3BhdGNoIENlbnRyZSAoU0xEQykgZm9yIEZZIDIwMTItMTMNCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSBocmVmPSIvQ3V0ZVNvZnRfQ2xpZW50L0N1dGVFZGl0b3IvRGlhbG9ncy8uLi8uLi8uLi9DdXRlU29mdF9DbGllbnQvd3JpdGVyZWFkZGF0YS91cGxvYWQvRmluYWxfU0xEQ19PcmRlcl8yMy4zLjIwMTIucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+DQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIENBU0UgTk8uMTUwLzIwMTANCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICBBbm51YWwgRmVlIGFuZCBPcGVyYXRpbmcgQ2hhcmdlcyBmb3IgU3RhdGUgTG9hZCBEZXNwYXRjaCBDZW50cmUgKFNMREMpIGZvciBGWSAyMDExLTEyDQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgPGEgaHJlZj0iL0N1dGVTb2Z0X0NsaWVudC9DdXRlRWRpdG9yL0RpYWxvZ3MvLi4vLi4vLi4vQ3V0ZVNvZnRfQ2xpZW50L3dyaXRlcmVhZGRhdGEvdXBsb2FkL0ZpbmFsX1NMRENfT3JkZXJfMjAxMS0xMi5wZGYiIHRhcmdldD0iX2JsYW5rIj5Eb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgICAgIDx0cj4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgQ0FTRSBOTy4xNDYvMjAwOQ0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIEFubnVhbCBGZWUgYW5kIE9wZXJhdGluZyBDaGFyZ2VzIGZvciBTdGF0ZSBMb2FkIERlc3BhdGNoIENlbnRyZSAoU0xEQykuDQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgICAgICA8dGQ+DQogICAgICAgICAgICAgPGEgaHJlZj0iL0N1dGVTb2Z0X0NsaWVudC9DdXRlRWRpdG9yL0RpYWxvZ3MvLi4vLi4vLi4vQ3V0ZVNvZnRfQ2xpZW50L3dyaXRlcmVhZGRhdGEvdXBsb2FkL0ZpbmFsX1NMRENfT3JkZXJfMjAxMC0xMV8tXzIwLjAzLjEwLnBkZiIgdGFyZ2V0PSJfYmxhbmsiPkRvd25sb2FkPC9hPg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICA8L3RyPg0KICAgICAgICAgPHRyPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICBDQVNFIE5PLjY1LzIwMDgNCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICBBbm51YWwgRmVlIGFuZCBPcGVyYXRpbmcgQ2hhcmdlcyBmb3IgU3RhdGUgTG9hZCBEZXNwYXRjaCBDZW50cmUgKFNMREMpLg0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIDxhIGhyZWY9Ii9DdXRlU29mdF9DbGllbnQvQ3V0ZUVkaXRvci9EaWFsb2dzLy4uLy4uLy4uL0N1dGVTb2Z0X0NsaWVudC93cml0ZXJlYWRkYXRhL3VwbG9hZC9TTERDX0ZJTkFMX09SREVSXzIwMDktMTAucGRmIiB0YXJnZXQ9Il9ibGFuayI+RG93bmxvYWQ8L2E+DQogICAgICAgICAgICAgPC90ZD4NCiAgICAgICAgIDwvdHI+DQogICAgICAgICA8dHI+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIENBU0UgTk8uNjMvMjAwNw0KICAgICAgICAgICAgIDwvdGQ+DQogICAgICAgICAgICAgPHRkPg0KICAgICAgICAgICAgIEFubnVhbCBGZWUgYW5kIE9wZXJhdGluZyBDaGFyZ2VzIGZvciBTdGF0ZSBMb2FkDQogICAgICAgICAgICAgRGVzcGF0Y2ggQ2VudHJlIChTTERDKS4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgICAgIDx0ZD4NCiAgICAgICAgICAgICA8YSB0YXJnZXQ9Il9ibGFuayIgaHJlZj0iL0N1dGVTb2Z0X0NsaWVudC9DdXRlRWRpdG9yL0RpYWxvZ3MvLi4vLi4vLi4vQ3V0ZVNvZnRfQ2xpZW50L3dyaXRlcmVhZGRhdGEvdXBsb2FkL1NMRENfT1JERVJfMjAwOC0wOV8yNTAzMDgucGRmIj4NCiAgICAgICAgICAgICBEb3dubG9hZDwvYT4NCiAgICAgICAgICAgICA8L3RkPg0KICAgICAgICAgPC90cj4NCiAgICAgPC90Ym9keT4NCjwvdGFibGU+DQo8ZGl2IHN0eWxlPSJkaXNwbGF5Om5vbmUiPmYzZ2g1NGVoeXhwM2MxdHwyMTI8L2Rpdj4NCjxkaXYgc3R5bGU9ImRpc3BsYXk6bm9uZSI+ZjNnaDU0ZWh5OHwwMDAwQkJDQ0ZEQjh8VEJMX01FTlVQQUdFX01TVHxNUF9DT05URU5UfDM3QjYwMzQ4LTdDNDMtNEQxOS04QUQyLUY0NDZCQ0U3QjVDNTwvZGl2Pg0KPGRpdiBzdHlsZT0iZGlzcGxheTpub25lIj4yeGE2cmZ4aGk4fDAwMDBCQkNDRkRCOHxUQkxfTUVOVVBBR0VfTVNUfE1QX0NPTlRFTlR8RTc2RkQxMkEtRjExQi00RURGLUJDNjAtNzQyNDgyOEZDMkU3PC9kaXY+DQpkZLM/pQ2tY4cWe7uQIdlDtlByIgZX0dvXrt/lD8ZxcKlv" />
+
+
+<script src="/ScriptResource.axd?d=o5xRLEv3mLCigJyxllUwUOJq1BNU7kFhLTJeZAB5Y9K88KkzpwozM4y4Vu_tyiJcxyNN-NcoPMYjgGAKzZWdam7LMqcfepp5CpFV_JPO2r9mMMAM_g0m7tWcuPJyVAMUHO8XYPmE3DPUUamO5wJpWQ2&amp;t=f2cd5c5" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="5AC0BE4B" />
+
+    
+
+    <div class="topheader">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 text-left">
+                    <a href="http://orierc.org/OERCOLD/" target="_blank">Go to Old Site</a> &nbsp|&nbsp 
+                    <a href="#main_content">Skip to Main Content</a> &nbsp|&nbsp 
+					<a href="Screen_Reader_Access.aspx">Screen Reader Access</a> &nbsp|&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="decfont">A-</a>&nbsp
+                    <a href="javascript:void(0);" class="fntInc" id="resetfont">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc" id="incfont">A+</a> &nbsp|&nbsp&nbsp 
+					<a href="javascript:void(0);" class="fntInc whlTe styleswitch theme1" rel="styles1">A</a>&nbsp 
+					<a href="javascript:void(0);" class="fntInc black styleswitch theme2" rel="styles2">A</a>&nbsp;</a>
+                </div>
+                <div class="col-lg-5 text-right">
+					<div style="margin-top:2px;">
+						<a href="Login.aspx"><i class="fa fa-user"></i> Login</a> &nbsp|&nbsp 
+						<a href="#"><i class="fa fa-pencil"></i> FAQ</a> &nbsp|&nbsp 
+						<a href="Contact_Us.aspx"><i class="fa fa-phone"></i> Contact Us</a>
+					</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container header">
+        <div class="row">
+            <div class="col-md-6">
+                <a href="http://www.orierc.org/" class="logo">
+                    <img src="images/logo.png" alt="" class="img-responsive digi_logo" id="imgChange2"></a></div>
+            <div class="col-md-6">
+                <div class="row">
+                    <div class="col-xs-6 col-sm-6 col-md-7">
+                        
+                    </div>
+                    <div class="col-xs-6 col-sm-6 col-md-5">
+                        <div class="odisha_logo">
+                            <img src="images/india.png" alt="" class="img-responsive" id="imgChange3" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar navMenu">
+     <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar"><i class="fa fa-bars fa-fw"></i></span> <span class="icon-bar"></span> <span class="icon-bar"></span> </button>
+    </div>
+    <div id="navbar" class="collapse navbar-collapse">
+      <ul class="nav navbar-nav">
+        <li><a href="Default.aspx"><i class="fa fa-home fa-lg"></i></a></li>
+        <li class="dropdown"> 
+             <a href="#" class="dropdown-toggle" data-toggle="dropdown">About Us<span class="caret"></span></a>
+                <ul class="dropdown-menu">
+                   <li><a href="Organisation.aspx">Organisation</a></li>
+                   <li><a href="Commissioners.aspx">Commissioners</a></li>
+                   <li><a href="Officers_Staff.aspx">Officers & Staff</a></li>
+                   <li><a href="AnnualReport.aspx">Annual Report</a></li>
+                   <li><a href="Vacancies.aspx">Vacancies</a></li>
+                </ul>
+             
+          
+        </li>
+        <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Act/ Policies<span class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                            
+                              <li><a href="acts_state.aspx">State</a>
+                                 
+                              </li>
+							  <li><a href="Central.aspx">Central</a>
+                                 
+                              </li>
+                            
+                            
+                      </ul>
+	            </li>
+                <li><a href="GovtRules.aspx">Govt. Rules</a></li>
+          
+             
+         <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Regulations <span class="caret"></span></a>
+          	<ul class="dropdown-menu">
+                            <li><a href="CurrentRegulations.aspx">Current Regulations</a></li>
+                            <li><a href="DraftRegulations.aspx">Draft Regulations</a></li>
+                            <li><a href="RepealedRegulations.aspx">Repealed Regulations</a></li>
+                            <li><a href="DiscussionPaper.aspx">Discussion Paper</a></li>
+                      </ul>
+ 		  </li>
+          <li class="dropdown"><a>Cases<span class="caret"></span></a>
+              <ul class="dropdown-menu">
+                <li><a href="daily_cause_list.aspx">Cause List</a></li>
+		<!--<li><a href="CauseList.aspx">Cause List</a></li>-->
+                <li><a href="Case_Info.aspx">Case Details with Case No.</a></li>
+				<li><a href="Info_Without_CaseNo.aspx">Case Details without Case No.</a></li>
+                <li><a href="Final_Cases.aspx">Final Cases</a></li>
+              </ul>
+          </li>
+		   <li class="dropdown"> <a href="#" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Tariff Orders <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+                            <li><a href="Tariff_OHPC.aspx">OHPC</a></li>
+                            <li><a href="Tariff_OPGC.aspx">OPGC</a></li>
+                            <li><a href="Tariff_GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="Tariff_OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="Tariff_SLDC.aspx">SLDC</a></li>
+                            <li><a href="Distribution_Retail_Supply.aspx">Distribution & Retail Supply</a></li>
+                            
+                      </ul>
+           </li>
+           
+            <li class="dropdown"><a href="Filings.aspx" class="dropdown-toggle products" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Filings<span class="caret"></span></a>
+               <ul class="dropdown-menu">
+                            <li><a href="OHPC.aspx">OHPC</a></li>
+                            <li><a href="OPGC.aspx">OPGC</a></li>
+                            <li><a href="GRIDCO.aspx">GRIDCO</a></li>
+                            <li><a href="OPTCL.aspx">OPTCL</a></li>
+                            <li><a href="SLDC.aspx">SLDC</a></li>
+                            <li><a href="TPCODL.aspx">TPCODL</a></li>
+                            <li><a href="TPNODL.aspx">TPNODL</a></li>
+                            <li><a href="TPSODL.aspx">TPSODL</a></li>
+                            <li><a href="TPWODL.aspx">TPWODL</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF & OMBUDS<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">GRF</a>
+                                 <ul class="dropdown-menu pull-right">
+                                   <li><a  href="https://www.orierc.org/GRF" target="_blank">GRF</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>  
+                                 </ul>
+                              </li>
+							  <li class="dropdown-submenu men "><a href="#" class="dropdown-toggle" data-toggle="dropdown">OMBUDS</a>
+                                 <ul class="dropdown-menu pull-left">
+                                   <li><a  href="https://www.orierc.org/OMBUDS/ombudsmanofc.aspx" target="_blank">OMBUDS</a></li>
+                                   <li><a  href="Grievance_Redressal_Forums_and_Ombudsman.aspx">Info</a></li>   
+                                 </ul>
+                              </li>
+					  </ul>
+	            </li> 
+			
+            <li class="dropdown">
+	            	<a href="#" class="dropdown-toggle" data-toggle="dropdown">Consumers<span class="caret"></span></a>
+                         <ul class="dropdown-menu">
+							<li><a href="https://tpcentralodisha.com/" target="_blank">TPCODL</a></li>
+							<li><a href="http://www.southcoodisha.com/" target="_blank">TPSODL</a></li>
+							<li><a href="http://www.nescoodisha.com/" target="_blank">TPNODL</a></li>
+							<li><a href="http://www.wescoodisha.com/" target="_blank">TPWODL</a></li>
+							<li><a href="#">Grievance Report</a></li>
+							<li><a href="#">Calculate Load</a></li>
+							<li><a href="#">Calculate Bill</a></li>
+							
+							<li><a href="#">Complaints</a></li>
+							<li><a href="useful_info.aspx">Useful Info</a></li>
+					  </ul>
+	            </li> 
+                <li><a href="#">FAQ</a></li>
+            <li><a href="Contact_Us.aspx">Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+    </nav>
+   
+
+    <div class="container" id="main_content">
+      <div class="heading">
+           <span style="margin-left:2%;"></span>   <h2>SLDC</h2>
+<hr />
+<table class="table table-bordered">
+     <tbody>
+ <tr>
+             <td>CASE NO. 119/2025 </td>
+             <td>Aggregate Revenue Requirement & Fees and Operating Charges  for the FY 2026-27(M/s SLDC)</td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_TARIFF_ORDER_FY_2026-27.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>CASE NO. 92/2024</td>
+             <td>Aggregate Revenue Requirement & Fees and Operating Charges  for the FY 2025-26(M/s SLDC)</td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_TARIFF_ORDER_FY_2025-26.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>CASE NO. 114/2023</td>
+             <td>Aggregate Revenue Requirement & Fees and Operating Charges  for the FY 2024-25(M/s SLDC)</td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_TARIFF_ORDER_FY_2024-25.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>CASE NO. 77/2022</td>
+             <td>Annual Revenue Requirement and Tariff for the FY 2023-24 (M/s SLDC).</td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_TARIFF_ORDER_FY_2023-24.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>CASE NO. 106/2021</td>
+             <td>Annual Revenue Requirement and Tariff for the FY 2022-23 (M/s SLDC).</td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_Tariff_Order_FY_2022-23.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>CASE NO. 74/2020</td>
+             <td>Annual Revenue Requirement and Tariff for the FY 2021-22 (M/s SLDC).</td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC-Tariff-Order-FY-2021-22.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>CASE NO. 73/2019</td>
+             <td>Annual Revenue Requirement and Tariff for the FY 2020-21 (M/s SLDC).</td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC-Tariff-Order-FY-2020-21.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO. 72/2018
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2019-20.
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/CASE NO. 72 of 2018.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO. 78/2017
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2018-19.
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_Tariff_Order_FY_2018-19.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO. 65/2016
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2017-18.
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_Tariff_Order_2017-18.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO. 56/2015
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre
+             (SLDC) for FY 2016-17
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC Tariff Order 2016-17.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO. 66/2014
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2015-16
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC Tariff order 2015-16.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO. 82/2013
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2014-15
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_Order_2014_15.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO.103/2012
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2013-14
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/Final_SLDC_Order_2013_14.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO.97/2011
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2012-13
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/Final_SLDC_Order_23.3.2012.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO.150/2010
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC) for FY 2011-12
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/Final_SLDC_Order_2011-12.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO.146/2009
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC).
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/Final_SLDC_Order_2010-11_-_20.03.10.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO.65/2008
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load Despatch Centre (SLDC).
+             </td>
+             <td>
+             <a href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_FINAL_ORDER_2009-10.pdf" target="_blank">Download</a>
+             </td>
+         </tr>
+         <tr>
+             <td>
+             CASE NO.63/2007
+             </td>
+             <td>
+             Annual Fee and Operating Charges for State Load
+             Despatch Centre (SLDC).
+             </td>
+             <td>
+             <a target="_blank" href="/CuteSoft_Client/CuteEditor/Dialogs/../../../CuteSoft_Client/writereaddata/upload/SLDC_ORDER_2008-09_250308.pdf">
+             Download</a>
+             </td>
+         </tr>
+     </tbody>
+</table>
+<div style="display:none">f3gh54ehyxp3c1t|212</div>
+<div style="display:none">f3gh54ehy8|0000BBCCFDB8|TBL_MENUPAGE_MST|MP_CONTENT|37B60348-7C43-4D19-8AD2-F446BCE7B5C5</div>
+<div style="display:none">2xa6rfxhi8|0000BBCCFDB8|TBL_MENUPAGE_MST|MP_CONTENT|E76FD12A-F11B-4EDF-BC60-7424828FC2E7</div>
+
+      </div>
+    </div>
+
+    <div class="footer">
+        <div class="container">
+            <div class="text-right">
+                <a class="scrollToTop" href="#" style="display: inline;"></a>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <h3>
+                        Useful Links</h3>
+                    <hr>
+                      <div class="row">
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="Organisation.aspx">Organisation</a></li>
+                                <li><a href="acts_state.aspx">Act/ Polices</a></li>
+                                <li><a href="CurrentRegulations.aspx">Regulation</a></li>
+                                <li><a href="CauseList.aspx">Cases</a></li>
+                                <li><a href="Tariff_OHPC.aspx">Tarif Orders</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-6">
+                            <ul class="list-unstyled fot_link">
+                                <li><a href="OHPC.aspx">OHPC</a></li>
+                                <li><a href="RenewableEnergy.aspx">Renewble Energy</a></li>
+                                <li><a href="#">Grievance Report</a></li>
+                                <li><a href="">FAQ</a></li>
+                                <li><a href="Contact_Us.aspx">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-4">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3741.1075619823882!2d85.79668671492115!3d20.337174686377104!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a1908fa5f7c1fed%3A0x23a83d8310bf493b!2sOERC!5e0!3m2!1sen!2sin!4v1585323085007!5m2!1sen!2sin"
+                        width="100%" height="170" frameborder="0" style="border: 0; margin-top: 20px;"
+                        allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+                </div>
+                <div class="col-md-4">
+                    <p>
+                        <a href="#"><i class="fa fa-facebook-official socil"></i></a><a href="#"><i class="fa  fa-twitter-square socil">
+                        </i></a><a href="#"><i class="fa fa-rss-square socil"></i></a><a href="#"><i class="fa fa-google-plus-square socil">
+                        </i></a><a href="#"><i class="fa fa-linkedin-square socil"></i></a>
+                    </p>
+                    <p>
+                        No of Visitors: <strong class="powered">15895</strong></p>
+                    <p>
+                        Copyright © 2025 OERC</p>
+                    <p>
+                        Designed & Developed by : <a href="https://luminousinfoways.com/" target="_blank" class="powered">Luminous Infoways</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </form>
+</body>
+</html>

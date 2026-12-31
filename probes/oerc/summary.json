@@ -1,13 +1,290 @@
 {
- "pages_ok": 29,
- "pages_failed": 1,
- "documents": 802,
- "errors": {
-  "timeout": 1
+ "pages_ok": 40,
+ "pages_failed": 0,
+ "documents": 872,
+ "errors": {},
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://orierc.org/": {
+   "file": "76ff0e4fe5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=OERC": {
+   "file": "5980bb31c7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Commissioners.aspx": {
+   "file": "181d1b89b1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/CurrentRegulations.aspx": {
+   "file": "34ae2630a8.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/DraftRegulations.aspx": {
+   "file": "bf68a1be29.html",
+   "rows": 20,
+   "with_doc": 20,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/RepealedRegulations.aspx": {
+   "file": "23d9672972.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/DiscussionPaper.aspx": {
+   "file": "eabc455088.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Case_Info.aspx": {
+   "file": "7b17d19a8e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Info_Without_CaseNo.aspx": {
+   "file": "bfa4aaa3dc.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Final_Cases.aspx": {
+   "file": "c5cd3b09a1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_OHPC.aspx": {
+   "file": "b80c46e310.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_OPGC.aspx": {
+   "file": "eb67b66123.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_GRIDCO.aspx": {
+   "file": "34bb698ccb.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_OPTCL.aspx": {
+   "file": "5944b696ce.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_SLDC.aspx": {
+   "file": "dd9c5a71de.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://www.orierc.org/Tariff_P_FY_27_28.aspx": {
+   "file": "e2d123b4a5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/daily_cause_list.aspx": {
+   "file": "f01c989474.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/licenses.aspx": {
+   "file": "60fa8512aa.html",
+   "rows": 6,
+   "with_doc": 6,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/public_notice.aspx": {
+   "file": "73d3b05f1a.html",
+   "rows": 15,
+   "with_doc": 15,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/Tariff_P_FY_27_28.aspx": {
+   "file": "d69cfbef05.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_P_FY_26_27.aspx": {
+   "file": "72111da8f8.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_p_FY_25_26.aspx": {
+   "file": "29863085ad.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_p_FY_24_25.aspx": {
+   "file": "129929780e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_p_FY_23_24.aspx": {
+   "file": "b498634871.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_p_FY_22_23.aspx": {
+   "file": "83578b2571.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/Tariff_p_FY_21_22.aspx": {
+   "file": "03b29e4a07.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/ReadMore_LatestProceed.aspx": {
+   "file": "73d9f91996.html",
+   "rows": 7,
+   "with_doc": 0,
+   "linked": 7,
+   "missed": 0
+  },
+  "https://orierc.org/ReadMore_DraftPolicies.aspx": {
+   "file": "5149dc6611.html",
+   "rows": 27,
+   "with_doc": 27,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/ReadMore_NewsEvents.aspx": {
+   "file": "56cca13097.html",
+   "rows": 15,
+   "with_doc": 14,
+   "linked": 1,
+   "missed": 0
+  },
+  "https://orierc.org/CauseList.aspx": {
+   "file": "422788276a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/FORMERCOMMISSIONERS.aspx": {
+   "file": "4e3215af6e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://orierc.org/ProceduralRegulations.aspx": {
+   "file": "eb32279105.html",
+   "rows": 15,
+   "with_doc": 12,
+   "linked": 3,
+   "missed": 0
+  },
+  "https://orierc.org/TariffRegulations.aspx": {
+   "file": "600a45af69.html",
+   "rows": 9,
+   "with_doc": 9,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/LICENCES.aspx": {
+   "file": "ba15281914.html",
+   "rows": 7,
+   "with_doc": 6,
+   "linked": 1,
+   "missed": 0
+  },
+  "https://orierc.org/CGRF_Distribution_Licensee_Obligation.aspx": {
+   "file": "c8e2b3b559.html",
+   "rows": 4,
+   "with_doc": 4,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/RepealedProceduralRegulations.aspx": {
+   "file": "21c2700556.html",
+   "rows": 2,
+   "with_doc": 0,
+   "linked": 2,
+   "missed": 0
+  },
+  "https://orierc.org/RepealedTariffRegulations.aspx": {
+   "file": "fa9976d207.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://orierc.org/RepealedLicensing.aspx": {
+   "file": "5828ec1e67.html",
+   "rows": 4,
+   "with_doc": 1,
+   "linked": 3,
+   "missed": 0
+  },
+  "https://orierc.org/RepealedCGRFDistributionLicenseeObligation.aspx": {
+   "file": "8a7d35b708.html",
+   "rows": 2,
+   "with_doc": 1,
+   "linked": 1,
+   "missed": 0
+  },
+  "https://orierc.org/Orders/2002/C-04-2002.htm": {
+   "file": "a2af7af1ad.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  }
  },
- "seeds_failed": [
-  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=OERC (timeout)"
- ],
- "gap_pages": {},
- "seconds": 31
+ "seconds": 431
 }
