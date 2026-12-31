@@ -321,6 +321,7 @@ commissions:
         hosts: [govtpress.nagaland.gov.in]
         require: "nagaland\\s+electricity\\s+regulatory\\s+commission"
         max_depth: 1
+        pager: "/egazette-latest/page/\\d+/"
         seeds:
           - https://govtpress.nagaland.gov.in/egazette-latest/
   - {code: jercmm, name: JERC Manipur and Mizoram, hosts: [mnerc.mn.gov.in, jerc.mizoram.gov.in],          verified: false, seeds: [https://mnerc.mn.gov.in, http://www.jerc.mizoram.gov.in], ercHub: JERC-M&M}
