@@ -75,16 +75,28 @@
    },
    "errors": {},
    "failed": 0,
-   "flags": [],
-   "found_this_run": 0,
+   "flags": [
+    "listing shows 12 rows, 0 links captured"
+   ],
+   "found_this_run": 490,
    "lag_days_median": 258,
    "latest_order": "2026-11-11",
-   "listing_gaps": [],
-   "mode": null,
+   "listing_gaps": [
+    {
+     "expected": 12,
+     "found": 0,
+     "missed": 1,
+     "page": "https://apserc.nic.in/important_link.html",
+     "rows_without_link": [
+      "<tr> <td>10</td> <td><a class=\"clr\" data-target=\"#myModal2\" data-toggle=\"modal\" href=\"#\">Utilities In The State</a></td> </tr>"
+     ]
+    }
+   ],
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 72,
    "processed": 0,
    "quality": {
     "with_date": 89,
@@ -97,35 +109,36 @@
   },
   "aptel": {
    "archive": {
-    "done": 31511,
-    "duplicate": 558,
-    "failed": 1472,
+    "done": 32651,
+    "duplicate": 559,
+    "failed": 1473,
     "not_a_document": 1,
-    "pending": 8050
+    "pending": 6908
    },
    "errors": {
-    "fetch:http_404": 225
+    "fetch:http_404": 1
    },
-   "failed": 225,
+   "failed": 1,
    "flags": [
-    "seeds unverified"
+    "seeds unverified",
+    "TLS fallback used 1216\u00d7"
    ],
-   "found_this_run": 0,
+   "found_this_run": 40127,
    "lag_days_median": 162,
    "latest_order": "2026-12-23",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 992,
+   "pages_failed": 5,
+   "pages_ok": 75,
+   "processed": 1140,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 8050,
+   "queue": 6908,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -195,31 +208,35 @@
   "cserc": {
    "archive": {
     "done": 1699,
-    "duplicate": 3739,
-    "failed": 133,
-    "not_a_document": 86
+    "duplicate": 3928,
+    "failed": 138,
+    "not_a_document": 86,
+    "pending": 166
    },
-   "errors": {},
-   "failed": 0,
+   "errors": {
+    "fetch:request_error": 2,
+    "fetch:too_large": 3
+   },
+   "failed": 5,
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1415,
    "lag_days_median": 195,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
+   "mode": "shallow",
+   "new": 360,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 9,
+   "pages_ok": 72,
    "processed": 0,
    "quality": {
     "with_date": 96,
     "with_petition": 70,
     "with_text": 99
    },
-   "queue": 0,
+   "queue": 168,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -276,16 +293,18 @@
    },
    "errors": {},
    "failed": 0,
-   "flags": [],
-   "found_this_run": 0,
+   "flags": [
+    "TLS fallback used 80\u00d7"
+   ],
+   "found_this_run": 1047,
    "lag_days_median": 148,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 80,
    "processed": 0,
    "quality": {
     "with_date": 93,
@@ -556,15 +575,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 3597,
    "lag_days_median": 148,
    "latest_order": "2026-12-14",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 16,
+   "pages_ok": 64,
    "processed": 0,
    "quality": {
     "with_date": 100,
@@ -713,15 +732,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 2846,
    "lag_days_median": 163,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 80,
    "processed": 0,
    "quality": {
     "with_date": 94,
@@ -815,7 +834,7 @@
   },
   "oerc": {
    "archive": {
-    "done": 1131,
+    "done": 1191,
     "duplicate": 342,
     "failed": 43,
     "not_a_document": 2,
@@ -826,19 +845,19 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1310,
    "lag_days_median": 229,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
-   "ocr": 0,
+   "mode": "shallow",
+   "new": 60,
+   "ocr": 3,
    "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 0,
+   "pages_ok": 127,
+   "processed": 60,
    "quality": {
     "with_date": 94,
-    "with_petition": 59,
+    "with_petition": 61,
     "with_text": 98
    },
    "queue": 0,

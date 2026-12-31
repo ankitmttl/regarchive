@@ -1,12 +1,12 @@
 {
- "run": "2026-12-31 18:26 UTC",
+ "run": "2026-12-31 19:16 UTC",
  "commissions": {
   "uperc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 8,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 153,
    "new": 0,
    "processed": 0,
    "ocr": 0,

@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 18:26 UTC",
+ "run": "2026-12-31 19:16 UTC",
  "commissions": {
   "kserc": {
    "mode": "shallow",
@@ -34,12 +34,12 @@
     "https://erckerala.org/scheduleofhearing (timeout)",
     "https://erckerala.org/internship (timeout)",
     "https://erckerala.org/faqpage (timeout)",
-    "https://erckerala.org/other_documents (timeout)",
+    "https://erckerala.org/other_documents (connect)",
     "https://erckerala.org/quotations (timeout)",
     "https://erckerala.org/orderpage (timeout)"
    ],
    "flags": [
-    "site unreachable (timeout\u00d718) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "site unreachable (timeout\u00d717, connect\u00d71) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
     "18 seed(s) failed",
     "seeds unverified"
    ],
@@ -52,11 +52,11 @@
    "listing_gaps": []
   },
   "jercut": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 77,
+   "pages_failed": 3,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 1609,
    "new": 0,
    "processed": 0,
    "ocr": 0,

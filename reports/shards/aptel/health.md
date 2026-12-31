@@ -1,5 +1,5 @@
-# Scraper health – 2026-12-31 18:26 UTC
+# Scraper health – 2026-12-31 19:16 UTC
 
 | Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | Parsed % date/petition/text | Lag days | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| aptel | – | 0/0 | 0 | 992 (0 OCR) | 31511 | 8050 | 2026-12-23 | 100/96/100 | 162 | seeds unverified |
+| aptel | shallow | 75/5 | 0 | 1140 (0 OCR) | 32651 | 6908 | 2026-12-23 | 100/96/100 | 162 | seeds unverified; TLS fallback used 1216× |

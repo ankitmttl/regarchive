@@ -1,4 +1,6 @@
 {
  "checked": "2026-12-31",
- "kind": "none"
+ "error": "robots.txt unreachable (timeout)",
+ "kind": "none",
+ "undefined_since": "2026-12-31"
 }

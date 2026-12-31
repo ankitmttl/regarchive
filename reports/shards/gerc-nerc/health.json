@@ -1,12 +1,12 @@
 {
- "run": "2026-12-31 18:26 UTC",
+ "run": "2026-12-31 19:16 UTC",
  "commissions": {
   "gerc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 1047,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -21,7 +21,9 @@
    "queue": 0,
    "latest_order": "2026-12-31",
    "seeds_failed": [],
-   "flags": [],
+   "flags": [
+    "TLS fallback used 80\u00d7"
+   ],
    "quality": {
     "with_date": 93,
     "with_petition": 48,
@@ -32,22 +34,23 @@
   },
   "nerc": {
    "mode": "shallow",
-   "pages_ok": 23,
+   "pages_ok": 65,
    "pages_failed": 14,
    "rendered": 0,
-   "found_this_run": 28,
-   "new": 28,
-   "processed": 1,
-   "ocr": 1,
+   "found_this_run": 65,
+   "new": 37,
+   "processed": 0,
+   "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
     "done": 45,
     "failed": 89,
     "duplicate": 1,
-    "not_a_document": 27
+    "not_a_document": 48,
+    "pending": 16
    },
-   "queue": 0,
+   "queue": 16,
    "latest_order": "2026-09-18",
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",

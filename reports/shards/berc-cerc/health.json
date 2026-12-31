@@ -1,12 +1,12 @@
 {
- "run": "2026-12-31 18:26 UTC",
+ "run": "2026-12-31 19:17 UTC",
  "commissions": {
   "cerc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 56,
+   "pages_failed": 24,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 24783,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -32,11 +32,11 @@
    "listing_gaps": []
   },
   "berc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 189,
    "new": 0,
    "processed": 0,
    "ocr": 0,
