@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 06:52 UTC",
+ "run": "2026-12-31 07:56 UTC",
  "commissions": {
   "gerc": {
    "mode": null,
@@ -21,9 +21,7 @@
    "queue": 0,
    "latest_order": "2026-12-30",
    "seeds_failed": [],
-   "flags": [
-    "TLS fallback used 39\u00d7"
-   ],
+   "flags": [],
    "quality": {
     "with_date": 93,
     "with_petition": 47,

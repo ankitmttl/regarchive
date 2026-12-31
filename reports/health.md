@@ -8,36 +8,36 @@
 | apserc | shallow | 72/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/10/97 | 258 | listing shows 12 rows, 0 links captured |
 | apserc | shallow | 72/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/10/97 | 258 | listing shows 12 rows, 0 links captured |
 | apserc | shallow | 72/0 | 0 | 95 (24 OCR) | 457 | 0 | 2026-11-11 | 89/10/97 | 258 | listing shows 11 rows, 0 links captured; listing shows 12 rows, 0 links captured |
-| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/10/97 | 258 | ok |
+| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/40/97 | 258 | ok |
 | aptel | deep | 191/6 | 14 | 408 (46 OCR) | 936 | 28520 | 2026-12-21 | 96/59/99 | 163 | seeds unverified; listing shows 15 rows, 14 links captured; listing shows 12 rows, 0 links captured; listing shows 15 rows, 14 links captured; listing shows 15 rows, 14 links captured; TLS fallback used 893× |
-| aptel | – | 0/0 | 0 | 1244 (0 OCR) | 16120 | 24003 | 2026-12-23 | 100/96/100 | 162 | seeds unverified |
+| aptel | – | 0/0 | 0 | 1219 (0 OCR) | 17339 | 22754 | 2026-12-23 | 100/96/100 | 162 | seeds unverified |
 | berc | deep | 399/1 | 380 | 87 (6 OCR) | 24 | 370 | 2026-12-09 | 88/50/100 | 55 | 1 seed(s) failed; seeds unverified |
 | berc | shallow | 79/1 | 0 | 365 (49 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | 1 seed(s) failed; seeds unverified |
 | berc | shallow | 80/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
 | berc | shallow | 80/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
 | berc | shallow | 80/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
 | berc | shallow | 80/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
-| berc | shallow | 80/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
-| cerc | – | 0/0 | 0 | 1109 (5 OCR) | 20984 | 8382 | 2026-12-30 | 99/89/100 | 184 | ok |
+| berc | – | 0/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
+| cerc | – | 0/0 | 0 | 651 (18 OCR) | 21635 | 7729 | 2026-12-30 | 99/89/100 | 185 | ok |
 | cserc | shallow | 70/10 | 388 | 7 (3 OCR) | 1607 | 3 | 2026-12-31 | 96/69/99 | 195 | seeds unverified |
-| cserc | – | 0/0 | 0 | 0 (0 OCR) | 1611 | 149 | 2026-12-31 | 96/69/99 | 192 | seeds unverified |
+| cserc | – | 0/0 | 0 | 0 (0 OCR) | 1611 | 54 | 2026-12-31 | 96/69/99 | 192 | seeds unverified |
 | derc | shallow | 80/0 | 0 | 0 (0 OCR) | 3294 | 0 | 2026-12-24 | 94/56/99 | 160 | ok |
 | derc | shallow | 80/0 | 0 | 0 (0 OCR) | 3294 | 0 | 2026-12-24 | 94/56/99 | 160 | ok |
 | derc | shallow | 80/0 | 0 | 0 (0 OCR) | 3294 | 0 | 2026-12-24 | 94/56/99 | 160 | ok |
-| derc | shallow | 80/0 | 0 | 0 (0 OCR) | 3299 | 0 | 2026-12-30 | 94/56/99 | 156 | ok |
 | derc | shallow | 80/0 | 0 | 592 (156 OCR) | 3294 | 1 | 2026-12-24 | 94/56/99 | 160 | listing shows 10 rows, 9 links captured |
+| derc | – | 0/0 | 0 | 0 (0 OCR) | 3299 | 0 | 2026-12-30 | 94/56/99 | 156 | ok |
 | gerc | deep | 220/0 | 1132 | 644 (10 OCR) | 724 | 660 | 2026-12-29 | 100/52/98 | 141 | listing shows 15 rows, 0 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 8 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 9 links captured; listing shows 18 rows, 0 links captured; listing shows 13 rows, 0 links captured; listing shows 10 rows, 9 links captured; listing shows 10 rows, 9 links captured; listing shows 10 rows, 8 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 9 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 8 links captured; listing shows 10 rows, 0 links captured; listing shows 10 rows, 0 links captured; TLS fallback used 1027× |
 | gerc | shallow | 80/0 | 0 | 0 (0 OCR) | 1365 | 0 | 2026-12-29 | 93/47/99 | 157 | listing shows 15 rows, 0 links captured; listing shows 10 rows, 9 links captured; TLS fallback used 612× |
 | gerc | shallow | 80/0 | 0 | 0 (0 OCR) | 1368 | 0 | 2026-12-29 | 93/47/99 | 157 | TLS fallback used 302× |
 | gerc | shallow | 80/0 | 0 | 641 (81 OCR) | 1365 | 23 | 2026-12-29 | 93/47/99 | 157 | listing shows 15 rows, 0 links captured; listing shows 10 rows, 9 links captured; TLS fallback used 1272× |
 | gerc | shallow | 80/0 | 1 | 1 (0 OCR) | 1366 | 0 | 2026-12-29 | 93/47/99 | 157 | TLS fallback used 481× |
 | gerc | shallow | 80/0 | 2 | 2 (0 OCR) | 1368 | 0 | 2026-12-29 | 93/47/99 | 157 | TLS fallback used 439× |
-| gerc | – | 0/0 | 0 | 0 (0 OCR) | 1370 | 0 | 2026-12-30 | 93/47/99 | 151 | TLS fallback used 39× |
+| gerc | – | 0/0 | 0 | 0 (0 OCR) | 1370 | 0 | 2026-12-30 | 93/47/99 | 151 | ok |
 | herc | shallow | 1/4 | 0 | 14 (0 OCR) | 38 | 7 | 2023-01-30 | 100/16/100 | – | site unreachable (timeout×2, host_unreachable×2) – possible geo-block: set the INDIA_PROXY secret; 4 seed(s) failed; seeds unverified |
 | hperc | shallow | 52/1 | 0 | 0 (0 OCR) | 4393 | 0 | 2026-12-23 | 99/79/100 | 167 | seeds unverified |
 | hperc | shallow | 52/1 | 0 | 0 (0 OCR) | 4394 | 0 | 2026-12-29 | 99/79/100 | 167 | seeds unverified |
 | hperc | shallow | 52/1 | 0 | 763 (16 OCR) | 4393 | 0 | 2026-12-23 | 99/79/100 | 167 | seeds unverified; listing shows 1218 rows, 902 links captured; listing shows 13 rows, 0 links captured; listing shows 13 rows, 0 links captured; listing shows 27 rows, 0 links captured |
-| hperc | – | 0/0 | 0 | 0 (0 OCR) | 4394 | 0 | 2026-12-29 | 99/79/100 | 167 | seeds unverified |
+| hperc | – | 0/0 | 0 | 0 (0 OCR) | 4394 | 0 | 2026-12-29 | 99/80/100 | 167 | seeds unverified |
 | jercjk | deep | 1/2 | 0 | 0 (0 OCR) | 0 | 0 | – | – | – | site unreachable (connect×2) – possible geo-block: mark `proxy: true` in commissions.yaml; 2 seed(s) failed; seeds unverified |
 | jercjk | shallow | 0/3 | 0 | 0 (0 OCR) | 0 | 0 | – | – | – | site unreachable (connect×2, timeout×1) – possible geo-block: mark `proxy: true` in commissions.yaml; 3 seed(s) failed; seeds unverified |
 | jercjk | shallow | 24/1 | 63 | 5 (2 OCR) | 16 | 119 | 2026-08-17 | 100/44/100 | 343 | seeds unverified |
@@ -62,11 +62,11 @@
 | jserc | – | 0/0 | 0 | 0 (0 OCR) | 2478 | 0 | 2026-12-14 | 100/78/99 | 148 | seeds unverified |
 | kerc | deep | 180/1 | 1 | 3 (2 OCR) | 141 | 2920 | 2026-12-01 | 100/23/99 | 213 | seeds unverified; TLS fallback used 5× |
 | kserc | deep | 43/0 | 0 | 1610 (111 OCR) | 1190 | 574 | 2026-12-16 | 98/64/100 | 179 | seeds unverified; listing shows 21 rows, 4 links captured; listing shows 27 rows, 0 links captured |
+| kserc | shallow | 1/17 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | all pages failed (render_failed×17); 17 seed(s) failed; seeds unverified |
 | kserc | shallow | 43/0 | 0 | 0 (0 OCR) | 1764 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified; listing shows 27 rows, 0 links captured |
 | kserc | shallow | 43/0 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified |
 | kserc | shallow | 43/0 | 0 | 574 (39 OCR) | 1764 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified; listing shows 21 rows, 4 links captured; listing shows 27 rows, 0 links captured |
 | kserc | shallow | 43/0 | 1 | 1 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified |
-| kserc | skipped_down | 1/0 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/62/100 | 191 | 2 seed(s) failed; seeds unverified |
 | merc | deep | 1/1 | 0 | 0 (0 OCR) | 0 | 0 | – | – | – | all pages failed (robots×1); 1 seed(s) failed; blocked by robots.txt (User-agent: * / Disallow: /) – needs the site's permission, not a code fix; seeds unverified |
 | merc | shallow | 1/1 | 0 | 0 (0 OCR) | 0 | 0 | – | – | – | all pages failed (robots×1); 1 seed(s) failed; blocked by robots.txt (User-agent: * / Disallow: /) – needs the site's permission, not a code fix; seeds unverified |
 | merc | shallow | 10/2 | 0 | 0 (0 OCR) | 116 | 0 | 2026-12-21 | 100/66/100 | 7 | all pages failed (robots×1, http_404×1); 2 seed(s) failed; blocked by robots.txt (User-agent: * / Disallow: /) – needs the site's permission, not a code fix; seeds unverified |

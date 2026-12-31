@@ -109,15 +109,16 @@
   },
   "aptel": {
    "archive": {
-    "done": 16120,
-    "duplicate": 422,
-    "failed": 1047,
-    "pending": 24003
+    "done": 17339,
+    "duplicate": 435,
+    "failed": 1066,
+    "pending": 22752
    },
    "errors": {
-    "fetch:http_404": 1
+    "fetch:http_403": 2,
+    "fetch:http_404": 17
    },
-   "failed": 1,
+   "failed": 19,
    "flags": [
     "seeds unverified"
    ],
@@ -130,13 +131,13 @@
    "ocr": 0,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1244,
+   "processed": 1219,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 24003,
+   "queue": 22754,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -173,51 +174,49 @@
   },
   "cerc": {
    "archive": {
-    "done": 20984,
-    "duplicate": 38,
-    "failed": 193,
-    "pending": 8237,
+    "done": 21635,
+    "duplicate": 39,
+    "failed": 194,
+    "pending": 7584,
     "skipped_old": 219
    },
    "errors": {
-    "fetch:http_404": 4,
-    "fetch:too_large": 1
+    "fetch:http_404": 1
    },
-   "failed": 5,
+   "failed": 1,
    "flags": [],
    "found_this_run": 0,
-   "lag_days_median": 184,
+   "lag_days_median": 185,
    "latest_order": "2026-12-30",
    "listing_gaps": [],
    "mode": null,
    "new": 0,
-   "ocr": 5,
+   "ocr": 18,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1109,
+   "processed": 651,
    "quality": {
     "with_date": 99,
     "with_petition": 89,
     "with_text": 100
    },
-   "queue": 8382,
+   "queue": 7729,
    "rendered": 0,
    "seeds_failed": []
   },
   "cserc": {
    "archive": {
     "done": 1611,
-    "duplicate": 3226,
-    "failed": 128,
+    "duplicate": 3314,
+    "failed": 133,
     "not_a_document": 86,
-    "pending": 131
+    "pending": 38
    },
    "errors": {
-    "fetch:connect": 1,
-    "fetch:request_error": 7,
-    "fetch:too_large": 2
+    "fetch:request_error": 13,
+    "fetch:too_large": 7
    },
-   "failed": 10,
+   "failed": 20,
    "flags": [
     "seeds unverified"
    ],
@@ -236,7 +235,7 @@
     "with_petition": 69,
     "with_text": 99
    },
-   "queue": 149,
+   "queue": 54,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -293,9 +292,7 @@
    },
    "errors": {},
    "failed": 0,
-   "flags": [
-    "TLS fallback used 39\u00d7"
-   ],
+   "flags": [],
    "found_this_run": 0,
    "lag_days_median": 151,
    "latest_order": "2026-12-30",

@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 06:52 UTC",
+ "run": "2026-12-31 08:01 UTC",
  "commissions": {
   "cserc": {
    "mode": null,
@@ -10,20 +10,19 @@
    "new": 0,
    "processed": 0,
    "ocr": 0,
-   "failed": 10,
+   "failed": 20,
    "errors": {
-    "fetch:connect": 1,
-    "fetch:request_error": 7,
-    "fetch:too_large": 2
+    "fetch:request_error": 13,
+    "fetch:too_large": 7
    },
    "archive": {
     "done": 1611,
-    "duplicate": 3226,
-    "failed": 128,
-    "pending": 131,
+    "duplicate": 3314,
+    "failed": 133,
+    "pending": 38,
     "not_a_document": 86
    },
-   "queue": 149,
+   "queue": 54,
    "latest_order": "2026-12-31",
    "seeds_failed": [],
    "flags": [

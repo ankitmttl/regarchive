@@ -1,10 +1,10 @@
 {
- "run": "2026-12-31 06:52 UTC",
+ "run": "2026-12-31 07:56 UTC",
  "commissions": {
   "kserc": {
-   "mode": "skipped_down",
+   "mode": "shallow",
    "pages_ok": 1,
-   "pages_failed": 0,
+   "pages_failed": 17,
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
@@ -19,16 +19,32 @@
    "queue": 0,
    "latest_order": "2026-12-28",
    "seeds_failed": [
-    "https://www.erckerala.org (site_down)",
-    "https://www.erckerala.org/orderpage (site_down)"
+    "https://www.erckerala.org (render_failed)",
+    "https://www.erckerala.org/orderpage (render_failed)",
+    "https://erckerala.org/ (render_failed)",
+    "https://erckerala.org/archives (render_failed)",
+    "https://erckerala.org/regulationspage (render_failed)",
+    "https://erckerala.org/stateadvisory (render_failed)",
+    "https://erckerala.org/state_coordination (render_failed)",
+    "https://erckerala.org/acts (render_failed)",
+    "https://erckerala.org/petitionpage (render_failed)",
+    "https://erckerala.org/pressrelease (render_failed)",
+    "https://erckerala.org/policies (render_failed)",
+    "https://erckerala.org/reports (render_failed)",
+    "https://erckerala.org/scheduleofhearing (render_failed)",
+    "https://erckerala.org/internship (render_failed)",
+    "https://erckerala.org/faqpage (render_failed)",
+    "https://erckerala.org/other_documents (render_failed)",
+    "https://erckerala.org/quotations (render_failed)"
    ],
    "flags": [
-    "2 seed(s) failed",
+    "all pages failed (render_failed\u00d717)",
+    "17 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
     "with_date": 98,
-    "with_petition": 62,
+    "with_petition": 66,
     "with_text": 100
    },
    "lag_days_median": 191,

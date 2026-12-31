@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 06:58 UTC",
+ "run": "2026-12-31 07:57 UTC",
  "commissions": {
   "mperc": {
    "mode": null,
@@ -55,7 +55,7 @@
    "flags": [],
    "quality": {
     "with_date": 89,
-    "with_petition": 10,
+    "with_petition": 40,
     "with_text": 97
    },
    "lag_days_median": 258,
