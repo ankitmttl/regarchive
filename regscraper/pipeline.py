@@ -354,7 +354,8 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
     try:
         resp = f.get(rec["url"], tls_fallback=tls_fallback)
     except FetchError as e:
-        if e.kind in ("proxy_budget", "host_unreachable"):  # not the document's fault: try again next slice
+        # not the document's fault: try again next slice (out_of_time: the slice ended mid-download)
+        if e.kind in ("proxy_budget", "host_unreachable", "out_of_time"):
             rec["attempts"] -= 1
             return f"fetch:{e.kind}"
         rec.update(status=FAILED, error=e.kind, retryable=e.kind not in ("http_404", "http_410", "robots", "too_large"))
@@ -597,6 +598,8 @@ def backfill_copies(arc: Archive, f: Fetcher, store, deadline: float, codes: set
     owed = [r for r in arc.records.values() if r.get("status") == DONE and r.get("copy_pending")
             and (codes is None or r["commission"] in codes)]
     owed.sort(key=lambda r: (r.get("order_date") or "", r.get("discovered", "")), reverse=True)
+    # a file that failed to download before goes behind the rest, so one slow file can't eat every slice
+    owed.sort(key=lambda r: r.get("copy_fails", 0))
     stored: list[str] = []
     for rec in owed:
         if time.monotonic() > deadline or budget - store.spent < 64 * 1024:
@@ -607,6 +610,10 @@ def backfill_copies(arc: Archive, f: Fetcher, store, deadline: float, codes: set
             resp = f.get(rec["url"])
         except FetchError as e:
             log.info("copy backfill: %s: %s", rec["url"], e.kind)
+            if e.kind == "out_of_time":
+                break
+            rec["copy_fails"] = rec.get("copy_fails", 0) + 1
+            arc.upsert(rec)
             continue
         if hashlib.sha256(resp.body).hexdigest() != rec.get("sha256"):
             rec.update(status=PENDING, attempts=0, note="file changed since its text was archived")
@@ -620,6 +627,7 @@ def backfill_copies(arc: Archive, f: Fetcher, store, deadline: float, codes: set
         if url:
             rec["pdf_url"] = url
             rec.pop("copy_pending", None)
+            rec.pop("copy_fails", None)
             arc.upsert(rec)
             stored.append(rec["id"])
     if stored:
@@ -901,10 +909,12 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
     # leave time after processing for the last uploads and the commit (home upload links are slow)
     proc_end = end - max(120, opt.max_minutes * 60 * 0.15)
     ex.DEADLINE = proc_end
+    f.stop_at = proc_end + 60  # a download still running a minute after processing ends is cut off
     try:
         process_all(commissions, arc, f, store, opt, stats, proc_end)
     finally:
         ex.DEADLINE = None
+        f.stop_at = None
     md, data = health(commissions, arc, f, stats)
     rd = Path(report_dir)
     rd.mkdir(parents=True, exist_ok=True)

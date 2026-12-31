@@ -65,6 +65,12 @@ class Fetcher:
         self.proxy_used = 0
         self.timeout = timeout
         self.max_bytes = max_bytes
+        # `timeout` is per read, so a server trickling bytes never times out: on 31-Dec one DERC file held the
+        # berc,derc shard ~20 min past its slice budget until the job was cancelled (slice 52918792719, 60-min
+        # timeout) and its work since the last save was lost. A whole transfer now gets at most `max_seconds`,
+        # and none runs past `stop_at` (time.monotonic(); set by the pipeline to the slice's processing end).
+        self.max_seconds: float = 600
+        self.stop_at: float | None = None
         self.obey_robots = obey_robots
         self.ua = UA.format(contact=contact)
         self._local = threading.local()
@@ -214,6 +220,10 @@ class Fetcher:
             if tls_fallback and host in self._bad_tls:
                 tries = (False,)
             for verify in tries:
+                start = time.monotonic()
+                if self.stop_at is not None and start > self.stop_at:
+                    raise FetchError("out_of_time", "the slice's time is up")
+                cap = start + self.max_seconds
                 try:
                     with self._session().get(url, timeout=self.timeout, stream=True, verify=verify,
                                              allow_redirects=True, proxies=self.proxies_for(url)) as r:
@@ -222,6 +232,13 @@ class Fetcher:
                             raise FetchError("too_large", f"{size} bytes")
                         chunks, got = [], 0
                         for chunk in r.iter_content(65536):
+                            now = time.monotonic()
+                            if self.stop_at is not None and now > self.stop_at:
+                                self._note(host, "out_of_time")
+                                raise FetchError("out_of_time", f"stopped at the slice's end after {got} bytes")
+                            if now > cap:
+                                self._note(host, "slow")
+                                raise FetchError("slow", f"{got} bytes in {round(now - start)} s")
                             got += len(chunk)
                             self._charge_proxy(url, len(chunk))
                             if got > limit:
