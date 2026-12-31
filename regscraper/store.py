@@ -4,6 +4,7 @@ from __future__ import annotations
 import gzip
 import hashlib
 import json
+import re
 import sqlite3
 import threading
 from pathlib import Path
@@ -17,11 +18,28 @@ def doc_id(url: str) -> str:
     return hashlib.sha1(url.encode()).hexdigest()[:16]
 
 
+# A download route that names the file and then appends listing positions, e.g. CSERC's
+# news_list_download/./upload_news/31-08-2026_1788162794.pdf/1/443/13/24 (file no., news id, row, page): the
+# positions shift whenever a news item is added, so each slice found every file again under a new url.
+_DOC_TAIL = re.compile(r"(\.(?:pdf|docx?|xlsx?|zip|rar))(?:/\d+)+/?$", re.I)
+
+
+def _alias_rank(rec: dict, records: dict) -> int:
+    """DONE 0; a duplicate whose file is archived (duplicate_of is DONE) 1; anything else 2."""
+    st = rec.get("status")
+    if st == DONE:
+        return 0
+    if st == DUPLICATE and records.get(rec.get("duplicate_of") or "", {}).get("status") == DONE:
+        return 1
+    return 2
+
+
 def alias_key(url: str) -> tuple[str, str, str]:
     """The same file under www./bare host and http/https (30-Dec: TNERC links every file from both
-    tnerc.tn.gov.in and www.tnerc.tn.gov.in, so half its 2,123-file queue was the other half again)."""
+    tnerc.tn.gov.in and www.tnerc.tn.gov.in, so half its 2,123-file queue was the other half again), and under
+    a download route whose trailing listing positions change (1-Jan: CSERC, ~360 re-found files a slice)."""
     s = urlsplit(url)
-    return s.netloc.lower().removeprefix("www."), s.path, s.query
+    return s.netloc.lower().removeprefix("www."), _DOC_TAIL.sub(r"\1", s.path), s.query
 
 
 class Archive:
@@ -42,24 +60,27 @@ class Archive:
         self.by_sha = {r["sha256"]: r["id"] for r in self.records.values()
                        if r.get("sha256") and r.get("status") == DONE}
         self.by_alias: dict[tuple, str] = {}
-        for r in sorted(self.records.values(), key=lambda r: r.get("status") != DONE):
-            if r.get("status") != DUPLICATE:
-                self.by_alias.setdefault(alias_key(r["url"]), r["id"])
+        # an archived record answers for its variants first, then a duplicate (its file is held under another
+        # url), then any other: a variant of a held file isn't queued and fetched again (1-Jan: CSERC)
+        for r in sorted(self.records.values(), key=lambda r: _alias_rank(r, self.records)):
+            self.by_alias.setdefault(alias_key(r["url"]), r["id"])
 
     # -- records -----------------------------------------------------------
     def get(self, url: str) -> dict | None:
         return self.records.get(doc_id(url))
 
     def get_alias(self, url: str) -> dict | None:
-        """Another record of the same file under a www./http(s) variant of this url."""
+        """Another record of the same file under a www./http(s) or listing-position variant of this url."""
         rid = self.by_alias.get(alias_key(url))
         return self.records.get(rid) if rid and rid != doc_id(url) else None
 
     def upsert(self, rec: dict) -> None:
         with self._lock:
             self.records[rec["id"]] = rec
-            if rec.get("status") != DUPLICATE:
-                self.by_alias.setdefault(alias_key(rec["url"]), rec["id"])
+            key = alias_key(rec["url"])
+            cur = self.records.get(self.by_alias.get(key, ""))
+            if cur is None or _alias_rank(rec, self.records) < _alias_rank(cur, self.records):
+                self.by_alias[key] = rec["id"]
             if rec.get("status") == DONE and rec.get("sha256"):
                 self.by_sha.setdefault(rec["sha256"], rec["id"])
 

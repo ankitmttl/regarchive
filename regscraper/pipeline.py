@@ -703,23 +703,30 @@ def requeue_robots_lifted(arc: Archive, f: Fetcher) -> int:
 
 def dedupe_alias_pending(arc: Archive) -> int:
     """Queued files that are another record's file under a www./http(s) variant become duplicates (30-Dec:
-    TNERC's queue held each file twice, via tnerc.tn.gov.in and www.tnerc.tn.gov.in). An archived copy wins;
-    otherwise the https, then www., then earliest-found variant stays queued. Returns how many were dropped."""
-    from .store import alias_key
+    TNERC's queue held each file twice, via tnerc.tn.gov.in and www.tnerc.tn.gov.in; 1-Jan: CSERC's download
+    route with shifting listing positions). An archived copy wins, then a duplicate of one; otherwise the https, then www., then earliest-found variant stays queued. Returns how many were dropped."""
+    from .store import _alias_rank, alias_key
     groups = defaultdict(list)
     for r in arc.records.values():
-        if r.get("status") in (DONE, PENDING):
+        if r.get("status") in (DONE, PENDING, DUPLICATE):
             groups[(r.get("commission"), alias_key(r["url"]))].append(r)
     n = 0
     for recs in groups.values():
         if len(recs) < 2 or not any(r["status"] == PENDING for r in recs):
             continue
-        recs.sort(key=lambda r: (r["status"] != DONE, not r["url"].startswith("https://"),
+        # a duplicate's file is held too (under its duplicate_of), so it beats a queued variant (1-Jan: CSERC)
+        recs = [r for r in recs if r["status"] != DUPLICATE or _alias_rank(r, arc.records) == 1]
+        if len(recs) < 2:
+            continue
+        recs.sort(key=lambda r: (_alias_rank(r, arc.records), not r["url"].startswith("https://"),
                                  "://www." not in r["url"], r.get("discovered") or ""))
         keep = recs[0]
+        held = {0: keep["id"], 1: keep.get("duplicate_of")}.get(_alias_rank(keep, arc.records))
         for r in recs[1:]:
             if r["status"] == PENDING:
                 r.update(status=DUPLICATE, note=f"same file as {keep['url']}")
+                if held:
+                    r["duplicate_of"] = held
                 arc.upsert(r)
                 n += 1
     if n:
