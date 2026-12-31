@@ -1,25 +1,27 @@
 {
- "run": "2026-12-31 20:46 UTC",
+ "run": "2026-12-31 21:33 UTC",
  "commissions": {
   "nerc": {
    "mode": "shallow",
-   "pages_ok": 65,
-   "pages_failed": 14,
+   "pages_ok": 61,
+   "pages_failed": 15,
    "rendered": 0,
    "found_this_run": 65,
    "new": 0,
    "processed": 0,
    "ocr": 0,
-   "failed": 0,
-   "errors": {},
-   "archive": {
-    "pending": 49,
-    "done": 44,
-    "failed": 89,
-    "duplicate": 1,
-    "not_a_document": 16
+   "failed": 1,
+   "errors": {
+    "fetch:connect": 1
    },
-   "queue": 49,
+   "archive": {
+    "failed": 90,
+    "done": 44,
+    "duplicate": 1,
+    "not_a_document": 21,
+    "pending": 43
+   },
+   "queue": 44,
    "latest_order": "2026-09-17",
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",
@@ -37,7 +39,7 @@
     "https://www.nerc.org.in/rules/cgrf-ombudsman.html (robots)"
    ],
    "flags": [
-    "all pages failed (robots\u00d713, http_404\u00d71)",
+    "site unreachable (robots\u00d713, connect\u00d71, http_404\u00d71) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
     "13 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
