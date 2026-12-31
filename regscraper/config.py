@@ -98,7 +98,8 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
                            recent=y == this_year - 1,
                            form={yf["field"]: str(y)} | {k: str(v) for k, v in (yf.get("submit") or {}).items()})
                       for yf in c.get("year_forms", [])
-                      for y in range(this_year - 1, max(since, int(yf.get("since", since))) - 1, -1)]
+                      for y in range(min(this_year - 1, int(yf.get("until", this_year - 1))),
+                                     max(since, int(yf.get("since", since))) - 1, -1)]
         form_seeds += [s for df in c.get("date_forms", []) for s in _date_seeds(df, hosts, today or dt.date.today())]
         skip = [re.compile(p) for p in d.get("skip", []) + c.get("skip", [])]
         out.append(Commission(

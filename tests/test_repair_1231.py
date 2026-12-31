@@ -29,7 +29,7 @@ def _server(page: bytes, on_post):
         def do_GET(self):
             if self.path == "/robots.txt":
                 return self._send(b"User-agent: *\nDisallow:\n", "text/plain")
-            self._send(page)
+            self._send(page() if callable(page) else page)
 
         def do_POST(self):
             form = urllib.parse.parse_qs(self.rfile.read(int(self.headers["Content-Length"])).decode())
@@ -199,3 +199,43 @@ def test_aptel_file_name_from_base64_path():
          "AyMy5wZGY=")
     assert file_name(u) == "1423051) apl - 306 of 2023.pdf"
     assert file_name("https://x/a/b%20c.pdf") == "b c.pdf"
+
+
+def test_cserc_orders_by_year_form(tmp_path):
+    # real page (coverage-probe on the India runner, 31-Dec): show_order_passed_in_petition_new lists one year
+    # (default) and takes cmbYear + cmdShow=Show for 2020-2026; it is the page's third form (after the site search
+    # and a keyword search), with no id. The old list (show_order_passed_in_petition) has 2004-2020.
+    # 2022-25 coverage was 21-34 %.
+    raw = (FIX / "cserc_orders_new_form.html").read_bytes()
+    box = {}
+
+    def result(path, form):
+        y = form["cmbYear"][0]
+        return (f'<html><body><table><tr><td>{y}</td><td>Petition No. 7/{y}</td><td>X vs CSPDCL</td>'
+                f'<td><a href="/upload/order/O-7-{y}.pdf">Order</a></td></tr></table></body></html>').encode(), "text/html"
+
+    srv, posted = _server(lambda: box["page"], result)
+    host = f"127.0.0.1:{srv.server_port}"
+    box["page"] = raw.replace(b"https://cserc.gov.in", f"http://{host}".encode())   # absolute form actions
+    cfg = tmp_path / "c.yaml"
+    cfg.write_text(f"""commissions:
+  - code: cserc
+    name: CSERC
+    hosts: ["{host}"]
+    seeds: []
+    year_forms:
+      - {{url: "http://{host}/Welcome/show_order_passed_in_petition_new", field: cmbYear, submit: {{cmdShow: Show}}, since: 2024}}
+      - {{url: "http://{host}/Welcome/show_order_passed_in_petition", field: cmbYear, submit: {{cmdShow: Show}}, until: 2020, since: 2019}}
+""")
+    (c,) = config.load(cfg, today=dt.date(2026, 12, 31))
+    assert [s.form["cmbYear"] for s in c.form_seeds] == ["2025", "2024", "2020", "2019"]
+    f = Fetcher(contact="test", delay=0.01)
+    try:
+        rep = crawl(c, f, seeds=c.form_seeds[:2])
+    finally:
+        f.close()
+        srv.shutdown()
+    # posted to the year form's action, not the site search (GET) or the keyword search (find_order)
+    assert [p for p, _ in posted] == ["/Welcome/show_order_passed_in_petition_new"] * 2
+    assert all(form["cmdShow"] == ["Show"] and "txt_search" not in form for _, form in posted)
+    assert f"http://{host}/upload/order/O-7-2024.pdf" in rep.candidates

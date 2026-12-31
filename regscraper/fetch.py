@@ -286,8 +286,14 @@ class Fetcher:
         first = self.get(url, tls_fallback=tls_fallback)
         soup = BeautifulSoup(first.text, "lxml")
         # the form asked for by id / Drupal selector (31-Dec: APTEL's first form is the language dropdown)
-        form = (soup.find("form", id=form_id) or soup.find("form", attrs={"data-drupal-selector": form_id})
-                if form_id else soup.find("form"))
+        if form_id:
+            form = soup.find("form", id=form_id) or soup.find("form", attrs={"data-drupal-selector": form_id})
+        else:
+            # the form that holds the fields being posted (31-Dec: CSERC's year select is in its third form,
+            # after the site search and a keyword search); else the first
+            forms = soup.find_all("form")
+            form = next((fm for fm in forms if all(fm.find(attrs={"name": k}) for k in fields)), None) or \
+                (forms[0] if forms else None)
         if form is None:
             raise FetchError("no_form", url)
         data = {i["name"]: i.get("value", "") for i in form.find_all("input", attrs={"type": "hidden"})

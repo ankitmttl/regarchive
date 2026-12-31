@@ -233,7 +233,17 @@ commissions:
       - https://uerc.uk.gov.in/draft-documts-archive/
     ercHub: UERC
   - {code: mperc,  name: Madhya Pradesh ERC,       hosts: [mperc.in, www.mperc.in],                        verified: false, seeds: [https://mperc.in], ercHub: MPERC}
-  - {code: cserc,  name: Chhattisgarh State ERC,   hosts: [cserc.gov.in, www.cserc.gov.in],                verified: false, seeds: [https://cserc.gov.in], ercHub: CSERC}
+  # CSERC's order lists show one year; cmbYear + Show post the others (India-runner probe, 31-Dec: 2022-25 coverage
+  # 21-34 %). New list 2020-, old list 2004-2020.
+  - code: cserc
+    name: Chhattisgarh State ERC
+    hosts: [cserc.gov.in, www.cserc.gov.in]
+    verified: false
+    seeds: [https://cserc.gov.in]
+    year_forms:
+      - {url: "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new", field: cmbYear, submit: {cmdShow: Show}, since: 2020}
+      - {url: "https://cserc.gov.in/Welcome/show_order_passed_in_petition", field: cmbYear, submit: {cmdShow: Show}, since: 2004, until: 2020}
+    ercHub: CSERC
   # OERC: the crawl reached tariff petitions and notices but not orders (2026 coverage 16%, 23-Dec). Its case
   # lists (Final_Cases.aspx, Info_Without_CaseNo.aspx) are POST forms; each case's own page is a plain GET page
   # that links the final order as http://www.orierc.org/ORDERS\<year>\C-<n>-<year>.PDF (http times out; https
