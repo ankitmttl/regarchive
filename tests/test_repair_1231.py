@@ -239,3 +239,32 @@ def test_cserc_orders_by_year_form(tmp_path):
     assert [p for p, _ in posted] == ["/Welcome/show_order_passed_in_petition_new"] * 2
     assert all(form["cmdShow"] == ["Show"] and "txt_search" not in form for _, form in posted)
     assert f"http://{host}/upload/order/O-7-2024.pdf" in rep.candidates
+
+
+def test_crawl_every_hours_crawls_only_sites_due():
+    # 31-Dec: hosted slices become ~50-minute runs, one after another; sites are still crawled about every 6 h
+    # and the slices in between only work through the download queue
+    from regscraper.config import Commission
+    from regscraper.pipeline import stale_crawls
+    now = dt.datetime(2026, 12, 31, 12, tzinfo=dt.timezone.utc)
+    cs = [Commission(code=k, name=k, hosts=frozenset(), seeds=[], since_year=2020) for k in ("a", "b", "c")]
+    st = {"a": {"last_crawl": (now - dt.timedelta(hours=2)).isoformat()},
+          "b": {"last_crawl": (now - dt.timedelta(hours=7)).isoformat()}}
+    assert [c.code for c in stale_crawls(cs, st, now, hours=6)] == ["c", "b"]
+    assert [c.code for c in stale_crawls(cs, st, now)] == ["c"]          # default stays 20 h
+
+
+def test_cli_crawl_every_sets_no_crawl_with_catch_up(monkeypatch, tmp_path):
+    from regscraper import cli, pipeline
+    seen = {}
+    monkeypatch.setattr(pipeline, "run", lambda cs, arc, f, store, opt, rep: seen.setdefault("opt", opt) or
+                        pipeline.RunStats())
+    cfg = tmp_path / "c.yaml"
+    cfg.write_text("commissions:\n  - {code: x, name: X, hosts: [h], seeds: [http://h/]}\n")
+    try:
+        cli.main(["--config", str(cfg), "--data", str(tmp_path / "d"), "run", "--reports", str(tmp_path / "r"),
+                  "--only", "x", "--minutes", "45", "--crawl-every", "6", "--pdf-store", "none"])
+    except (SystemExit, Exception):
+        pass
+    opt = seen["opt"]
+    assert opt.no_crawl and opt.catch_up and opt.crawl_every_hours == 6 and opt.max_minutes == 45

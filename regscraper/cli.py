@@ -34,6 +34,8 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--no-ocr", action="store_true")
     r.add_argument("--deep", action="store_true", help="force a deep crawl of every site")
     r.add_argument("--no-crawl", action="store_true", help="only work through the download queue")
+    r.add_argument("--crawl-every", type=float, default=None, metavar="HOURS",
+                   help="crawl only sites not crawled for HOURS; otherwise work through the queue (short slices)")
     r.add_argument("--delay", type=float, default=1.5, help="seconds between requests to one host")
     r.add_argument("--ignore-robots", action="store_true")
     r.add_argument("--reports", default="reports")
@@ -102,7 +104,8 @@ def main(argv: list[str] | None = None) -> int:
             logging.info("India proxy on for %d hosts, %.0f MB left this month", len(f.proxy_hosts),
                          (f.proxy_budget or 0) / 2**20)
         opt = pipeline.Options(max_minutes=a.minutes, max_docs=a.max_docs, workers=a.workers,
-                               ocr=not a.no_ocr, force_deep=a.deep, no_crawl=a.no_crawl)
+                               ocr=not a.no_ocr, force_deep=a.deep,
+                               no_crawl=a.no_crawl or a.crawl_every is not None, crawl_every_hours=a.crawl_every)
         try:
             st = pipeline.run(cs, Archive(a.data), f, pdfstore.make(a.pdf_store, a.pdf_dir), opt, a.reports)
         finally:

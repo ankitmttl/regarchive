@@ -40,5 +40,5 @@ def test_file_cap_per_run(tmp_path, monkeypatch):
 
 def test_hosted_shards_cap_uploads_and_index_waits_for_quota():
     wf = Path(".github/workflows/scrape.yml").read_text()
-    assert 'PDF_UPLOAD_FILES_PER_RUN: "150"' in wf
+    assert 'PDF_UPLOAD_FILES_PER_RUN: "40"' in wf   # 31-Dec: per hourly slice (was 150 per 6-h run)
     assert "rate_limit --jq .resources.core.remaining" in wf

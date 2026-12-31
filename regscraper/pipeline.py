@@ -43,6 +43,7 @@ class Options:
     force_deep: bool = False
     no_crawl: bool = False
     catch_up: bool = True     # with no_crawl, still crawl sites whose last crawl is stale
+    crawl_every_hours: float | None = None  # what "stale" means for catch_up (default STALE_CRAWL_HOURS)
 
 
 @dataclass
@@ -334,12 +335,13 @@ def host_answers(host: str, timeout: float = 10) -> bool:
     return False
 
 
-def stale_crawls(commissions: list[Commission], state: dict, now: dt.datetime) -> list[Commission]:
-    """Commissions whose last crawl is missing or older than STALE_CRAWL_HOURS."""
+def stale_crawls(commissions: list[Commission], state: dict, now: dt.datetime,
+                 hours: float | None = None) -> list[Commission]:
+    """Commissions whose last crawl is missing or older than `hours` (default STALE_CRAWL_HOURS)."""
     out = []
     for c in commissions:
         last = state.get(c.code, {}).get("last_crawl")
-        if not last or now - dt.datetime.fromisoformat(last) >= dt.timedelta(hours=STALE_CRAWL_HOURS):
+        if not last or now - dt.datetime.fromisoformat(last) >= dt.timedelta(hours=hours or STALE_CRAWL_HOURS):
             out.append(c)
     return sorted(out, key=lambda c: state.get(c.code, {}).get("last_crawl") or "")
 
@@ -886,7 +888,8 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
     recheck_erchub_html(arc)
     to_crawl = commissions
     if opt.no_crawl:
-        to_crawl = stale_crawls(commissions, arc.state(), dt.datetime.now(dt.timezone.utc)) if opt.catch_up else []
+        to_crawl = (stale_crawls(commissions, arc.state(), dt.datetime.now(dt.timezone.utc), opt.crawl_every_hours)
+                    if opt.catch_up else [])
         if to_crawl:
             log.info("catching up on stale crawls: %s", ", ".join(c.code for c in to_crawl))
     if to_crawl:

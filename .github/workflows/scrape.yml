@@ -1,13 +1,15 @@
 name: scrape
 
-# Public repo: GitHub-hosted runners are free here. Every 6 h the commissions reachable from GitHub's
-# (US) runners are split into parallel shards; each shard crawls and processes its own commissions and
+# Public repo: GitHub-hosted runners are free here. The commissions reachable from GitHub's (US) runners are
+# split into parallel shards, in ~45-minute slices run back to back (each run queues the next; the hourly cron
+# only restarts the chain if it breaks). Sites are crawled every 6 h; the slices between work the queue
+# (31-Dec: one 300-minute run took 4.3 h, so a fix waited that long to be seen and repaired). Each shard crawls and processes its own commissions and
 # hands its files to one collector job, which commits once (no push races between shards).
 # Sites that only answer from an Indian network (proxy: true in config/commissions.yaml) are done by the
 # India runner from the private repo, which pushes its own commissions' files here.
 on:
   schedule:
-    - cron: "17 */6 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       only:
@@ -21,7 +23,7 @@ on:
 permissions:
   contents: write            # commit the archive, releases for original files
   issues: write              # calendar issue + watched-event issues
-  actions: read
+  actions: write             # queue the next slice
 
 concurrency:
   group: scrape
@@ -54,7 +56,7 @@ jobs:
   shard:
     needs: plan
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 60
     strategy:
       fail-fast: false
       max-parallel: 12
@@ -64,7 +66,7 @@ jobs:
       PDF_UPLOAD_MB_PER_RUN: "60000"   # effectively unlimited here; also turns on the copy backfill
       # 12 shards share one ~1,000 calls/hour API quota; 150 files each keeps a run near half of it, leaving
       # room for collect and index (27-Dec: uploads used it all and the index job died on a 403)
-      PDF_UPLOAD_FILES_PER_RUN: "150"
+      PDF_UPLOAD_FILES_PER_RUN: "40"    # per hourly slice: 12 x 40 = 480 calls an hour
       OCR_WORKERS: ${{ vars.OCR_WORKERS || '2' }}
     steps:
       - uses: actions/checkout@v4
@@ -87,7 +89,7 @@ jobs:
           echo "name=$name" >> "$GITHUB_OUTPUT"
           lines=$(wc -l < data/state/metrics.jsonl 2>/dev/null || echo 0)
           echo "$lines" > /tmp/metrics_lines
-          args="--only ${{ matrix.shard }} --minutes 300 --pdf-store release --reports reports/shards/$name"
+          args="--only ${{ matrix.shard }} --minutes 45 --crawl-every 6 --pdf-store release --reports reports/shards/$name"
           [ "${{ inputs.deep }}" = "true" ] && args="$args --deep"
           python -m regscraper run $args
       - name: Package this shard's files
@@ -198,3 +200,16 @@ jobs:
           gh release view index >/dev/null 2>&1 || gh release create index --title "Search index" --latest=false \
             --notes "SQLite full-text index of the archive, rebuilt daily. Download, gunzip, then: python -m regscraper search 'query' --db regarchive.sqlite"
           python -m regscraper replace-asset index build/regarchive.sqlite.gz
+
+  next:
+    # queue the next slice as soon as this one has landed (GitHub's cron runs late and skips slots).
+    # The concurrency group keeps at most one queued; a one-commission manual run doesn't start the chain.
+    needs: [collect, index]
+    if: always() && needs.collect.result == 'success' && inputs.only == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Queue next slice
+        run: gh api -X POST "repos/${{ github.repository }}/actions/workflows/scrape.yml/dispatches" -f ref=main
