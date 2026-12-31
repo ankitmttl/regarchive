@@ -111,9 +111,9 @@
    "archive": {
     "done": 24555,
     "duplicate": 491,
-    "failed": 3235,
+    "failed": 5235,
     "not_a_document": 1,
-    "pending": 13310
+    "pending": 11310
    },
    "errors": {
     "fetch:robots": 2000
@@ -137,7 +137,7 @@
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 13310,
+   "queue": 11310,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -174,17 +174,17 @@
   },
   "cerc": {
    "archive": {
-    "done": 27961,
-    "duplicate": 52,
-    "failed": 134,
+    "done": 28568,
+    "duplicate": 55,
+    "failed": 82,
     "not_a_document": 2,
-    "pending": 1318,
+    "pending": 760,
     "skipped_old": 219
    },
    "errors": {
-    "fetch:http_404": 10
+    "fetch:http_404": 2
    },
-   "failed": 10,
+   "failed": 2,
    "flags": [],
    "found_this_run": 0,
    "lag_days_median": 184,
@@ -195,28 +195,25 @@
    "ocr": 57,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 668,
+   "processed": 607,
    "quality": {
     "with_date": 98,
-    "with_petition": 88,
+    "with_petition": 87,
     "with_text": 100
    },
-   "queue": 1372,
+   "queue": 760,
    "rendered": 0,
    "seeds_failed": []
   },
   "cserc": {
    "archive": {
     "done": 1699,
-    "duplicate": 3737,
-    "failed": 135,
+    "duplicate": 3739,
+    "failed": 133,
     "not_a_document": 86
    },
-   "errors": {
-    "fetch:request_error": 2,
-    "fetch:too_large": 10
-   },
-   "failed": 12,
+   "errors": {},
+   "failed": 0,
    "flags": [
     "seeds unverified"
    ],
@@ -235,7 +232,7 @@
     "with_petition": 70,
     "with_text": 99
    },
-   "queue": 2,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },

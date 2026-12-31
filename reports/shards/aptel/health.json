@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 13:19 UTC",
+ "run": "2026-12-31 14:02 UTC",
  "commissions": {
   "aptel": {
    "mode": null,
@@ -17,11 +17,11 @@
    "archive": {
     "done": 24555,
     "duplicate": 491,
-    "failed": 3235,
-    "pending": 13310,
+    "failed": 5235,
+    "pending": 11310,
     "not_a_document": 1
    },
-   "queue": 13310,
+   "queue": 11310,
    "latest_order": "2026-12-23",
    "seeds_failed": [],
    "flags": [
