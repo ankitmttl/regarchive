@@ -1,0 +1,81 @@
+{
+ "run": "2026-12-31 16:59 UTC",
+ "commissions": {
+  "kserc": {
+   "mode": "shallow",
+   "pages_ok": 1,
+   "pages_failed": 14,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1765,
+    "duplicate": 359
+   },
+   "queue": 0,
+   "latest_order": "2026-12-28",
+   "seeds_failed": [
+    "https://www.erckerala.org (timeout)",
+    "https://www.erckerala.org/orderpage (timeout)",
+    "https://erckerala.org/ (timeout)",
+    "https://erckerala.org/archives (timeout)",
+    "https://erckerala.org/regulationspage (timeout)",
+    "https://erckerala.org/stateadvisory (timeout)",
+    "https://erckerala.org/state_coordination (timeout)",
+    "https://erckerala.org/acts (timeout)",
+    "https://erckerala.org/petitionpage (timeout)",
+    "https://erckerala.org/pressrelease (timeout)",
+    "https://erckerala.org/policies (timeout)",
+    "https://erckerala.org/reports (timeout)",
+    "https://erckerala.org/scheduleofhearing (timeout)",
+    "https://erckerala.org/internship (timeout)"
+   ],
+   "flags": [
+    "site unreachable (timeout\u00d714) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "14 seed(s) failed",
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 66,
+    "with_text": 100
+   },
+   "lag_days_median": 191,
+   "listing_gaps": []
+  },
+  "jercut": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1498,
+    "duplicate": 107,
+    "failed": 4
+   },
+   "queue": 0,
+   "latest_order": "2026-12-23",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 96,
+    "with_petition": 84,
+    "with_text": 100
+   },
+   "lag_days_median": 210,
+   "listing_gaps": []
+  }
+ }
+}

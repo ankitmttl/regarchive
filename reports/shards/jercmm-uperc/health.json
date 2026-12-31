@@ -1,21 +1,19 @@
 {
- "run": "2026-12-28 22:33 UTC",
+ "run": "2026-12-31 16:59 UTC",
  "commissions": {
   "uperc": {
-   "mode": "shallow",
-   "pages_ok": 8,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 153,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
-   "failed": 2,
-   "errors": {
-    "fetch:http_403": 2
-   },
+   "failed": 0,
+   "errors": {},
    "archive": {
-    "done": 72,
+    "done": 74,
     "not_a_document": 76,
     "failed": 5,
     "duplicate": 3
@@ -28,18 +26,18 @@
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 71,
+    "with_petition": 72,
     "with_text": 100
    },
-   "lag_days_median": 75,
+   "lag_days_median": 61,
    "listing_gaps": []
   },
   "jercmm": {
    "mode": "shallow",
-   "pages_ok": 37,
-   "pages_failed": 1,
+   "pages_ok": 1,
+   "pages_failed": 22,
    "rendered": 0,
-   "found_this_run": 94,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -51,8 +49,34 @@
    },
    "queue": 0,
    "latest_order": "2026-12-18",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://mnerc.mn.gov.in (robots_unavailable)",
+    "https://mnerc.mn.gov.in/regulations/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/electricity-supply-code-regulations-2013/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/annual-report/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/metering-for-grid-connected-re-regulations-2016/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/fees-fines-and-charges-regulations-2010/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/terms-and-conditions-for-tariff-determination-from-renewable-energy-sources-regulations-2010/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/constitution-of-state-advisory-committee-and-its-functions-regulations-2010/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/electricity-ombudsman-regulations-2010/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/grid-code-regulations-2010/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/renewable-purchase-obligation-and-its-compliance-regulations-2010/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/standard-of-performance-for-distribution-and-transmission-licensees-regulations-2014/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/tariff-order-mspdcl/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/meeting-minutes/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/public-hearing-notice-fy-26-27/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/public-notice-for-objections-or-suggestions-of-the-draft-manipur-electricity-regulatory-commission-electricity-supply-code-nineteenth-amendment-regulation-2026/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/public-notice-for-objections-or-suggestions-of-the-draft-manipur-electricity-regulatory-commission-framework-for-resource-adequacy-regulation-2026/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/public-notice-for-objections-or-suggestions-of-the-draft-manipur-electricity-regulatory-commission-grid-interactive-distributed-renewable-energy-sources-regulation-2026/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/public-notice-for-objections-or-suggestions-on-draft-manipur-electricity-regulatory-commission-grid-code-2nd-amendment-regulations-2026/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/reliability-indices-targets-for-manipur-for-system-average-interruption-duration-index-saidi-and-system-average-interruption-frequency-index-saifi/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/state-advisory-committee-for-the-state-of-manipur-2026/ (robots_unavailable)",
+    "https://mnerc.mn.gov.in/tariff-order-mspcl/ (robots_unavailable)"
+   ],
    "flags": [
+    "all pages failed (robots_unavailable\u00d722)",
+    "22 seed(s) failed",
+    "robots.txt not answering, host held (mnerc.mn.gov.in: robots.txt unreachable (timeout) since 2026-12-31 \u2013 held (RFC 9309: assume disallow); retried each slice, taken as absent from 2027-01-30 if it never answers)",
     "seeds unverified"
    ],
    "quality": {
