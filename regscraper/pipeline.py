@@ -440,16 +440,24 @@ def file_name(url: str) -> str:
 # What to download first when a queue is longer than a slice (28-Dec: TGERC had 5,181 queued, ~4,600 of them
 # stakeholders' objection letters from public-consultation pages, while 484 commission orders waited behind them).
 _RANK = [
-    (0, re.compile(r"order|judg|regulat|tariff|ruling|decision|notification|gazette", re.I)),
+    (0, re.compile(r"order|judg|regulat|ruling|decision|notification|gazette", re.I)),
     (1, re.compile(r"petition|\brop\b|record.of.proceed|daily|hearing|cause.?list|draft|consult|discussion", re.I)),
     (3, re.compile(r"objection|suggestion|comment|stakeholder|response|reply|rejoinder|annex", re.I)),
 ]
+# "tariff" is a decision only when nothing says it is a utility's filing (31-Dec, India slice 52979755754:
+# TGERC's queue led with SCCL's "Annual tariff petition scan volume-1/2" (6–22 MB each, from
+# /Filings/ARR Filings/), ranked as decisions; the slow host spent the whole slice on 4 of them while
+# 1,180 commission and daily orders waited. A "tariff order" still matches "order" above.
+_TARIFF = re.compile(r"tariff|tarrif", re.I)
+_FILING = re.compile(r"petition|filing|proposal|true.?up|\barr\b|scan.?vol", re.I)
 
 
 def value_rank(rec: dict) -> int:
     """0 = the commission's decisions, 1 = proceedings, 2 = other, 3 = submissions from the public."""
     where = " ".join((rec.get("found_on") or "", rec.get("context") or "", rec.get("anchor") or ""))
     rank = 2
+    if _TARIFF.search(where):
+        rank = 1 if _FILING.search(where) else 0
     for r, pat in _RANK:
         if pat.search(where):
             rank = min(rank, r) if r < 3 else (3 if rank == 2 else rank)

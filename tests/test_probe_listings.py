@@ -76,3 +76,20 @@ def test_one_connect_timeout_does_not_kill_the_host(monkeypatch):
         f.get("https://h.gov.in/y.pdf", tls_fallback=False)
     except fm.FetchError as e:
         assert e.kind == "host_unreachable"      # skipped without spending the file's attempt
+
+
+def test_a_utilitys_tariff_petition_is_not_a_decision():
+    """31-Dec, India slice 52979755754: TGERC spent the slice on SCCL's 'Annual tariff petition scan' volumes
+    (6-22 MB each, ranked as decisions because of 'tariff') while 1,180 commission orders waited."""
+    from regscraper.pipeline import value_rank
+    base = "https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2025-26/SCCL/"
+    petition = {"found_on": base + "SCCL%20Annual%20tarrif%20for%20FY%202025-26/SCCL%20FY%202025-26.htm",
+                "context": "SCCL,STPP Annual tariff petition scan volume-1",
+                "anchor": "SCCL,STPP Annual tariff petition scan volume-1"}
+    notice = {"found_on": "https://tgerc.telangana.gov.in/arrfilingsarchive.php", "anchor": "TSGENCO",
+              "context": "Filings of TSGENCO for determination of tariff"}
+    tariff_order = {"found_on": "https://tgerc.telangana.gov.in/earliertarifforders.php", "anchor": "View",
+                    "context": "Retail Supply Tariff Order FY 2024-25"}
+    plain_tariff = {"found_on": "https://x.gov.in/tariff", "anchor": "Tariff 2024-25"}
+    assert value_rank(petition) == 1 and value_rank(notice) == 1
+    assert value_rank(tariff_order) == 0 and value_rank(plain_tariff) == 0
