@@ -1,5 +1,5 @@
 {
- "last_crawl": "2026-12-30T20:21:13.379233+00:00",
+ "last_crawl": "2026-12-31T06:08:52.203280+00:00",
  "last_deep": "2026-12-27T13:36:43.995676+00:00",
  "productive": {
   "https://www.derc.gov.in/about-us/organization-structure": {
@@ -8,7 +8,7 @@
   },
   "https://www.derc.gov.in/about-us/reports/annual-reports": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/about-us/reports/annual-reports?page=1": {
    "docs": 7,
@@ -16,11 +16,11 @@
   },
   "https://www.derc.gov.in/about-us/state-advisory-committee/minutes": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/about-us/state-advisory-committee/minutes?page=1": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/about-us/state-advisory-committee/minutes?page=2": {
    "docs": 1,
@@ -28,7 +28,7 @@
   },
   "https://www.derc.gov.in/about-us/state-advisory-committee/notification": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/about-us/state-advisory-committee/notification?page=1": {
    "docs": 2,
@@ -36,11 +36,11 @@
   },
   "https://www.derc.gov.in/act-rule-policies/act/delhi-electricity-reforms-act-2000": {
    "docs": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/act-rule-policies/act/electricity-act-2003": {
    "docs": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/act-rules-policies/policies": {
    "docs": 3,
@@ -52,27 +52,27 @@
   },
   "https://www.derc.gov.in/arr-true-up-myt-petitions": {
    "docs": 212,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=1": {
    "docs": 82,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=2": {
    "docs": 41,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=3": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=4": {
    "docs": 19,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=5": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/arr-true-up-myt-petitions?page=6": {
    "docs": 10,
@@ -268,11 +268,11 @@
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/general-order": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/general-order/archive": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/general-order/archive?page=1": {
    "docs": 10,
@@ -292,7 +292,7 @@
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order/archive": {
    "docs": 10,
@@ -304,7 +304,7 @@
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order/archive?page=10": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order/archive?page=11": {
    "docs": 10,
@@ -316,7 +316,7 @@
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order/archive?page=13": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/final-order/archive?page=14": {
    "docs": 10,
@@ -456,7 +456,7 @@
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/other-than-142/interim-order/archive": {
    "docs": 10,
@@ -696,7 +696,7 @@
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/final-order": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/final-order/archive": {
    "docs": 9,
@@ -820,7 +820,7 @@
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/interim-order": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/commissions-proceedings-orders/under-section-142/interim-order/archive": {
    "docs": 10,
@@ -972,7 +972,7 @@
   },
   "https://www.derc.gov.in/consumers-corner/general-notices": {
    "docs": 5,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/consumers-corner/minutes-monthly-meeting-gro": {
    "docs": 4,
@@ -980,7 +980,7 @@
   },
   "https://www.derc.gov.in/consumers-corner/public-awareness-bulletins": {
    "docs": 20,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/contactus": {
    "docs": 1,
@@ -996,7 +996,7 @@
   },
   "https://www.derc.gov.in/notices/gazette-notifications": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/gazette-notifications?page=1": {
    "docs": 10,
@@ -1016,19 +1016,19 @@
   },
   "https://www.derc.gov.in/notices/press-release": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/press-release?page=1": {
    "docs": 17,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/press-release?page=2": {
    "docs": 15,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/press-release?page=3": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/press-release?page=4": {
    "docs": 1,
@@ -1036,7 +1036,7 @@
   },
   "https://www.derc.gov.in/notices/public-notice": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=1": {
    "docs": 8,
@@ -1044,75 +1044,75 @@
   },
   "https://www.derc.gov.in/notices/public-notice?page=10": {
    "docs": 14,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=11": {
    "docs": 18,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=12": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=13": {
    "docs": 22,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=14": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=15": {
    "docs": 18,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=16": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=17": {
    "docs": 14,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=18": {
    "docs": 13,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=19": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=2": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=20": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=21": {
    "docs": 20,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=22": {
    "docs": 18,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=23": {
    "docs": 17,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=24": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=3": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=4": {
    "docs": 13,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=5": {
    "docs": 10,
@@ -1120,15 +1120,15 @@
   },
   "https://www.derc.gov.in/notices/public-notice?page=6": {
    "docs": 14,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=7": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=8": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/notices/public-notice?page=9": {
    "docs": 10,
@@ -1136,31 +1136,31 @@
   },
   "https://www.derc.gov.in/notices/statutory-advice": {
    "docs": 4,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=1": {
    "docs": 14,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=10": {
    "docs": 13,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=11": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=2": {
    "docs": 15,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=3": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=4": {
    "docs": 10,
@@ -1172,7 +1172,7 @@
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=6": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=7": {
    "docs": 10,
@@ -1184,27 +1184,27 @@
   },
   "https://www.derc.gov.in/regulations/derc-Regulations?page=9": {
    "docs": 18,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/draft-regulations": {
    "docs": 22,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/draft-regulations?page=1": {
    "docs": 22,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/draft-regulations?page=2": {
    "docs": 13,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/draft-regulations?page=3": {
    "docs": 15,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/draft-regulations?page=4": {
    "docs": 22,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/regulations/draft-regulations?page=5": {
    "docs": 10,
@@ -1212,7 +1212,7 @@
   },
   "https://www.derc.gov.in/regulations/repealed-regulations": {
    "docs": 5,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/supply-code-%26-performance-standards/clarifications": {
    "docs": 7,
@@ -1220,7 +1220,7 @@
   },
   "https://www.derc.gov.in/supply-code-%26-performance-standards/orders": {
    "docs": 13,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/supply-code-%26-performance-standards/orders?page=1": {
    "docs": 2,
@@ -1236,7 +1236,7 @@
   },
   "https://www.derc.gov.in/tarriff-orders": {
    "docs": 10,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=1": {
    "docs": 10,
@@ -1244,15 +1244,15 @@
   },
   "https://www.derc.gov.in/tarriff-orders?page=10": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=11": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=12": {
    "docs": 12,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=13": {
    "docs": 5,
@@ -1260,35 +1260,35 @@
   },
   "https://www.derc.gov.in/tarriff-orders?page=2": {
    "docs": 17,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=3": {
    "docs": 21,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=4": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=5": {
    "docs": 16,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=6": {
    "docs": 11,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=7": {
    "docs": 17,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=8": {
    "docs": 20,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/tarriff-orders?page=9": {
    "docs": 18,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "https://www.derc.gov.in/whats-new": {
    "docs": 1,

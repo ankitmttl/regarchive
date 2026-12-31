@@ -20,8 +20,8 @@
 | 2027-02-02 |  | DERC | DERC hearing PETITION 51/2023 | [source](https://www.derc.gov.in/sites/default/files/Interm%20Order%20in%20Petition%2051_2023.pdf) |
 | 2027-02-02 |  | DERC | DERC hearing PETITION 37/2022 | [source](https://www.derc.gov.in/sites/default/files/Interim%20Order%20in%20Petition%20No%2037_2022.pdf) |
 | 2027-02-04 |  | DERC | DERC hearing PETITION 12/2021 | [source](https://www.derc.gov.in/sites/default/files/Fair%20Interim%20Order%20in%20petition%20No.%2012_2021autosave.pdf) |
-| 2027-02-04 |  | DERC | DERC hearing PETITION 46/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%20%2046_2026.pdf) |
 | 2027-02-04 |  | DERC | DERC hearing REVIEWPETITION 60/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%20R.Petiton_60_2026.pdf) |
+| 2027-02-04 |  | DERC | DERC hearing PETITION 46/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%20%2046_2026.pdf) |
 | 2027-03-31 |  | DERC | DERC: Tariff order expected |  |
 | 2027-04-01 |  | DERC | DERC: New tariff year begins |  |
 | 2027-10-15 |  | DERC | DERC hearing PETITION 55/2026 | [source](https://www.derc.gov.in/sites/default/files/Final%20Order%20%20in%20Petition%20No.%2055_2026.pdf) |

@@ -1,19 +1,19 @@
 {
- "run": "2026-12-30 20:21 UTC",
+ "run": "2026-12-31 06:04 UTC",
  "commissions": {
   "oerc": {
    "mode": "shallow",
-   "pages_ok": 140,
+   "pages_ok": 127,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1294,
-   "new": 46,
-   "processed": 45,
-   "ocr": 1,
+   "found_this_run": 1262,
+   "new": 14,
+   "processed": 14,
+   "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1086,
+    "done": 1100,
     "failed": 43,
     "duplicate": 321,
     "skipped_old": 2,
@@ -27,10 +27,10 @@
    ],
    "quality": {
     "with_date": 94,
-    "with_petition": 57,
+    "with_petition": 58,
     "with_text": 98
    },
-   "lag_days_median": 229,
+   "lag_days_median": 216,
    "listing_gaps": []
   }
  }
