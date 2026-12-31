@@ -23,6 +23,10 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - name: robots diag (utilities, gazettes)
+        run: |
+          for u in https://dhbvn.org.in https://www.uhbvn.org.in https://hvpn.org.in https://egazetteharyana.gov.in https://energy.rajasthan.gov.in https://jaipurdiscom.com https://egazette.rajasthan.gov.in https://www.tatapower.com https://www.adanielectricity.com https://www.bestundertaking.com https://dpnagaland.gov.in https://power.nagaland.gov.in https://printingnstationery.nagaland.gov.in https://www.mahadiscom.in https://ercindia.org; do echo "=== $u"; curl -sS -L -m 30 -A "regscraper (contact@ingroenergy.com)" -o /tmp/r.txt -w "HTTP %{http_code} %{url_effective} %{content_type}\n" "$u/robots.txt" || true; head -c 1500 /tmp/r.txt; echo; echo "--- home"; curl -sS -L -m 30 -A "Mozilla/5.0" -o /tmp/h.html -w "HTTP %{http_code} %{url_effective}\n" "$u/" || true; grep -io "<title>[^<]*" /tmp/h.html | head -1; done
+          exit 0
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
