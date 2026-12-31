@@ -262,8 +262,10 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
             requires = {sd.source: {"require": sd.require} | ({"require_head": True} if sd.require_head else {})
                         for sd in c.seeds if sd.require}
             for cand in rep.candidates.values():
-                alias = arc.get_alias(cand.url)  # a failed variant doesn't hide a new one
-                if (old := arc.get(cand.url) or (alias if alias and alias["status"] != FAILED else None)) is not None:
+                alias = arc.get_alias(cand.url)  # a failed variant doesn't hide a new one, unless the file
+                # itself is the reason (too large under any url – 1-Jan: CSERC, 18 files failed 138 times)
+                if (old := arc.get(cand.url) or (alias if alias and (alias["status"] != FAILED
+                                                                    or _file_failed(alias)) else None)) is not None:
                     enrich_from_listing(old, cand, arc)
                     continue
                 y = discovered_year(cand.url, cand.anchor, cand.context)
@@ -701,6 +703,11 @@ def requeue_robots_lifted(arc: Archive, f: Fetcher) -> int:
     return n
 
 
+def _file_failed(rec: dict) -> bool:
+    """Failed for a reason that belongs to the file, not to the url it was fetched under."""
+    return rec.get("status") == FAILED and rec.get("error") == "too_large"
+
+
 def dedupe_alias_pending(arc: Archive) -> int:
     """Queued files that are another record's file under a www./http(s) variant become duplicates (30-Dec:
     TNERC's queue held each file twice, via tnerc.tn.gov.in and www.tnerc.tn.gov.in; 1-Jan: CSERC's download
@@ -708,12 +715,23 @@ def dedupe_alias_pending(arc: Archive) -> int:
     from .store import _alias_rank, alias_key
     groups = defaultdict(list)
     for r in arc.records.values():
-        if r.get("status") in (DONE, PENDING, DUPLICATE):
+        if r.get("status") in (DONE, PENDING, DUPLICATE) or _file_failed(r):
             groups[(r.get("commission"), alias_key(r["url"]))].append(r)
     n = 0
     for recs in groups.values():
         if len(recs) < 2 or not any(r["status"] == PENDING for r in recs):
             continue
+        # a variant of a file that failed too large is too large too: don't download it to the cap again
+        # (1-Jan: CSERC spent its shard streaming 11 such variants of 100 MB+ files, processing none)
+        big = next((r for r in recs if _file_failed(r)), None)
+        if big is not None and not any(r["status"] == DONE for r in recs):
+            for r in recs:
+                if r["status"] == PENDING:
+                    r.update(status=FAILED, error="too_large", retryable=False, note=f"same file as {big['url']}")
+                    arc.upsert(r)
+                    n += 1
+            continue
+        recs = [r for r in recs if not _file_failed(r)]
         # a duplicate's file is held too (under its duplicate_of), so it beats a queued variant (1-Jan: CSERC)
         recs = [r for r in recs if r["status"] != DUPLICATE or _alias_rank(r, arc.records) == 1]
         if len(recs) < 2:
