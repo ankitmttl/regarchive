@@ -46,10 +46,15 @@ commissions:
 
   - code: aptel
     name: Appellate Tribunal for Electricity
-    hosts: [aptel.gov.in, www.aptel.gov.in]
+    hosts: [aptel.gov.in, www.aptel.gov.in, cis.aptel.gov.in]  # cis: order files (gen_pdf.php)
     verified: false
     seeds:
       - https://aptel.gov.in/en
+    # Daily orders after 6-Nov-2019 are reachable only through Drupal search forms (probe 52677641999, 30-Dec);
+    # the date-wise one (From/To, public, no login/captcha) is posted month by month, as its Drupal AJAX Submit does.
+    date_forms:
+      - {url: "https://aptel.gov.in/en/dailyorder/tab3", form_id: daily-order-date-wise-form, from: from_date,
+         to: to_date, since: "2019-11-07", submit: {op: Submit}, ajax: true}
 
   - code: derc
     name: Delhi Electricity Regulatory Commission
@@ -228,7 +233,17 @@ commissions:
       - https://uerc.uk.gov.in/draft-documts-archive/
     ercHub: UERC
   - {code: mperc,  name: Madhya Pradesh ERC,       hosts: [mperc.in, www.mperc.in],                        verified: false, seeds: [https://mperc.in], ercHub: MPERC}
-  - {code: cserc,  name: Chhattisgarh State ERC,   hosts: [cserc.gov.in, www.cserc.gov.in],                verified: false, seeds: [https://cserc.gov.in], ercHub: CSERC}
+  # CSERC's order lists show one year; cmbYear + Show post the others (India-runner probe, 31-Dec: 2022-25 coverage
+  # 21-34 %). New list 2020-, old list 2004-2020.
+  - code: cserc
+    name: Chhattisgarh State ERC
+    hosts: [cserc.gov.in, www.cserc.gov.in]
+    verified: false
+    seeds: [https://cserc.gov.in]
+    year_forms:
+      - {url: "https://cserc.gov.in/Welcome/show_order_passed_in_petition_new", field: cmbYear, submit: {cmdShow: Show}, since: 2020}
+      - {url: "https://cserc.gov.in/Welcome/show_order_passed_in_petition", field: cmbYear, submit: {cmdShow: Show}, since: 2004, until: 2020}
+    ercHub: CSERC
   # OERC: the crawl reached tariff petitions and notices but not orders (2026 coverage 16%, 23-Dec). Its case
   # lists (Final_Cases.aspx, Info_Without_CaseNo.aspx) are POST forms; each case's own page is a plain GET page
   # that links the final order as http://www.orierc.org/ORDERS\<year>\C-<n>-<year>.PDF (http times out; https
@@ -248,6 +263,9 @@ commissions:
     name: Bihar ERC
     hosts: [berc.co.in, www.berc.co.in]
     verified: false
+    # each daily order is its own page (~1,750); one already harvested is not fetched again (31-Dec)
+    leaf_pages: '/orders/daily-orders/\d+-'
+    max_pages: 600
     seeds:
       - https://berc.co.in/orders/daily-orders
       - https://berc.co.in/orders/other-orders

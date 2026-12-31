@@ -18,12 +18,13 @@ log = logging.getLogger(__name__)
 
 DOC_EXT = re.compile(r"\.(pdf|docx?|xlsx?|zip)$", re.I)
 # Document links without a file extension at the end: download routes (GERC /viewdocument/<b64>,
-# download.php?id=..) and file paths with trailing route segments (CSERC .../x.pdf/1/428/53/34).
+# download.php?id=.., APTEL gen_pdf.php?filepath=..) and file paths with trailing route segments (CSERC .../x.pdf/1/428/53/34).
 # Treated as pages they cost crawl budget and lose their listing row (anchor, context).
 DOC_ROUTE = re.compile(
     r"/(viewdocument|view_document|viewfile|view_file|downloadfile|download_file|filedownload|getfile|get_file|showfile)"
     r"(/[^/?]+|\.php\?.+|\.aspx\?.+|\?.+)$"
     r"|/download\.php\?(.*&)?(id|file|fid|doc)="
+    r"|/gen_pdf\.php\?(.*&)?filepath="   # APTEL's case system: cis.aptel.gov.in/aptel/aptelapi/gen_pdf.php?filepath=<b64>
     r"|\.(pdf|docx?|xlsx?)/[\w/-]*$",
     re.I,
 )
@@ -62,6 +63,7 @@ class CrawlReport:
     page_rows: dict[str, dict] = field(default_factory=dict)  # page -> {rows, with_doc, rowless}
     stopped_early: bool = False  # hit the time limit with pages still queued
     visited: set = field(default_factory=set)  # pages that loaded
+    leaves_skipped: int = 0    # item pages not fetched because they yielded their document before
 
 
 def official_site_down(rep: CrawlReport) -> bool:
@@ -97,6 +99,12 @@ def _slashes(url: str) -> str:
     TNERC link files as ORDERS\\2025\\C-118-2025.PDF (29-Dec)."""
     head, sep, query = url.partition("?")
     return head.replace("\\", "/") + sep + query
+
+
+def page_key(url: str) -> str:
+    """A short stable key for a page (state keeps thousands of harvested item pages)."""
+    import hashlib
+    return hashlib.sha1(normalise(url).encode()).hexdigest()[:12]
 
 
 def normalise(url: str) -> str:
@@ -226,7 +234,8 @@ def _looks_js_built(html: str, n_links: int) -> bool:
 
 
 def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: int | None = None,
-          seeds: list[Seed] | None = None, deadline: float | None = None) -> CrawlReport:
+          seeds: list[Seed] | None = None, deadline: float | None = None,
+          skip_pages: set[str] | None = None) -> CrawlReport:
     rep = CrawlReport()
     budget = max_pages if max_pages is not None else c.max_pages
     seen: set[str] = set()
@@ -250,11 +259,15 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
         seen.add(url)
         if c.skipped(url) and url not in seed_urls:
             continue
+        if skip_pages and url not in seed_urls and page_key(url) in skip_pages:
+            rep.leaves_skipped += 1   # an item page whose document is already known: costs no page
+            continue
         try:
             # "always" is about the commission's own site; a utility's or ERC Hub's pages are read as served
             # (28-Dec: MSEDCL's petitions table holds 73 rows in its HTML; the rendered page shows 10)
             if seed.form and depth == 0:
-                resp = f.post_form(url.split("#")[0], seed.form, tls_fallback=c.tls_fallback)
+                resp = f.post_form(url.split("#")[0], seed.form, tls_fallback=c.tls_fallback, form_id=seed.form_id,
+                                   ajax=seed.form_ajax)
             elif c.render == "always" and seed.source == "official":
                 resp = f.render(url)
             else:

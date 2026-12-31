@@ -25,6 +25,9 @@ class Seed:
     # a listing that shows other years only after its search form is submitted (30-Dec: TNERC's CaseOrders.aspx
     # shows 2026; 2003-2025 need ddYear=<year> posted back): the fields to post, besides the page's hidden ones
     form: dict | None = None
+    form_id: str = ""         # which form on the page (id or data-drupal-selector); "" = the first one
+    recent: bool = False      # a form seed shallow crawls post too (last year / the last two months)
+    form_ajax: bool = False   # submit as the page's Drupal AJAX button does (results come back as JSON commands)
 
 
 @dataclass
@@ -47,6 +50,9 @@ class Commission:
     case_pages: str = ""
     case_per_slice: int = 60
     form_seeds: list = field(default_factory=list)  # year_forms: one Seed per past year and listing (deep crawls)
+    # a site's one-document-per-page item pages (31-Dec: BERC /orders/daily-orders/<id>-...): once such a page
+    # has yielded its document it is not fetched again, so the page budget reaches older items
+    leaf_pages: re.Pattern | None = None
 
     def skipped(self, url: str) -> bool:
         return any(p.search(url) for p in self.skip)
@@ -87,10 +93,14 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             for u in lic["seeds"]:
                 seeds.append(Seed(u, int(lic.get("max_depth", 2)), lhosts, source=f"licensee:{lic['name']}",
                                   require=lic["require"], require_head=bool(lic.get("require_head", False))))
-        form_seeds = [Seed(yf["url"], 0, hosts, optional=True,
+        form_seeds = [Seed(yf["url"], 0, hosts, optional=True, form_id=yf.get("form_id", ""),
+                           form_ajax=bool(yf.get("ajax", False)),
+                           recent=y == this_year - 1,
                            form={yf["field"]: str(y)} | {k: str(v) for k, v in (yf.get("submit") or {}).items()})
                       for yf in c.get("year_forms", [])
-                      for y in range(this_year - 1, max(since, int(yf.get("since", since))) - 1, -1)]
+                      for y in range(min(this_year - 1, int(yf.get("until", this_year - 1))),
+                                     max(since, int(yf.get("since", since))) - 1, -1)]
+        form_seeds += [s for df in c.get("date_forms", []) for s in _date_seeds(df, hosts, today or dt.date.today())]
         skip = [re.compile(p) for p in d.get("skip", []) + c.get("skip", [])]
         out.append(Commission(
             code=code, name=c["name"], hosts=hosts, seeds=seeds, since_year=since,
@@ -103,7 +113,24 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             case_pages=(c.get("case_pages") or {}).get("url", ""),
             case_per_slice=int((c.get("case_pages") or {}).get("per_slice", 60)),
             form_seeds=form_seeds,
+            leaf_pages=re.compile(c["leaf_pages"]) if c.get("leaf_pages") else None,
         ))
+    return out
+
+
+def _date_seeds(df: dict, hosts: frozenset, today: dt.date) -> list[Seed]:
+    """A search form that takes a From/To date range (31-Dec: APTEL's daily orders after 6-Nov-2019 are reachable
+    only through /en/dailyorder/tab3): one seed per calendar month, newest first, from `since` to today."""
+    since = dt.date.fromisoformat(str(df["since"]))
+    submit = {k: str(v) for k, v in (df.get("submit") or {}).items()}
+    out, end = [], today
+    while end >= since:
+        start = max(end.replace(day=1), since)
+        out.append(Seed(df["url"], 0, hosts, optional=True, form_id=df.get("form_id", ""),
+                        form_ajax=bool(df.get("ajax", False)),
+                        recent=(today - end).days < 62 and len(out) < 2,
+                        form={df["from"]: start.isoformat(), df["to"]: end.isoformat()} | submit))
+        end = start - dt.timedelta(days=1)
     return out
 
 
