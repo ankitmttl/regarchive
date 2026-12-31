@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2026-12-31 11:44 UTC · 195 events, 26 on your watchlist_
+_Updated 2026-12-31 12:30 UTC · 196 events, 27 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -18,6 +18,7 @@ _Updated 2026-12-31 11:44 UTC · 195 events, 26 on your watchlist_
 | 2027-01-18 | 11:30 | CSERC | CSERC public hearing | [source](https://cserc.gov.in/Welcome/news_list_download/./upload_news/08-12-2026_17967106371.pdf/2/463//) |
 | 2027-01-21 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/43-GT-2018_241226.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 563/MP/2026 | [source](https://cercind.gov.in/2026/ROP/563-MP-2026_111126.pdf) |
+| 2027-01-22 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/227-MP-2015_241226.pdf) |
 | 2027-01-22 |  | MPERC | MPERC public hearing | [source](https://mperc.in/uploads/notice/f91a238133adc50b9277954554901095.pdf) |
 | 2027-01-22 |  | TGERC | TGERC public hearing | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGGENCO%20TrueUp%202025-26%20Revised%20Tariff%202027-28/Public%20Notice%20TGGENCO.pdf) |
 | 2027-01-25 |  | OERC | OERC comments due | [source](https://orierc.org/CuteSoft_Client/writereaddata/upload/TPNODL_OPEN_ACCESS_Pub_Notice_2027_28.PDF) |
@@ -179,6 +180,7 @@ _Updated 2026-12-31 11:44 UTC · 195 events, 26 on your watchlist_
 | 2027-01-21 |  | TNERC | TNERC hearing DRP 4/2025 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-03122026041220261742.pdf) |
 | 2027-01-21 | 10:30 | CERC | CERC hearing 115/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/115-MP-2026_171126.pdf) |
 | 2027-01-21 | 11:30 | BERC | BERC hearing CASE 49/2026 | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN-49_2026-DT-10122026.pdf) |
+| 2027-01-22 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/227-MP-2015_241226.pdf) |
 | 2027-01-22 |  | MPERC | MPERC public hearing | [source](https://mperc.in/uploads/notice/f91a238133adc50b9277954554901095.pdf) |
 | 2027-01-22 |  | TGERC | TGERC public hearing | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Filings/ARR%20Filings/2026-27/TGGENCO%20TrueUp%202025-26%20Revised%20Tariff%202027-28/Public%20Notice%20TGGENCO.pdf) |
 | 2027-01-25 |  | OERC | OERC comments due | [source](https://orierc.org/CuteSoft_Client/writereaddata/upload/TPNODL_OPEN_ACCESS_Pub_Notice_2027_28.PDF) |

@@ -109,15 +109,16 @@
   },
   "aptel": {
    "archive": {
-    "done": 22310,
-    "duplicate": 483,
-    "failed": 1083,
-    "pending": 17716
+    "done": 23561,
+    "duplicate": 491,
+    "failed": 1084,
+    "not_a_document": 1,
+    "pending": 16455
    },
    "errors": {
-    "fetch:http_404": 13
+    "fetch:http_404": 1
    },
-   "failed": 13,
+   "failed": 1,
    "flags": [
     "seeds unverified"
    ],
@@ -127,16 +128,16 @@
    "listing_gaps": [],
    "mode": null,
    "new": 0,
-   "ocr": 1,
+   "ocr": 2,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1266,
+   "processed": 1251,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 17716,
+   "queue": 16455,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -173,32 +174,34 @@
   },
   "cerc": {
    "archive": {
-    "done": 25035,
+    "done": 26257,
     "duplicate": 47,
-    "failed": 128,
+    "failed": 132,
     "not_a_document": 2,
-    "pending": 4240,
+    "pending": 3014,
     "skipped_old": 219
    },
-   "errors": {},
-   "failed": 0,
+   "errors": {
+    "fetch:http_404": 4
+   },
+   "failed": 4,
    "flags": [],
    "found_this_run": 0,
-   "lag_days_median": 188,
+   "lag_days_median": 185,
    "latest_order": "2026-12-30",
    "listing_gaps": [],
    "mode": null,
    "new": 0,
-   "ocr": 2,
+   "ocr": 11,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1220,
+   "processed": 1222,
    "quality": {
     "with_date": 99,
     "with_petition": 89,
     "with_text": 100
    },
-   "queue": 4303,
+   "queue": 3077,
    "rendered": 0,
    "seeds_failed": []
   },

@@ -15409,6 +15409,18 @@
  },
  {
   "date": "2027-01-22",
+  "title": "CERC comments due",
+  "commission": "cerc",
+  "kind": "deadline",
+  "time": null,
+  "petition": "227/MP/2015",
+  "detail": "EL Judgment dated 30.11.2026 in Appeal No. 369 of 2017, on or before 8.1.2027, after serving a copy on the Respondents, who may file their response, if any, by 22.1.2027, after serving a copy on the Petitioner. RoP in Petition No.227/MP/2",
+  "source": "https://cercind.gov.in/2026/ROP/227-MP-2015_241226.pdf",
+  "doc_id": "c2c4ebffbf102ad5",
+  "seen_at": "2026-12-24"
+ },
+ {
+  "date": "2027-01-22",
   "title": "MPERC public hearing",
   "commission": "mperc",
   "kind": "public_hearing",

@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 11:04 UTC",
+ "run": "2026-12-31 11:50 UTC",
  "commissions": {
   "aptel": {
    "mode": null,
@@ -8,19 +8,20 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 1266,
-   "ocr": 1,
-   "failed": 13,
+   "processed": 1251,
+   "ocr": 2,
+   "failed": 1,
    "errors": {
-    "fetch:http_404": 13
+    "fetch:http_404": 1
    },
    "archive": {
-    "done": 22310,
-    "duplicate": 483,
-    "failed": 1083,
-    "pending": 17716
+    "done": 23561,
+    "duplicate": 491,
+    "failed": 1084,
+    "pending": 16455,
+    "not_a_document": 1
    },
-   "queue": 17716,
+   "queue": 16455,
    "latest_order": "2026-12-23",
    "seeds_failed": [],
    "flags": [
