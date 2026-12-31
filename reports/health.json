@@ -97,16 +97,16 @@
   },
   "aptel": {
    "archive": {
-    "done": 37155,
-    "duplicate": 696,
-    "failed": 1893,
+    "done": 38276,
+    "duplicate": 734,
+    "failed": 1953,
     "not_a_document": 3,
-    "pending": 1845
+    "pending": 626
    },
    "errors": {
-    "fetch:http_404": 20
+    "fetch:http_404": 60
    },
-   "failed": 20,
+   "failed": 60,
    "flags": [
     "seeds unverified"
    ],
@@ -116,16 +116,16 @@
    "listing_gaps": [],
    "mode": null,
    "new": 0,
-   "ocr": 1,
+   "ocr": 21,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1222,
+   "processed": 1121,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 1845,
+   "queue": 626,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -771,8 +771,7 @@
     "done": 44,
     "duplicate": 1,
     "failed": 89,
-    "not_a_document": 41,
-    "pending": 24
+    "not_a_document": 65
    },
    "errors": {},
    "failed": 0,
@@ -799,7 +798,7 @@
     "with_petition": 0,
     "with_text": 86
    },
-   "queue": 24,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",

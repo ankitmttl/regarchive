@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 22:17 UTC",
+ "run": "2026-12-31 23:02 UTC",
  "commissions": {
   "nerc": {
    "mode": "shallow",
@@ -13,13 +13,12 @@
    "failed": 0,
    "errors": {},
    "archive": {
-    "not_a_document": 41,
     "done": 44,
     "failed": 89,
     "duplicate": 1,
-    "pending": 24
+    "not_a_document": 65
    },
-   "queue": 24,
+   "queue": 0,
    "latest_order": "2026-09-17",
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",
