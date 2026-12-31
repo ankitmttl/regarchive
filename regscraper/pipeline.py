@@ -220,8 +220,8 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
         else:
             # shallow: configured seeds plus every page that has produced documents before
             seeds = c.seeds + [Seed(u, 1, c.hosts) for u in learned_seeds(st, {s.url for s in c.seeds})]
-            # last year's listings still gain late orders; older years wait for the deep crawl
-            forms = [s for s in c.form_seeds if str(now.year - 1) in s.form.values()]
+            # last year's listings (or a date form's last two months) still gain late orders; older ones wait for deep
+            forms = [s for s in c.form_seeds if s.recent]
             rep = crawl(c, f, max_pages=SHALLOW_PAGES + len(cases) + len(forms), max_depth=1,
                         seeds=seeds + forms + cases,
                         deadline=deadline)

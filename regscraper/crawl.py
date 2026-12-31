@@ -254,7 +254,7 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
             # "always" is about the commission's own site; a utility's or ERC Hub's pages are read as served
             # (28-Dec: MSEDCL's petitions table holds 73 rows in its HTML; the rendered page shows 10)
             if seed.form and depth == 0:
-                resp = f.post_form(url.split("#")[0], seed.form, tls_fallback=c.tls_fallback)
+                resp = f.post_form(url.split("#")[0], seed.form, tls_fallback=c.tls_fallback, form_id=seed.form_id)
             elif c.render == "always" and seed.source == "official":
                 resp = f.render(url)
             else:

@@ -50,6 +50,11 @@ commissions:
     verified: false
     seeds:
       - https://aptel.gov.in/en
+    # Daily orders after 6-Nov-2019 are reachable only through Drupal search forms (probe 52677641999, 30-Dec);
+    # the date-wise one (From/To, public, no login/captcha) is posted month by month.
+    date_forms:
+      - {url: "https://aptel.gov.in/en/dailyorder/tab3", form_id: daily-order-date-wise-form, from: from_date,
+         to: to_date, since: "2019-11-07", submit: {op: Submit}}
 
   - code: derc
     name: Delhi Electricity Regulatory Commission

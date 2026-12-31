@@ -276,14 +276,16 @@ class Fetcher:
         finally:
             self._done(host, lock)
 
-    def post_form(self, url: str, fields: dict, tls_fallback: bool = True) -> Response:
+    def post_form(self, url: str, fields: dict, tls_fallback: bool = True, form_id: str = "") -> Response:
         """Load a listing page, then submit its (first) form with the page's hidden fields plus `fields`, as a
         browser does when a year is picked and Search pressed (ASP.NET postback). Public search forms only: no
         login, no captcha. The response's url carries the fields as a fragment, so each year is its own page."""
         from bs4 import BeautifulSoup
         first = self.get(url, tls_fallback=tls_fallback)
         soup = BeautifulSoup(first.text, "lxml")
-        form = soup.find("form")
+        # the form asked for by id / Drupal selector (31-Dec: APTEL's first form is the language dropdown)
+        form = (soup.find("form", id=form_id) or soup.find("form", attrs={"data-drupal-selector": form_id})
+                if form_id else soup.find("form"))
         if form is None:
             raise FetchError("no_form", url)
         data = {i["name"]: i.get("value", "") for i in form.find_all("input", attrs={"type": "hidden"})
