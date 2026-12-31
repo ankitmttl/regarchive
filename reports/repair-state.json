@@ -8,5 +8,6 @@
     "repair-1231-robots (diagnostic only, 31-Dec 09:30; not a repair in progress)",
     "repair-1231-cserc (merged 31-Dec 10:50)",
     "repair-1231-utilities (diagnostic only, 31-Dec 12:30; not a repair in progress)"
-  ]
+  ],
+  "in_progress": "2026-12-31T15:23:21Z"
 }
