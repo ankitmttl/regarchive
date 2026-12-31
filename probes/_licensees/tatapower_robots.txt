@@ -1,0 +1,46 @@
+User-agent: *
+Allow: /
+ 
+Sitemap: https://www.tatapower.com/sitemap-index.xml
+Sitemap: https://www.tatapower.com/sitemap.xml
+https://www.tatapower.com/sitemap.case-studies-sitemap.xml
+https://www.tatapower.com/sitemap.media-releases-sitemap.xml
+https://www.tatapower.com/sitemap.blogs-sitemap.xml
+https://www.tatapower.com/sitemap.featured-stories-sitemap.xml
+Sitemap: https://www.tatapower.com/pdf-sitemap.xml
+ 
+# AI Crawlers
+User-agent: GPTBot
+Allow: /
+ 
+User-agent: ChatGPT-User
+Allow: /
+ 
+User-agent: Google-Extended
+Allow: /
+ 
+User-agent: ClaudeBot
+Allow: /
+ 
+User-agent: Anthropic-User-Agent
+Allow: /
+ 
+User-agent: PerplexityBot
+Allow: /
+ 
+# Social Crawlers
+User-agent: FacebookExternalHit
+Allow: /
+ 
+User-agent: Facebot
+Allow: /
+ 
+# Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+ 
+User-agent: Googlebot-Mobile
+Allow: /
+ 
+User-agent: Bingbot
+Allow: /
