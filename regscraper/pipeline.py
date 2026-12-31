@@ -658,6 +658,29 @@ def requeue_backslash_urls(arc: Archive) -> int:
     return n
 
 
+def requeue_robots_lifted(arc: Archive, f: Fetcher) -> int:
+    """Files failed as `robots` go back in the queue when their host's robots.txt now allows them (31-Dec:
+    the 12:55 policy read aptel.gov.in's 403 robots.txt as disallow-all and failed 2,000 queued orders; also
+    a site that lifts a Disallow). One robots.txt read per host; held hosts stay as they are. Returns how many."""
+    n = 0
+    for rec in list(arc.records.values()):
+        if rec.get("status") != FAILED or rec.get("error") != "robots":
+            continue
+        try:
+            verdict = f.robots_verdict(rec["url"])
+        except Exception:   # noqa: BLE001 – a robots.txt read must never stop the slice
+            continue
+        if verdict == "allow":
+            for k in ("error", "retryable", "last_try"):
+                rec.pop(k, None)
+            rec.update(status=PENDING, attempts=0)
+            arc.upsert(rec)
+            n += 1
+    if n:
+        log.info("re-queued %d files whose robots.txt now allows them", n)
+    return n
+
+
 def dedupe_alias_pending(arc: Archive) -> int:
     """Queued files that are another record's file under a www./http(s) variant become duplicates (30-Dec:
     TNERC's queue held each file twice, via tnerc.tn.gov.in and www.tnerc.tn.gov.in). An archived copy wins;
@@ -901,6 +924,7 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
     requeue_unextracted_zips(arc)
     requeue_in_scope(arc, commissions)
     requeue_backslash_urls(arc)
+    requeue_robots_lifted(arc, f)
     dedupe_alias_pending(arc)
     recheck_erchub_html(arc)
     to_crawl = commissions
