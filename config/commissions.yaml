@@ -167,6 +167,18 @@ commissions:
         max_depth: 0
         seeds:
           - https://www.bestundertaking.com/regulatory-matters.asp
+      # Tata Power (Mumbai licensee; robots.txt "Allow: /") lists its petitions before MERC – the Pune, Nashik,
+      # Sambhaji Nagar and Bhandup/Thane licence applications – beside its compliance filings, on a page built by
+      # script (no file links in the served HTML; rendered: ~140 PDFs, hosted diagnostic run 53048721655).
+      # Only the page itself is read, rendered; a file is kept only if it opens before MERC.
+      - name: Tata Power
+        hosts: [www.tatapower.com, tatapower.com]
+        require: "before\\s+the\\s+(hon.{0,3}ble\\s+)?maharashtra\\s+electricity\\s+regulatory\\s+commission|MERC\\s+order"
+        require_head: true
+        max_depth: 0
+        render: true
+        seeds:
+          - https://www.tatapower.com/regulatory/Regulatory-Files
     gazettes:
       - kind: maharashtra
         section: "10"

@@ -31,6 +31,9 @@ class Seed:
     # a listing's own pagination (31-Dec: Nagaland Gazette egazette-latest/page/N/): links matching it keep the
     # page's depth, so the items of every older page stay one hop from a listing page
     pager: str | None = None
+    # a utility page built by script (1-Jan: Tata Power's /regulatory/Regulatory-Files serves no file links in its
+    # HTML; rendered, it lists ~140 PDFs): the seed page is read through the browser; files are fetched as served
+    render: bool = False
 
 
 @dataclass
@@ -96,7 +99,7 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             for u in lic["seeds"]:
                 seeds.append(Seed(u, int(lic.get("max_depth", 2)), lhosts, source=f"licensee:{lic['name']}",
                                   require=lic["require"], require_head=bool(lic.get("require_head", False)),
-                                  pager=lic.get("pager")))
+                                  pager=lic.get("pager"), render=bool(lic.get("render", False))))
         form_seeds = [Seed(yf["url"], 0, hosts, optional=True, form_id=yf.get("form_id", ""),
                            form_ajax=bool(yf.get("ajax", False)),
                            recent=y == this_year - 1,

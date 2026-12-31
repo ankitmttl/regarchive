@@ -286,7 +286,7 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
             if seed.form and depth == 0:
                 resp = f.post_form(url.split("#")[0], seed.form, tls_fallback=c.tls_fallback, form_id=seed.form_id,
                                    ajax=seed.form_ajax)
-            elif c.render == "always" and seed.source == "official":
+            elif (c.render == "always" and seed.source == "official") or (seed.render and depth == 0):
                 resp = f.render(url)
             else:
                 resp = f.get(url, tls_fallback=c.tls_fallback, limit=15 * 2**20)
