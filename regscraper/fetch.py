@@ -1,6 +1,7 @@
 """Polite HTTP fetching: per-host rate limit, robots.txt, retries, TLS fallback, optional browser rendering."""
 from __future__ import annotations
 
+import json
 import logging
 import queue
 import threading
@@ -276,7 +277,8 @@ class Fetcher:
         finally:
             self._done(host, lock)
 
-    def post_form(self, url: str, fields: dict, tls_fallback: bool = True, form_id: str = "") -> Response:
+    def post_form(self, url: str, fields: dict, tls_fallback: bool = True, form_id: str = "",
+                  ajax: bool = False) -> Response:
         """Load a listing page, then submit its (first) form with the page's hidden fields plus `fields`, as a
         browser does when a year is picked and Search pressed (ASP.NET postback). Public search forms only: no
         login, no captcha. The response's url carries the fields as a fragment, so each year is its own page."""
@@ -291,7 +293,17 @@ class Fetcher:
         data = {i["name"]: i.get("value", "") for i in form.find_all("input", attrs={"type": "hidden"})
                 if i.get("name")}
         data.update(fields)
-        action = urllib.parse.urljoin(first.url, form.get("action") or first.url)
+        page_action = action = urllib.parse.urljoin(first.url, form.get("action") or first.url)
+        headers = {"Referer": first.url}
+        if ajax:
+            # 31-Dec: APTEL's Submit is a Drupal AJAX element; a plain POST only redraws the empty form. The browser
+            # posts to <action>?ajax_form=1 with the triggering button named, and gets JSON commands back.
+            action += ("&" if "?" in action else "?") + "ajax_form=1"
+            button = form.find("input", attrs={"type": "submit"})
+            name = button.get("name", "op") if button else "op"
+            data |= {"_drupal_ajax": "1", "_triggering_element_name": name,
+                     "_triggering_element_value": fields.get(name) or (button.get("value", "") if button else "")}
+            headers |= {"X-Requested-With": "XMLHttpRequest", "Accept": "application/json, text/javascript, */*"}
         host = urlsplit(action).netloc.lower()
         if not self.allowed(action):
             self._note(host, "robots_disallowed")
@@ -300,7 +312,7 @@ class Fetcher:
         lock = self._wait_turn(host)
         try:
             r = self._session().post(action, data=data, timeout=self.timeout, verify=verify,
-                                     proxies=self.proxies_for(action), headers={"Referer": first.url})
+                                     proxies=self.proxies_for(action), headers=headers)
         except requests.exceptions.Timeout as e:
             self._note(host, "timeout")
             raise FetchError("timeout", str(e)[:200]) from e
@@ -316,6 +328,9 @@ class Fetcher:
             raise FetchError(kind, action)
         self._note(host, "ok_form")
         tag = urllib.parse.urlencode(sorted(fields.items()))
+        if ajax:
+            return Response(f"{page_action.split('#')[0]}#{tag}", r.status_code, "text/html",
+                            _ajax_html(r.content), insecure=not verify)
         return Response(f"{r.url.split('#')[0]}#{tag}", r.status_code, r.headers.get("Content-Type", "").lower(),
                         r.content, insecure=not verify)
 
@@ -423,3 +438,13 @@ def _playwright_proxy(url: str) -> dict:
         out["username"] = urllib.parse.unquote(p.username)
         out["password"] = urllib.parse.unquote(p.password or "")
     return out
+
+
+def _ajax_html(body: bytes) -> bytes:
+    """The HTML a Drupal AJAX response inserts into the page (its commands' "data"), as one page."""
+    try:
+        cmds = json.loads(body.decode("utf-8", errors="replace"))
+    except ValueError:
+        return body   # not JSON after all: read it as served
+    parts = [c["data"] for c in cmds if isinstance(c, dict) and isinstance(c.get("data"), str)]
+    return ("<html><body>" + "\n".join(parts) + "</body></html>").encode()

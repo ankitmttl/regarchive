@@ -27,6 +27,7 @@ class Seed:
     form: dict | None = None
     form_id: str = ""         # which form on the page (id or data-drupal-selector); "" = the first one
     recent: bool = False      # a form seed shallow crawls post too (last year / the last two months)
+    form_ajax: bool = False   # submit as the page's Drupal AJAX button does (results come back as JSON commands)
 
 
 @dataclass
@@ -90,6 +91,7 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
                 seeds.append(Seed(u, int(lic.get("max_depth", 2)), lhosts, source=f"licensee:{lic['name']}",
                                   require=lic["require"], require_head=bool(lic.get("require_head", False))))
         form_seeds = [Seed(yf["url"], 0, hosts, optional=True, form_id=yf.get("form_id", ""),
+                           form_ajax=bool(yf.get("ajax", False)),
                            recent=y == this_year - 1,
                            form={yf["field"]: str(y)} | {k: str(v) for k, v in (yf.get("submit") or {}).items()})
                       for yf in c.get("year_forms", [])
@@ -120,6 +122,7 @@ def _date_seeds(df: dict, hosts: frozenset, today: dt.date) -> list[Seed]:
     while end >= since:
         start = max(end.replace(day=1), since)
         out.append(Seed(df["url"], 0, hosts, optional=True, form_id=df.get("form_id", ""),
+                        form_ajax=bool(df.get("ajax", False)),
                         recent=(today - end).days < 62 and len(out) < 2,
                         form={df["from"]: start.isoformat(), df["to"]: end.isoformat()} | submit))
         end = start - dt.timedelta(days=1)
