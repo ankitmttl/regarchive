@@ -188,8 +188,8 @@ def test_aptel_result_rows_link_cis_order_files(tmp_path):
     url, anchor, ctx = docs[0]
     assert "APL-306/2023" in ctx and "24/12/2026" in ctx
     assert "APL 306/2023" in petitions_for("", ctx)
-    (c,) = config.load(Path(__file__).parents[1] / "config/commissions.yaml", {"aptel"})
-    assert "cis.aptel.gov.in" in c.hosts
+    # cis.aptel.gov.in's robots.txt disallows everything (31-Dec 09:25): the host is no longer in the config,
+    # see test_repair_1231d
 
 
 def test_aptel_file_name_from_base64_path():

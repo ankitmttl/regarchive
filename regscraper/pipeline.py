@@ -837,6 +837,9 @@ def health(commissions: list[Commission], arc: Archive, f: Fetcher, stats: RunSt
                 flags.append("pages load but no documents found – fix seeds")
             if rep.seeds_failed:
                 flags.append(f"{len(rep.seeds_failed)} seed(s) failed")
+            if rep.robots_docs:
+                flags.append("linked documents blocked by robots.txt, not queued (" + ", ".join(
+                    f"{h}×{n}" for h, n in rep.robots_docs.most_common(3)) + ")")
             if rep.errors.get("robots"):
                 rules = sorted({r for s in rep.seeds_failed if s.endswith("(robots)")
                                 if (r := f.robots_rule(s.rsplit(" (", 1)[0]))})

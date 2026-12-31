@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import logging
 import queue
+import re
 import threading
 import time
 import urllib.parse
@@ -445,12 +446,23 @@ class Renderer:
         if not done.wait(timeout + 30):
             raise FetchError("timeout", "render")
         if isinstance(box[0], Exception):
-            raise FetchError("render_failed", str(box[0])[:200])
+            raise FetchError(_render_kind(box[0]), str(box[0])[:200])
         return box[0]
 
     def close(self) -> None:
         self._q.put(None)
         self._t.join(30)
+
+
+def _render_kind(e: Exception) -> str:
+    """A browser error as the kind a plain fetch would report, so a slow or unreachable site counts as down
+    (31-Dec: KSERC's pages timed out from the hosted runner and the report said only "render_failed")."""
+    msg = str(e)
+    if type(e).__name__ == "TimeoutError" or "Timeout" in msg and "exceeded" in msg or "ERR_TIMED_OUT" in msg:
+        return "timeout"
+    if re.search(r"net::ERR_(CONNECTION_|NAME_NOT_RESOLVED|ADDRESS_UNREACHABLE|INTERNET_DISCONNECTED|NETWORK_)", msg):
+        return "connect"
+    return "render_failed"
 
 
 def _playwright_proxy(url: str) -> dict:

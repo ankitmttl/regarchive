@@ -64,6 +64,15 @@ class CrawlReport:
     stopped_early: bool = False  # hit the time limit with pages still queued
     visited: set = field(default_factory=set)  # pages that loaded
     leaves_skipped: int = 0    # item pages not fetched because they yielded their document before
+    robots_docs: Counter = field(default_factory=Counter)  # host -> linked documents its robots.txt disallows
+
+
+def _robots_ok(f, url: str) -> bool:
+    allowed = getattr(f, "allowed", None)
+    try:
+        return True if allowed is None else bool(allowed(url))
+    except Exception:
+        return True
 
 
 def official_site_down(rep: CrawlReport) -> bool:
@@ -312,6 +321,11 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
             # Keep the commission's own files (plus the gov.in S3WaaS CDN many state sites use);
             # skip linked documents of other bodies (MoP, CEA, news sites).
             if host not in seed.hosts and not (seed.source == "official" and host.endswith(DOC_CDNS)):
+                continue
+            # A file on another host whose robots.txt disallows it is never fetched: don't queue it as a
+            # failure (31-Dec: 956 APTEL daily orders on cis.aptel.gov.in, robots.txt "Disallow: /").
+            if durl not in rep.candidates and host != urlsplit(resp.url).netloc and not _robots_ok(f, durl):
+                rep.robots_docs[host] += 1
                 continue
             if durl not in rep.candidates:
                 rep.candidates[durl] = Candidate(durl, c.code, resp.url, anchor, ctx, seed.source)

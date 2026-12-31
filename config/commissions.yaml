@@ -46,15 +46,14 @@ commissions:
 
   - code: aptel
     name: Appellate Tribunal for Electricity
-    hosts: [aptel.gov.in, www.aptel.gov.in, cis.aptel.gov.in]  # cis: order files (gen_pdf.php)
+    hosts: [aptel.gov.in, www.aptel.gov.in]
     verified: false
     seeds:
       - https://aptel.gov.in/en
-    # Daily orders after 6-Nov-2019 are reachable only through Drupal search forms (probe 52677641999, 30-Dec);
-    # the date-wise one (From/To, public, no login/captcha) is posted month by month, as its Drupal AJAX Submit does.
-    date_forms:
-      - {url: "https://aptel.gov.in/en/dailyorder/tab3", form_id: daily-order-date-wise-form, from: from_date,
-         to: to_date, since: "2019-11-07", submit: {op: Submit}, ajax: true}
+    # Daily orders after 6-Nov-2019 are listed only by Drupal search forms (/en/dailyorder tab3, probe 52677641999),
+    # and every file they link is on cis.aptel.gov.in/aptel/aptelapi/gen_pdf.php – whose robots.txt is
+    # "User-agent: * / Disallow: /" (checked 31-Dec, run 52940087666). The date_forms seeds added on 31-Dec yielded
+    # 956 such links, none fetchable, so they are off: those orders must come from elsewhere (ERC Hub, the SERCs).
 
   - code: derc
     name: Delhi Electricity Regulatory Commission
