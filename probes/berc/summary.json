@@ -1,0 +1,430 @@
+{
+ "pages_ok": 60,
+ "pages_failed": 0,
+ "documents": 29,
+ "errors": {},
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://berc.co.in/orders/daily-orders": {
+   "file": "93a82ca1c5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/other-orders": {
+   "file": "20fc1d4d48.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/tariff/distribution/sbpdcl": {
+   "file": "ba970c5d4b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/tariff/distribution/nbpdcl": {
+   "file": "a5cff7d80b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/tariff/generation": {
+   "file": "d1ad6018b5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/tariff/transmission": {
+   "file": "315a527bf8.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/truing-up": {
+   "file": "23f08cf53c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/rules-requlations/regulations/individual-regulation": {
+   "file": "62f47ad51b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/rules-requlations/regulations/draft-regulations": {
+   "file": "0f4dd7fcb7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/arr-tariff-petitions": {
+   "file": "93530e83ef.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/publice-notice": {
+   "file": "9fe0f32df3.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/": {
+   "file": "8cc2d0fb7c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=BERC": {
+   "file": "ac7ece8087.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/about-us/commission": {
+   "file": "e771469afb.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/acts-policies/other-electricity-acts/electricity-regulatory-commissions-act-1998": {
+   "file": "5f068b8280.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/acts-policies/other-electricity-acts/electricity-supply-act-1948": {
+   "file": "603fb45fd2.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/acts-policies/other-electricity-acts/indian-electricity-act-1910": {
+   "file": "91fb986a1e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/acts-policies/policies-under-the-act/tariff-policy-2016": {
+   "file": "464c0ca4a1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/acts-policies/policies-under-the-act/rural-electrification-policy": {
+   "file": "20d559e622.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/tariff/renewable": {
+   "file": "5e6377d508.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/tariff/hydro": {
+   "file": "84c1a0ba41.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/tariff-rates": {
+   "file": "f07e409514.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/rules-requlations/regulations/compendium-of-regulations": {
+   "file": "8f4f857d58.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/rules-requlations/regulations/consolidated-regulations": {
+   "file": "9c459218d9.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/rules-requlations/regulations/repealed": {
+   "file": "070ab2c8c6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/schedule-of-hearing": {
+   "file": "e0af881b90.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/others/archive": {
+   "file": "e14431f934.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/others/licencees": {
+   "file": "9616986360.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3591-petition-for-approval-of-modifications-to-the-projects-schemes-already-approved-by-the-hon-ble-commission-vide-order-dated-5-02-2026-in-case-no-38-of-2025-in-compliance-with-the-directions-issued-therein-and-in-accordance-with-the-bihar-electricity-regulatory-commission-procedure-for-filing-capital-investment-and-capitalisation-plan-regulations-2018-along-with-other-applicable-guidelines-and-directions-02": {
+   "file": "3d58faaf9c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3592-application-under-section-63-of-the-electricity-act-2003-for-adoption-of-transmission-charges-with-respect-to-transmission-system-being-established-by-vikramshila-power-transmission-limited-02": {
+   "file": "0d1e8f12cb.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3593-application-under-section-14-15-86-1-d-of-the-electricity-act-2003-read-with-bihar-electricity-regulatory-commission-licencing-for-transmission-of-electricity-regulations-2007-with-respect-to-grant-of-transmission-licence-to-vikramshila-power-transmission-limited-02": {
+   "file": "c260fa22df.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3596-petition-for-seeking-regulatory-approval-for-the-procurement-of-power-on-a-short-term-basis-from-various-sources-vide-nit-no-27-pr-bsphcl-2026-for-the-period-from-1-4-2027-to-30-9-2027-exclusively-for-evening-peak-and-night-hours-by-bihar-discoms-i-e-nbpdcl-sbpdcl-through-the-national-e-bidding-portal-of-mstc-deep-portal-3": {
+   "file": "e8fd5e7988.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3590-petition-u-s-9-42-86-and-other-applicable-provisions-of-the-electricity-act-2003-seeking-directions-against-the-levy-of-cross-subsidy-surcharge-by-the-respondent-for-the-captive-consumption-of-electricity-by-the-petitioner": {
+   "file": "4d9c35d268.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3587-petition-for-seeking-necessary-amendment-in-berc-rooftop-solar-grid-interactive-systems-based-on-net-and-gross-metering-regulations-2018-regarding-settlement-of-excess-injected-electricity-under-net-metering-arrangement-applicable-limit-for-net-metering-and-determination-of-feed-in-tariff-for-fy-2026-27-on-behalf-of-both-the-discoms-i-e-nbpdcl-sbpdcl-2": {
+   "file": "0fc01006b2.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3589-suo-motu-proceeding-for-making-berc-rooftop-solar-grid-interactive-systems-based-on-net-and-gross-metering-2nd-amendment-regulation-2027": {
+   "file": "903a930882.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3597-order-of-adjudicating-officer-in-case-no-35-2026-cum-miscellaneous-case-no-01-2027": {
+   "file": "107bd1a631.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3585-petition-for-seeking-regulatory-approval-for-the-procurement-of-power-on-a-short-term-basis-from-various-sources-vide-nit-no-27-pr-bsphcl-2026-for-the-period-from-1-4-2027-to-30-9-2027-exclusively-for-evening-peak-and-night-hours-by-bihar-discoms-i-e-nbpdcl-sbpdcl-through-the-national-e-bidding-portal-of-mstc-deep-portal": {
+   "file": "a7ac9510a0.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3584-review-petition-u-s-94-1-f-of-the-electricity-act-2003-read-with-regulation-31-of-the-berc-conduct-of-business-regulations-2005-against-the-order-dated-30-09-2026-passed-by-the-hon-ble-commission-in-case-no-02-2023-titled-south-bihar-power-distribution-company-ltd-anr-vs-east-central-railways": {
+   "file": "8da38a1a3f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3583-petition-u-s-86-1-c-f-of-the-electricity-act-2003-read-with-provisions-of-the-berc-terms-conditions-of-intra-state-open-access-regulations-2018-seeking-directions-for-levying-the-applicable-open-access-charges-including-cross-subsidy-surcharge-along-with-the-arrears-and-interest-thereon-in-terms-of-chapter-5-clause-19-20-21-22-23-24-and-25-of-berc-terms-conditions-of-intra-state-open-access-regulations-2018-against-east-central-railways-deemed-distribution-licensee-for-availing-the-long-term-open-access-in-terms-of-order-dated-13-04-2022-in-case-no-smp-24-2019-02": {
+   "file": "617b7174e8.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3579-proceeding-under-section-142-of-the-electricity-act-2003-for-reported-non-compliance-with-the-order-dated-14-7-2026-passed-by-cgrf-samastipur-in-case-no-120-2026-02": {
+   "file": "426dd4c05c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3570-petition-for-seeking-direction-on-treatment-of-imported-energy-and-its-rate-under-the-existing-power-purchase-agreement-ppa-with-solar-power-developer-spd-of-grid-connected-solar-pv-plant-under-feeder-level-solarization-component-c-of-pm-kusum-scheme-02": {
+   "file": "b7c831cfb3.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3571-petition-for-seeking-regulatory-approval-to-procure-a-total-of-23-mw-of-hydro-power-from-upcoming-heps-heo-and-tato-i-heps-of-neepco-as-per-the-allocation-from-the-ministry-of-power-goi-on-long-term-basis-i-e-40-yrs-including-power-purchase-agreement-02": {
+   "file": "7f276280dd.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3573-petition-for-the-prior-approval-of-work-wise-scheme-wise-capital-investment-plan-and-capitalization-under-berc-procedure-for-filing-capital-investment-and-capitalisation-plan-regulations-2018-along-with-the-other-guidelines-and-directions-issued-by-the-berc-from-time-to-time-and-under-the-electricity-act-2003-read-with-the-relevant-guidelines": {
+   "file": "ce90a34edd.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3574-petition-for-seeking-regulatory-approval-to-procure-a-total-of-14-mw-comprising-of-8-mw-from-m-s-magadh-sugar-energy-limited-and-6-mw-from-m-s-hpcl-biofuels-limited-at-the-discovered-tariff-of-rs-7-30-kwh-for-a-period-of-5-years-against-nit-no-26-pr-bsphcl-2026": {
+   "file": "914ea5c3ea.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3568-petition-u-s-142-of-electricity-act-2003-for-non-compliance-of-the-order-passed-ombudsman-in-case-no-18-2025-dated-7-1-2026-02": {
+   "file": "5ffc66a533.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3569-petition-u-s-142-of-e-a-2003-alleging-non-compliance-with-the-order-passed-by-electricity-ombudsman-in-case-no-39-2025-dated-27-01-2026-02": {
+   "file": "de1b54f193.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3558-petition-for-seeking-regulatory-approval-to-procure-a-total-of-14-mw-comprising-8-mw-from-m-s-magadh-sugar-energy-limited-and-6-mw-from-m-s-hpcl-biofuels-limited-at-the-discovered-tariff-of-rs-7-30-kwh-for-a-period-of-5-years-against-nit-no-26-pr-bsphcl-2026": {
+   "file": "1544ac910d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3559-petition-for-seeking-regulatory-approval-to-procure-a-total-of-23-mw-of-hydro-power-from-upcoming-heps-heo-and-tato-i-heps-of-neepco-as-per-the-allocation-from-the-ministry-of-power-goi-on-long-term-basis-i-e-40-yrs-including-power-purchase-agreement": {
+   "file": "b6d713219b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3560-petition-for-true-up-of-tariff-for-fy-2018-19-fy-2019-20-fy-2020-21-fy-2021-22-and-determination-of-arr-for-the-fy-2026-27-tx": {
+   "file": "547b238dbd.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3563-order-of-adjudicating-officer-in-case-no-35-2026-cum-miscellaneous-case-no-01-2026": {
+   "file": "29aa761351.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3556-application-under-section-63-of-the-electricity-act-2003-for-adoption-of-transmission-charges-with-respect-to-transmission-system-being-established-by-vikramshila-power-transmission-limited": {
+   "file": "803f45a855.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders/3557-application-under-section-14-15-86-1-d-of-the-electricity-act-2003-read-with-bihar-electricity-regulatory-commission-licencing-for-transmission-of-electricity-regulations-2007-with-respect-to-grant-of-transmission-licence-to-vikramshila-power-transmission-limited": {
+   "file": "9c8242c24f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=25": {
+   "file": "caaa1e9c22.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=50": {
+   "file": "faf0b55df6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=75": {
+   "file": "663a193d9e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=100": {
+   "file": "0037f87f80.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=125": {
+   "file": "883a210612.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=150": {
+   "file": "318ec1f3b6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=175": {
+   "file": "bdc3ea74fb.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://berc.co.in/orders/daily-orders?start=200": {
+   "file": "6bb7762bec.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  }
+ },
+ "seconds": 116
+}

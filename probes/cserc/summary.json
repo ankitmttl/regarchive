@@ -1,13 +1,13 @@
 {
- "pages_ok": 29,
+ "pages_ok": 0,
  "pages_failed": 1,
- "documents": 1034,
+ "documents": 0,
  "errors": {
   "timeout": 1
  },
  "seeds_failed": [
-  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=CSERC (timeout)"
+  "https://cserc.gov.in (timeout)"
  ],
  "gap_pages": {},
- "seconds": 44
+ "seconds": 386
 }
