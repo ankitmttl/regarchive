@@ -113,3 +113,89 @@ def test_aptel_daily_orders_by_date_range(tmp_path):
     found = rep.candidates[url].found_on
     assert found == f"http://{host}/en/dailyorder/tab3#from_date=2026-10-01&op=Submit&to_date=2026-10-20"
     assert "APL No. 12 of 2026" in rep.candidates[url].context
+
+
+def test_berc_order_pages_already_harvested_are_not_fetched_again(tmp_path):
+    # real pages (coverage-probe 52900141639, 31-Dec): /orders/daily-orders lists 25 orders a page (~70 pages);
+    # each row opens its own page that embeds one PDF (viewer.html?file=.../DO-CN_51_2026-DT-29122026.pdf).
+    # Every crawl fetched those ~1,750 item pages again, so the 400-page deep crawl never got past the newest
+    # ~150 (archive: daily orders only from ids 3455+; 2022-25 coverage 19-27%).
+    from regscraper.pipeline import learn_after_crawl, harvested_pages
+
+    pages = {}
+    gets = []
+
+    class H(BaseHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def do_GET(self):
+            gets.append(self.path)
+            body, ctype = ((b"User-agent: *\nDisallow:\n", "text/plain") if self.path == "/robots.txt" else
+                           (pages["item"].replace(b"DO-CN_51_2026", self.path.split("/")[-1][:4].encode()), "text/html")
+                           if self.path.startswith("/orders/daily-orders/") else
+                           (pages["listing"], "text/html") if self.path == "/orders/daily-orders" else
+                           (b"<html></html>", "text/html"))
+            self.send_response(200)
+            self.send_header("Content-Type", ctype)
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+
+    srv = ThreadingHTTPServer(("127.0.0.1", 0), H)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    host = f"127.0.0.1:{srv.server_port}"
+    for k, name in (("listing", "berc_daily_orders_listing.html"), ("item", "berc_daily_order_item.html")):
+        pages[k] = (FIX / name).read_bytes().replace(b"https://berc.co.in", f"http://{host}".encode())
+    cfg = tmp_path / "c.yaml"
+    cfg.write_text(f"""commissions:
+  - code: berc
+    name: Bihar ERC
+    hosts: ["{host}"]
+    seeds: [http://{host}/orders/daily-orders]
+    max_depth: 1
+    leaf_pages: '/orders/daily-orders/\\d+-'
+""")
+    (c,) = config.load(cfg)
+    st: dict = {}
+    f = Fetcher(contact="test", delay=0.0)
+    try:
+        rep1 = crawl(c, f, max_depth=1)
+        first = [p for p in gets if p.startswith("/orders/daily-orders/")]
+        learn_after_crawl(c, rep1, st, dt.datetime(2026, 12, 31, tzinfo=dt.timezone.utc))
+        gets.clear()
+        rep2 = crawl(c, f, max_depth=1, skip_pages=harvested_pages(st))
+    finally:
+        f.close()
+        srv.shutdown()
+    assert len(first) == 25
+    assert f"http://{host}/images/pdf/daily-orders/2026/3591-DT-29122026.pdf" in rep1.candidates
+    assert len(st["harvested"]) == 25 and not any("/orders/daily-orders/" in p for p in st.get("productive", {}))
+    assert [p for p in gets if p.startswith("/orders/daily-orders/")] == []    # listing only, items skipped
+    assert rep2.leaves_skipped == 25
+
+
+def test_aptel_result_rows_link_cis_order_files(tmp_path):
+    # real AJAX result (branch probe 52901086315, 31-Dec, Dec-2026: 710 rows): every order opens through
+    # https://cis.aptel.gov.in/aptel/aptelapi/gen_pdf.php?filepath=<base64 path>; it was read as a page link on
+    # another host, so 0 of 710 rows gave a document
+    from regscraper.crawl import extract_links, is_document
+    from regscraper.extract import petitions_for
+
+    html = (FIX / "aptel_dailyorder_dec2026_trimmed.html").read_text()
+    docs, _ = extract_links(html, "https://aptel.gov.in/en/dailyorder/tab3", {})
+    assert len(docs) == 5 and all(is_document(u) and u.startswith("https://cis.aptel.gov.in/") for u, _, _ in docs)
+    url, anchor, ctx = docs[0]
+    assert "APL-306/2023" in ctx and "24/12/2026" in ctx
+    assert "APL 306/2023" in petitions_for("", ctx)
+    (c,) = config.load(Path(__file__).parents[1] / "config/commissions.yaml", {"aptel"})
+    assert "cis.aptel.gov.in" in c.hosts
+
+
+def test_aptel_file_name_from_base64_path():
+    from regscraper.pipeline import file_name
+    u = ("https://cis.aptel.gov.in/aptel/aptelapi/gen_pdf.php?filepath=L2hvbWUvYXB0ZWxlZmlsaW5nX25hcy9kZW1vL3VwbG9hZF9k"
+         "b2MvZWZpbGluZy8vYXB0ZWwvY2FzZWRvYy9vcmRlcnMvZGVsaGkvMjAyNi0xMi0yNC9jb3VydHMvMi8xNDIzMDUxKSBhcGwgLSAzMDYgb2YgMj"
+         "AyMy5wZGY=")
+    assert file_name(u) == "1423051) apl - 306 of 2023.pdf"
+    assert file_name("https://x/a/b%20c.pdf") == "b c.pdf"

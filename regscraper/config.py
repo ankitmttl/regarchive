@@ -50,6 +50,9 @@ class Commission:
     case_pages: str = ""
     case_per_slice: int = 60
     form_seeds: list = field(default_factory=list)  # year_forms: one Seed per past year and listing (deep crawls)
+    # a site's one-document-per-page item pages (31-Dec: BERC /orders/daily-orders/<id>-...): once such a page
+    # has yielded its document it is not fetched again, so the page budget reaches older items
+    leaf_pages: re.Pattern | None = None
 
     def skipped(self, url: str) -> bool:
         return any(p.search(url) for p in self.skip)
@@ -109,6 +112,7 @@ def load(path: str | Path, only: set[str] | None = None, today: dt.date | None =
             case_pages=(c.get("case_pages") or {}).get("url", ""),
             case_per_slice=int((c.get("case_pages") or {}).get("per_slice", 60)),
             form_seeds=form_seeds,
+            leaf_pages=re.compile(c["leaf_pages"]) if c.get("leaf_pages") else None,
         ))
     return out
 

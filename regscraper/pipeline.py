@@ -16,7 +16,7 @@ from urllib.parse import unquote, urlsplit
 
 from . import extract as ex
 from .config import Commission, Seed
-from .crawl import CrawlReport, crawl, official_site_down
+from .crawl import CrawlReport, crawl, official_site_down, page_key
 from .fetch import Fetcher, FetchError
 from .store import DONE, DUPLICATE, FAILED, NOT_DOC, OLD, PENDING, Archive, doc_id
 
@@ -98,11 +98,22 @@ def learned_seeds(st: dict, configured: set[str]) -> list[str]:
     return [u for u in ranked if u not in configured][:LEARNED_MAX]
 
 
+def harvested_pages(st: dict) -> set[str]:
+    return set(st.get("harvested", []))
+
+
 def learn_after_crawl(c: Commission, rep: CrawlReport, st: dict, now: dt.datetime) -> None:
     today = now.strftime("%Y-%m-%d")
     case_prefix = c.case_pages.split("{")[0] if getattr(c, "case_pages", "") else None
+    leaf = getattr(c, "leaf_pages", None)
+    if leaf:
+        # item pages that yielded their document are not fetched again (31-Dec: BERC daily orders)
+        got = {page_key(cand.found_on) for cand in rep.candidates.values() if leaf.search(cand.found_on)}
+        if got:
+            st["harvested"] = sorted(harvested_pages(st) | got)
     yields = Counter(cand.found_on for cand in rep.candidates.values() if cand.source == "official"
-                     and not (case_prefix and cand.found_on.startswith(case_prefix)))  # case pages: own rota
+                     and not (case_prefix and cand.found_on.startswith(case_prefix))  # case pages: own rota
+                     and not (leaf and leaf.search(cand.found_on)))  # item pages: harvested, not re-crawled
     prod = st.setdefault("productive", {})
     for page, n in yields.items():
         prod[page] = {"docs": n, "last": today}
@@ -216,7 +227,7 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
         if deep:
             forms = c.form_seeds  # every past year's listing, once a deep cycle (past years change little)
             rep = crawl(c, f, max_pages=c.max_pages + len(cases) + len(forms), seeds=c.seeds + forms + cases,
-                        deadline=deadline)
+                        deadline=deadline, skip_pages=harvested_pages(st))
         else:
             # shallow: configured seeds plus every page that has produced documents before
             seeds = c.seeds + [Seed(u, 1, c.hosts) for u in learned_seeds(st, {s.url for s in c.seeds})]
@@ -224,7 +235,7 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
             forms = [s for s in c.form_seeds if s.recent]
             rep = crawl(c, f, max_pages=SHALLOW_PAGES + len(cases) + len(forms), max_depth=1,
                         seeds=seeds + forms + cases,
-                        deadline=deadline)
+                        deadline=deadline, skip_pages=harvested_pages(st))
         return c, rep, "deep" if deep else "shallow"
 
     # least recently crawled first, and no new site is started once the crawl phase is out of time:
@@ -398,7 +409,7 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
             petitions=pets, petition_type=ex.cerc_type(pets), parsed_v=ex.PARSER_VERSION,
             kind=ex.doc_kind(rec["url"], rec.get("anchor", ""), rec.get("context", ""), head),
             title=ex.title_from(rec.get("anchor", ""), rec.get("context", ""), t.text),
-            filename=unquote(urlsplit(rec["url"]).path.rsplit("/", 1)[-1]),
+            filename=file_name(rec["url"]),
         )
         rec["text_path"] = arc.write_text(rec, t.text) if t.text.strip() else None
         rec["pdf_url"] = kept_copy or store.put(rec, path)
@@ -408,6 +419,19 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
     rec = {k: v for k, v in rec.items() if v is not None}
     arc.upsert(rec)
     return "ocr" if t.ocr else "ok"
+
+
+def file_name(url: str) -> str:
+    """The file's name from its URL; APTEL's gen_pdf.php?filepath=<base64 path> carries it in the query."""
+    import base64
+    parts = urlsplit(url)
+    m = re.search(r"(?:^|&)filepath=([A-Za-z0-9+/=_-]+)", parts.query)
+    if m:
+        try:
+            return base64.b64decode(m.group(1) + "=" * (-len(m.group(1)) % 4)).decode().rsplit("/", 1)[-1]
+        except ValueError:
+            pass
+    return unquote(parts.path.rsplit("/", 1)[-1])
 
 
 # What to download first when a queue is longer than a slice (28-Dec: TGERC had 5,181 queued, ~4,600 of them

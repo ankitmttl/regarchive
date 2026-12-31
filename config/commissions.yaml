@@ -46,7 +46,7 @@ commissions:
 
   - code: aptel
     name: Appellate Tribunal for Electricity
-    hosts: [aptel.gov.in, www.aptel.gov.in]
+    hosts: [aptel.gov.in, www.aptel.gov.in, cis.aptel.gov.in]  # cis: order files (gen_pdf.php)
     verified: false
     seeds:
       - https://aptel.gov.in/en
@@ -253,6 +253,9 @@ commissions:
     name: Bihar ERC
     hosts: [berc.co.in, www.berc.co.in]
     verified: false
+    # each daily order is its own page (~1,750); one already harvested is not fetched again (31-Dec)
+    leaf_pages: '/orders/daily-orders/\d+-'
+    max_pages: 600
     seeds:
       - https://berc.co.in/orders/daily-orders
       - https://berc.co.in/orders/other-orders
