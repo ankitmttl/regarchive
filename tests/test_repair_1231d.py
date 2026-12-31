@@ -46,10 +46,10 @@ def test_documents_on_a_robots_blocked_host_are_not_queued(tmp_path):
     cis.parse(CIS_ROBOTS.splitlines())
 
     class F(Fetcher):
-        def allowed(self, url):
+        def robots_verdict(self, url):
             if urlsplit(url).netloc == "cis.aptel.gov.in":
-                return cis.can_fetch(self.ua, url)
-            return super().allowed(url)
+                return "allow" if cis.can_fetch(self.ua, url) else "disallow"
+            return super().robots_verdict(url)
 
     f = F(contact="test", delay=0.01)
     try:

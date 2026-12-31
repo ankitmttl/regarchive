@@ -65,11 +65,20 @@ class CrawlReport:
     visited: set = field(default_factory=set)  # pages that loaded
     leaves_skipped: int = 0    # item pages not fetched because they yielded their document before
     robots_docs: Counter = field(default_factory=Counter)  # host -> linked documents its robots.txt disallows
+    robots_held_hosts: set = field(default_factory=set)   # hosts whose robots.txt is erroring (files wait queued)
 
 
-def _robots_ok(f, url: str) -> bool:
-    allowed = getattr(f, "allowed", None)
+def _robots_ok(f, url: str, rep: "CrawlReport | None" = None) -> bool:
+    """False only when robots.txt disallows `url`. A host whose robots.txt is erroring (held) is not a no:
+    its files are queued and wait, without spending attempts, until it answers."""
+    verdict = getattr(f, "robots_verdict", None)
     try:
+        if verdict is not None:
+            v = verdict(url)
+            if v == "hold" and rep is not None:
+                rep.robots_held_hosts.add(urlsplit(url).netloc)
+            return v != "disallow"
+        allowed = getattr(f, "allowed", None)
         return True if allowed is None else bool(allowed(url))
     except Exception:
         return True
@@ -324,7 +333,7 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
                 continue
             # A file on another host whose robots.txt disallows it is never fetched: don't queue it as a
             # failure (31-Dec: 956 APTEL daily orders on cis.aptel.gov.in, robots.txt "Disallow: /").
-            if durl not in rep.candidates and host != urlsplit(resp.url).netloc and not _robots_ok(f, durl):
+            if durl not in rep.candidates and host != urlsplit(resp.url).netloc and not _robots_ok(f, durl, rep):
                 rep.robots_docs[host] += 1
                 continue
             if durl not in rep.candidates:

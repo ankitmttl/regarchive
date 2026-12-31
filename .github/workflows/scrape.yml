@@ -101,6 +101,7 @@ jobs:
             for f in "data/index/$c.jsonl" "data/text/$c" "data/state/crawl/$c.json"; do [ -e "$f" ] && files+=("$f"); done
           done
           [ -d "reports/shards/${{ steps.run.outputs.name }}" ] && files+=("reports/shards/${{ steps.run.outputs.name }}")
+          [ -d data/state/robots ] && files+=("data/state/robots")   # per-host robots.txt answers (RFC 9309 policy)
           tail -n +$(( $(cat /tmp/metrics_lines) + 1 )) data/state/metrics.jsonl > /tmp/out/metrics.new 2>/dev/null || true
           tar -czf /tmp/out/files.tgz "${files[@]}"
           ls -la /tmp/out

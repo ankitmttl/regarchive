@@ -355,7 +355,7 @@ def process_one(rec: dict, arc: Archive, f: Fetcher, store, opt: Options, tls_fa
         resp = f.get(rec["url"], tls_fallback=tls_fallback)
     except FetchError as e:
         # not the document's fault: try again next slice (out_of_time: the slice ended mid-download)
-        if e.kind in ("proxy_budget", "host_unreachable", "out_of_time"):
+        if e.kind in ("proxy_budget", "host_unreachable", "out_of_time", "robots_unavailable"):
             rec["attempts"] -= 1
             return f"fetch:{e.kind}"
         rec.update(status=FAILED, error=e.kind, retryable=e.kind not in ("http_404", "http_410", "robots", "too_large"))
@@ -840,6 +840,12 @@ def health(commissions: list[Commission], arc: Archive, f: Fetcher, stats: RunSt
             if rep.robots_docs:
                 flags.append("linked documents blocked by robots.txt, not queued (" + ", ".join(
                     f"{h}×{n}" for h, n in rep.robots_docs.most_common(3)) + ")")
+            mine = set(rep.robots_held_hosts) | {urlsplit(x.rsplit(" (", 1)[0]).netloc for x in rep.seeds_failed
+                                                 if x.endswith("(robots_unavailable)")}
+            held = {h: why for h, why in getattr(f, "robots_held", dict)().items() if h in mine}
+            if held:
+                flags.append("robots.txt not answering, host held (" + "; ".join(
+                    f"{h}: {why}" for h, why in sorted(held.items())) + ")")
             if rep.errors.get("robots"):
                 rules = sorted({r for s in rep.seeds_failed if s.endswith("(robots)")
                                 if (r := f.robots_rule(s.rsplit(" (", 1)[0]))})

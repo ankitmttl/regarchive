@@ -1,6 +1,7 @@
 """Polite HTTP fetching: per-host rate limit, robots.txt, retries, TLS fallback, optional browser rendering."""
 from __future__ import annotations
 
+import datetime as dt
 import json
 import logging
 import queue
@@ -11,6 +12,7 @@ import urllib.parse
 import urllib.robotparser
 from collections import Counter
 from dataclasses import dataclass
+from pathlib import Path
 from urllib.parse import urlsplit
 
 import requests
@@ -48,14 +50,17 @@ class Response:
 RENDER_COST = 3 * 2**20  # a rendered page through the proxy, with its images and scripts (estimate)
 
 
+ROBOTS_HOLD_DAYS = 30  # RFC 9309 2.3.1.4: a robots.txt erroring this long with no good copy is taken as absent
 DEAD_AFTER = 3  # consecutive connect timeouts before a host is skipped for the rest of the slice
 
 
 class Fetcher:
     def __init__(self, contact: str = "unset", delay: float = 1.5, timeout: float = 45,
                  max_bytes: int = 100 * 2**20, obey_robots: bool = True,
-                 proxy: str | None = None, proxy_hosts: frozenset[str] = frozenset()):
+                 proxy: str | None = None, proxy_hosts: frozenset[str] = frozenset(),
+                 robots_dir: str | Path | None = None):
         self.delay = delay
+        self.robots_dir = robots_dir
         # Geo-blocked hosts go through an India-based HTTP proxy (INDIA_PROXY); everything else goes direct.
         # The URL may carry credentials, so it is never logged.
         self.proxy = proxy or None
@@ -78,6 +83,8 @@ class Fetcher:
         self._host_locks: dict[str, threading.Lock] = {}
         self._host_last: dict[str, float] = {}
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+        self._robots_hold: dict[str, str] = {}   # origin -> why its robots.txt holds it (undefined, RFC 9309)
+        self.robots_notes: dict[str, str] = {}   # origin -> robots.txt erroring but resolved (cached copy, 30 days)
         # hosts whose certificate failed verification this slice: go straight to the unverified request.
         # A failed check costs ~12 s of urllib3 retries with back-off, while holding the host's turn; on 23-Dec it
         # was paid on every request to APTEL, GERC, KERC, TNERC, NERC, AERC, WBERC...
@@ -136,27 +143,125 @@ class Fetcher:
         with self._meta:
             self.stats[f"{host} {kind}"] += 1
 
-    def allowed(self, url: str) -> bool:
+    # -- robots.txt (RFC 9309) ----------------------------------------------------------------------------
+    # 31-Dec: every unreadable robots.txt used to mean "allowed" – a 5xx (DHBVN/UHBVN's Liferay error page),
+    # a 403 and a timeout alike. Each answer is now classified once, for every host:
+    #   200 text                -> its rules (kept on disk as the host's last good copy)
+    #   404/410/other 4xx, or a 200 HTML page (soft 404) -> none: everything allowed (RFC 2.3.1.3)
+    #   401/403                 -> forbidden: everything disallowed (an access block is a deliberate signal)
+    #   5xx or a network error  -> undefined: "MUST assume complete disallow" (RFC 2.3.1.4). The host is HELD,
+    #       not blocked: its files wait in the queue without spending attempts and its links are still queued.
+    #       While held, a last good copy is used if there is one (RFC 2.4); with none, after
+    #       ROBOTS_HOLD_DAYS of errors the robots.txt is taken as absent (RFC 2.3.1.4's "MAY", 30 days).
+    # The answer per host lives in data/state/robots/<host>.json, so the 30 days and the last good copy carry
+    # over between slices, shards and runners. No per-site decision is needed.
+
+    def _robots_file(self, key: str) -> Path | None:
+        if not self.robots_dir:
+            return None
+        return Path(self.robots_dir) / (urlsplit(key).netloc.lower().replace(":", "_") + ".json")
+
+    def _robots_saved(self, key: str) -> dict:
+        p = self._robots_file(key)
+        try:
+            return json.loads(p.read_text()) if p and p.exists() else {}
+        except (OSError, ValueError):
+            return {}
+
+    def _robots_save(self, key: str, saved: dict, new: dict) -> None:
+        p = self._robots_file(key)
+        if not p or {k: v for k, v in saved.items() if k != "checked"} == {k: v for k, v in new.items() if k != "checked"}:
+            return   # only changes are written, so slices don't churn the repo
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(new, indent=1, sort_keys=True) + "\n")
+
+    def _robots_fetch(self, key: str) -> tuple[str, str]:
+        """(kind, text-or-detail) for a host's robots.txt as served now."""
+        try:
+            r = self._get(key + "/robots.txt", tls_fallback=True, check_robots=False, limit=512 * 1024)
+        except FetchError as e:
+            m = re.fullmatch(r"http_(\d{3})", e.kind)
+            if m and m.group(1) in ("401", "403"):
+                return "forbidden", f"robots.txt answers HTTP {m.group(1)}"
+            if m:
+                return "none", f"robots.txt answers HTTP {m.group(1)}"
+            if e.kind in ("out_of_time", "proxy_budget"):
+                return "unchecked", e.kind
+            return "undefined", ("robots.txt answers HTTP 5xx" if e.kind == "http_5xx"
+                                 else f"robots.txt unreachable ({e.kind})")
+        if "html" in r.content_type:
+            return "none", "robots.txt is an HTML page (no robots.txt)"
+        return "rules", r.text
+
+    def _robots_load(self, key: str) -> None:
+        kind, text = self._robots_fetch(key)
+        saved = self._robots_saved(key)
+        today = dt.date.today()
+        rp, hold = None, None
+        if kind in ("rules", "none", "forbidden"):
+            new = {"kind": kind, "checked": today.isoformat()}
+            if kind == "rules":
+                new["text"] = text
+                rp = urllib.robotparser.RobotFileParser()
+                rp.parse(text.splitlines())
+            elif kind == "forbidden":
+                rp = urllib.robotparser.RobotFileParser()
+                rp.disallow_all = True
+            self._robots_save(key, saved, new)
+            note = None
+        else:
+            note = None
+            last = saved.get("kind")
+            since = saved.get("undefined_since") or today.isoformat()
+            if kind == "undefined" and not saved.get("undefined_since"):
+                self._robots_save(key, saved, {**saved, "undefined_since": since, "error": text})
+            if last == "rules":
+                rp = urllib.robotparser.RobotFileParser()
+                rp.parse(saved.get("text", "").splitlines())
+                note = f"{text} since {since}; using the last good copy ({saved.get('checked')})"
+            elif last == "forbidden":
+                rp = urllib.robotparser.RobotFileParser()
+                rp.disallow_all = True
+                note = f"{text} since {since}; last answer was 401/403"
+            elif last == "none":
+                note = f"{text} since {since}; earlier there was no robots.txt"
+            elif kind == "undefined" and (today - dt.date.fromisoformat(since)).days >= ROBOTS_HOLD_DAYS:
+                note = f"{text} since {since} ({ROBOTS_HOLD_DAYS}+ days) – taken as absent (RFC 9309 2.3.1.4)"
+            else:
+                hold = (f"{text} since {since} – held (RFC 9309: assume disallow); "
+                        + (f"retried each slice, taken as absent from "
+                           f"{dt.date.fromisoformat(since) + dt.timedelta(days=ROBOTS_HOLD_DAYS)} if it never answers"
+                           if kind == "undefined" else "retried next slice"))
+            if note:
+                log.warning("%s: %s", key, note)
+        with self._meta:
+            self._robots[key] = rp
+            if hold:
+                self._robots_hold[key] = hold
+            if note:
+                self.robots_notes[key] = note
+
+    def robots_verdict(self, url: str) -> str:
+        """allow | disallow | hold (robots.txt undefined: wait, don't fail)."""
         if not self.obey_robots:
-            return True
+            return "allow"
         parts = urlsplit(url)
         key = f"{parts.scheme}://{parts.netloc}"
         with self._meta:
             known = key in self._robots
         if not known:
-            rp: urllib.robotparser.RobotFileParser | None = urllib.robotparser.RobotFileParser()
-            try:
-                r = self._get(key + "/robots.txt", tls_fallback=True, check_robots=False, limit=512 * 1024)
-                if r.status == 200 and "html" not in r.content_type:
-                    rp.parse(r.text.splitlines())
-                else:
-                    rp = None  # no usable robots.txt -> everything allowed
-            except FetchError:
-                rp = None
-            with self._meta:
-                self._robots[key] = rp
+            self._robots_load(key)
+        if key in self._robots_hold:
+            return "hold"
         rp = self._robots[key]
-        return True if rp is None else rp.can_fetch(self.ua, url)
+        return "allow" if rp is None or rp.can_fetch(self.ua, url) else "disallow"
+
+    def allowed(self, url: str) -> bool:
+        return self.robots_verdict(url) == "allow"
+
+    def robots_held(self) -> dict[str, str]:
+        """host -> why its robots.txt holds it this slice."""
+        return {urlsplit(k).netloc: v for k, v in self._robots_hold.items()}
 
     def robots_rule(self, url: str) -> str | None:
         """The robots.txt rule that blocks `url` for our user agent, e.g. "User-agent: * / Disallow: /",
@@ -178,7 +283,7 @@ class Fetcher:
                     return f"User-agent: {', '.join(e.useragents)} / Disallow: {line.path}"
                 return None
         if rp.disallow_all:
-            return "robots.txt unreadable (401/403) – treated as disallow-all"
+            return "robots.txt answers 401/403 – treated as disallow-all"
         return "disallowed by robots.txt"
 
     # -- public -----------------------------------------------------------
@@ -205,9 +310,14 @@ class Fetcher:
 
     def _get(self, url: str, tls_fallback: bool, check_robots: bool, limit: int | None) -> Response:
         host = urlsplit(url).netloc.lower()
-        if check_robots and not self.allowed(url):
-            self._note(host, "robots_disallowed")
-            raise FetchError("robots", url)
+        if check_robots:
+            verdict = self.robots_verdict(url)
+            if verdict == "hold":
+                self._note(host, "robots_unavailable")
+                raise FetchError("robots_unavailable", self._robots_hold.get(f"{urlsplit(url).scheme}://{urlsplit(url).netloc}", ""))
+            if verdict == "disallow":
+                self._note(host, "robots_disallowed")
+                raise FetchError("robots", url)
         if self.proxy_exhausted(url):
             self._note(host, "proxy_budget")
             raise FetchError("proxy_budget", "India proxy allowance for this month is used up")

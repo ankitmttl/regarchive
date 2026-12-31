@@ -97,7 +97,7 @@ def main(argv: list[str] | None = None) -> int:
             return 2
         f = Fetcher(contact=os.environ.get("SCRAPER_CONTACT", "unset"), delay=a.delay,
                     obey_robots=not a.ignore_robots, proxy=os.environ.get("INDIA_PROXY") or None,
-                    proxy_hosts=config.proxy_hosts(cs))
+                    proxy_hosts=config.proxy_hosts(cs), robots_dir=Path(a.data) / "state" / "robots")
         usage_file = Path(a.data) / "state" / "proxy_usage.jsonl"
         if f.proxy:
             f.proxy_budget = proxy_budget(usage_file, os.environ.get("INDIA_PROXY_MONTHLY_MB"))
