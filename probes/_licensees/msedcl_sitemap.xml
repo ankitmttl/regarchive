@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Page Not Found</title>
+  <style>
+    :root {
+      --page-background: #f7f7f7;
+      --heading-color: #d52222;
+      --text-color: #565656;
+      --icon-color: #a9a9a9;
+      --control-background: #ffffff;
+      --control-border: #dedede;
+      --placeholder-color: #b8b8b8;
+      --button-color: #c9191e;
+      --button-hover-color: #a90f14;
+      --focus-color: #164fa3;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-height: 100%;
+      background: var(--page-background);
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0;
+      background: var(--page-background);
+      color: var(--text-color);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    .not-found-page {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100dvh;
+      place-items: center;
+      padding: clamp(32px, 7vw, 96px) 20px;
+    }
+
+    .not-found-content {
+      width: min(100%, 700px);
+      text-align: center;
+      transform: translateY(-2vh);
+    }
+
+    .sad-face {
+      display: block;
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 15px;
+      color: var(--icon-color);
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--heading-color);
+      font-size: clamp(2rem, 3vw, 2.9rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+    }
+
+    .message {
+      margin: 16px 0 48px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1rem, 1.4vw, 1.12rem);
+    }
+
+    .search-form {
+      display: flex;
+      width: min(100%, 635px);
+      height: 56px;
+      margin: 0 auto;
+      overflow: hidden;
+      background: var(--control-background);
+      border: 1px solid var(--control-border);
+      border-radius: 18px;
+      box-shadow: 0 5px 18px rgb(0 0 0 / 7%);
+    }
+
+    .search-input {
+      min-width: 0;
+      flex: 1;
+      padding: 0 18px;
+      color: #333333;
+      background: transparent;
+      border: 0;
+      outline: 0;
+      font: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .search-input::placeholder {
+      color: var(--placeholder-color);
+      opacity: 1;
+    }
+
+    .search-button {
+      display: grid;
+      width: 64px;
+      flex: 0 0 64px;
+      place-items: center;
+      padding: 0;
+      color: #ffffff;
+      background: var(--button-color);
+      border: 0;
+      cursor: pointer;
+      transition: background-color 160ms ease;
+    }
+
+    .search-button:hover {
+      background: var(--button-hover-color);
+    }
+
+    .search-button svg {
+      width: 23px;
+      height: 23px;
+    }
+
+    .home-button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 25px;
+      padding: 10px 24px;
+      color: #ffffff;
+      background: var(--button-color);
+      border: 2px solid var(--button-color);
+      border-radius: 8px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.2;
+      text-decoration: none;
+      transition: background-color 160ms ease, border-color 160ms ease,
+        transform 160ms ease;
+    }
+
+    .home-button:hover {
+      background: var(--button-hover-color);
+      border-color: var(--button-hover-color);
+      transform: translateY(-1px);
+    }
+
+    .search-form:focus-within,
+    .search-button:focus-visible,
+    .home-button:focus-visible {
+      outline: 3px solid var(--focus-color);
+      outline-offset: 3px;
+    }
+
+    .search-button:focus-visible {
+      outline-offset: -4px;
+    }
+
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px !important;
+      height: 1px !important;
+      padding: 0 !important;
+      overflow: hidden !important;
+      clip: rect(0, 0, 0, 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+
+    @media (max-width: 600px) {
+      .not-found-page {
+        padding-inline: 16px;
+      }
+
+      .not-found-content {
+        transform: none;
+      }
+
+      .sad-face {
+        width: 52px;
+        height: 52px;
+      }
+
+      .message {
+        margin-bottom: 34px;
+      }
+
+      .search-form {
+        height: 54px;
+        border-radius: 15px;
+      }
+
+      .search-button {
+        width: 58px;
+        flex-basis: 58px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .search-button,
+      .home-button {
+        transition: none;
+      }
+    }
+
+    @media (forced-colors: active) {
+      .search-form,
+      .search-button,
+      .home-button {
+        border: 2px solid ButtonText;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="not-found-page" id="main-content">
+    <section class="not-found-content" aria-labelledby="page-title">
+      <svg class="sad-face" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="4"></circle>
+        <circle cx="23" cy="25" r="3.2" fill="currentColor"></circle>
+        <circle cx="41" cy="25" r="3.2" fill="currentColor"></circle>
+        <path d="M19 46c1.8-8 6.2-12 13-12s11.2 4 13 12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4"></path>
+      </svg>
+
+      <h1 id="page-title">Oops! That page can&rsquo;t be found</h1>
+      <p class="message">It looks like nothing was found at this location. Maybe try a search?</p>
+
+      <form class="search-form" action="/" method="get" role="search">
+        <label class="visually-hidden" for="not-found-search">Search this website</label>
+        <input
+          class="search-input"
+          id="not-found-search"
+          name="s"
+          type="search"
+          placeholder="Type &amp; Hit Enter..."
+          autocomplete="off"
+        >
+        <button class="search-button" type="submit" aria-label="Submit search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.75" cy="10.75" r="6.25" fill="none" stroke="currentColor" stroke-width="2.4"></circle>
+            <path d="m15.4 15.4 4.1 4.1" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.4"></path>
+          </svg>
+        </button>
+      </form>
+
+      <a class="home-button" href="https://www.mahadiscom.in/">Back to Home Page</a>
+    </section>
+  </main>
+</body>
+</html>
