@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 16
+PARSER_VERSION = 17
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -46,6 +46,10 @@ SERC_PET = re.compile(
 # APSERC style (31-Dec): "Petition No. TP-06 of 2025", "TP- 08 of 2025", "MP-04-2026", "MP 02 of 2025",
 # "MP-04 ot 2025" (OCR). Upper-case series only, and the number must be followed by its year, so "12/MP/2025"
 # (CERC) and "TP (R) - 53 / 25 - 26" (WBERC) are left to their own patterns.
+# SSERC (Sikkim) case numbers: "Adjudicating Case No. P-02/Adj/2023", "CASE NO. P-01/Adj OF 2023", listing row
+# "P-01/MYT/PDS/2023" – a mixed-case or two-part type after "P-" that CERC_PET (upper case, one part) misses (v17).
+# "01/SSERC/CB/2012" (regulation numbers, no "P-") never matches.
+SSERC_PET = re.compile(r"\bP\s*[-–]\s*(\d{1,3})\s*/\s*(?!SSERC)([A-Za-z]{2,5}(?:\s*/\s*[A-Za-z]{2,5})?)\s*(?:/|\s+(?i:of)\s+)\s*((?:19|20)\d{2})\b")
 SERIES_PET = re.compile(r"\b(TP|MP|SMP|RP|EP)\s*[-–]?\s*(\d{1,3})\s*(?:[Oo][FfTt]|[-–/])\s*((?:19|20)\d{2})\b(?!\s*[-–/]\s*\d)")
 # A clubbed range (31-Dec, MPERC): "Clubbed Suo Moto Petitions No. 48 to 112 of 2025", listing row "SMP 48 to 112/2025",
 # "Petition Nos. 6 to 8 of 2019". Every number of the range is one case; only "to", only ascending, at most 150.
@@ -403,6 +407,11 @@ def petitions(text: str) -> list[str]:
             if p not in seen:
                 seen.add(p)
                 out.append(p)
+    for m in SSERC_PET.finditer(text):
+        p = f"{int(m.group(1))}/{re.sub(r'\s', '', m.group(2)).upper().replace('/', '-')}/{m.group(3)}"
+        if p not in seen:
+            seen.add(p)
+            out.append(p)
     for m in SERIES_PET.finditer(text):
         p = f"{m.group(1)} {int(m.group(2))}/{m.group(3)}"
         if p not in seen:

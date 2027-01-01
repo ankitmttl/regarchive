@@ -590,7 +590,7 @@ def reparse_stale(arc: Archive) -> int:
     is before the head's labelled hearing date ("Date of Hearing : …"); since v12 a month's hearing schedule is
     dated by its first hearing in that month; since v15 an undated record is dated by an own-date label further in or
     its file name's date (within a year of the listing's year); since v16 a list or range of case numbers in the
-    head is read."""
+    head is read; since v17 SSERC's "P-02/Adj/2023", "P-01/MYT/PDS/2023" case numbers are read."""
     gained = 0
     for rec in list(arc.records.values()):
         if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
