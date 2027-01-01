@@ -5,12 +5,12 @@
 | 2027-01-05 |  | CERC | CERC hearing 306/MP/2022 | [source](https://cercind.gov.in/2026/ROP/306-MP-2022_251126.pdf) |
 | 2027-01-05 |  | CERC | CERC hearing 321/MP/2025 | [source](https://cercind.gov.in/2026/ROP/321-MP-2025_191126.pdf) |
 | 2027-01-05 |  | CERC | CERC hearing 143/MP/2024 | [source](https://cercind.gov.in/2026/ROP/143-MP-2024_191126.pdf) |
-| 2027-01-05 | 10:30 | CERC | CERC hearing 220/TL/2026: SKPTL Application under Section-14, 15, 79(1)(e) of the Electricity Act, 2003 read with Centra | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 505/TL/2026: ATL Application under Sections 14, 15 and 79(1)(e) of the Electricity Act, 2003 read with the  | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 227/MP/2017: . (Interlocutory application for impleadment) Coram: | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 1029/TL/2025: NNTL Application under Sections 14 & 15 of the Electricity Act, 2003read with the Central Ele ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 512/TL/2026: KREZTL Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Cen | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 109/MP/2023: . | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
+| 2027-01-05 | 10:30 | CERC | CERC hearing 220/TL/2026: SKPTL Application under Section-14, 15, 79(1)(e) of the Electricity Act, 2003 read with Centra | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 251/MP/2026 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/251-MP-2026_201126.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 652/MP/2026: TEQGPXXPL Petition under Sections 79(1)(c), 79(1)(f) and 79(1)(k) of the Electricity Act, 2003 | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-05 | 10:30 | CERC | CERC hearing 65/MP/2025: RSAPL Petition under Section 79 of the Electricity Act, alongwith IA 2003 for seeking an approp ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
@@ -425,7 +425,7 @@
 | 2027-02-24 | 14:30 | CERC | CERC hearing 24/RP/2026 | [source](https://cercind.gov.in/2027/ROP/24-RP-2026181226.pdf) |
 | 2027-02-24 | 14:30 | CERC | CERC hearing 36/RP/2026 | [source](https://cercind.gov.in/2027/ROP/36-RP-2026181226.pdf) |
 | 2027-02-25 |  | CERC | CERC hearing 290/GT/2026 | [source](https://cercind.gov.in/2026/ROP/290-GT-2026_261126.pdf) |
-| 2027-02-25 | 10:30 | CERC | CERC hearing 251/GT/2017 | [source](https://cercind.gov.in/2027/ROP/251-GT-2017_241226.pdf) |
+| 2027-02-25 | 10:30 | CERC | CERC hearing 251/GT/2017 ⚠ rescheduled | [source](https://cercind.gov.in/2027/ROP/251-GT-2017_241226.pdf) |
 | 2027-02-25 | 10:30 | CERC | CERC hearing 983/GT/2025 ⚠ rescheduled | [source](https://cercind.gov.in/2026/ROP/983-GT-2025_261126.pdf) |
 | 2027-02-28 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/422-MP-2026_031226.pdf) |
 | 2027-03-04 |  | CERC | CERC hearing 429/MP/2026 | [source](https://cercind.gov.in/2026/ROP/429-MP-2026_031226.pdf) |
