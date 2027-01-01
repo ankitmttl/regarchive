@@ -2,7 +2,6 @@
 
 | Date | Time | Body | What | Source |
 |---|---|---|---|---|
-| 2026-12-31 |  | DERC | DERC hearing PETITION 48/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2048_2026_0.pdf) |
 | 2027-01-05 |  | DERC | DERC hearing PETITION 59/2021 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2059_2021.pdf) |
 | 2027-01-07 |  | DERC | DERC hearing PETITION 58/2021 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20NO.%2058_2021.pdf) |
 | 2027-01-07 |  | DERC | DERC hearing PETITION 41/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Peitition%20No.41_2026_0.pdf) |

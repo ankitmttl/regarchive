@@ -1,12 +1,12 @@
 {
- "run": "2026-12-31 19:16 UTC",
+ "run": "2026-12-31 23:50 UTC",
  "commissions": {
   "gerc": {
-   "mode": "shallow",
-   "pages_ok": 80,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1047,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -21,9 +21,7 @@
    "queue": 0,
    "latest_order": "2026-12-31",
    "seeds_failed": [],
-   "flags": [
-    "TLS fallback used 80\u00d7"
-   ],
+   "flags": [],
    "quality": {
     "with_date": 93,
     "with_petition": 48,
@@ -38,20 +36,19 @@
    "pages_failed": 14,
    "rendered": 0,
    "found_this_run": 65,
-   "new": 37,
+   "new": 0,
    "processed": 0,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 45,
+    "done": 44,
     "failed": 89,
     "duplicate": 1,
-    "not_a_document": 48,
-    "pending": 16
+    "not_a_document": 65
    },
-   "queue": 16,
-   "latest_order": "2026-09-18",
+   "queue": 0,
+   "latest_order": "2026-09-17",
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",
     "https://www.nerc.org.in/regulations/regulation-final.html (robots)",
@@ -72,15 +69,15 @@
     "13 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
-    "only 67% have an order date \u2013 improve date parsing",
+    "only 66% have an order date \u2013 improve date parsing",
     "TLS fallback used 1\u00d7"
    ],
    "quality": {
-    "with_date": 67,
+    "with_date": 66,
     "with_petition": 0,
-    "with_text": 87
+    "with_text": 86
    },
-   "lag_days_median": 104,
+   "lag_days_median": 136,
    "listing_gaps": []
   }
  }

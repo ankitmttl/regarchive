@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 23:01 UTC",
+ "run": "2026-12-31 23:46 UTC",
  "commissions": {
   "kserc": {
    "mode": "shallow",
@@ -78,7 +78,7 @@
     "with_petition": 84,
     "with_text": 100
    },
-   "lag_days_median": 210,
+   "lag_days_median": 5,
    "listing_gaps": []
   }
  }

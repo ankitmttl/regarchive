@@ -97,35 +97,35 @@
   },
   "aptel": {
    "archive": {
-    "done": 38276,
-    "duplicate": 734,
-    "failed": 1953,
-    "not_a_document": 3,
-    "pending": 626
+    "done": 38832,
+    "duplicate": 740,
+    "failed": 2017,
+    "not_a_document": 3
    },
    "errors": {
-    "fetch:http_404": 60
+    "fetch:http_404": 64
    },
-   "failed": 60,
+   "failed": 64,
    "flags": [
-    "seeds unverified"
+    "seeds unverified",
+    "TLS fallback used 569\u00d7"
    ],
    "found_this_run": 0,
-   "lag_days_median": 162,
-   "latest_order": "2026-12-23",
+   "lag_days_median": 4,
+   "latest_order": "2026-12-29",
    "listing_gaps": [],
    "mode": null,
    "new": 0,
-   "ocr": 21,
+   "ocr": 10,
    "pages_failed": 0,
    "pages_ok": 0,
-   "processed": 1121,
+   "processed": 556,
    "quality": {
     "with_date": 100,
     "with_petition": 96,
     "with_text": 100
    },
-   "queue": 626,
+   "queue": 0,
    "rendered": 0,
    "seeds_failed": []
   },
@@ -205,7 +205,7 @@
     "seeds unverified"
    ],
    "found_this_run": 0,
-   "lag_days_median": 195,
+   "lag_days_median": 224,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
    "mode": null,
@@ -276,18 +276,16 @@
    },
    "errors": {},
    "failed": 0,
-   "flags": [
-    "TLS fallback used 80\u00d7"
-   ],
-   "found_this_run": 1047,
+   "flags": [],
+   "found_this_run": 0,
    "lag_days_median": 148,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": "shallow",
+   "mode": null,
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 80,
+   "pages_ok": 0,
    "processed": 0,
    "quality": {
     "with_date": 93,
@@ -558,15 +556,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 3597,
+   "found_this_run": 0,
    "lag_days_median": 148,
    "latest_order": "2026-12-14",
    "listing_gaps": [],
-   "mode": "shallow",
+   "mode": null,
    "new": 0,
    "ocr": 0,
-   "pages_failed": 16,
-   "pages_ok": 64,
+   "pages_failed": 0,
+   "pages_ok": 0,
    "processed": 0,
    "quality": {
     "with_date": 100,

@@ -2,7 +2,6 @@
 
 | Date | Time | Body | What | Source |
 |---|---|---|---|---|
-| 2026-12-31 | 17:00 | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796806311_6298f37c5a2cf6e0e2f6.pdf) |
 | 2027-01-18 |  | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796740152_7c40c3ca39655ad5c75c.pdf) |
 | 2027-01-18 |  | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796740075_901b589b5053d0e36acc.pdf) |
 | 2027-01-18 |  | APERC | APERC comments due | [source](https://aperc.gov.in/upload/1796740184_bbd4bd7f3ea311881e52.pdf) |

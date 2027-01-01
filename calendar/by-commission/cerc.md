@@ -59,7 +59,6 @@
 | 2027-01-21 |  | CERC | CERC hearing 604/MP/2026 | [source](https://cercind.gov.in/2026/ROP/604-MP-2026_251126.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 487/TT/2026 | [source](https://cercind.gov.in/2026/ROP/487-TT-2026_171226.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 668/MP/2026 | [source](https://cercind.gov.in/2026/ROP/Dy.931-2026_241226.pdf) |
-| 2027-01-21 |  | CERC | CERC hearing 534/MP/2026 | [source](https://cercind.gov.in/2026/ROP/534-MP-2026_201126.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 478/TT/2026 | [source](https://cercind.gov.in/2026/ROP/478-TT-2026_111126.pdf) |
 | 2027-01-21 |  | CERC | CERC comments due | [source](https://cercind.gov.in/2026/ROP/43-GT-2018_241226.pdf) |
 | 2027-01-21 |  | CERC | CERC hearing 563/MP/2026 | [source](https://cercind.gov.in/2026/ROP/563-MP-2026_111126.pdf) |
