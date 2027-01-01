@@ -10,7 +10,7 @@
 | apserc | shallow | 72/0 | 0 | 95 (24 OCR) | 457 | 0 | 2026-11-11 | 89/10/97 | 258 | listing shows 11 rows, 0 links captured; listing shows 12 rows, 0 links captured |
 | apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/40/97 | 258 | ok |
 | apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/40/97 | 258 | ok |
-| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-17 | 89/40/97 | 247 | ok |
+| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-17 | 90/40/97 | 247 | ok |
 | aptel | deep | 191/6 | 14 | 408 (46 OCR) | 936 | 28520 | 2026-12-21 | 96/59/99 | 163 | seeds unverified; listing shows 15 rows, 14 links captured; listing shows 12 rows, 0 links captured; listing shows 15 rows, 14 links captured; listing shows 15 rows, 14 links captured; TLS fallback used 893× |
 | aptel | – | 0/0 | 0 | 0 (0 OCR) | 38832 | 0 | 2026-12-29 | 100/96/100 | 4 | seeds unverified |
 | aptel | – | 0/0 | 0 | 556 (10 OCR) | 38832 | 0 | 2026-12-29 | 100/96/100 | 4 | seeds unverified; TLS fallback used 569× |
@@ -90,7 +90,7 @@
 | mperc | shallow | 80/0 | 0 | 6 (0 OCR) | 3455 | 0 | 2026-12-24 | 94/66/100 | 160 | seeds unverified; listing shows 81 rows, 74 links captured; listing shows 69 rows, 65 links captured; listing shows 74 rows, 64 links captured; listing shows 69 rows, 62 links captured; listing shows 59 rows, 55 links captured; listing shows 56 rows, 34 links captured; listing shows 30 rows, 28 links captured; listing shows 62 rows, 23 links captured; listing shows 31 rows, 1 links captured |
 | mperc | shallow | 80/0 | 0 | 666 (14 OCR) | 3449 | 6 | 2026-12-24 | 94/66/100 | 160 | seeds unverified; listing shows 81 rows, 74 links captured; listing shows 69 rows, 65 links captured; listing shows 74 rows, 64 links captured; listing shows 69 rows, 62 links captured; listing shows 59 rows, 55 links captured; listing shows 56 rows, 34 links captured; listing shows 30 rows, 28 links captured; listing shows 62 rows, 23 links captured; listing shows 31 rows, 1 links captured |
 | mperc | – | 0/0 | 0 | 0 (0 OCR) | 3458 | 0 | 2026-12-31 | 94/66/100 | 163 | seeds unverified |
-| mperc | – | 0/0 | 0 | 0 (0 OCR) | 3459 | 0 | 2026-12-31 | 94/66/100 | 5 | seeds unverified |
+| mperc | – | 0/0 | 0 | 0 (0 OCR) | 3459 | 0 | 2026-12-31 | 95/66/100 | 5 | seeds unverified |
 | mserc | deep | 34/0 | 0 | 223 (10 OCR) | 240 | 283 | 2026-12-11 | 91/35/100 | 182 | seeds unverified |
 | mserc | shallow | 34/1 | 0 | 183 (10 OCR) | 423 | 100 | 2026-12-11 | 94/35/100 | 182 | 1 seed(s) failed; seeds unverified |
 | mserc | shallow | 35/0 | 0 | 0 (0 OCR) | 423 | 0 | 2026-12-11 | 94/35/100 | 182 | seeds unverified |

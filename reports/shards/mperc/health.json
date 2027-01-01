@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01 12:24 UTC",
+ "run": "2027-01-01 13:07 UTC",
  "commissions": {
   "mperc": {
    "mode": null,
@@ -25,7 +25,7 @@
     "seeds unverified"
    ],
    "quality": {
-    "with_date": 94,
+    "with_date": 95,
     "with_petition": 66,
     "with_text": 100
    },

@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01 12:23 UTC",
+ "run": "2027-01-01 13:07 UTC",
  "commissions": {
   "hperc": {
    "mode": null,
@@ -55,7 +55,7 @@
    "seeds_failed": [],
    "flags": [],
    "quality": {
-    "with_date": 89,
+    "with_date": 90,
     "with_petition": 40,
     "with_text": 97
    },

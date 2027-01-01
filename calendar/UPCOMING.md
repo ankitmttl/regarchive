@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2027-01-01 13:04 UTC · 487 events, 132 on your watchlist_
+_Updated 2027-01-01 13:47 UTC · 491 events, 132 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -421,6 +421,9 @@ _Updated 2027-01-01 13:04 UTC · 487 events, 132 on your watchlist_
 | 2027-01-19 |  | MPERC | MPERC hearing PETITION 66/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_66_2026_DO_01_12_2026.pdf) |
 | 2027-01-19 |  | MPERC | MPERC hearing PETITION 49/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_49_2026_DO_26_11_2026.pdf) |
 | 2027-01-19 |  | MPERC | MPERC hearing PETITION 44/2026 | [source](https://mperc.in/uploads/petition_document/a6c0d0683d92283298e9cb48c423a52e.pdf) |
+| 2027-01-19 |  | MPERC | MPERC hearing PETITION 59/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_59_2026_DO_22_12_2026.pdf) |
+| 2027-01-19 |  | MPERC | MPERC hearing PETITION 60/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_60_2026_DO_01_12_2026.pdf) |
+| 2027-01-19 |  | MPERC | MPERC hearing PETITION 40/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_40_2026_DO_26_11_2026.pdf) |
 | 2027-01-19 |  | TGERC | TGERC hearing RP 4/2025 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/R.%20P.%20No.%204%20of%202025%20in%20O.%20P.%20No.%2022%20of%202023.pdf) |
 | 2027-01-19 |  | TNERC | TNERC hearing DRP 7/2026 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-17122026171220261750.pdf) |
 | 2027-01-19 |  | TNERC | TNERC hearing PPAP 9/2026 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-16122026171220261738.pdf) |
@@ -554,6 +557,7 @@ _Updated 2027-01-01 13:04 UTC · 487 events, 132 on your watchlist_
 | 2027-01-28 |  | DERC | DERC hearing PETITION 51/2025 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.51_2025_1.pdf) |
 | 2027-01-28 |  | DERC | DERC hearing PETITION 44/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Peitition%20No.%2044_2026.pdf) |
 | 2027-01-28 |  | DERC | DERC hearing PETITION 59/2024 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No%2059_2024_0.pdf) |
+| 2027-01-28 |  | MPERC | MPERC hearing PETITION 19/2025 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_70_2026_IA_37_2026_DO_08_12_2026.pdf) |
 | 2027-01-28 |  | UPERC | UPERC hearing PETITION 2255/2025 | [source](https://www.uperc.org/App_File/Pt-no-2255-59of2025BEPL-08-12-2026-PDF1213202684540PM.pdf) |
 | 2027-01-28 | 10:30 | CERC | CERC hearing 654/GT/2025: NTPC Petition for revision of tariff of Farakka Super Thermal Power Station Stage-I&II (1600 M ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |
 | 2027-01-28 | 10:30 | CERC | CERC hearing 79/GT/2025: NTPC Petition for revision of tariff of Farakka Super Thermal Power Station Stage-III (1x500 MW ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |

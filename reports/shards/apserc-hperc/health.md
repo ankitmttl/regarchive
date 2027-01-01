@@ -1,6 +1,6 @@
-# Scraper health – 2027-01-01 12:23 UTC
+# Scraper health – 2027-01-01 13:07 UTC
 
 | Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | Parsed % date/petition/text | Lag days | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
 | hperc | – | 0/0 | 0 | 0 (0 OCR) | 4398 | 0 | 2026-12-30 | 99/79/100 | 1 | seeds unverified |
-| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-17 | 89/40/97 | 247 | ok |
+| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-17 | 90/40/97 | 247 | ok |
