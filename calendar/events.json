@@ -2653,6 +2653,18 @@
  },
  {
   "date": "2026-10-27",
+  "title": "DERC hearing PETITION 4/2022: (True Up Part) filed by BYPL (BYPL) 8. Review Review Petition under Section 94(1) of the EA Petition No. 2003 read with ",
+  "commission": "derc",
+  "kind": "hearing",
+  "time": null,
+  "petition": "PETITION 4/2022",
+  "detail": "(True Up Part) filed by BYPL (BYPL) 8. Review Review Petition under Section 94(1) of the EA Petition No. 2003 read with Section 152 of the Code of Civil 51/2024 Procedure, 1908 seeking Review/Rectification of the Order dated 19.07.2024 in Tariff Petition (BYPL) No. 03/2022 (True Up Part) filed by BYPL",
+  "source": "https://www.derc.gov.in/sites/default/files/Cause%20list%20for%2027.10.2026.pdf",
+  "doc_id": "1c4e51926e646316",
+  "seen_at": "2026-10-27"
+ },
+ {
+  "date": "2026-10-27",
   "title": "DERC hearing PETITION 53/2022",
   "commission": "derc",
   "kind": "hearing",
@@ -3142,6 +3154,18 @@
   "source": "https://www.tnerc.tn.gov.in/Orders/files/DO-23092026230920261752.pdf",
   "doc_id": "2e9596f65e8465b4",
   "seen_at": "2026-09-23"
+ },
+ {
+  "date": "2026-10-29",
+  "title": "DERC hearing APPEAL 59/2020: for determination of interest on Short Term Open Access charges implementation thereof filed by TPDDL",
+  "commission": "derc",
+  "kind": "hearing",
+  "time": "15:00",
+  "petition": "APPEAL 59/2020",
+  "detail": "for determination of interest on Short Term Open Access charges implementation thereof filed by TPDDL",
+  "source": "https://www.derc.gov.in/sites/default/files/Cause%20list%20for%2029.10.2026.pdf",
+  "doc_id": "58cf21b7205f15cd",
+  "seen_at": "2026-10-29"
  },
  {
   "date": "2026-10-30",
@@ -4117,18 +4141,6 @@
  },
  {
   "date": "2026-11-11",
-  "title": "CERC hearing 278/MP/2023: PGCIL Petition under Section 79 of the Electricity Act, 2003 read with Regulation 111, 112 and 119 of Central Electricit",
-  "commission": "cerc",
-  "kind": "hearing",
-  "time": "10:30",
-  "petition": "278/MP/2023",
-  "detail": "PGCIL Petition under Section 79 of the Electricity Act, 2003 read with Regulation 111, 112 and 119 of Central Electricity Regulatory Commission (Conduct of Business) Regulations, 1999 for enforcement / execution of the Tariff Order dated 31.03.2021 in Petition No",
-  "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
-  "doc_id": "da00f6372878f5af",
-  "seen_at": "2026-11-03"
- },
- {
-  "date": "2026-11-11",
   "title": "CERC hearing 16/RP/2026: NTPC Petition for review of Order dated 15.1.2026 passed in Petition No.",
   "commission": "cerc",
   "kind": "hearing",
@@ -4795,18 +4807,6 @@
   "time": "10:30",
   "petition": "IA 189/2026",
   "detail": "Central Electricity Regulatory Commission (India Electricity Grid Code), 2023 and Regulation 102 and 103 of the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2024 (Interlocutory application seeking leave to place on record additional documents and subsequent developments).",
-  "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
-  "doc_id": "da00f6372878f5af",
-  "seen_at": "2026-11-03"
- },
- {
-  "date": "2026-11-19",
-  "title": "CERC hearing 284/MP/2023: PSPCL Petition for exclusion of drawal of BBMB from the deemed General Network Access quantum of the State of Punjab.",
-  "commission": "cerc",
-  "kind": "hearing",
-  "time": "10:30",
-  "petition": "284/MP/2023",
-  "detail": "PSPCL Petition for exclusion of drawal of BBMB from the deemed General Network Access quantum of the State of Punjab.",
   "source": "https://cercind.gov.in/2026/hearing_schedule/AV-NovV12.pdf",
   "doc_id": "da00f6372878f5af",
   "seen_at": "2026-11-03"
@@ -12385,6 +12385,18 @@
  },
  {
   "date": "2027-01-19",
+  "title": "CERC hearing 284/MP/2023",
+  "commission": "cerc",
+  "kind": "hearing",
+  "time": null,
+  "petition": "284/MP/2023",
+  "detail": "were permitted to file their response/views on the Report dated 17.11.2026, if any, within four weeks. 3. The Petitions will be listed for the hearing on 19.01.2027. By order o",
+  "source": "https://cercind.gov.in/2026/ROP/284-MP-2023-Ors_191126.pdf",
+  "doc_id": "197ecead4ac8bd3e",
+  "seen_at": "2026-11-19"
+ },
+ {
+  "date": "2027-01-19",
   "title": "MPERC hearing PETITION 44/2026",
   "commission": "mperc",
   "kind": "hearing",
@@ -13006,6 +13018,18 @@
   "source": "https://cercind.gov.in/2026/ROP/508-MP-2026_251126.pdf",
   "doc_id": "eaa336abd151bbfc",
   "seen_at": "2026-11-25"
+ },
+ {
+  "date": "2027-01-21",
+  "title": "CERC hearing 278/MP/2023",
+  "commission": "cerc",
+  "kind": "hearing",
+  "time": null,
+  "petition": "278/MP/2023",
+  "detail": "(4) weeks and the Respondents shall file their reply within four (4) weeks thereafter. 6. The Petition No. 104/TT/2020 will be listed for hearing on 21.1.2027. By order of t",
+  "source": "https://cercind.gov.in/2026/ROP/278-MP-2023_111126.pdf",
+  "doc_id": "c7c79ef6b7305932",
+  "seen_at": "2026-11-11"
  },
  {
   "date": "2027-01-21",

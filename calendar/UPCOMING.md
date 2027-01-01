@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2027-01-01 11:33 UTC · 485 events, 132 on your watchlist_
+_Updated 2027-01-01 12:20 UTC · 487 events, 132 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -425,6 +425,7 @@ _Updated 2027-01-01 11:33 UTC · 485 events, 132 on your watchlist_
 | 2027-01-19 |  | TNERC | TNERC hearing DRP 7/2026 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-17122026171220261750.pdf) |
 | 2027-01-19 |  | TNERC | TNERC hearing PPAP 9/2026 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-16122026171220261738.pdf) |
 | 2027-01-19 |  | TNERC | TNERC hearing RP 4/2026 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-08122026081220261823.pdf) |
+| 2027-01-19 | 10:30 | CERC | CERC hearing 284/MP/2023 | [source](https://cercind.gov.in/2026/ROP/284-MP-2023-Ors_191126.pdf) |
 | 2027-01-19 | 10:30 | CERC | CERC hearing 695/MP/2025: VGEPL Petition under Section 79(1)(c), Section 79(1)(f) and Section 79(1)(k)of the Electricity ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |
 | 2027-01-19 | 10:30 | CERC | CERC hearing 456/MP/2026: CGERPL Petition under section 79 (1)(c), (f) and (k) of the alongwith Electricity Act, 2003, r | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |
 | 2027-01-19 | 10:30 | CERC | CERC hearing 266/MP/2026: AGE26AL Petition under Section 79 of the Electricity Act, 2003 read with Article 12 and Articl | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |
@@ -476,6 +477,7 @@ _Updated 2027-01-01 11:33 UTC · 485 events, 132 on your watchlist_
 | 2027-01-21 |  | DERC | DERC hearing PETITION 50/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2050_2026_0.pdf) |
 | 2027-01-21 |  | TNERC | TNERC hearing DRP 4/2025 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-03122026041220261742.pdf) |
 | 2027-01-21 |  | UPERC | UPERC hearing PETITION 2267/2025 | [source](https://www.uperc.org/App_File/Orderdated18-12-2026(2267of2025)-PDF1218202662355PM.pdf) |
+| 2027-01-21 | 10:30 | CERC | CERC hearing 278/MP/2023 | [source](https://cercind.gov.in/2026/ROP/278-MP-2023_111126.pdf) |
 | 2027-01-21 | 10:30 | CERC | CERC hearing 612/MP/2026: ARPPL Petition under Sections 79(1)(c) and (k) of the Electricity Act, 2003 read with Regulati ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |
 | 2027-01-21 | 10:30 | CERC | CERC hearing 549/MP/2026: NTPC Petition under Section 79(1)(f) of the Electricity Act, 2003 seeking adjudication of disp ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |
 | 2027-01-21 | 10:30 | CERC | CERC hearing 267/MP/2026: AGE25L Petition under Section 79 of the Electricity Act, 2003 read with Article 12 and Article ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JAN.pdf) |
