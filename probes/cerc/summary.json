@@ -1,11 +1,383 @@
 {
- "pages_ok": 13,
- "pages_failed": 17,
- "documents": 6362,
+ "pages_ok": 54,
+ "pages_failed": 26,
+ "documents": 17810,
  "errors": {
-  "http_404": 17
+  "http_404": 26
  },
  "seeds_failed": [],
- "gap_pages": {},
- "seconds": 41
+ "gap_pages": {
+  "https://cercind.gov.in/recent_orders.html": {
+   "file": "eab08b063a.html",
+   "rows": 5,
+   "with_doc": 5,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_orders2016.html": {
+   "file": "ce92d4c6cb.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_orders2017.html": {
+   "file": "939ef10913.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_orders2018.html": {
+   "file": "a5b55a5a00.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_orders2019.html": {
+   "file": "ff8547938f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_orders2020.html": {
+   "file": "798fec499a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_orders2021.html": {
+   "file": "414d8cea9c.html",
+   "rows": 656,
+   "with_doc": 656,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_orders2022.html": {
+   "file": "0870afb7c3.html",
+   "rows": 631,
+   "with_doc": 631,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_orders2023.html": {
+   "file": "383be7ebba.html",
+   "rows": 569,
+   "with_doc": 569,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_orders2024.html": {
+   "file": "6a3a4888b1.html",
+   "rows": 556,
+   "with_doc": 556,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_orders2025.html": {
+   "file": "811005e66c.html",
+   "rows": 722,
+   "with_doc": 722,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_orders2026.html": {
+   "file": "d605f4ff94.html",
+   "rows": 680,
+   "with_doc": 680,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/record_proceeding.html": {
+   "file": "4cbfb1424c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Sched_hear.html": {
+   "file": "554e11ce5c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2013.html": {
+   "file": "eef2b465e5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2014.html": {
+   "file": "31a0ac242a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2015.html": {
+   "file": "8bcb3fe88d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2016.html": {
+   "file": "f2c14188d3.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2017.html": {
+   "file": "bf0dc6667d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2018.html": {
+   "file": "ddfc7c0cd6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2019.html": {
+   "file": "477c282a69.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2020.html": {
+   "file": "da7465be16.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2021.html": {
+   "file": "8094d67553.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2022.html": {
+   "file": "c23f6d919b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2023.html": {
+   "file": "1b5f35509a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2024.html": {
+   "file": "c0ec4822ac.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2025.html": {
+   "file": "4db96f6f07.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/sch_2026.html": {
+   "file": "85367fd237.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Current_reg.html": {
+   "file": "4ed554f491.html",
+   "rows": 207,
+   "with_doc": 207,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/Draft_reg.html": {
+   "file": "41cf3eb187.html",
+   "rows": 120,
+   "with_doc": 120,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/Technical_Validation.html": {
+   "file": "7dd4f95a99.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/public.html": {
+   "file": "3b6ed7f4c6.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=CERC": {
+   "file": "9a9ec53493.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Profile.html": {
+   "file": "3cb06386a1.html",
+   "rows": 16,
+   "with_doc": 0,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/regulations.html": {
+   "file": "e5823eb2b1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Ind.html": {
+   "file": "19c5892df1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/updated_consolidated_reg.html": {
+   "file": "38cc0cae03.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/order_rop_head.html": {
+   "file": "03278e363d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/orders.html": {
+   "file": "e9f8265927.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Archive.html": {
+   "file": "ebc45bf676.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_orders%202015.html": {
+   "file": "43e13fef73.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Comments-13SM2026.html": {
+   "file": "94e46e7307.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/presentation-13SM2026.html": {
+   "file": "f0373c07fc.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Comment-5-SM-2026.html": {
+   "file": "3de46b6681.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Comment-1-SM-2026.html": {
+   "file": "48a21ac3a4.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/Presentation-1-SM-2026.html": {
+   "file": "12cacc63ac.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_rops2026.html": {
+   "file": "4f43adb83a.html",
+   "rows": 2387,
+   "with_doc": 2387,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_rops2025.html": {
+   "file": "fbfd76ddb8.html",
+   "rows": 1914,
+   "with_doc": 1914,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_rops2024.html": {
+   "file": "186f0dd48f.html",
+   "rows": 1352,
+   "with_doc": 1352,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cercind.gov.in/recent_rops2023.html": {
+   "file": "4361a9797b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_rops2022.html": {
+   "file": "0627d1747a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_rops2021.html": {
+   "file": "50fe9cfe8c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://cercind.gov.in/recent_rops2020.html": {
+   "file": "f2b3ad2bf5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  }
+ },
+ "seconds": 109
 }
