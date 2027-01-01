@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 7
+PARSER_VERSION = 8
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -240,9 +240,28 @@ def row_case(context: str) -> list[str]:
     return [f"{n}/{infix.upper()}/{year}" if infix else f"CASE {n}/{year}"]
 
 
-def petitions_for(head: str, context: str) -> list[str]:
-    """Petition numbers from a document's text and its listing row; the row's case-number cell is the fallback."""
-    return petitions(head + " " + (context or "")) or row_case(context)
+# A petition the order itself is about, defined in its background section (1-Jan, UERC tariff orders, often tens of
+# thousands of characters in): "filed Application (Petition No. 92 of 2025 and hereinafter referred to as “Petition”)",
+# "(Petition No. 5 of 2025 hereinafter referred to as the “Business Plan Petition”)". An order cited in passing is
+# never defined as a "… Petition", so this is safe to read from the whole text.
+DEFINED_PET = re.compile(
+    r"\(\s*Petition\s+Nos?\.?\s*(\d{1,4})\s*(?:of|/)\s*((?:19|20)\d{2})\s*,?\s*(?:and\s+)?here\s*in\s*after\s+"
+    r"(?:referred\s+to\s+)?as\s+(?:the\s+)?[“\"‘']\s*(?:[A-Za-z\-]+\s+){0,4}Petition\s*[”\"’']", re.I)
+
+
+def defined_petitions(text: str) -> list[str]:
+    out: list[str] = []
+    for m in DEFINED_PET.finditer(text or ""):
+        p = f"PETITION {int(m.group(1))}/{m.group(2)}"
+        if p not in out:
+            out.append(p)
+    return out[:12]
+
+
+def petitions_for(head: str, context: str, text: str = "") -> list[str]:
+    """Petition numbers from a document's text and its listing row; the row's case-number cell is the fallback,
+    then a petition the whole text defines as the one it is about."""
+    return petitions(head + " " + (context or "")) or row_case(context) or defined_petitions(text)
 
 
 def cerc_type(pets: list[str]) -> str | None:

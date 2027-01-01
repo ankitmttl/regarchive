@@ -311,7 +311,7 @@ def enrich_from_listing(rec: dict, cand, arc: Archive) -> bool:
             if od:
                 rec["order_date"] = od.isoformat()
         if not rec.get("petitions"):
-            pets = ex.petitions_for(text[:6000], cand.context)
+            pets = ex.petitions_for(text[:6000], cand.context, text=text)
             if pets:
                 rec["petitions"] = pets
                 rec["petition_type"] = ex.cerc_type(pets)
@@ -419,7 +419,7 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
             return "not_relevant"
         head = t.text[:6000]
         od = ex.doc_date(t.text, rec.get("context", "") + " " + rec.get("anchor", ""), year_hint=rec.get("year_hint"))
-        pets = ex.petitions_for(head, rec.get("context", ""))
+        pets = ex.petitions_for(head, rec.get("context", ""), text=t.text)
         rec.update(
             pages=t.pages, ocr=t.ocr or None, ocr_pages=t.ocr_pages or None, notes=t.notes or None,
             text_chars=len(t.text), order_date=od.isoformat() if od else None,
@@ -583,7 +583,7 @@ def reparse_stale(arc: Archive) -> int:
             if od:
                 rec["order_date"] = od.isoformat()
         if not rec.get("petitions"):
-            pets = ex.petitions_for(head, rec.get("context", ""))
+            pets = ex.petitions_for(head, rec.get("context", ""), text=text)
             if pets:
                 rec.update(petitions=pets, petition_type=ex.cerc_type(pets))
         if (rec.get("order_date"), bool(rec.get("petitions"))) != before:
