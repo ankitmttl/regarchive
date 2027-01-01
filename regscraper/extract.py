@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 10
+PARSER_VERSION = 11
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -82,11 +82,12 @@ CERC_TYPES = {
     "RP": "review", "SM": "suo motu", "IA": "interlocutory application", "RC": "regulatory compliance",
     "EP": "execution", "ADP": "adoption", "CP": "contempt",
 }
-# "28/ 02/2024" (OCR/typesetting puts a space around a slash; only slashes, so "1. 2. 2024" lists never match)
-NUM_DATE = re.compile(r"\b(\d{1,2})(?:[.-]| ?/ ?)(\d{1,2})(?:[.-]| ?/ ?)((?:19|20)\d{2})\b")
+# "28/ 02/2024" (OCR/typesetting puts a space around a slash; only slashes, so "1. 2. 2024" lists never match);
+# "4 .11.2026" (a space before the first dot, CERC 209/TT/2026 head, v11)
+NUM_DATE = re.compile(r"\b(\d{1,2})(?: ?\.|-| ?/ ?)(\d{1,2})(?:[.-]| ?/ ?)((?:19|20)\d{2})\b")
 ISO_DATE = re.compile(r"\b((?:19|20)\d{2})-(\d{2})-(\d{2})\b")
 WORD_DATE = re.compile(
-    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:(?:day\s+)?of\s+)?([A-Za-z]{3,9}|" + _HINDI_MON + r")[,.]?\s+((?:19|20)\d{2})\b"
+    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:(?:day\s+)?of\s+)?([A-Za-z]{3,9}|" + _HINDI_MON + r")(?:\s?[,.]\s*|\s+)((?:19|20)\d{2})\b"
     r"|\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+((?:19|20)\d{2})\b"
 )
 # Month and year only ("August 2024", "December, 2026", "अगस्त, 2025"): a last resort when no full date is
@@ -105,11 +106,11 @@ ORDER_DATE_CUE = re.compile(
 # The order's own date, set out as a label in the head: "Date of Order: 23.05.2016", "(Date of order 12th January,
 # 2012)", "Decided on: 19.04.2025". It wins over the first generic cue, which is often "Date of Hearing" or a cited
 # "Order dated …" (UERC, CERC, DERC, PSERC, JERC, OERC heads give the hearing date first). Taken only as a label –
-# at a line start or after "(" / "|", or followed by ":" ("Decided on" only with ":") – so "the date of the Order i.e. 28.5.2009" in running
+# at a line start or after "(" / "|" / "/" (bilingual CERC heads: "आदेश दिनांक/ Date of Order 20th of March, 2026", v11), or followed by ":" ("Decided on" only with ":") – so "the date of the Order i.e. 28.5.2009" in running
 # text (a cited order) never counts.
 _OWN = r"date\s+of\s+(?:the\s+)?(?:order(?:\s*sheet)?|judg(?:e)?ment|decision|pronouncement)"
 OWN_DATE_CUE = re.compile(
-    r"(?:(?:^|(?<=[\n(|]))[ \t]*(?:" + _OWN + r")\b\s*[:\-–.]?"
+    r"(?:(?:^|(?<=[\n(|/]))[ \t]*(?:" + _OWN + r")\b\s*[:\-–.]?"
     r"|\b(?:" + _OWN + r"|(?:decided|pronounced|delivered)\s+on)\b\s*[:\-–])\s*(?:the\s+)?",
     re.I | re.M)
 
@@ -218,10 +219,28 @@ def signed_date(text: str, latest: dt.date | None = None, year_hint: int | None 
     return best
 
 
+# How far into the text a "Date of Hearing :" label is looked for. A CERC record of proceedings that covers several
+# petitions sets out each one's subject (citing PPAs "dated 1.5.2024") before the single hearing label, 6–12k
+# characters in (188/MP/2026 and Anr., v11).
+HEARING_SPAN = 16000
+
+
+def head_date(text: str, latest: dt.date | None = None) -> dt.date | None:
+    """Order date from the opening pages: `order_date` of the first 6,000 characters, never before a labelled
+    hearing date further in (unless the head labels its own date)."""
+    head = text[:6000]
+    od = order_date(head, latest=latest)
+    if od and not own_date(head, latest=latest):
+        heard = hearing_date(text[:HEARING_SPAN], latest=latest)
+        if heard and heard > od:
+            od = heard
+    return od
+
+
 def doc_date(text: str, listing: str, latest: dt.date | None = None,
              year_hint: int | None = None) -> dt.date | None:
     """Order date: the opening pages first, then the listing row, then the closing signature block."""
-    return (order_date(text[:6000], latest=latest) or order_date(listing, latest=latest)
+    return (head_date(text, latest=latest) or order_date(listing, latest=latest)
             or signed_date(text, latest=latest, year_hint=year_hint))
 
 

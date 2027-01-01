@@ -573,14 +573,16 @@ def reparse_stale(arc: Archive) -> int:
         rec["parsed_v"] = ex.PARSER_VERSION
         relabel = rec.get("kind") == "judgment"  # APTEL notices were labelled judgments before v3
         text = None
-        if rec.get("order_date") and old_v < 10:
+        if rec.get("order_date") and old_v < 11:
             # v9: the head's own "Date of Order: …" label beats a hearing date or cited order picked up before
             # (v10: also "10th of January, 2020"); v10: a document is never dated before its labelled hearing date
+            # (v11: the label after "/" in bilingual heads, "4 .11.2026", "23rd August , 2026", and a hearing label
+            # up to HEARING_SPAN characters in)
             text = arc.read_text(rec)
             own = ex.own_date(text[:6000], latest=_date_cap(rec))
             fix = own
             if not own:
-                heard = ex.hearing_date(text[:6000], latest=_date_cap(rec))
+                heard = ex.hearing_date(text[:ex.HEARING_SPAN], latest=_date_cap(rec))
                 if heard and heard.isoformat() > rec["order_date"]:
                     fix = heard
             if fix and fix.isoformat() != rec["order_date"]:
@@ -852,7 +854,7 @@ def redate_future(arc: Archive) -> int:
         cap = _date_cap(rec)
         if od <= cap.isoformat():
             continue
-        new = (ex.order_date(arc.read_text(rec)[:6000], latest=cap)
+        new = (ex.head_date(arc.read_text(rec), latest=cap)
                or ex.order_date(rec.get("context", "") + " " + rec.get("anchor", ""), latest=cap))
         if new:
             rec["order_date"] = new.isoformat()
