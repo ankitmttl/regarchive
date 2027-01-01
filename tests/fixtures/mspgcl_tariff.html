@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+    <title>MAHAGENCO</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="author" content="ThemeZaa">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="description" content="mahagenco,mahaniramati,power plant , maharashta,solar plant">
+    <!-- style sheets and font icons  -->
+    <link rel="stylesheet" href="/Content/css/vendors.min.css" />
+    <!--<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">-->
+    <!-- Bootstrap Icons -->
+    <!--<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">-->
+    <!-- Font Awesome 4.x -->
+    <!-- Add Font Awesome 6 (so fa-solid / fa-angle-right use the FA6 webfont) -->
+    <!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />-->
+    <link rel="stylesheet" href="/Content/icomoon/style.css">
+    <link rel="stylesheet" href="/Content/css/style.css" />
+    <!-- Non-critical CSS - Load async -->
+    <link rel="preload" href="/Content/css/responsive.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="/Content/css/responsive.css"></noscript>
+    <link rel="stylesheet" href="/Content/css/hosting.css" />
+    <!-- favicon icon -->
+    <link rel="shortcut icon" href="/Content/images/favicon.png">
+    <link rel="apple-touch-icon" href="/Content/images/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="/Content/images/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="/Content/images/apple-touch-icon-114x114.png">
+</head>
+<body data-mobile-nav-style="full-screen-menu" data-mobile-nav-bg-color="">
+    <!-- start Home popup -->
+    <!--<div id="popuphome" class="popup">
+        <div class="popup-content" style="margin: 8% auto;">
+            <span class="close">&times;</span>
+            <div class="slider">
+                <div class="slide">
+                    <img src="~/Content/File_pdf/popup_pdf/03-04-2025_Creative1.jpg" alt="Popup Image 1" />
+                </div>
+                <div class="slide">
+                    <img src="~/Content/File_pdf/popup_pdf/03-04-2025_Creative2.jpg" alt="Popup Image 2" />
+                </div>-->
+    <!-- Add more slides as needed -->
+    <!--</div>
+        </div>
+    </div>-->
+    <div id="popuphome" class="popup" style="display:none;">
+        <div class="popup-content" style="margin: 8% auto;">
+            <span class="close">&times;</span>
+            <div class="slider">
+                <div class="slide">
+                    <img src="/Content/File_pdf/popup_pdf/Flash_Notice_Ash_Portal.avif"
+                         alt="Popup Image 4"
+                         loading="lazy"
+                         width="600"
+                         height="400" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end Home popup -->
+    <!-- start Organization popup -->
+    <!-- end Organization popup -->
+    <!-- start header -->
+    <header class="header-with-topbar">
+        <div class="header-top-bar top-bar-dark cover-background" style="background-image: url('/Content/images/demo-hosting-header-bg.jpg')">
+            <div class="container-fluid">
+                <div class="row align-items-center m-0 h-42px">
+                    <!-- Always visible: phone and email -->
+                    <div class="col-5 text-md-start d-none d-md-flex">
+                        <a href="#" class="widget me-3 text-white opacity-8 d-inline-block">
+                            <i class="icon-phone"></i>
+                            <span data-key="022_26476749"></span>
+                        </a>
+                        <a href="#" class="widget text-white opacity-8 d-inline-block">
+                            <i class="icon-email position-relative top-3px fs-18 md-fs-14"></i>
+                            webposting@mahagenco.in
+                        </a>
+                    </div>
+                    <!-- Desktop: show all actions inline -->
+                    <div class="col-12 col-md-7 d-flex justify-content-end align-items-center text-end flex-wrap">
+                        <a href="https://dashboard.mahagenco.in/sap/bc/ui5_ui5/ui2/ushell/shells/abap/FioriLaunchpad.html"
+                           target="_blank"
+                           onclick="return confirm('Do you want to redirect on dashboard.mahagenco.in website ?')"
+                           class="widget  text-white lh-18 xshide"
+                           data-key="SAP_Dashboard"></a>
+                        <a href="/employees-area" class="xshide widget  border-start text-white lh-18" data-key="Employee_Area"></a>
+                        <a href="/mail" class="xshide widget  border-start text-white lh-18" data-key="Mail"></a>
+                        <a href="#" class=" widget border-start lh-18 search-form-icon header-search-form text-white">
+                            <i class="align-middle icon-search"></i>
+                        </a>
+                        <a href="#" class="widget text-white pe-1 ps-2 border-start lh-18" id="incfont">+A</a>
+                        <a href="#" class="widget text-white pe-1 ps-1 lh-18" id="btn-orig">A</a>
+                        <a href="#" class="widget text-white pe-2 ps-1 lh-18" id="decfont">-A</a>
+                        <a href="#" onclick="toggleLanguage()" id="language-switcher"
+                           class="widget text-white fs-13  lh-18 border-start border-opacity-50">
+                            <span id="language-toggle"></span>
+                        </a>
+                        <a href="#" onclick="txtSpeak()" class="widget text-white border-start lh-18">
+                            <i class="bi-volume-mute "></i>
+                        </a>
+                        <div class="change-color-theme">
+                            <a href="javascript:void(0);" class="colorbalck border-start">
+                                <i class="fa fa-adjust  " aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <a href="/screen_reader_work" class="xshide widget  border-start text-white lh-18">screen-reader</a>
+                        <!-- ...search form etc... -->
+                        <div class="header-icon">
+                            <div class="header-search-icon icon  d-sm-flex">
+                                <div class="search-form-wrapper">
+                                    <button title="Close" type="button" class="search-close">×</button>
+                                    <form id="search-form" role="search" method="get" class="search-form text-left" action="">
+                                        <div class="search-form-box">
+                                            <h2 class="text-dark-gray fw-700 ls-minus-2px text-ce  nter mb-4 alt-font">What are you looking for?</h2>
+                                            <div class="gcse-search"></div>
+                                            <div id="voice-lang-select" class="lang-radio-group">
+                                                <label class="lang-radio">
+                                                    <input type="radio" name="voiceLang" value="en-US" checked>
+                                                    <span class="custom-radio"></span>
+                                                    <span class="lang-label">English</span>
+                                                </label>
+                                                <label class="lang-radio">
+                                                    <input type="radio" name="voiceLang" value="mr-IN">
+                                                    <span class="custom-radio"></span>
+                                                    <span class="lang-label">मराठी</span>
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <nav class="navbar navbar-expanded header-transparent  header-reverse border-color-transparent-white-light submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand-lg header-transparent  header-reverse border-color-transparent-white-light   submenu-lightnavbar navbar-expand header-transparent  header-reverse border-color-transparent-white-light   submenu-light " data-header-hover="light">
+            <div class="w-100">
+                <div class="row justify-content-center">
+                    <div class="col-md-9 " id="mainDiv">
+                        <a class="navbar-brand sm-ms-20px xs-ms-2" href="/Home">
+                            <img src="/Content/images/demo-hosting-logo-white.png" loading="lazy" data-at2x="/Content/images/demo-hosting-logo-white.png" alt class="default-logo">
+                            <img src="/Content/images/demo-hosting-logo-black@2x.png" loading="lazy" data-at2x="/Content/images/demo-hosting-logo-black@2x.png" alt class="alt-logo">
+                            <img src="/Content/images/demo-hosting-logo-black@2x.png" loading="lazy" data-at2x="/Content/images/demo-hosting-logo-black@2x.png" alt class="mobile-logo">
+                        </a>
+                        <a class="navbar-brand sm-ms-20px ps-5 align-self-center  xs-ms-0" href="#" style="padding-top: 1%;">
+                            <img src="/Content/images/logo_name_white2_new.png" loading="lazy" data-at2x="/Content/images/logo_name_white2_new.png" alt class="default-logo align-self-center">
+                            <img src="/Content/images/logo_name_black_newlogo.png" loading="lazy" data-at2x="/Content/images/logo_name_black_newlogo.png" alt class="alt-logo align-self-center">
+                            <img src="/Content/images/logo_name_black.png" loading="lazy" data-at2x="/Content/images/logo_name_black.png" alt class="mobile-logo align-self-center">
+                        </a>
+                    </div>
+                    <div class="col-md-9" id="mainDiv22"></div>
+                    <div class="col-auto col-md-2 text-end md-pe-0 header_images align-self-center">
+                        <div class="col"><img src="/Content/images/amritmahotsav.jpg" loading="lazy" class="h-90px w-auto p-10px align-self-center"></div>
+                        <div class="col"><img src="/Content/images/flag.gif" loading="lazy" class="h-90px w-auto p-10px align-self-center"></div>
+                    </div>
+                </div>
+                <div class="row justify-content-center border-top border-color-base-color bg-transparent">
+                    <div class="container-fluid menu-order position-static justify-content-center">
+                        <div class="">
+                            <button class="navbar-toggler"
+                                    type="button"
+                                    data-bs-toggle="collapse"
+                                    data-bs-target="#navbarNav"
+                                    aria-controls="navbarNav"
+                                    aria-expanded="false"
+                                    aria-label="Toggle navigation">
+                                <span class="navbar-toggler-line"></span>
+                                <span class="navbar-toggler-line"></span>
+                                <span class="navbar-toggler-line"></span>
+                                <span class="navbar-toggler-line"></span>
+                            </button>
+                            <div class="collapse navbar-collapse col-auto" id="navbarNav">
+                                <ul class="navbar-nav justify-content-around w-100 col">
+                                    <li class="nav-item">
+                                        <a href="/" class="nav-link" data-key="Home"></a>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="About_Us"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/about-us" data-key="About_Us"></a></li>
+                                                    <li><a href="/our-history" data-key="Our_History"></a></li>
+                                                    <li><a href="/vision-mission" data-key="Vision_Mission"></a></li>
+                                                    <li><a href="/board-of-directors-of-mspgcl" data-key="Board_of_Directors_of_MSPGCL"></a></li>
+                                                    <li><a href="/board-members-of-m-s-e-b-holding-company-limited" data-key="Board_Members_of_MSEB_Holding"></a></li>
+                                                    <li><a href="/key-officials-of-mspgcl"><span data-key="Key_Officials_of_MSPGCL"></span> <span data-key="MSPGCL01"></span></a></li>
+                                                    <li class="border-0"><a href="" onclick="orgpopup(); return false;" data-key="Organization_Structure"></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="Generation"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/Installed_capacity" data-key="Installed_Capacity"></a></li>
+                                                    <li class="border-0"><a href="https://mahasldc.in/home.php/report2/" data-key="Current_Generation" target="_blank" onclick="return confirm('Do you want to redirect on mahasldc website ?')"></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="Projects"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/projects" data-key="Projects1"></a></li>
+                                                    <li><a href="/project-solar" data-key="Projects2"></a></li>
+                                                    <li class=""><a href="/project-coal-mine" data-key="ProJ3"></a></li>
+                                                    <li class="linkcolor border-0" ><a href="/Content/File_pdf/106-2026-FAQ-Merged.pdf" download="106-2026-FAQ-Merged.pdf" style="color:#fff" data-key="FAQ-Policy"></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="Subsidiaries"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/maha-renewable-energy-ltd" data-key="Mahagenco_Renewable_Energy"></a></li>
+                                                    <li><a href="/NTPC-Green-Energy-Ltd" data-key="NTPC_G_t"></a></li>
+                                                    <li><a href="/mahaguj_collieries_ltd" data-key="Mahaguj_Collieries_Ltd"></a></li>
+                                                    <li><a href="/dhopave" data-key="Dhopave"></a></li>
+                                                    <li class="border-0"><a href="/UCM-Coal-Company" data-key="UCM_Coal_t"></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="Auction"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/auction" data-key="Auction"></a></li>
+                                                    <li><a href="/list_of_e_auction" data-key="List_of_e_Auction"></a></li>
+                                                    <li class="border-0"><a href="https://ash.mahagenco.in/" target="_blank">Mahagenco Ash Portal</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="/financial-performance" class="nav-link" data-key="Financial_Performance"></a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a href="https://eprocurement.mahagenco.in" onclick="return confirm('Do you want to redirect on eprocurement website ?')" target="_blank" class="nav-link" data-key="E_procurement_Portal"></a>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="Regulatory_Commercial"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/regulatory-commercial" data-key="Regulatory_Commercial"></a></li>
+                                                    <li><a href="/rules-and-regulation" data-key="rules_and_regulation"></a></li>
+                                                    <li><a href="/Regulatory-Petitions" data-key="Regulatory_Petitions"></a></li>
+                                                    <li><a href="/Approved-Tariff" data-key="Approved_Tariff"></a></li>
+                                                    <li><a href="/Approved-PPA" data-key="Approved_PPA"></a></li>
+                                                    <li><a href="/monthly-fuel-cost-and-cv-data" data-key="Monthly_Fuel_cost_and_CV_data"></a></li>
+                                                    <li class="border-0"><a href="/Fuel-Utilisation-Plan" data-key="Fuel_Utilisation_Plan"></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="Media"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/Media-Gallery" data-key="Media_Gallery"></a></li>
+                                                    <li><a href="/Video" data-key="Video_Gallery"></a></li>
+                                                    <li><a href="/CSR-Photo" data-key="CSR_Activities"></a></li>
+                                                    <li><a href="/Award_Photos" data-key="Awards_photos"></a></li>
+                                                    <li><a href="/Press-Release" data-key="Press_Release"></a></li>
+                                                    <li><a href="/Srujan-Magazine" data-key="Srujan_Magazine"></a></li>
+                                                    <li class="border-0"><a href="/News-cutting">News cutting</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item dropdown submenu">
+                                        <a href="#" class="nav-link" data-key="Career"></a>
+                                        <i class="fa-solid fa-angle-down dropdown-toggle"></i>
+                                        <div class="dropdown-menu">
+                                            <div class="d-lg-flex mega-menu m-auto">
+                                                <ul class="col">
+                                                    <li><a href="/career-advertisement" data-key="Advertisement"></a></li>
+                                                    <li><a href="/exam-process-related-notification" data-key="Exam_process_related_Notification"></a></li>
+                                                    <li class="border-0"><a href="/result-select-list-wait-list" data-key="Result_Select_List_Wait_List"></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="side_menu_icon">
+                                        <div class="header-icon">
+                                            <div class="header-push-button icon">
+                                                <div class="push-button">
+                                                    <span></span>
+                                                    <span></span>
+                                                    <span></span>
+                                                    <span></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--row/-->
+            </div>
+        </nav>
+        <div class="push-menu push-menu-style-3 p-50px bg-dark-gray">
+            <span class="close-menu text-dark-gray bg-white"><i class="fa-solid fa-xmark"></i></span>
+            <div class="push-menu-wrapper text-dark-gray" data-scroll-options="{ &quot;theme&quot;: &quot;light&quot; }">
+                <div class="w-100" id="mainDivmob1">
+                    <h4 class="alt-font text-white fw-400 mb-30px d-block w-90 lh-40"><img src="/Content/images/logo_name_white.png" loading="lazy"></h4>
+                </div>
+                <div class="w-100" id="mainDivmob2"></div>
+                <div class="col-12">
+                    <ul class="fs-20 ps-0 alt-font">
+                        <li class="pt-10px pb-10px w-100"><a class="twitter" href="/testing-laboratory"><i class="bi bi-moisture w-30px text-start text-white"></i><span data-key="Testing_Laboratory"></span></a></li>
+                        <li class="pt-10px pb-10px w-100"><a class="twitter" href="/Notices"><i class="bi bi-stickies w-30px text-start text-white"></i><span data-key="Notices"></span></a></li>
+                        <li class="pt-10px pb-10px w-100"><a class="twitter" href="/award"><i class="bi bi-trophy w-30px text-start text-white"></i><span data-key="Award"></span></a></li>
+                        <li class="pt-10px pb-10px w-100"><a class="twitter" href="/mail"><i class="bi bi-envelope w-30px text-start text-white"></i><span data-key="Mail"></span></a></li>
+                        <li class="pt-10px pb-10px w-100"><a class="twitter" href="/links"><i class="bi bi-link-45deg w-30px text-start text-white"></i><span data-key="Links"></span></a></li>
+                        <li class="pt-10px pb-10px w-100"><a class="twitter" href="/contact-us"><i class="bi bi-chat-right-dots w-30px text-start text-white"></i><span data-key="Contact_Us"></span></a></li>
+                    </ul>
+                </div>
+                <div class="border-top border-color-transparent-white-light pt-30px w-100">
+                    <span class="fs-24 fw-500 text-white"><a href="#" data-key="phone_num"></a></span><br />
+                    <span class="text-light-gray fs-12 lh-20" data-key="Maharashtra_State_Power_Generation_Co_Ltd">
+                    </span><br />
+                    <span class="text-light-gray fs-12 lh-20" data-key="Address"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div>
+<section class="ipad-top-space-margin bg-dark-gray cover-background page-title-big-typography pt-15 md-pt-5 lg-pt-21 xl-pt-17 xxl-pt-17 pb-0" style="background-image: url('/Content/images/banner/Auction01.jpg')">
+    <div id="particles-style-01" class="h-100 position-absolute left-0px top-0 w-100" data-particle="true" data-particle-options='{"particles": {"number": {"value": 8,"density": {"enable": true,"value_area": 2000}},"color": {"value": ["#d5d52b", "#d5d52b", "#d5d52b", "#d5d52b", "#d5d52b"]},"shape": {"type": "circle","stroke":{"width":0,"color":"#000000"}},"opacity": {"value": 1,"random": false,"anim": {"enable": false,"speed": 1,"sync": false}},"size": {"value": 8,"random": true,"anim": {"enable": false,"sync": true}},"line_linked":{"enable":false,"distance":0,"color":"#ffffff","opacity":1,"width":1},"move": {"enable": true,"speed":1,"direction": "right","random": false,"straight": false}},"interactivity": {"detect_on": "canvas","events": {"onhover": {"enable": false,"mode": "repulse"},"onclick": {"enable": false,"mode": "push"},"resize": true}},"retina_detect": false}'></div>
+    <div class="container">
+        <div class="row align-items-center extra-small-screen">
+            <div class="col-xl-6 col-lg-7 col-md-8 col-sm-9 position-relative page-title-extra-small mt-70px pt-20px;" data-anime='{ "el": "childs", "translateY": [-15, 0], "perspective": [1200,1200], "scale": [1.1, 1], "rotateX": [50, 0], "opacity": [0,1], "duration": 800, "delay": 200, "staggervalue": 300, "easing": "easeOutQuad" }'>
+                <h1 class="mb-20px alt-font text-yellow"><span class="w-30px h-2px bg-yellow d-inline-block align-middle position-relative top-minus-2px me-10px"></span> <span data-key="Regulatory_Commercial"></span>/<span data-key="Approved_Tariff"></span></h1>
+                <h2 class="fw-500 m-0 ls-minus-2px text-white alt-font  fw-600" data-key="Approved_Tariff"></h2>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- end section -->
+<!-- start section -->
+<section class="overlap-height position-relative pt-50px">
+    <div class="container overlap-gap-section">
+        <div class="row">
+<div class="col-lg-4 pe-6 order-2 order-lg-1 lg-pe-4 md-pe-15px" data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+    <div class="position-sticky top-80px lg-top-40px">
+        <div class=" border-radius-6px p-25px lg-p-25px mb-25px border-1 border-color-base-color box-shadow">
+            <span class="fs-20 ls-minus-05px alt-font text-dark-gray fw-600 mb-20px d-inline-block" data-key="Regulatory_Commercial"></span>
+            <ul class="p-0 m-0 list-style-02 fs-16 fw-500">
+                <li class="pb-10px mb-10px border-bottom border-color-transparent-dark text-dark-gray">
+                    <a href="/regulatory-commercial" class="text-dark-gray text-dark-gray-hover" data-key="Regulatory_Commercial"></a>
+                    <a href="/regulatory-commercial" class="right-arrow"> <i class="bi bi-arrow-right ms-auto"></i></a>
+                </li>
+                <li class="pb-10px mb-10px border-bottom border-color-transparent-dark text-dark-gray">
+                    <a href="/rules-and-regulation" class="text-dark-gray text-dark-gray-hover" data-key="rules_and_regulation"></a>
+                    <a href="/rules-and-regulation" class="right-arrow"> <i class="bi bi-arrow-right ms-auto"></i></a>
+                </li>
+                <li class="pb-10px mb-10px border-bottom border-color-transparent-dark ">
+                    <a href="/Regulatory-Petitions" data-key="Regulatory_Petitions"></a>
+                    <a href="/Regulatory-Petitions" class="right-arrow"><i class="bi bi-arrow-right ms-auto"></i></a>
+                </li>
+                <li class="pb-10px mb-10px border-bottom border-color-transparent-dark">
+                    <a href="/Approved-Tariff" data-key="Approved_Tariff"></a>
+                    <a href="/Approved-Tariff" class="right-arrow"> <i class="bi bi-arrow-right ms-auto"></i></a>
+                </li>
+                <li class="pb-10px mb-10px border-bottom border-color-transparent-dark">
+                    <a href="/Approved-PPA" data-key="Approved_PPA"></a>
+                    <a href="/Approved-PPA" class="right-arrow"><i class="bi bi-arrow-right ms-auto"></i></a>
+                </li>
+                <li class="pb-10px mb-10px ">
+                    <a href="/monthly-fuel-cost-and-cv-data" data-key="Monthly_Fuel_cost_and_CV_data"></a>
+                    <a href="/monthly-fuel-cost-and-cv-data" class="right-arrow"> <i class="bi bi-arrow-right lh-32 ms-auto"></i></a>
+                </li>
+                <li class="pb-10px mb-10px">
+                    <a href="/Fuel-Utilisation-Plan" class="right-arrow"> <span data-key="Fuel_Utilisation_Plan"> </span><i class="bi bi-arrow-right ms-auto"></i></a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+            <div class="col-lg-8 order-1 order-lg-2 md-mb-50px " data-anime='{ "el": "childs", "translateY": [50, 0], "opacity": [0,1], "duration": 1200, "delay": 0, "staggervalue": 150, "easing": "easeOutQuad" }'>
+                <div class="bg-very-light-gray p-6 border-radius-6px mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-12 pe-5 lg-pe-15px md-mb-20px">
+                            <span class="fs-22 fw-600 text-dark-gray  ls-minus-05px mb-20px d-block" data-key="Tariff_for_FY_2025_26"></span>
+                            <div class="row align-items-center justify-content-center">
+                                <ul class="pricing-table-style-11 mb-0" id="financi_e">
+                                    <li class="last-paragraph-no-margin border-0 border-bottom border-dashed border-color-base-color">
+                                        <div class="align-items-center w-100 d-block d-sm-flex text-center text-sm-start">
+                                            <div class="col-auto position-relative me-25px xs-me-0 xs-mb-15px">
+                                                <i class="bi-file-pdf text-base-color icon-extra-large "></i>
+                                            </div>
+                                            <div class="col ms-auto xs-mb-10px">
+                                                <span class="item fw-500 text-dark-gray fs-16 lh-18 alt-font" data-key="MERC_MYT_Tariff"></span>
+                                            </div>
+                                            <div class="col-auto ms-25px xs-ms-0">
+                                                <a href="/Content/File_pdf/MSPGCL_MYT_Order_No_187_of_2024.pdf" class="btn btn-medium btn-switch-text btn-base-color d-table d-lg-inline-block lg-mb-15px md-mx-auto border-radius-5px" target="_blank">
+                                                    <span>
+                                                        <span class="btn-double-text" data-text="Download">Download</span>
+                                                        <span><i class="fa-solid fa-download"></i></span>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div><!--row/-->
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-very-light-gray p-6 border-radius-6px mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-12 pe-5 lg-pe-15px md-mb-20px">
+                            <span class="fs-22 fw-600 text-dark-gray  ls-minus-05px mb-20px d-block" data-key="Tariff_for_FY_2023_24"></span>
+                            <div class="row align-items-center justify-content-center">
+                                <ul class="pricing-table-style-11 " id="financi_e">
+                                    <li class="last-paragraph-no-margin border-0 border-bottom border-dashed border-color-base-color">
+                                        <div class="align-items-center w-100 d-block d-sm-flex text-center text-sm-start">
+                                            <div class="col-auto position-relative me-25px xs-me-0 xs-mb-15px">
+                                                <i class="bi-file-pdf text-base-color icon-extra-large "></i>
+                                            </div>
+                                            <div class="col ms-auto xs-mb-10px">
+                                                <span class="item fw-500 text-dark-gray fs-16 lh-18 alt-font" data-key="Tariff_in_English"></span>
+                                            </div>
+                                            <div class="col-auto ms-25px xs-ms-0">
+                                                <a href="/Content/File_pdf/RCD23_74A_ON0665-English-1.pdf" class="btn btn-medium btn-switch-text btn-base-color d-table d-lg-inline-block lg-mb-15px md-mx-auto border-radius-5px" target="_blank">
+                                                    <span>
+                                                        <span class="btn-double-text" data-text="Download">Download</span>
+                                                        <span><i class="fa-solid fa-download"></i></span>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="last-paragraph-no-margin border-0 border-bottom border-dashed border-color-base-color">
+                                        <div class="align-items-center w-100 d-block d-sm-flex text-center text-sm-start">
+                                            <div class="col-auto position-relative me-25px xs-me-0 xs-mb-15px">
+                                                <i class="bi-file-pdf text-base-color icon-extra-large "></i>
+                                            </div>
+                                            <div class="col ms-auto xs-mb-10px">
+                                                <span class="item fw-500 text-dark-gray fs-16 lh-18 alt-font" data-key="Tariff_in_Marathi"></span>
+                                            </div>
+                                            <div class="col-auto ms-25px xs-ms-0">
+                                                <a href="/Content/File_pdf/RCD23_74A_ON0665-Marathi-1.pdf" class="btn btn-medium btn-switch-text btn-base-color d-table d-lg-inline-block lg-mb-15px md-mx-auto border-radius-5px" target="_blank">
+                                                    <span>
+                                                        <span class="btn-double-text" data-text="Download">Download</span>
+                                                        <span><i class="fa-solid fa-download"></i></span>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div><!--row/-->
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-very-light-gray p-6 mt-3 mb-9 border-radius-6px">
+                    <div class="row align-items-center">
+                        <div class="col-md-12 pe-5 lg-pe-15px md-mb-20px">
+                            <span class="fs-22 fw-600 text-dark-gray  ls-minus-05px mb-20px d-block" data-key="Tariff_for_FY_2016_17"></span>
+                            <div class="row align-items-center justify-content-center">
+                                <ul class="pricing-table-style-11 mb-0" id="financi_e">
+                                    <li class="last-paragraph-no-margin border-0 border-bottom border-dashed border-color-base-color">
+                                        <div class="align-items-center w-100 d-block d-sm-flex text-center text-sm-start">
+                                            <div class="col-auto position-relative me-25px xs-me-0 xs-mb-15px">
+                                                <i class="bi-file-pdf text-base-color icon-extra-large "></i>
+                                            </div>
+                                            <div class="col ms-auto xs-mb-10px">
+                                                <span class="item fw-500 text-dark-gray fs-16 lh-18 alt-font" data-key="Tariff_in_English"></span>
+                                            </div>
+                                            <div class="col-auto ms-25px xs-ms-0">
+                                                <a href="/Content/File_pdf/Tariff_English-final-1.pdf" class="btn btn-medium btn-switch-text btn-base-color d-table d-lg-inline-block lg-mb-15px md-mx-auto border-radius-5px" target="_blank">
+                                                    <span>
+                                                        <span class="btn-double-text" data-text="Download">Download</span>
+                                                        <span><i class="fa-solid fa-download"></i></span>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="last-paragraph-no-margin border-0 border-bottom border-dashed border-color-base-color">
+                                        <div class="align-items-center w-100 d-block d-sm-flex text-center text-sm-start">
+                                            <div class="col-auto position-relative me-25px xs-me-0 xs-mb-15px">
+                                                <i class="bi-file-pdf text-base-color icon-extra-large "></i>
+                                            </div>
+                                            <div class="col ms-auto xs-mb-10px">
+                                                <span class="item fw-500 text-dark-gray fs-16 lh-18 alt-font" data-key="Tariff_in_Marathi"></span>
+                                            </div>
+                                            <div class="col-auto ms-25px xs-ms-0">
+                                                <a href="/Content/File_pdf/Tariff_Marathi-Final-2.pdf" class="btn btn-medium btn-switch-text btn-base-color d-table d-lg-inline-block lg-mb-15px md-mx-auto border-radius-5px" target="_blank">
+                                                    <span>
+                                                        <span class="btn-double-text" data-text="Download">Download</span>
+                                                        <span><i class="fa-solid fa-download"></i></span>
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div><!--row/-->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div><!--row/-->
+    </div>
+</section> 
+        <button onclick="topFunction()" id="myBtn" title="Go to top"><span><i class="fa-solid fa-arrow-up"></i></span></button>
+        <footer class="footer-dark bg-dark-blue pb-0 cover-background background-position-left-top" style="background-image: url('/Content/images/demo-hosting-footer-bg.jpg')">
+            <div class="container">
+                <div class="row justify-content-center mb-5 md-mb-8 sm-mb-10px">
+                    <div class="col-md-3 col-sm-3 col-xs-6 xs-mb-2px order-sm-3 order-lg-2">
+                        <span class="fs-17 fw-500 d-block text-white mb-5px" data-key="About_Us"></span>
+                        <ul>
+                            <li><a href="/about-us" data-key="About_Us"></a></li>
+                            <li><a href="/our-history" data-key="Our_History"></a></li>
+                            <li><a href="/vision-mission" data-key="Vision_Mission"></a></li>
+                            <li><a href="/board-of-directors-of-mspgcl" data-key="Board_of_Member_MSPGCL"></a></li>
+                            <li><a href="/board-members-of-m-s-e-b-holding-company-limited" data-key="Board_Members_of_MSEB_Holding"></a></li>
+                            <li><a href="/key-officials-of-mspgcl"><span data-key="Key_Officials_of_MSPGCL"> </span> <span data-key="MSPGCL01"></span></a></li>
+                            <li class="border-0"><a href="" onclick="orgpopup(); return false;" data-key="Organization_Structure"></a></li>
+                        </ul>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px  mt-15px" data-key="Generation"></span>
+                        <ul>
+                            <li><a href="/Installed_capacity" data-key="Installed_Capacity"></a></li>
+                            <li><a href="https://mahasldc.in/home.php/report2/" data-key="Current_Generation" target="_blank" onclick="return confirm('Do you want to redirect on mahasldc website ?')"></a></li>
+                        </ul>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px" data-key="Important_Link"></span>
+                        <ul>
+                            <li><a href="https://cpf1.mahadiscom.in/CpfWebProject/login?session_timeout" onclick="return confirm('Do you want to redirect on mahadiscom website ?')" target="_blank" data-key="MSEB_CPF_Portal"></a></li>
+                        </ul>
+                    </div>
+                    <div class=" col-md-3 col-sm-3 col-xs-6 xs-mb-2px order-sm-4 order-lg-3">
+                        <span class="fs-17 fw-500 d-block text-white mb-5px " data-key="Subsidiaries"></span>
+                        <ul>
+                            <li><a href="/maha-renewable-energy-ltd" data-key="Mahagenco_Renewable_Energy"></a></li>
+                            <li><a href="/NTPC-Green-Energy-Ltd" data-key="NTPC_G_t"></a></li>
+                            <li><a href="/mahaguj_collieries_ltd" data-key="Mahaguj_Collieries_Ltd"></a></li>
+                            <li><a href="/dhopave" data-key="Dhopave"></a></li>
+                            <li class="border-0"><a href="/UCM-Coal-Company" data-key="UCM_Coal_t"></a></li>
+                        </ul>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px" data-key="Auction"></span>
+                        <ul>
+                            <li><a href="/auction" data-key="Auction"></a></li>
+                            <li><a href="/list_of_e_auction" data-key="List_of_e_Auction"></a></li>
+                        </ul>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px" data-key="Career"></span>
+                        <ul>
+                            <li> <a href="/career-advertisement" data-key="Advertisement"></a></li>
+                            <li><a href="/exam-process-related-notification" data-key="Exam_process_related_Notification"></a></li>
+                            <li> <a href="/result-select-list-wait-list" data-key="Result_Select_List_Wait_List"></a></li>
+                        </ul>
+                        <a href="/projects"><span class="fs-17 fw-500 d-block text-white mb-5px mt-15px" data-key="Projects"></span></a>
+                        <a href="/right-to-information-rti"><span class="fs-17 fw-500 d-block text-white mb-5px mt-15px" data-key="RTI01"></span></a>
+                    </div>
+                    <div class="col-md-3 col-sm-3 col-xs-6  xs-mb-2px order-sm-4 order-lg-3">
+                        <span class="fs-17 fw-500 d-block text-white mb-5px " data-key="Regulatory_Commercial"></span>
+                        <ul>
+                            <li><a href="/regulatory-commercial" data-key="Regulatory_Commercial"></a></li>
+                            <li><a href="/rules-and-regulation" data-key="rules_and_regulation"></a></li>
+                            <li><a href="/Regulatory-Petitions" data-key="Regulatory_Petitions"></a></li>
+                            <li><a href="/Approved-Tariff" data-key="Approved_Tariff"></a></li>
+                            <li><a href="/Approved-PPA" data-key="Approved_PPA"></a></li>
+                            <li><a href="/monthly-fuel-cost-and-cv-data" data-key="Monthly_Fuel_cost_and_CV_data"></a></li>
+                            <li><a href="/Fuel-Utilisation-Plan" data-key="Fuel_Utilisation_Plan"> </a></li>
+                        </ul>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px " data-key="Other_Links"></span>
+                        <ul>
+                            <li><a href="/award" data-key="Award"></a></li>
+                            <li><a href="/Notices"><span data-key="Notices"></span></a></li>
+                            <li><a href="/mail" data-key="Mail"></a></li>
+                            <li><a href="/links" data-key="Links"></a></li>
+                            <li><a href="/contact-us" data-key="Contact_Us"></a></li>
+                            <li><a href="/sitemap" data-key="sitemap"></a></li>
+                            <li><a href="/help" data-key="Help"></a></li>
+                            <li><a href="/feedback" data-key="Feedback"></a></li>
+                            <li><a href="/disclaimer" data-key="Disclaimer"></a></li>
+                            <li><a href="/Policies" data-key="poli_t"></a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-3 col-sm-3 col-xs-6 xs-mb-2px order-sm-4 order-lg-3">
+                        <span class="fs-17 fw-500 d-block text-white mb-5px  " data-key="Menu_Link"></span>
+                        <ul>
+                            <li><a href="/csr" data-key="CSR"></a></li>
+                            <li><a href="/corporate-information" data-key="Corporate_information"></a></li>
+                            <li><a href="/fly-ash-utilization" data-key="Fly_Ash_Utilization"></a></li>
+                            <li><a href="/Content/File_pdf/Standardization-of-Sources_contact-update-4-3-1.pdf" target="_blank" data-key="List_of_Standard_Makes"></a></li>
+                            <li><a href="/training-portal" data-key="Training_Portal"></a></li>
+                            <li><a href="/whistle-blower-policy" data-key="whistle_blower_policy"></a></li>
+                            <li><a href="/risk-management-policy" data-key="risk_management_policy"></a></li>
+                        </ul>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px  "><a href="/financial-performance" class="text-white" data-key="Financial_Performance"></a></span>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px"><a href="/testing-laboratory" class="text-white" data-key="Testing_Laboratory"></a></span>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px"><a href="https://eprocurement.mahagenco.in" target="_blank" onclick="return confirm('Do you want to redirect on dashboard.mahagenco.in website ?')" class="text-white" data-key="E_procurement_Portal"></a></span>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px"><a href="https://dashboard.mahagenco.in/sap/bc/ui5_ui5/ui2/ushell/shells/abap/FioriLaunchpad.html" target="_blank" onclick="return confirm('Do you want to redirect on dashboard.mahagenco.in website ?')" class="text-white" data-key="SAP_Dashboard"></a></span>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px"><a href="/announcements" class="text-white" data-key="Announcements"></a></span>
+                        <span class="fs-17 fw-500 d-block text-white mb-5px mt-15px"><a href="/Grievance-Portal" class="text-white" data-key="grievance"></a></span>
+                    </div>
+                </div>
+                <div class="border-top border-color-transparent-white-light pt-35px pb-35px text-center">
+                    <div class="mb-20px fs-13 pb-5px sm-mb-1px md-pb-0 w-60 lg-w-70 md-w-100 d-block mx-auto lh-22">
+                        <div style="display:flex; justify-content:space-between">
+                            <div>
+                                This page was viewed :
+                                <span style="font-family: monospace; font-size: 16px; background:#fff; padding:5px; border:1px solid #ccc;">
+                                </span>
+                            </div>
+                            <div>
+                                monthly viewed :
+                                <span style="font-family: monospace; font-size: 16px; background:#fff; padding:5px; border:1px solid #ccc;">
+                                </span>
+                            </div>
+                            <div>
+                                <span class="float-end fs-14 lh-30 text-white">
+                                    Last updated on 
+                                </span>
+                            </div>
+                            <div class="">
+                                <a href="https://www.facebook.com/share/1Czuznwd8M"
+                                   target="_blank"
+                                   rel="noopener"
+                                   title="Follow us on Facebook"
+                                   style="color: #1877f2; font-size: 24px;"
+                                   class="me-icon">
+                                    <i class="fab fa-facebook-square" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="fs-13 pb-40px sm-mb-50px md-pb-15 w-60 lg-w-70 md-w-100 d-block mx-auto lh-22" data-key="Copyright"></span>
+                </div>
+            </div>
+            <!--container/-->
+        </footer>
+        <div id="chatbot-container" class="chatbot-container">
+            <div id="chatbot-header" onclick="toggleChatbot()"> 💬 Chat with us</div>
+            <div id="chatbot-body" class="chatbot-body">
+                <div id="chatbot-messages" class="chatbot-messages"></div>
+                <input type="text" id="user-input" placeholder="Type your message..." onkeypress="handleKey(event)">
+            </div>
+        </div>
+        <!-- start scroll progress -->
+        <div class="scroll-progress d-none d-xxl-block">
+            <a href="#" class="scroll-top" aria-label="scroll">
+                <span class="scroll-text">Scroll</span><span class="scroll-line"><span class="scroll-point"></span></span>
+            </a>
+        </div>
+        <!-- end scroll progress -->
+    </div>
+    <div id="orgpopup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup('#orgpopup')">&times;</span>
+            <img src="/Content/images/Mahagenco_Organisation_chart_17_11_2026.jpg" loading="lazy" />
+        </div>
+    </div>
+</body>
+</html>
+<!-- javascript libraries -->
+<!-- javascript libraries end-->
+<!-- Search Filer Script and css -->

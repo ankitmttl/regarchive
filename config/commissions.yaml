@@ -192,6 +192,18 @@ commissions:
         render: true
         seeds:
           - https://www.tatapower.com/regulatory/Regulatory-Files
+      # MSPGCL (Mahagenco, MERC-regulated generator; robots.txt answers 404 = none) posts its petitions before MERC
+      # (MYT Case 187/MY/2024, Bhusawal Unit 6 Case 195/2025: petition, annexures, executive summaries) and MERC's
+      # MYT order on them (Case 187 of 2024) on Regulatory-Petitions and Approved-Tariff (1-Jan, hosted diagnostic
+      # run 53075937974). The pages carry the whole site menu, so only they are read (depth 0).
+      - name: MSPGCL
+        hosts: [www.mahagenco.in, mahagenco.in]
+        require: "before\\s+the\\s+(hon.{0,3}ble\\s+)?maharashtra\\s+electricity\\s+regulatory\\s+commission|MERC\\s+order"
+        require_head: true
+        max_depth: 0
+        seeds:
+          - https://www.mahagenco.in/Regulatory-Petitions
+          - https://www.mahagenco.in/Approved-Tariff
     gazettes:
       - kind: maharashtra
         section: "10"
