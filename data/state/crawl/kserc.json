@@ -1,10 +1,10 @@
 {
  "last_attempt": "2027-01-01T07:06:38.510709+00:00",
- "last_crawl": "2027-01-01T07:55:59.077858+00:00",
+ "last_crawl": "2027-01-01T14:34:32.050790+00:00",
  "last_deep": "2026-12-27T13:36:54.673873+00:00",
  "productive": {
   "https://erckerala.org/": {
-   "docs": 1157,
+   "docs": 1158,
    "last": "2027-01-01"
   },
   "https://erckerala.org/acts": {

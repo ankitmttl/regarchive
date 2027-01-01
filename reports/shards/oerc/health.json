@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01 13:51 UTC",
+ "run": "2027-01-01 14:33 UTC",
  "commissions": {
   "oerc": {
    "mode": null,
@@ -8,13 +8,13 @@
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
-   "processed": 0,
-   "ocr": 0,
+   "processed": 1,
+   "ocr": 1,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1212,
-    "failed": 43,
+    "done": 1213,
+    "failed": 42,
     "duplicate": 344,
     "skipped_old": 2,
     "not_a_document": 2
@@ -27,7 +27,7 @@
    ],
    "quality": {
     "with_date": 94,
-    "with_petition": 61,
+    "with_petition": 62,
     "with_text": 98
    },
    "lag_days_median": 148,
