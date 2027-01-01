@@ -120,7 +120,7 @@
 | sserc | shallow | 78/2 | 37 | 99 (34 OCR) | 76 | 25 | 2026-09-28 | 100/13/100 | 193 | seeds unverified |
 | sserc | – | 0/0 | 0 | 0 (0 OCR) | 90 | 0 | 2026-09-28 | 100/12/100 | 193 | seeds unverified |
 | sserc | – | 0/0 | 0 | 0 (0 OCR) | 90 | 0 | 2026-09-28 | 100/12/100 | 193 | seeds unverified |
-| sserc | – | 0/0 | 0 | 0 (0 OCR) | 91 | 0 | 2026-09-28 | 100/12/99 | 193 | seeds unverified |
+| sserc | – | 0/0 | 0 | 0 (0 OCR) | 91 | 0 | 2026-09-28 | 100/15/99 | 193 | seeds unverified |
 | terc | shallow | 58/0 | 7 | 4 (1 OCR) | 44 | 3 | 2026-12-31 | 93/41/100 | 260 | seeds unverified |
 | tgerc | shallow | 68/12 | 1 | 3 (1 OCR) | 1025 | 4449 | 2026-12-31 | 99/88/100 | 173 | ok |
 | tnerc | shallow | 75/9 | 251 | 243 (0 OCR) | 527 | 1019 | 2026-12-24 | 100/72/100 | 205 | seeds unverified; TLS fallback used 307× |

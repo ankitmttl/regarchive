@@ -33,6 +33,6 @@ highest petition number seen that year (or, for running numbers, the numbers cit
 | nerc | no numbered cases found | – | – | – | – | – | – |
 | jercmm | no numbered cases found | – | – | – | – | – | – |
 | jercut | PETITION | 100% (22/22) | 71% (22/31) | 100% (9/9) | 90% (36/40) | 84% (27/32) | – |
-| sserc | PETITION | 100% (1/1) | – | 100% (1/1) | – | 100% (1/1) | – |
+| sserc | PETITION | 100% (1/1) | 100% (2/2) | 100% (1/1) | – | 100% (1/1) | – |
 | apserc | TP | 33% (1/3) | 100% (2/2) | 94% (16/17) | 100% (10/10) | 100% (6/6) | – |
 | jercjk | PETITION | – | – | – | 17% (4/24) | 7% (1/15) | – |

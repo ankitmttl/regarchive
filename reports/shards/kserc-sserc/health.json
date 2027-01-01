@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01 18:53 UTC",
+ "run": "2027-01-01 19:37 UTC",
  "commissions": {
   "kserc": {
    "mode": null,
@@ -54,7 +54,7 @@
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 12,
+    "with_petition": 15,
     "with_text": 99
    },
    "lag_days_median": 193,
