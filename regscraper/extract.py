@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 17
+PARSER_VERSION = 18
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -390,6 +390,37 @@ def month_year(text: str, latest: dt.date) -> dt.date | None:
     return None
 
 
+# A consumer grievance forum's case cited in an order (2-Jan, v18; OERC): "the Learned GRF, Khordha which was
+# registered as C.C. Case No.325 of 2022", "before Learned GRF, Rourkela and vide order dated 19.09.2022 in Case
+# No.552 of 2022", "order passed by the Consumer Grievance Redressal Forum (CGRF), Goa, in Case No. 17/2025". Those
+# are the forum's numbers, not the commission's (or the Ombudsman's) – OERC's 2022 cases looked 325 long, not 115.
+# Only "Case No." is dropped, only after "C.C." or with a forum named earlier in the same sentence; a forum named in
+# a regulation's title ("HPERC (CGRF and Electricity Ombudsman) Regulations") does not count, nor does a case of the
+# Commission named between the forum and the number.
+FORUM = re.compile(r"\b(?:C\.?\s?G\.?\s?R\.?\s?F|G\.?\s?R\.?\s?F|Grievance\s+Redress(?:al)?\s+Forum)\b(?![^.]{0,120}\bRegulations?\b)", re.I)
+_CC_BEFORE = re.compile(r"\bC\.?\s?C\.?\s*$", re.I)
+_SENTENCE_END = re.compile(r"(?<!\bNo)(?<!\bNos)(?<!\bSri)(?<!\bSmt)(?<!\bDr)(?<!\bM/s)[.;]\s+(?=[A-Z])|\n\s*\n")
+
+
+def forum_case(text: str, m: re.Match) -> bool:
+    """The SERC_PET match `m` is a grievance forum's "Case No.", cited, not one of the commission's cases."""
+    if _kind(m.group(1)) != "CASE":
+        return False
+    pre = text[max(0, m.start() - 150):m.start()]
+    if _CC_BEFORE.search(pre):
+        return True
+    cut = max((x.end() for x in _SENTENCE_END.finditer(pre)), default=0)
+    f = None
+    for f in FORUM.finditer(pre, cut):
+        pass
+    # "remanded to the learned GRF, Paradeep by the Commission, vide order dated 05.11.2024 in Case No.71 of 2024"
+    return bool(f) and not re.search(r"\bCommission\b", pre[f.end():])
+
+
+def has_forum_case(head: str) -> bool:
+    return any(forum_case(head, m) for m in SERC_PET.finditer(head))
+
+
 def petitions(text: str) -> list[str]:
     seen, out = set(), []
     for m in CERC_PET.finditer(text):
@@ -400,7 +431,7 @@ def petitions(text: str) -> list[str]:
     # SERC-style numbers and lists of them in the order the text gives them, so a list heading the order
     # ("Petition Nos. 4 and 5 of 2025") comes before a petition the order cites further down (v16)
     serc = [(m.start(), [f"{_kind(m.group(1))} {int(m.group(2))}/{re.sub(r'\s', '', m.group(3))}"])
-            for m in SERC_PET.finditer(text)]
+            for m in SERC_PET.finditer(text) if not forum_case(text, m)]
     serc += [(m.start(), _listed(m)) for m in PET_LIST.finditer(text)]
     for _, ps in sorted(serc, key=lambda x: x[0]):
         for p in ps:

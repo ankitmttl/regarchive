@@ -652,6 +652,18 @@ def reparse_stale(arc: Archive) -> int:
                     arc.upsert({k: v for k, v in rec.items() if v is not None})
                     if rec.get("order_date") and not relabel:
                         continue
+        if rec.get("petitions") and old_v < 18:
+            # v18: a grievance forum's "C.C. Case No. 325 of 2022" cited in an order is not the commission's case
+            if text is None:
+                text = arc.read_text(rec)
+            if ex.has_forum_case(text[:6000]):
+                pets = ex.petitions_for(text[:6000], rec.get("context", ""), text=text)
+                if pets != rec["petitions"]:
+                    rec.update(petitions=pets, petition_type=ex.cerc_type(pets))
+                    gained += 1
+                    arc.upsert({k: v for k, v in rec.items() if v is not None})
+                    if rec.get("order_date") and pets and not relabel:
+                        continue
         if rec.get("order_date") and rec.get("petitions") and not relabel:
             if text is not None:
                 arc.upsert({k: v for k, v in rec.items() if v is not None})
