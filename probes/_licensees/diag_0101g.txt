@@ -1,0 +1,4 @@
+best_regulatory.html 200 59850 https://www.bestundertaking.com/regulatory-matters.asp
+mspgcl_petitions.html 200 86248 https://www.mahagenco.in/Regulatory-Petitions
+mspgcl_tariff.html 200 69512 https://www.mahagenco.in/Approved-Tariff
+mspgcl_regcom.html 200 63700 https://www.mahagenco.in/regulatory-commercial
