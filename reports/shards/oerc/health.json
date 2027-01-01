@@ -1,21 +1,23 @@
 {
- "run": "2027-01-01 21:05 UTC",
+ "run": "2027-01-01 21:48 UTC",
  "commissions": {
   "oerc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 127,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 1292,
+   "new": 42,
+   "processed": 38,
    "ocr": 0,
-   "failed": 0,
-   "errors": {},
+   "failed": 1,
+   "errors": {
+    "fetch:http_404": 1
+   },
    "archive": {
-    "done": 1259,
-    "failed": 42,
-    "duplicate": 349,
+    "done": 1297,
+    "failed": 43,
+    "duplicate": 352,
     "skipped_old": 2,
     "not_a_document": 2
    },
@@ -27,7 +29,7 @@
    ],
    "quality": {
     "with_date": 95,
-    "with_petition": 65,
+    "with_petition": 66,
     "with_text": 98
    },
    "lag_days_median": 148,

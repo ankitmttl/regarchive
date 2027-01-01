@@ -1,12 +1,12 @@
 {
- "run": "2027-01-01 21:04 UTC",
+ "run": "2027-01-01 21:48 UTC",
  "commissions": {
   "uerc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 2353,
    "new": 0,
    "processed": 0,
    "ocr": 0,

@@ -26,7 +26,7 @@
   "https://cercind.gov.in/sch_2012.html": "2027-01-01",
   "https://cercind.gov.in/sch_2027.html": "2027-01-01"
  },
- "last_crawl": "2027-01-01T15:16:48.752310+00:00",
+ "last_crawl": "2027-01-01T21:48:48.704713+00:00",
  "last_deep": "2026-12-27T13:36:51.744805+00:00",
  "productive": {
   "https://cercind.gov.in/2009/Whats-New/tariff-pdf/appendix-I.htm": {
@@ -35,7 +35,7 @@
   },
   "https://cercind.gov.in/Archive10.html": {
    "docs": 88,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Archive11.html": {
    "docs": 30,
@@ -103,7 +103,7 @@
   },
   "https://cercind.gov.in/Archive2009.html": {
    "docs": 65,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Archive21.html": {
    "docs": 23,
@@ -163,19 +163,19 @@
   },
   "https://cercind.gov.in/Comments-DSM-2021.html": {
    "docs": 88,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Comments-Market%20Coupling2023.html": {
    "docs": 127,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Comments-REC-2022.html": {
    "docs": 72,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Comments-Sharing-Regulations_Amend-2022.html": {
    "docs": 69,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Comments.html": {
    "docs": 23,
@@ -211,7 +211,7 @@
   },
   "https://cercind.gov.in/Comments_share-2020.html": {
    "docs": 83,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Current_reg.html": {
    "docs": 665,
@@ -219,7 +219,7 @@
   },
   "https://cercind.gov.in/DSM-presentation2019.html": {
    "docs": 65,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Disc_Methodology_2021.html": {
    "docs": 16,
@@ -234,8 +234,8 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Disc_Paper.html": {
-   "docs": 86,
-   "last": "2026-12-27"
+   "docs": 87,
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Discussion_ASM.html": {
    "docs": 6,
@@ -255,23 +255,23 @@
   },
   "https://cercind.gov.in/IEGC-Comments-2022.html": {
    "docs": 77,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/ISTL-2Amand-Comments-2023.html": {
    "docs": 19,
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/InterLocutary-07.html": {
-   "docs": 152,
-   "last": "2026-12-27"
+   "docs": 153,
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/InterLocutary-08.html": {
    "docs": 114,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/InterLocutary-09.html": {
-   "docs": 123,
-   "last": "2026-12-27"
+   "docs": 124,
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/InterLocutary-10.html": {
    "docs": 61,
@@ -299,11 +299,11 @@
   },
   "https://cercind.gov.in/ListOfStakeholders.html": {
    "docs": 77,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/ListOfStakeholders2.html": {
    "docs": 92,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/MethodologyforComputing2022.html": {
    "docs": 5,
@@ -323,7 +323,7 @@
   },
   "https://cercind.gov.in/Neworder2002.html": {
    "docs": 96,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Neworder2003.html": {
    "docs": 213,
@@ -331,7 +331,7 @@
   },
   "https://cercind.gov.in/Neworder2004.html": {
    "docs": 167,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Neworder2005.html": {
    "docs": 268,
@@ -343,11 +343,11 @@
   },
   "https://cercind.gov.in/O&M_Data.html": {
    "docs": 147,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/O&M_Data2024.html": {
    "docs": 107,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/PPT01-02-2019.html": {
    "docs": 25,
@@ -423,7 +423,7 @@
   },
   "https://cercind.gov.in/Rop10.html": {
    "docs": 208,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/Rop11.html": {
    "docs": 231,
@@ -747,7 +747,7 @@
   },
   "https://cercind.gov.in/approchpaperSH-Comments2024.html": {
    "docs": 91,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/comment_PMR2020.html": {
    "docs": 57,
@@ -783,7 +783,7 @@
   },
   "https://cercind.gov.in/comments-DSM%20Reg%202024.html": {
    "docs": 97,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/comments-DSM(1stAM)2024.html": {
    "docs": 24,
@@ -823,7 +823,7 @@
   },
   "https://cercind.gov.in/comments-TCT-2024.html": {
    "docs": 144,
-   "last": "2026-12-27"
+   "last": "2027-01-01"
   },
   "https://cercind.gov.in/comments-Tariff-3rd-amendment2022.html": {
    "docs": 10,
