@@ -30,15 +30,12 @@ jobs:
           D=probes/_licensees; mkdir -p $D; UA="regscraper (contact@ingroenergy.com)"
           get(){ curl -sSL -m 45 -A "$UA" "$1" -o "$D/$2" -w "$2 %{http_code} %{size_download} %{url_effective}\n" || echo "$2 FAIL"; }
           {
-          get https://www.bestundertaking.com/robots.txt best_robots.txt
-          get https://www.bestundertaking.com/ best_home.html
-          get https://www.bestundertaking.com/sitemap.xml best_sitemap.xml
-          get https://www.mahatransco.in/robots.txt msetcl_robots.txt
-          get https://www.mahatransco.in/ msetcl_home.html
-          get https://www.mahagenco.in/robots.txt mspgcl_robots.txt
-          get https://www.mahagenco.in/ mspgcl_home.html
-          } > $D/diag_0101f.txt 2>&1
-          cat $D/diag_0101f.txt
+          get https://www.bestundertaking.com/regulatory-matters.asp best_regulatory.html
+          get https://www.mahagenco.in/Regulatory-Petitions mspgcl_petitions.html
+          get https://www.mahagenco.in/Approved-Tariff mspgcl_tariff.html
+          get https://www.mahagenco.in/regulatory-commercial mspgcl_regcom.html
+          } > $D/diag_0101g.txt 2>&1
+          cat $D/diag_0101g.txt
           git config user.name "regscraper-bot"; git config user.email "regscraper-bot@users.noreply.github.com"
           git add probes; git commit -qm "diag: BEST/MSETCL/MSPGCL (not for main)" && git pull -q --rebase origin repair-0101-best && git push -q origin HEAD:repair-0101-best || true
           exit 0
