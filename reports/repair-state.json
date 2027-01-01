@@ -14,5 +14,6 @@
     "repair-0101-nergazette (diagnostic only, 1-Jan 00:35; not a repair in progress)",
     "repair-0101-dhbvn (diagnostic only, 1-Jan 02:00; not a repair in progress)",
     "repair-0101-best (diagnostic only, 1-Jan 02:40; not a repair in progress)"
-  ]
+  ],
+  "in_progress": "2027-01-01T03:24:10Z"
 }
