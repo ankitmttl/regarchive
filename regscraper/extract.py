@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 8
+PARSER_VERSION = 9
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -102,6 +102,30 @@ ORDER_DATE_CUE = re.compile(
 )
 
 
+# The order's own date, set out as a label in the head: "Date of Order: 23.05.2016", "(Date of order 12th January,
+# 2012)", "Decided on: 19.04.2025". It wins over the first generic cue, which is often "Date of Hearing" or a cited
+# "Order dated …" (UERC, CERC, DERC, PSERC, JERC, OERC heads give the hearing date first). Taken only as a label –
+# at a line start or after "(" / "|", or followed by ":" ("Decided on" only with ":") – so "the date of the Order i.e. 28.5.2009" in running
+# text (a cited order) never counts.
+_OWN = r"date\s+of\s+(?:the\s+)?(?:order(?:\s*sheet)?|judg(?:e)?ment|decision|pronouncement)"
+OWN_DATE_CUE = re.compile(
+    r"(?:(?:^|(?<=[\n(|]))[ \t]*(?:" + _OWN + r")\b\s*[:\-–.]?"
+    r"|\b(?:" + _OWN + r"|(?:decided|pronounced|delivered)\s+on)\b\s*[:\-–])\s*(?:the\s+)?",
+    re.I | re.M)
+
+
+def own_date(head: str, latest: dt.date | None = None) -> dt.date | None:
+    """The date an order's head labels as its own ("Date of Order: …", "Decided on: …"), else None."""
+    latest = latest or dt.date.today() + dt.timedelta(days=7)
+    head = head.translate(_DEVANAGARI_DIGITS)
+    dates = [(p, d) for p, d in find_dates(head) if d <= latest]
+    for cue in OWN_DATE_CUE.finditer(head):
+        after = [d for pos, d in dates if cue.end() <= pos <= cue.end() + 3]
+        if after:
+            return after[0]
+    return None
+
+
 def _mk(y: int, m: int, d: int) -> dt.date | None:
     try:
         date = dt.date(y, m, d)
@@ -141,6 +165,9 @@ def order_date(head: str, latest: dt.date | None = None) -> dt.date | None:
     dates = [(p, d) for p, d in find_dates(head) if d <= latest]
     if not dates:
         return month_year(head, latest)
+    own = own_date(head, latest)
+    if own:
+        return own
     for cue in ORDER_DATE_CUE.finditer(head):
         after = [d for pos, d in dates if cue.end() <= pos <= cue.end() + 40]
         if after:

@@ -562,16 +562,32 @@ def _date_cap(rec: dict) -> dt.date:
 def reparse_stale(arc: Archive) -> int:
     """Re-derive a missing order date or petition list from the archived text when the parser has improved
     since the record was made (parsed_v < PARSER_VERSION). Values already found are kept. Returns how many
-    records gained something."""
+    records gained something. Since v9 an order date is also corrected when the head labels another date as
+    the order's own ("Date of Order: …")."""
     gained = 0
     for rec in list(arc.records.values()):
         if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
             continue
+        old_v = rec.get("parsed_v", 1)
         rec["parsed_v"] = ex.PARSER_VERSION
         relabel = rec.get("kind") == "judgment"  # APTEL notices were labelled judgments before v3
+        text = None
+        if rec.get("order_date") and old_v < 9:
+            # v9: the head's own "Date of Order: …" label beats a hearing date or cited order picked up before
+            text = arc.read_text(rec)
+            own = ex.own_date(text[:6000], latest=_date_cap(rec))
+            if own and own.isoformat() != rec["order_date"]:
+                rec["order_date"] = own.isoformat()
+                gained += 1
+                if rec.get("petitions") and not relabel:
+                    arc.upsert({k: v for k, v in rec.items() if v is not None})
+                    continue
         if rec.get("order_date") and rec.get("petitions") and not relabel:
+            if text is not None:
+                arc.upsert({k: v for k, v in rec.items() if v is not None})
             continue
-        text = arc.read_text(rec)
+        if text is None:
+            text = arc.read_text(rec)
         head = text[:6000]
         if relabel:
             rec["kind"] = ex.doc_kind(rec.get("url", ""), rec.get("anchor", ""), rec.get("context", ""), head)
@@ -590,7 +606,7 @@ def reparse_stale(arc: Archive) -> int:
             gained += 1
         arc.upsert({k: v for k, v in rec.items() if v is not None})
     if gained:
-        log.info("re-parsed archived text: %d documents gained an order date or petition number", gained)
+        log.info("re-parsed archived text: %d documents gained (or corrected) an order date or petition number", gained)
     return gained
 
 
