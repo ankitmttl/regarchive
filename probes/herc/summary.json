@@ -1,13 +1,12 @@
 {
  "pages_ok": 0,
- "pages_failed": 2,
+ "pages_failed": 1,
  "documents": 0,
  "errors": {
-  "robots_unavailable": 2
+  "robots_unavailable": 1
  },
  "seeds_failed": [
-  "https://herc.gov.in/CurrentYearOrders/1.aspx (robots_unavailable)",
-  "https://herc.gov.in/petition/1.aspx (robots_unavailable)"
+  "https://herc.gov.in/CurrentYearOrders/1.aspx (robots_unavailable)"
  ],
  "gap_pages": {},
  "seconds": 193
