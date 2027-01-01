@@ -1,19 +1,19 @@
 {
- "run": "2027-01-01 01:15 UTC",
+ "run": "2027-01-01 01:59 UTC",
  "commissions": {
   "mperc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 2846,
+   "new": 1,
+   "processed": 1,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 3458,
+    "done": 3459,
     "failed": 23,
     "duplicate": 183,
     "skipped_old": 13

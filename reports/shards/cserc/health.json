@@ -1,12 +1,12 @@
 {
- "run": "2027-01-01 01:15 UTC",
+ "run": "2027-01-01 01:59 UTC",
  "commissions": {
   "cserc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 72,
+   "pages_failed": 9,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 1394,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -25,8 +25,8 @@
     "seeds unverified"
    ],
    "quality": {
-    "with_date": 96,
-    "with_petition": 70,
+    "with_date": 97,
+    "with_petition": 71,
     "with_text": 99
    },
    "lag_days_median": 224,
