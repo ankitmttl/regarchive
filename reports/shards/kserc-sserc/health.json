@@ -1,10 +1,10 @@
 {
- "run": "2027-01-01 06:20 UTC",
+ "run": "2027-01-01 07:04 UTC",
  "commissions": {
   "kserc": {
-   "mode": "shallow",
+   "mode": "skipped_down",
    "pages_ok": 1,
-   "pages_failed": 14,
+   "pages_failed": 0,
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
@@ -19,24 +19,11 @@
    "queue": 0,
    "latest_order": "2026-12-28",
    "seeds_failed": [
-    "https://www.erckerala.org (timeout)",
-    "https://www.erckerala.org/orderpage (timeout)",
-    "https://erckerala.org/ (timeout)",
-    "https://erckerala.org/archives (timeout)",
-    "https://erckerala.org/regulationspage (timeout)",
-    "https://erckerala.org/stateadvisory (timeout)",
-    "https://erckerala.org/state_coordination (timeout)",
-    "https://erckerala.org/acts (timeout)",
-    "https://erckerala.org/petitionpage (timeout)",
-    "https://erckerala.org/pressrelease (timeout)",
-    "https://erckerala.org/policies (timeout)",
-    "https://erckerala.org/reports (timeout)",
-    "https://erckerala.org/scheduleofhearing (timeout)",
-    "https://erckerala.org/internship (timeout)"
+    "https://www.erckerala.org (site_down)",
+    "https://www.erckerala.org/orderpage (site_down)"
    ],
    "flags": [
-    "site unreachable (timeout\u00d714) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
-    "14 seed(s) failed",
+    "2 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
@@ -44,7 +31,7 @@
     "with_petition": 66,
     "with_text": 100
    },
-   "lag_days_median": 191,
+   "lag_days_median": 181,
    "listing_gaps": []
   },
   "sserc": {
