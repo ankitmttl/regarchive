@@ -16,7 +16,7 @@ from urllib.parse import unquote, urlsplit
 
 from . import extract as ex
 from .config import Commission, Seed
-from .crawl import CrawlReport, crawl, normalise, official_site_down, page_key
+from .crawl import CrawlReport, crawl, normalise, official_site_broken, official_site_down, page_key
 from .fetch import Fetcher, FetchError
 from .store import DONE, DUPLICATE, FAILED, NOT_DOC, OLD, PENDING, Archive, doc_id
 
@@ -121,6 +121,8 @@ def learn_after_crawl(c: Commission, rep: CrawlReport, st: dict, now: dt.datetim
         got = {page_key(cand.found_on) for cand in rep.candidates.values() if leaf.search(cand.found_on)}
         if got:
             st["harvested"] = sorted(harvested_pages(st) | got)
+    if official_site_broken(rep):
+        return  # site answering 404 everywhere (an outage or a rebuild): keep what was learned until it is back
     yields = Counter(cand.found_on for cand in rep.candidates.values() if cand.source == "official"
                      and not (case_prefix and cand.found_on.startswith(case_prefix))  # case pages: own rota
                      and not (leaf and leaf.search(cand.found_on)))  # item pages: harvested, not re-crawled
@@ -1026,6 +1028,9 @@ def health(commissions: list[Commission], arc: Archive, f: Fetcher, stats: RunSt
                         flags.append(f"site unreachable ({kinds}) – possible geo-block: mark `proxy: true` in commissions.yaml")
                 else:
                     flags.append(f"all pages failed ({kinds})")
+            elif official_site_broken(rep):
+                flags.append("site answers 404 on nearly every page (outage or rebuilt site) – learned pages kept; "
+                             "if it lasts, find the new listing URLs")
             elif rep.official_ok and not any(x.source == "official" for x in rep.candidates.values()):
                 flags.append("pages load but no documents found – fix seeds")
             if rep.seeds_failed:

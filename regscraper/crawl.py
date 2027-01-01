@@ -93,6 +93,20 @@ def official_site_down(rep: CrawlReport) -> bool:
     return rep.pages_ok == 0 and rep.pages_failed > 0
 
 
+def official_site_broken(rep: CrawlReport) -> bool:
+    """True when the commission's site answers but is broken as a whole: its pages that loaded gave no document
+    and nearly everything else answered 404/410 (1-Jan: cserc.gov.in served an empty home page and 404 on all
+    57 listing and petition pages it had served hours before). Such a crawl teaches nothing about the pages:
+    learned listing pages are kept, no year page is marked absent and no seed counts a failure."""
+    if official_site_down(rep) or rep.official_failed < 10 or rep.official_failed < 5 * rep.official_ok:
+        return False
+    if any(c.source == "official" for c in rep.candidates.values()):
+        return False
+    gone = max(sum(1 for x in rep.seeds_failed if x.endswith(("(http_404)", "(http_410)"))),
+               rep.errors.get("http_404", 0) + rep.errors.get("http_410", 0))
+    return gone >= 0.8 * rep.official_failed
+
+
 def _clean(s: str, n: int) -> str:
     return re.sub(r"\s+", " ", s or "").strip()[:n]
 
