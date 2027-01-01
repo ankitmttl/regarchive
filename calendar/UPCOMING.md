@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2027-01-01 13:47 UTC · 491 events, 132 on your watchlist_
+_Updated 2027-01-01 14:30 UTC · 491 events, 132 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -418,11 +418,11 @@ _Updated 2027-01-01 13:47 UTC · 491 events, 132 on your watchlist_
 | 2027-01-18 | 11:30 | CSERC | CSERC public hearing | [source](https://cserc.gov.in/Welcome/news_list_download/./upload_news/08-12-2026_17967106371.pdf/2/463//) |
 | 2027-01-19 |  | CERC | CERC hearing 96/MP/2026 | [source](https://cercind.gov.in/2026/ROP/96-MP-2026_201126.pdf) |
 | 2027-01-19 |  | CERC | CERC hearing 345/MP/2026 | [source](https://cercind.gov.in/2026/ROP/345-MP-2026_031226.pdf) |
+| 2027-01-19 |  | MPERC | MPERC hearing PETITION 59/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_59_2026_DO_22_12_2026.pdf) |
 | 2027-01-19 |  | MPERC | MPERC hearing PETITION 66/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_66_2026_DO_01_12_2026.pdf) |
 | 2027-01-19 |  | MPERC | MPERC hearing PETITION 49/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_49_2026_DO_26_11_2026.pdf) |
-| 2027-01-19 |  | MPERC | MPERC hearing PETITION 44/2026 | [source](https://mperc.in/uploads/petition_document/a6c0d0683d92283298e9cb48c423a52e.pdf) |
-| 2027-01-19 |  | MPERC | MPERC hearing PETITION 59/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_59_2026_DO_22_12_2026.pdf) |
 | 2027-01-19 |  | MPERC | MPERC hearing PETITION 60/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_60_2026_DO_01_12_2026.pdf) |
+| 2027-01-19 |  | MPERC | MPERC hearing PETITION 44/2026 | [source](https://mperc.in/uploads/petition_document/a6c0d0683d92283298e9cb48c423a52e.pdf) |
 | 2027-01-19 |  | MPERC | MPERC hearing PETITION 40/2026 | [source](https://mperc.in/uploads/hearing_document/MPERC_PNo_40_2026_DO_26_11_2026.pdf) |
 | 2027-01-19 |  | TGERC | TGERC hearing RP 4/2025 | [source](https://tgerc.telangana.gov.in/file_upload/uploads/Hearings/Daily%20Orders/2026/ROP%2023.12.2026/R.%20P.%20No.%204%20of%202025%20in%20O.%20P.%20No.%2022%20of%202023.pdf) |
 | 2027-01-19 |  | TNERC | TNERC hearing DRP 7/2026 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-17122026171220261750.pdf) |
