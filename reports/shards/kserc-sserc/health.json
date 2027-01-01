@@ -1,10 +1,10 @@
 {
- "run": "2027-01-01 03:31 UTC",
+ "run": "2027-01-01 04:11 UTC",
  "commissions": {
   "kserc": {
    "mode": "shallow",
    "pages_ok": 1,
-   "pages_failed": 13,
+   "pages_failed": 18,
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
@@ -31,11 +31,16 @@
     "https://erckerala.org/pressrelease (timeout)",
     "https://erckerala.org/policies (timeout)",
     "https://erckerala.org/reports (timeout)",
-    "https://erckerala.org/scheduleofhearing (timeout)"
+    "https://erckerala.org/scheduleofhearing (timeout)",
+    "https://erckerala.org/internship (connect)",
+    "https://erckerala.org/faqpage (timeout)",
+    "https://erckerala.org/other_documents (timeout)",
+    "https://erckerala.org/quotations (timeout)",
+    "https://erckerala.org/orderpage (timeout)"
    ],
    "flags": [
-    "site unreachable (timeout\u00d713) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
-    "13 seed(s) failed",
+    "site unreachable (timeout\u00d717, connect\u00d71) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "18 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
