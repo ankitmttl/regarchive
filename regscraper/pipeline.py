@@ -589,7 +589,8 @@ def reparse_stale(arc: Archive) -> int:
     the order's own ("Date of Order: …"); since v10 also when it
     is before the head's labelled hearing date ("Date of Hearing : …"); since v12 a month's hearing schedule is
     dated by its first hearing in that month; since v15 an undated record is dated by an own-date label further in or
-    its file name's date (within a year of the listing's year)."""
+    its file name's date (within a year of the listing's year); since v16 a list or range of case numbers in the
+    head is read."""
     gained = 0
     for rec in list(arc.records.values()):
         if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
@@ -638,6 +639,19 @@ def reparse_stale(arc: Archive) -> int:
                 if rec.get("petitions") and not relabel:
                     arc.upsert({k: v for k, v in rec.items() if v is not None})
                     continue
+        if rec.get("petitions") and old_v < 16:
+            # v16: a list or range of case numbers in the head ("Petition Nos. 4 and 5 of 2025", "Case Nos. 124,
+            # 128, 132 & 136 of 2025", "Misc. Application Nos. 30 to 39 of 2026") is read, in the text's order
+            if text is None:
+                text = arc.read_text(rec)
+            if ex.has_case_list(text[:6000]):
+                pets = ex.petitions_for(text[:6000], rec.get("context", ""), text=text)
+                if pets and pets != rec["petitions"]:
+                    rec.update(petitions=pets, petition_type=ex.cerc_type(pets))
+                    gained += 1
+                    arc.upsert({k: v for k, v in rec.items() if v is not None})
+                    if rec.get("order_date") and not relabel:
+                        continue
         if rec.get("order_date") and rec.get("petitions") and not relabel:
             if text is not None:
                 arc.upsert({k: v for k, v in rec.items() if v is not None})

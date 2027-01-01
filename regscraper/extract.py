@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 15
+PARSER_VERSION = 16
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -53,6 +53,34 @@ PET_RANGE = re.compile(
     r"\b(Suo[- ]?Mot[ou](?: Petitions?)?|SMPs?|Petitions?|P\.)\s*(?:Nos?\.?)?\s*[:.\-–]{0,3}\s*"
     r"(\d{1,4})\s+to\s+(\d{1,4})\s*(?:of|/)\s*((?:19|20)\d{2})\b", re.I)
 RANGE_MAX = 150
+# (1-Jan, v16) the range also for cases, O.P.s, appeals and misc. applications: UERC "Misc. Application Nos. 30 to 39
+# of 2026", TGERC "O.P. Nos. 43 to 47 of 2026", MSERC "Case No. 11 to 20 of 2022", CERC "Appeal Nos. 139 to 142/2006"
+OTHER_RANGE = re.compile(
+    r"\b(Cases?|O\.\s?P\.?|Appeals?|Misc(?:ellaneous|\.)?\s*Appl(?:ications?|ns?)?\.?|M\.\s?A\.?)\s*(?:No\.?|Nos\.?)\s*"
+    r"[:.\-–]{0,3}\s*(\d{1,4})\s+to\s+(\d{1,4})\s*(?:of|/)\s*((?:19|20)\d{2})\b", re.I)
+# (1-Jan, v16) a list of cases of one year: UERC "Petition Nos. 4 and 5 of 2025", MPERC "Clubbed Petition No. 07, 15 &
+# 16 of 2025", OERC "Case Nos.124, 128, 132 & 136 of 2025", TGERC "O. P. Nos. 21 and 22 of 2025". Only the last number
+# is followed by its year, so none of them was read before. Ascending numbers only, at most 30.
+PET_LIST = re.compile(
+    r"\b(Suo[- ]?Mot[ou](?: Petitions?)?|SMPs?|Review Petitions?|Petitions?|Cases?|O\.\s?P\.?|OP|Appeals?|"
+    r"Misc(?:ellaneous|\.)?\s*Appl(?:ications?|ns?)?\.?|M\.\s?A\.?)\s*(?:No\.?|Nos\.?|Numbers?)\s*[:.\-–]{0,3}\s*"
+    r"((?:\d{1,4}\s*(?:,\s*(?:and\s+)?|&\s*|and\s+)){1,29}\d{1,4})\s*(?:of|/)\s*((?:19|20)\d{2})\b(?!\s*[-–/]\s*\d)", re.I)
+LIST_MAX = 30
+
+
+def _list_kind(label: str) -> str:
+    k = _kind(label)
+    k = re.sub(r"^(CASE|APPEAL|REVIEWPETITION|SUOMOTUPETITION)S$", r"\1", k)
+    k = re.sub(r"APPLICATIONS$", "APPLICATION", re.sub(r"APPLNS$", "APPLN", k))
+    return PET_ALIASES.get(k, k)
+
+
+def _listed(m: re.Match) -> list[str]:
+    nums = [int(n) for n in re.findall(r"\d+", m.group(2))]
+    if len(nums) > LIST_MAX or any(b <= a for a, b in zip(nums, nums[1:])):
+        return []
+    kind = _list_kind(m.group(1))
+    return [f"{kind} {n}/{m.group(3)}" for n in nums]
 
 
 def _kind(label: str) -> str:
@@ -365,12 +393,16 @@ def petitions(text: str) -> list[str]:
         if p not in seen:
             seen.add(p)
             out.append(p)
-    for m in SERC_PET.finditer(text):
-        kind = _kind(m.group(1))
-        p = f"{kind} {int(m.group(2))}/{re.sub(r'\s', '', m.group(3))}"
-        if p not in seen:
-            seen.add(p)
-            out.append(p)
+    # SERC-style numbers and lists of them in the order the text gives them, so a list heading the order
+    # ("Petition Nos. 4 and 5 of 2025") comes before a petition the order cites further down (v16)
+    serc = [(m.start(), [f"{_kind(m.group(1))} {int(m.group(2))}/{re.sub(r'\s', '', m.group(3))}"])
+            for m in SERC_PET.finditer(text)]
+    serc += [(m.start(), _listed(m)) for m in PET_LIST.finditer(text)]
+    for _, ps in sorted(serc, key=lambda x: x[0]):
+        for p in ps:
+            if p not in seen:
+                seen.add(p)
+                out.append(p)
     for m in SERIES_PET.finditer(text):
         p = f"{m.group(1)} {int(m.group(2))}/{m.group(3)}"
         if p not in seen:
@@ -383,11 +415,11 @@ def petitions(text: str) -> list[str]:
             out.append(p)
     out = out[:12]
     # a clubbed range names every case it disposes of, so it is kept whole beyond the usual 12
-    for m in PET_RANGE.finditer(text):
+    for m in list(PET_RANGE.finditer(text)) + list(OTHER_RANGE.finditer(text)):
         a, b = int(m.group(2)), int(m.group(3))
         if not a < b <= a + RANGE_MAX:
             continue
-        kind = _kind(m.group(1))
+        kind = _list_kind(m.group(1))
         for n in range(a, b + 1):
             p = f"{kind} {n}/{m.group(4)}"
             if p not in seen:
@@ -427,6 +459,11 @@ def defined_petitions(text: str) -> list[str]:
         if p not in out:
             out.append(p)
     return out[:12]
+
+
+def has_case_list(head: str) -> bool:
+    """The head holds a list or range of case numbers that parsers before v16 did not read."""
+    return any(_listed(m) for m in PET_LIST.finditer(head)) or bool(OTHER_RANGE.search(head))
 
 
 def petitions_for(head: str, context: str, text: str = "") -> list[str]:
