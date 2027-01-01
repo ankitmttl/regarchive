@@ -25,6 +25,26 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
+      - name: diag DHBVN / AEML / MSEDCL (not for main)
+        run: |
+          D=probes/_licensees; mkdir -p $D; UA="regscraper (contact@ingroenergy.com)"
+          get(){ curl -sSL -m 45 -A "$UA" "$1" -o "$D/$2" -w "$2 %{http_code} %{size_download} %{url_effective}\n" || echo "$2 FAIL"; }
+          {
+          get https://dhbvn.org.in/robots.txt dhbvn_robots.txt
+          get https://dhbvn.org.in/web/portal/herc-petition dhbvn_herc_petition.html
+          get https://dhbvn.org.in/ dhbvn_home.html
+          get https://dhbvn.org.in/sitemap.xml dhbvn_sitemap.xml
+          get https://www.adanielectricity.com/robots.txt aeml_robots.txt
+          get https://www.adanielectricity.com/sitemap.xml aeml_sitemap.xml
+          get https://www.adanielectricity.com/regulatory aeml_regulatory.html
+          get https://www.mahadiscom.in/robots.txt msedcl_robots.txt
+          get https://www.mahadiscom.in/sitemap.xml msedcl_sitemap.xml
+          get https://www.mahadiscom.in/sitemap_index.xml msedcl_sitemap_index.xml
+          } > $D/diag_0101.txt 2>&1
+          cat $D/diag_0101.txt
+          git config user.name "regscraper-bot"; git config user.email "regscraper-bot@users.noreply.github.com"
+          git add probes; git commit -qm "diag: DHBVN/AEML/MSEDCL (not for main)" && git push -q origin HEAD:repair-0101-dhbvn || true
+          exit 0
       - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
       - name: Probe
         env: {SCRAPER_CONTACT: "contact@ingroenergy.com"}
