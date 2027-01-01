@@ -25,6 +25,24 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
+      - name: diag DoPN / IPR Nagaland (not for main)
+        run: |
+          D=probes/_licensees; mkdir -p $D; UA="regscraper (contact@ingroenergy.com)"
+          get(){ curl -sSL -m 45 -A "$UA" "$1" -o "$D/$2" -w "$2 %{http_code} %{size_download} %{url_effective}\n" || echo "$2 FAIL"; }
+          {
+          get https://www.dopn.gov.in/robots.txt dopn_robots.txt
+          get https://www.dopn.gov.in/ dopn_home.html
+          get https://www.dopn.gov.in/dopn-portal/ dopn_portal.html
+          get https://www.dopn.gov.in/sitemap.xml dopn_sitemap.xml
+          get https://ipr.nagaland.gov.in/robots.txt ipr_robots.txt
+          get https://ipr.nagaland.gov.in/node/21618 ipr_node21618.html
+          get https://ipr.nagaland.gov.in/node/15867 ipr_node15867.html
+          get "https://ipr.nagaland.gov.in/search/node?keys=electricity+regulatory+commission" ipr_search.html
+          } > $D/diag_0101i.txt 2>&1
+          cat $D/diag_0101i.txt
+          git config user.name "regscraper-bot"; git config user.email "regscraper-bot@users.noreply.github.com"
+          git add probes; git commit -qm "diag: DoPN/IPR Nagaland (not for main)" && git pull -q --rebase origin repair-0101-dopn && git push -q origin HEAD:repair-0101-dopn || true
+          exit 0
       - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
       - name: Probe
         env: {SCRAPER_CONTACT: "contact@ingroenergy.com"}
