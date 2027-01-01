@@ -1,26 +1,13 @@
 {
- "pages_ok": 2,
- "pages_failed": 24,
+ "pages_ok": 1,
+ "pages_failed": 25,
  "documents": 100,
  "errors": {
-  "http_404": 24
+  "robots_unavailable": 25
  },
- "seeds_failed": [],
- "gap_pages": {
-  "https://cserc.gov.in/": {
-   "file": "3f41c33fd5.html",
-   "rows": null,
-   "with_doc": null,
-   "linked": null,
-   "missed": null
-  },
-  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=CSERC": {
-   "file": "f0a49da826.html",
-   "rows": 50,
-   "with_doc": 50,
-   "linked": 0,
-   "missed": 0
-  }
- },
- "seconds": 35
+ "seeds_failed": [
+  "https://cserc.gov.in (robots_unavailable)"
+ ],
+ "gap_pages": {},
+ "seconds": 196
 }
