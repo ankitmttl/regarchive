@@ -1,19 +1,19 @@
 {
- "run": "2027-01-01 07:54 UTC",
+ "run": "2027-01-01 08:39 UTC",
  "commissions": {
   "gerc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 1047,
+   "new": 1,
+   "processed": 1,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1375,
+    "done": 1376,
     "duplicate": 66,
     "skipped_old": 32,
     "not_a_document": 80
@@ -21,7 +21,9 @@
    "queue": 0,
    "latest_order": "2026-12-31",
    "seeds_failed": [],
-   "flags": [],
+   "flags": [
+    "TLS fallback used 81\u00d7"
+   ],
    "quality": {
     "with_date": 93,
     "with_petition": 48,
@@ -78,7 +80,7 @@
     "seeds unverified"
    ],
    "quality": {
-    "with_date": 96,
+    "with_date": 98,
     "with_petition": 3,
     "with_text": 100
    },

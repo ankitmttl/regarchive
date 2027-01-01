@@ -204,19 +204,19 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1394,
    "lag_days_median": 224,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 11,
+   "pages_ok": 70,
    "processed": 0,
    "quality": {
-    "with_date": 97,
-    "with_petition": 71,
+    "with_date": 98,
+    "with_petition": 72,
     "with_text": 99
    },
    "queue": 0,
@@ -525,15 +525,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1609,
    "lag_days_median": 5,
    "latest_order": "2026-12-23",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 3,
+   "pages_ok": 77,
    "processed": 0,
    "quality": {
     "with_date": 96,
@@ -556,15 +556,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 3597,
    "lag_days_median": 62,
    "latest_order": "2026-12-14",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 16,
+   "pages_ok": 64,
    "processed": 0,
    "quality": {
     "with_date": 100,
@@ -713,15 +713,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 2846,
    "lag_days_median": 5,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 80,
    "processed": 0,
    "quality": {
     "with_date": 94,
@@ -816,8 +816,8 @@
   },
   "oerc": {
    "archive": {
-    "done": 1191,
-    "duplicate": 342,
+    "done": 1212,
+    "duplicate": 344,
     "failed": 43,
     "not_a_document": 2,
     "skipped_old": 2
@@ -827,16 +827,16 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1273,
    "lag_days_median": 148,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
+   "mode": "shallow",
+   "new": 23,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 0,
+   "pages_ok": 124,
+   "processed": 21,
    "quality": {
     "with_date": 94,
     "with_petition": 61,
@@ -1048,15 +1048,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 2353,
    "lag_days_median": 212,
    "latest_order": "2026-12-29",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 80,
    "processed": 0,
    "quality": {
     "with_date": 97,

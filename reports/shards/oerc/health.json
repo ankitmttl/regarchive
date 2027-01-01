@@ -1,21 +1,21 @@
 {
- "run": "2027-01-01 07:54 UTC",
+ "run": "2027-01-01 08:38 UTC",
  "commissions": {
   "oerc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 124,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 1273,
+   "new": 23,
+   "processed": 21,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1191,
+    "done": 1212,
     "failed": 43,
-    "duplicate": 342,
+    "duplicate": 344,
     "skipped_old": 2,
     "not_a_document": 2
    },

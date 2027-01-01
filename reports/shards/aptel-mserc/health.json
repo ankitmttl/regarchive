@@ -1,12 +1,12 @@
 {
- "run": "2027-01-01 07:55 UTC",
+ "run": "2027-01-01 08:39 UTC",
  "commissions": {
   "aptel": {
-   "mode": "shallow",
-   "pages_ok": 74,
-   "pages_failed": 6,
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 40159,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -22,8 +22,7 @@
    "latest_order": "2026-12-29",
    "seeds_failed": [],
    "flags": [
-    "seeds unverified",
-    "TLS fallback used 1221\u00d7"
+    "seeds unverified"
    ],
    "quality": {
     "with_date": 100,
@@ -34,11 +33,11 @@
    "listing_gaps": []
   },
   "mserc": {
-   "mode": "shallow",
-   "pages_ok": 35,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 539,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
