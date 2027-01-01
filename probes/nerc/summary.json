@@ -1,14 +1,13 @@
 {
- "pages_ok": 13,
- "pages_failed": 2,
- "documents": 10,
+ "pages_ok": 4,
+ "pages_failed": 1,
+ "documents": 0,
  "errors": {
-  "robots": 1,
-  "http_404": 1
+  "robots": 1
  },
  "seeds_failed": [
   "https://www.nerc.org.in (robots)"
  ],
  "gap_pages": {},
- "seconds": 53
+ "seconds": 26
 }
