@@ -1,0 +1,3 @@
+msedcl_page_sitemap.xml 200 255564 https://www.mahadiscom.in/page-sitemap.xml
+msedcl_category_sitemap.xml 200 1927 https://www.mahadiscom.in/category-sitemap.xml
+dhbvn_regcompliance.html 200 39928 https://dhbvn.org.in/web/portal/bureau-of-energy-efficiency
