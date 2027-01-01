@@ -325,7 +325,8 @@ def enrich_from_listing(rec: dict, cand, arc: Archive) -> bool:
         listing = cand.context + " " + cand.anchor
         text = arc.read_text(rec)
         if not rec.get("order_date"):
-            od = ex.doc_date(text, listing, latest=_date_cap(rec), year_hint=rec.get("year_hint"))
+            od = ex.doc_date(text, listing, latest=_date_cap(rec), year_hint=rec.get("year_hint"),
+                             url=rec.get("url", ""))
             if od:
                 rec["order_date"] = od.isoformat()
         if not rec.get("petitions"):
@@ -436,7 +437,8 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
         if require is not None and not require.search(t.text[:REQUIRE_HEAD_CHARS] if require_head else t.text):
             return "not_relevant"
         head = t.text[:6000]
-        od = ex.doc_date(t.text, rec.get("context", "") + " " + rec.get("anchor", ""), year_hint=rec.get("year_hint"))
+        od = ex.doc_date(t.text, rec.get("context", "") + " " + rec.get("anchor", ""), year_hint=rec.get("year_hint"),
+                         url=rec["url"])
         pets = ex.petitions_for(head, rec.get("context", ""), text=t.text)
         od = ex.petition_floor(od, pets, rec["url"])
         rec.update(
@@ -584,7 +586,8 @@ def reparse_stale(arc: Archive) -> int:
     records gained something. Since v9 an order date is also corrected when the head labels another date as
     the order's own ("Date of Order: …"); since v10 also when it
     is before the head's labelled hearing date ("Date of Hearing : …"); since v12 a month's hearing schedule is
-    dated by its first hearing in that month."""
+    dated by its first hearing in that month; since v15 an undated record is dated by an own-date label further in or
+    its file name's date (within a year of the listing's year)."""
     gained = 0
     for rec in list(arc.records.values()):
         if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
@@ -646,7 +649,7 @@ def reparse_stale(arc: Archive) -> int:
         before = (rec.get("order_date"), bool(rec.get("petitions")))
         if not rec.get("order_date"):
             cap = _date_cap(rec)
-            od = ex.doc_date(text, ctx, latest=cap, year_hint=rec.get("year_hint"))
+            od = ex.doc_date(text, ctx, latest=cap, year_hint=rec.get("year_hint"), url=rec.get("url", ""))
             if od:
                 rec["order_date"] = od.isoformat()
         if not rec.get("petitions"):

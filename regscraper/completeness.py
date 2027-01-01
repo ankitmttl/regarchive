@@ -86,7 +86,8 @@ def completeness(recs: list[dict], years: range, appellate: bool = False, runnin
             seen[(s, y)].add(n)
         # the document's own case: its first petition, or any petition of the year it was issued (or the year
         # before). Orders often cite an old petition first (JERC-UT orders of Dec 2026 opening with Petition 61/2012).
-        oy = int((r.get("order_date") or "0")[:4] or 0)
+        # an undated document counts in its listing's year (1-Jan, v15)
+        oy = int((r.get("order_date") or "0")[:4] or 0) or int(r.get("year_hint") or 0)
         mine = {k for k in keys if oy and oy - 1 <= k[1] <= oy} | set(keys[:1])
         for s, y, n in mine:
             owned[(s, y)].add(n)

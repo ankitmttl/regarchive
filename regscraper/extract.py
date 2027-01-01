@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 14
+PARSER_VERSION = 15
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -288,10 +288,22 @@ def head_date(text: str, latest: dt.date | None = None) -> dt.date | None:
 
 
 def doc_date(text: str, listing: str, latest: dt.date | None = None,
-             year_hint: int | None = None) -> dt.date | None:
-    """Order date: the opening pages first, then the listing row, then the closing signature block."""
-    return (head_date(text, latest=latest) or order_date(listing, latest=latest)
-            or signed_date(text, latest=latest, year_hint=year_hint))
+             year_hint: int | None = None, url: str = "") -> dt.date | None:
+    """Order date: the opening pages first, then the listing row, then the closing signature block; when none of
+    them gives one, an own-date label further in ("Date of Order: …" up to HEARING_SPAN characters in), then the
+    date the file name carries – these two only within a year of the listing's year (v15)."""
+    got = (head_date(text, latest=latest) or order_date(listing, latest=latest)
+           or signed_date(text, latest=latest, year_hint=year_hint))
+    if got or not year_hint:
+        return got
+    # 1-Jan, v15: UERC's order in Petitions 67-74/2026 (eight BESS tariff adoptions) sets out every petition's
+    # subject before "Date of Order: September 30, 2026", 7,200 characters in, so the 6,000-character head held no
+    # date at all; CERC's combined RoPs ("Comb-33-TT-2026_270826.pdf") carry their date only in the file name. An
+    # undated document owns only its first petition in the completeness count.
+    for d in (own_date(text[:HEARING_SPAN], latest=latest), url_date(url, latest=latest) if url else None):
+        if d and abs(d.year - year_hint) <= 1:
+            return d
+    return None
 
 
 # A date in the file name: "202-MP-2023_200126.pdf" (ddmmyy, CERC RoPs), "322-TD-2026 (IE-24.7.2026).pdf" (CERC
