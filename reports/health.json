@@ -828,7 +828,7 @@
     "seeds unverified"
    ],
    "found_this_run": 0,
-   "lag_days_median": 169,
+   "lag_days_median": 148,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
    "mode": null,
@@ -1049,7 +1049,7 @@
     "seeds unverified"
    ],
    "found_this_run": 0,
-   "lag_days_median": 219,
+   "lag_days_median": 212,
    "latest_order": "2026-12-29",
    "listing_gaps": [],
    "mode": null,
