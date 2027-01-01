@@ -1,0 +1,11 @@
+best_robots.txt 200 1248 https://www.bestundertaking.com/robots.txt
+best_home.html 200 60346 https://www.bestundertaking.com/
+best_sitemap.xml 404 1245 https://www.bestundertaking.com/sitemap.xml
+curl: (28) Connection timed out after 45002 milliseconds
+msetcl_robots.txt 000 0 https://www.mahatransco.in/robots.txt
+msetcl_robots.txt FAIL
+curl: (28) Connection timed out after 45002 milliseconds
+msetcl_home.html 000 0 https://www.mahatransco.in/
+msetcl_home.html FAIL
+mspgcl_robots.txt 404 2536 https://www.mahagenco.in/robots.txt
+mspgcl_home.html 200 191506 https://www.mahagenco.in/
