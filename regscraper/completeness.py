@@ -21,7 +21,10 @@ RUNNING = {"jercut"}   # petition numbers never reset at the new year (see compl
 APPELLATE = {"aptel"}  # an appeal is this body's own case (30-Dec): "APPEAL 277/2024" = "APL 277/2024"
 # labels numbered in the commission's petition series (31-Dec: MPERC's suo motu petitions SMP 48-113/2025 sit
 # between P.No. 47 and 114/2025; SMP 36/2024 beside P.No. 43/2024)
-SAME_SERIES = {"mperc": {"SMP": "PETITION", "SUOMOTUPETITION": "PETITION", "SUO-MOTUPETITION": "PETITION"}}
+# (1-Jan: HPERC numbers review petitions in its one petition register – Review Petition 199/2025 sits between
+# Petitions 198 and 200/2025 – so its 2025 "gaps" 181-199 were review petitions; filings are a separate diary)
+SAME_SERIES = {"mperc": {"SMP": "PETITION", "SUOMOTUPETITION": "PETITION", "SUO-MOTUPETITION": "PETITION"},
+               "hperc": {"REVIEWPETITION": "PETITION", "REVIEW PETITION": "PETITION"}}
 
 
 def _key(p: str, appellate: bool = False, alias: dict | None = None) -> tuple[str, int, int] | None:
