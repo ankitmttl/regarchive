@@ -1,0 +1,85 @@
+{
+ "run": "2027-01-01 00:32 UTC",
+ "commissions": {
+  "kserc": {
+   "mode": "shallow",
+   "pages_ok": 1,
+   "pages_failed": 18,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 1765,
+    "duplicate": 359
+   },
+   "queue": 0,
+   "latest_order": "2026-12-28",
+   "seeds_failed": [
+    "https://www.erckerala.org (timeout)",
+    "https://www.erckerala.org/orderpage (timeout)",
+    "https://erckerala.org/ (timeout)",
+    "https://erckerala.org/archives (timeout)",
+    "https://erckerala.org/regulationspage (timeout)",
+    "https://erckerala.org/stateadvisory (timeout)",
+    "https://erckerala.org/state_coordination (timeout)",
+    "https://erckerala.org/acts (timeout)",
+    "https://erckerala.org/petitionpage (timeout)",
+    "https://erckerala.org/pressrelease (timeout)",
+    "https://erckerala.org/policies (timeout)",
+    "https://erckerala.org/reports (timeout)",
+    "https://erckerala.org/scheduleofhearing (timeout)",
+    "https://erckerala.org/internship (timeout)",
+    "https://erckerala.org/faqpage (timeout)",
+    "https://erckerala.org/other_documents (timeout)",
+    "https://erckerala.org/quotations (timeout)",
+    "https://erckerala.org/orderpage (timeout)"
+   ],
+   "flags": [
+    "site unreachable (timeout\u00d718) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "18 seed(s) failed",
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 98,
+    "with_petition": 66,
+    "with_text": 100
+   },
+   "lag_days_median": 191,
+   "listing_gaps": []
+  },
+  "sserc": {
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
+   "rendered": 0,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
+    "done": 90,
+    "duplicate": 74,
+    "failed": 6
+   },
+   "queue": 0,
+   "latest_order": "2026-09-28",
+   "seeds_failed": [],
+   "flags": [
+    "seeds unverified"
+   ],
+   "quality": {
+    "with_date": 100,
+    "with_petition": 12,
+    "with_text": 100
+   },
+   "lag_days_median": 193,
+   "listing_gaps": []
+  }
+ }
+}

@@ -1,5 +1,5 @@
 {
- "run": "2026-12-31 23:45 UTC",
+ "run": "2027-01-01 00:31 UTC",
  "commissions": {
   "jserc": {
    "mode": null,
@@ -29,7 +29,7 @@
     "with_petition": 78,
     "with_text": 99
    },
-   "lag_days_median": 148,
+   "lag_days_median": 62,
    "listing_gaps": []
   }
  }

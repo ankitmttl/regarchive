@@ -1,42 +1,10 @@
 {
- "run": "2026-12-28 22:33 UTC",
+ "run": "2027-01-01 00:31 UTC",
  "commissions": {
   "derc": {
-   "mode": "shallow",
-   "pages_ok": 80,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
-   "rendered": 0,
-   "found_this_run": 1433,
-   "new": 0,
-   "processed": 0,
-   "ocr": 0,
-   "failed": 1,
-   "errors": {
-    "fetch:http_403": 1
-   },
-   "archive": {
-    "done": 3294,
-    "duplicate": 255,
-    "skipped_old": 6,
-    "failed": 23,
-    "not_a_document": 74
-   },
-   "queue": 0,
-   "latest_order": "2026-12-24",
-   "seeds_failed": [],
-   "flags": [],
-   "quality": {
-    "with_date": 94,
-    "with_petition": 56,
-    "with_text": 99
-   },
-   "lag_days_median": 160,
-   "listing_gaps": []
-  },
-  "nerc": {
-   "mode": "shallow",
-   "pages_ok": 1,
-   "pages_failed": 13,
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
@@ -45,9 +13,40 @@
    "failed": 0,
    "errors": {},
    "archive": {
+    "done": 3301,
+    "duplicate": 255,
+    "skipped_old": 6,
+    "failed": 23,
+    "not_a_document": 74
+   },
+   "queue": 0,
+   "latest_order": "2026-12-31",
+   "seeds_failed": [],
+   "flags": [],
+   "quality": {
+    "with_date": 94,
+    "with_petition": 57,
+    "with_text": 99
+   },
+   "lag_days_median": 5,
+   "listing_gaps": []
+  },
+  "nerc": {
+   "mode": "shallow",
+   "pages_ok": 65,
+   "pages_failed": 14,
+   "rendered": 0,
+   "found_this_run": 65,
+   "new": 0,
+   "processed": 0,
+   "ocr": 0,
+   "failed": 0,
+   "errors": {},
+   "archive": {
     "done": 44,
     "failed": 89,
-    "duplicate": 1
+    "duplicate": 1,
+    "not_a_document": 65
    },
    "queue": 0,
    "latest_order": "2026-09-17",
@@ -67,7 +66,7 @@
     "https://www.nerc.org.in/rules/cgrf-ombudsman.html (robots)"
    ],
    "flags": [
-    "all pages failed (robots\u00d713)",
+    "all pages failed (robots\u00d713, http_404\u00d71)",
     "13 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
