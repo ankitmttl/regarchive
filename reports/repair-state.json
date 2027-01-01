@@ -1,8 +1,8 @@
 {
   "note": "Last scrape runs the repair task has handled (scheduled task: regscraper repair after each slice). Updated at the end of every repair.",
-  "regarchive_scrape_run": 53191655000,
+  "regarchive_scrape_run": 53194104902,
   "regscraper_scrape_run": 52986694484,
-  "last_repair": "2027-01-01T20:40:00Z",
+  "last_repair": "2027-01-01T21:35:00Z",
   "finished_branches": [
     "repair-1231-aptel (merged 31-Dec)",
     "repair-1231-robots (diagnostic only, 31-Dec 09:30; not a repair in progress)",
@@ -15,6 +15,5 @@
     "repair-0101-dhbvn (diagnostic only, 1-Jan 02:00; not a repair in progress)",
     "repair-0101-best (diagnostic only, 1-Jan 02:40; not a repair in progress)",
     "repair-0101-dopn (diagnostic only, 1-Jan 05:40; not a repair in progress)"
-  ],
-  "in_progress": "2027-01-01T21:23:00Z"
+  ]
 }
