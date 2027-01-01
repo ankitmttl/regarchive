@@ -564,7 +564,8 @@ def reparse_stale(arc: Archive) -> int:
     since the record was made (parsed_v < PARSER_VERSION). Values already found are kept. Returns how many
     records gained something. Since v9 an order date is also corrected when the head labels another date as
     the order's own ("Date of Order: …"); since v10 also when it
-    is before the head's labelled hearing date ("Date of Hearing : …")."""
+    is before the head's labelled hearing date ("Date of Hearing : …"); since v12 a month's hearing schedule is
+    dated by its first hearing in that month."""
     gained = 0
     for rec in list(arc.records.values()):
         if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
@@ -573,6 +574,18 @@ def reparse_stale(arc: Archive) -> int:
         rec["parsed_v"] = ex.PARSER_VERSION
         relabel = rec.get("kind") == "judgment"  # APTEL notices were labelled judgments before v3
         text = None
+        meta = " ".join(str(rec.get(k) or "") for k in ("url", "title", "anchor", "context")).lower()
+        if rec.get("order_date") and old_v < 12 and ("schedule" in meta or "cause" in meta):
+            # v12: a month's hearing schedule is dated by its first hearing date in that month, not by a PPA or
+            # letter its table cites (only records whose link or title names a schedule/cause list are re-read)
+            text = arc.read_text(rec)
+            sched = ex.schedule_date(text, latest=_date_cap(rec))
+            if sched:
+                if sched.isoformat() != rec["order_date"]:
+                    rec["order_date"] = sched.isoformat()
+                    gained += 1
+                arc.upsert({k: v for k, v in rec.items() if v is not None})
+                continue
         if rec.get("order_date") and old_v < 11:
             # v9: the head's own "Date of Order: …" label beats a hearing date or cited order picked up before
             # (v10: also "10th of January, 2020"); v10: a document is never dated before its labelled hearing date

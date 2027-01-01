@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 11
+PARSER_VERSION = 12
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -225,9 +225,40 @@ def signed_date(text: str, latest: dt.date | None = None, year_hint: int | None 
 HEARING_SPAN = 16000
 
 
+# A hearing schedule / cause list for a month ("Advance Hearing Schedule for the month of September, 2026",
+# "Weekly Hearing Schedule for the month of December,2026 (14.12.2026 to 18.12.2026)"), set out at the top of the
+# document. It is dated by its first hearing date in that month, not by a PPA or letter its table cites (1-Jan, v12:
+# 186 of 394 CERC schedules were dated "12.08.2025" and the like).
+SCHEDULE_HEAD = re.compile(
+    r"(?:hearing\s+schedule|cause\s*list)\s+for\s+the\s+month\s+(?:of\s+)?([A-Za-z]{3,9})\.?\s*,?\s*((?:19|20)\d{2})\b",
+    re.I)
+
+
+def schedule_date(text: str, latest: dt.date | None = None) -> dt.date | None:
+    """A month's hearing schedule: its first hearing date in that month (else the 1st), never after `latest`;
+    None when the opening lines are not a schedule head."""
+    latest = latest or dt.date.today() + dt.timedelta(days=7)
+    top = text[:800]
+    m = SCHEDULE_HEAD.search(top)
+    if not m or OWN_DATE_CUE.search(top[:m.start()]):
+        return None
+    mi = MONTHS.get(m.group(1)[:3].lower())
+    if not mi:
+        return None
+    yr = int(m.group(2))
+    ds = [d for _, d in find_dates(text[m.start():m.start() + 3000]) if (d.year, d.month) == (yr, mi)]
+    first = ds[0] if ds else _mk(yr, mi, 1)
+    if first is None:
+        return None
+    return min(first, latest)
+
+
 def head_date(text: str, latest: dt.date | None = None) -> dt.date | None:
     """Order date from the opening pages: `order_date` of the first 6,000 characters, never before a labelled
-    hearing date further in (unless the head labels its own date)."""
+    hearing date further in (unless the head labels its own date). A month's hearing schedule: `schedule_date`."""
+    sched = schedule_date(text, latest=latest)
+    if sched:
+        return sched
     head = text[:6000]
     od = order_date(head, latest=latest)
     if od and not own_date(head, latest=latest):
