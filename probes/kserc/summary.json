@@ -1,13 +1,290 @@
 {
- "pages_ok": 29,
- "pages_failed": 1,
- "documents": 1654,
- "errors": {
-  "timeout": 1
+ "pages_ok": 43,
+ "pages_failed": 0,
+ "documents": 1833,
+ "errors": {},
+ "seeds_failed": [],
+ "gap_pages": {
+  "https://erckerala.org/": {
+   "file": "f5df9e3fcc.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/orderpage": {
+   "file": "d514091732.html",
+   "rows": 61,
+   "with_doc": 61,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=KSERC": {
+   "file": "51128217b5.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/archives": {
+   "file": "c2eb0b2d04.html",
+   "rows": 693,
+   "with_doc": 693,
+   "linked": 2,
+   "missed": 0
+  },
+  "https://erckerala.org/commission": {
+   "file": "d6958f1b0a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/petitionpage": {
+   "file": "bcaeec3ed6.html",
+   "rows": 141,
+   "with_doc": 137,
+   "linked": 7,
+   "missed": 0
+  },
+  "https://erckerala.org/scheduleofhearing": {
+   "file": "c46a003051.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/regulationspage": {
+   "file": "65b3055c1b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/licensees": {
+   "file": "3af376e6b4.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/news/58": {
+   "file": "27d2354764.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/news/57": {
+   "file": "f5e7b0ed5a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/news/56": {
+   "file": "0f631ec3c7.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/repealed-regulations": {
+   "file": "704c75798e.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/e-filling": {
+   "file": "cffccc867f.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/petitionpage/e-registration": {
+   "file": "b33fe9c8b9.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/righttoinformation": {
+   "file": "6da42b1df9.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/dashboard": {
+   "file": "b00d6030bb.html",
+   "rows": 1,
+   "with_doc": 0,
+   "linked": 1,
+   "missed": 0
+  },
+  "https://erckerala.org/state_coordination": {
+   "file": "65df82153a.html",
+   "rows": 3,
+   "with_doc": 3,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://erckerala.org/stateadvisory": {
+   "file": "b5097a35a0.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/research": {
+   "file": "6452fc347d.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/startup": {
+   "file": "1fd7aa24a1.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/internship": {
+   "file": "7a4cf595f0.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/events": {
+   "file": "b87a252ce8.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/organisation": {
+   "file": "f067cc72fa.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/history": {
+   "file": "c5b432f51b.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/contact": {
+   "file": "7f671df37a.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/faqpage": {
+   "file": "bf2a23fa19.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/pressrelease": {
+   "file": "f3921e1b03.html",
+   "rows": 84,
+   "with_doc": 63,
+   "linked": 21,
+   "missed": 0
+  },
+  "https://erckerala.org/reports": {
+   "file": "c2037bc9c5.html",
+   "rows": 24,
+   "with_doc": 24,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://erckerala.org/ombudsman": {
+   "file": "0ecbbb9b61.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/cgrf": {
+   "file": "8ea6688b65.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/consumer_advocacy_cell": {
+   "file": "94ef4ae080.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/quotations": {
+   "file": "80f14103d1.html",
+   "rows": 30,
+   "with_doc": 29,
+   "linked": 1,
+   "missed": 0
+  },
+  "https://erckerala.org/other_documents": {
+   "file": "62b322409f.html",
+   "rows": 55,
+   "with_doc": 55,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://erckerala.org/acts": {
+   "file": "03faebd898.html",
+   "rows": 1,
+   "with_doc": 1,
+   "linked": 0,
+   "missed": 0
+  },
+  "https://erckerala.org/policies": {
+   "file": "92ad26d24c.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/rules": {
+   "file": "e76958eac8.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/advice-to-gok": {
+   "file": "701689b498.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/other-ercs": {
+   "file": "e48d5bfa11.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  },
+  "https://erckerala.org/index.html": {
+   "file": "6b6e3e5e77.html",
+   "rows": null,
+   "with_doc": null,
+   "linked": null,
+   "missed": null
+  }
  },
- "seeds_failed": [
-  "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=KSERC (timeout)"
- ],
- "gap_pages": {},
- "seconds": 131
+ "seconds": 185
 }
