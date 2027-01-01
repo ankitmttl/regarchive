@@ -75,7 +75,7 @@
 | jserc | – | 0/0 | 0 | 0 (0 OCR) | 2478 | 0 | 2026-12-14 | 100/78/99 | 62 | seeds unverified |
 | kerc | deep | 198/0 | 0 | 200 (1 OCR) | 341 | 2710 | 2026-12-01 | 100/53/100 | 213 | seeds unverified; TLS fallback used 212× |
 | kserc | deep | 43/0 | 0 | 1610 (111 OCR) | 1190 | 574 | 2026-12-16 | 98/64/100 | 179 | seeds unverified; listing shows 21 rows, 4 links captured; listing shows 27 rows, 0 links captured |
-| kserc | shallow | 1/13 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | site unreachable (timeout×13) – possible geo-block: mark `proxy: true` in commissions.yaml; 13 seed(s) failed; seeds unverified |
+| kserc | shallow | 1/14 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | site unreachable (timeout×14) – possible geo-block: mark `proxy: true` in commissions.yaml; 14 seed(s) failed; seeds unverified |
 | kserc | shallow | 1/14 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | site unreachable (timeout×14) – possible geo-block: mark `proxy: true` in commissions.yaml; 14 seed(s) failed; seeds unverified |
 | kserc | shallow | 1/18 | 0 | 0 (0 OCR) | 1765 | 0 | 2026-12-28 | 98/66/100 | 191 | site unreachable (timeout×18) – possible geo-block: mark `proxy: true` in commissions.yaml; 18 seed(s) failed; seeds unverified |
 | kserc | shallow | 43/0 | 0 | 0 (0 OCR) | 1764 | 0 | 2026-12-28 | 98/62/100 | 191 | seeds unverified; listing shows 27 rows, 0 links captured |
