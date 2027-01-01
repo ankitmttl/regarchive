@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 13
+PARSER_VERSION = 14
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -87,7 +87,7 @@ CERC_TYPES = {
 NUM_DATE = re.compile(r"\b(\d{1,2})(?: ?\.|-| ?/ ?)(\d{1,2})(?:[.-]| ?/ ?)((?:19|20)\d{2})\b")
 ISO_DATE = re.compile(r"\b((?:19|20)\d{2})-(\d{2})-(\d{2})\b")
 WORD_DATE = re.compile(
-    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:(?:day\s+)?of\s+)?([A-Za-z]{3,9}|" + _HINDI_MON + r")(?:\s?[,.]\s*|\s+)((?:19|20)\d{2})\b"
+    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:(?:day\s+)?of\s+)?([A-Za-z]{3,9}|" + _HINDI_MON + r")(?:\s?[,.’']\s*|\s+)((?:19|20)\d{2})\b"
     r"|\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+((?:19|20)\d{2})\b"
 )
 # Month and year only ("August 2024", "December, 2026", "अगस्त, 2025"): a last resort when no full date is
@@ -108,7 +108,7 @@ ORDER_DATE_CUE = re.compile(
 # "Order dated …" (UERC, CERC, DERC, PSERC, JERC, OERC heads give the hearing date first). Taken only as a label –
 # at a line start or after "(" / "|" / "/" (bilingual CERC heads: "आदेश दिनांक/ Date of Order 20th of March, 2026", v11), or followed by ":" ("Decided on" only with ":") – so "the date of the Order i.e. 28.5.2009" in running
 # text (a cited order) never counts.
-_OWN = r"date\s+of\s+(?:the\s+)?(?:order(?:\s*sheet)?|judg(?:e)?ment|decision|pronouncement)"
+_OWN = r"date\s+of\s+(?:the\s+)?(?:(?:(?:daily|interim|final)\s+)?order(?:\s*sheet)?|judg(?:e)?ment|decision|pronouncement)"
 OWN_DATE_CUE = re.compile(
     r"(?:(?:^|(?<=[\n\f(|/]))[ \t]*(?:" + _OWN + r")\b\s*[:\-–.]?"
     r"|\b(?:" + _OWN + r"|(?:decided|pronounced|delivered)\s+on)\b\s*[:\-–])\s*(?:the\s+)?",
@@ -120,14 +120,16 @@ def own_date(head: str, latest: dt.date | None = None) -> dt.date | None:
     latest = latest or dt.date.today() + dt.timedelta(days=7)
     head = head.translate(_DEVANAGARI_DIGITS)
     dates = [(p, d) for p, d in find_dates(head) if d <= latest]
+    interim = None  # "Date of Interim Order: …" yields to a later "Date of Order: …" (JERC-UT appeals, v14)
     for cue in OWN_DATE_CUE.finditer(head):
         after = [d for pos, d in dates if cue.end() <= pos <= cue.end() + 3]
-        if after:
-            return after[0]
-        spaced = _despaced_date(head[cue.end():cue.end() + 80].split("\n", 1)[0], latest)
-        if spaced:
-            return spaced
-    return None
+        got = after[0] if after else _despaced_date(head[cue.end():cue.end() + 80].split("\n", 1)[0], latest)
+        if not got:
+            continue
+        if "interim" not in cue.group(0).lower():
+            return got
+        interim = interim or got
+    return interim
 
 
 # A date typeset letter by letter ("Date of Order: 3 r d M a r c h , 2025", CERC 312/AT/2024, v13): read with the
@@ -148,7 +150,7 @@ def _despaced_date(line: str, latest: dt.date) -> dt.date | None:
 # or record of proceedings is never dated before its own hearing (1-Jan, v10: 5,000 CERC ROPs were dated by the PPA or
 # letter their subject line cites – "Agreement dated 17.11.2021" – which comes before the hearing label).
 HEARING_LABEL = re.compile(
-    r"(?:^|(?<=[\n\f(|]))[ \t]*(?:date\s+of\s+(?:the\s+)?(?:final\s+)?hearing|hearing\s+date|heard\s+on)\s*[:\-–]", re.I | re.M)
+    r"(?:^|(?<=[\n\f(|]))[ \t]*(?:date\s+of\s+(?:the\s+)?(?:(?:final|motion)\s+)?hearing|hearing\s+date|heard\s+on)\s*[:\-–]", re.I | re.M)
 
 
 def hearing_date(head: str, latest: dt.date | None = None) -> dt.date | None:
@@ -295,6 +297,9 @@ def doc_date(text: str, listing: str, latest: dt.date | None = None,
 # A date in the file name: "202-MP-2023_200126.pdf" (ddmmyy, CERC RoPs), "322-TD-2026 (IE-24.7.2026).pdf" (CERC
 # newspaper notices).
 _URL_DDMMYY = re.compile(r"[_-](\d{2})(\d{2})(\d{2})(?:[_-]?\d)?\.(?:pdf|docx?)$", re.I)
+# MPERC file names label the date with underscores: "MPERC_PNo_14_2025_DO_30_07_2025.pdf", "…_Final_Order_29_05_2026.pdf"
+# (v14). Only after a DO / Order / Dated label, so IA numbers ("IA_No_05_06_2026") are never read as a date.
+_URL_LABELLED = re.compile(r"(?i)(?:^|_)(?:DO|Order|Dt|Dated)_(\d{1,2})_(\d{1,2})_((?:19|20)\d{2})(?!\d)")
 
 
 def url_date(url: str, latest: dt.date | None = None) -> dt.date | None:
@@ -302,6 +307,10 @@ def url_date(url: str, latest: dt.date | None = None) -> dt.date | None:
     from urllib.parse import unquote
     latest = latest or dt.date.today() + dt.timedelta(days=7)
     name = unquote(url.rsplit("/", 1)[-1])
+    lab = [d for d in (_mk(int(m.group(3)), int(m.group(2)), int(m.group(1))) for m in _URL_LABELLED.finditer(name))
+           if d and d <= latest]
+    if lab:
+        return lab[-1]
     ds = [d for _, d in find_dates(name) if d <= latest]
     if ds:
         return ds[-1]

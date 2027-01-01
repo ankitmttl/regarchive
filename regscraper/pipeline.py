@@ -605,7 +605,7 @@ def reparse_stale(arc: Archive) -> int:
                     gained += 1
                 arc.upsert({k: v for k, v in rec.items() if v is not None})
                 continue
-        if rec.get("order_date") and old_v < 13 and not (text is None and ("schedule" in meta or "cause" in meta)
+        if rec.get("order_date") and old_v < 14 and not (text is None and ("schedule" in meta or "cause" in meta)
                                                           and ex.schedule_date(arc.read_text(rec))):
             # v9: the head's own "Date of Order: …" label beats a hearing date or cited order picked up before
             # (v10: also "10th of January, 2020"); v10: a document is never dated before its labelled hearing date
@@ -614,6 +614,8 @@ def reparse_stale(arc: Archive) -> int:
             # (v13: a form feed counts as a line start, the hearing label up to 40k characters in, a letter-spaced
             # own date, and a document of a petition is never dated before the petition's year when its file name
             # carries a date from then on)
+            # (v14: "Date of Daily/Interim/Final Order", "Date of Motion Hearing", "11th June’ 2025", and MPERC's
+            # underscored file-name dates "…_DO_30_07_2025.pdf")
             text = arc.read_text(rec)
             own = ex.own_date(text[:6000], latest=_date_cap(rec))
             fix = own
