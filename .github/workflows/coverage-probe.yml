@@ -30,11 +30,11 @@ jobs:
           D=probes/_licensees; mkdir -p $D; UA="regscraper (contact@ingroenergy.com)"
           get(){ curl -sSL -m 45 -A "$UA" "$1" -o "$D/$2" -w "$2 %{http_code} %{size_download} %{url_effective}\n" || echo "$2 FAIL"; }
           {
-          get https://www.mahadiscom.in/page-sitemap.xml msedcl_page_sitemap.xml
-          get https://www.mahadiscom.in/category-sitemap.xml msedcl_category_sitemap.xml
-          get https://dhbvn.org.in/web/portal/regulatory-compliance dhbvn_regcompliance.html
-          } > $D/diag_0101c.txt 2>&1
-          cat $D/diag_0101c.txt
+          get https://www.mahadiscom.in/en/myt-2024-petition-2/ msedcl_myt2024.html
+          get https://www.mahadiscom.in/en/myt-review-petition-merc-case-no-75-of-2025/ msedcl_review75.html
+          get https://www.mahadiscom.in/en/consumer/tariff-details/ msedcl_tariff_details.html
+          } > $D/diag_0101d.txt 2>&1
+          cat $D/diag_0101d.txt
           git config user.name "regscraper-bot"; git config user.email "regscraper-bot@users.noreply.github.com"
           git add probes; git commit -qm "diag: DHBVN/AEML/MSEDCL (not for main)" && git pull -q --rebase origin repair-0101-dhbvn && git push -q origin HEAD:repair-0101-dhbvn || true
           exit 0
