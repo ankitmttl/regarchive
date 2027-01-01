@@ -1,10 +1,10 @@
 {
- "last_crawl": "2027-01-01T01:16:44.773903+00:00",
+ "last_crawl": "2027-01-01T07:55:54.719928+00:00",
  "last_deep": "2026-12-27T13:36:51.622712+00:00",
  "productive": {
   "http://aptel.gov.in/en/archive-circulars": {
    "docs": 14,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "http://aptel.gov.in/en/archive-circulars?page=1": {
    "docs": 14,
@@ -20,7 +20,7 @@
   },
   "http://aptel.gov.in/en/archive-judges-s-rosters?page=0": {
    "docs": 14,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "http://aptel.gov.in/en/archive-judges-s-rosters?page=1": {
    "docs": 15,
@@ -28,7 +28,7 @@
   },
   "http://aptel.gov.in/en/archive-judges-s-rosters?page=2": {
    "docs": 4,
-   "last": "2026-12-31"
+   "last": "2027-01-01"
   },
   "http://aptel.gov.in/en/archive-statistics": {
    "docs": 6,

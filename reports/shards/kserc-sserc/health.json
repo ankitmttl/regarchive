@@ -1,12 +1,12 @@
 {
- "run": "2027-01-01 07:04 UTC",
+ "run": "2027-01-01 07:55 UTC",
  "commissions": {
   "kserc": {
-   "mode": "skipped_down",
-   "pages_ok": 1,
+   "mode": "shallow",
+   "pages_ok": 43,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 1747,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -18,12 +18,8 @@
    },
    "queue": 0,
    "latest_order": "2026-12-28",
-   "seeds_failed": [
-    "https://www.erckerala.org (site_down)",
-    "https://www.erckerala.org/orderpage (site_down)"
-   ],
+   "seeds_failed": [],
    "flags": [
-    "2 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
@@ -35,11 +31,11 @@
    "listing_gaps": []
   },
   "sserc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 78,
+   "pages_failed": 2,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 170,
    "new": 0,
    "processed": 0,
    "ocr": 0,
