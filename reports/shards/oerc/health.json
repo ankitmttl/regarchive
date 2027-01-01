@@ -1,21 +1,21 @@
 {
- "run": "2027-01-01 14:33 UTC",
+ "run": "2027-01-01 15:17 UTC",
  "commissions": {
   "oerc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 127,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 1,
-   "ocr": 1,
+   "found_this_run": 1302,
+   "new": 51,
+   "processed": 46,
+   "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1213,
+    "done": 1259,
     "failed": 42,
-    "duplicate": 344,
+    "duplicate": 349,
     "skipped_old": 2,
     "not_a_document": 2
    },
@@ -26,8 +26,8 @@
     "seeds unverified"
    ],
    "quality": {
-    "with_date": 94,
-    "with_petition": 62,
+    "with_date": 95,
+    "with_petition": 63,
     "with_text": 98
    },
    "lag_days_median": 148,

@@ -1,5 +1,32 @@
 {
- "last_crawl": "2027-01-01T08:42:15.197752+00:00",
+ "absent": {
+  "https://cercind.gov.in/recent_orders2003.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2004.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2005.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2006.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2007.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2008.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2009.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2010.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2011.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2012.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2013.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2014.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2015.html": "2027-01-01",
+  "https://cercind.gov.in/recent_orders2027.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2003.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2004.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2005.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2006.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2007.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2008.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2009.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2010.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2011.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2012.html": "2027-01-01",
+  "https://cercind.gov.in/sch_2027.html": "2027-01-01"
+ },
+ "last_crawl": "2027-01-01T15:16:48.752310+00:00",
  "last_deep": "2026-12-27T13:36:51.744805+00:00",
  "productive": {
   "https://cercind.gov.in/2009/Whats-New/tariff-pdf/appendix-I.htm": {
@@ -187,7 +214,7 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Current_reg.html": {
-   "docs": 668,
+   "docs": 665,
    "last": "2027-01-01"
   },
   "https://cercind.gov.in/DSM-presentation2019.html": {
@@ -219,7 +246,7 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Draft_reg.html": {
-   "docs": 460,
+   "docs": 457,
    "last": "2027-01-01"
   },
   "https://cercind.gov.in/GNA-Comments-2023.html": {
@@ -419,7 +446,7 @@
    "last": "2026-12-27"
   },
   "https://cercind.gov.in/Sched_hear.html": {
-   "docs": 1,
+   "docs": 2,
    "last": "2027-01-01"
   },
   "https://cercind.gov.in/Suppiment-Comments-SISTC-5th-Amnd.html": {
@@ -879,7 +906,7 @@
    "last": "2027-01-01"
   },
   "https://cercind.gov.in/recent_orders.html": {
-   "docs": 5,
+   "docs": 8,
    "last": "2027-01-01"
   },
   "https://cercind.gov.in/recent_orders2016.html": {
@@ -922,6 +949,10 @@
    "docs": 722,
    "last": "2027-01-01"
   },
+  "https://cercind.gov.in/recent_orders2026.html": {
+   "docs": 677,
+   "last": "2027-01-01"
+  },
   "https://cercind.gov.in/recent_orders_rops2013.html": {
    "docs": 924,
    "last": "2027-01-01"
@@ -931,7 +962,7 @@
    "last": "2027-01-01"
   },
   "https://cercind.gov.in/recent_rops.html": {
-   "docs": 2396,
+   "docs": 7,
    "last": "2027-01-01"
   },
   "https://cercind.gov.in/recent_rops2015.html": {

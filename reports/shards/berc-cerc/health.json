@@ -1,21 +1,23 @@
 {
- "run": "2027-01-01 14:33 UTC",
+ "run": "2027-01-01 15:16 UTC",
  "commissions": {
   "cerc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 55,
+   "pages_failed": 25,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 22026,
+   "new": 12,
+   "processed": 11,
    "ocr": 0,
-   "failed": 0,
-   "errors": {},
+   "failed": 1,
+   "errors": {
+    "fetch:http_404": 1
+   },
    "archive": {
-    "done": 29326,
+    "done": 29337,
     "duplicate": 59,
-    "failed": 83,
+    "failed": 84,
     "skipped_old": 219,
     "not_a_document": 2
    },
@@ -32,11 +34,11 @@
    "listing_gaps": []
   },
   "berc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 80,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 189,
    "new": 0,
    "processed": 0,
    "ocr": 0,
