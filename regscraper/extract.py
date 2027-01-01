@@ -519,7 +519,11 @@ def _check_time() -> None:
         raise OutOfTime
 
 
-def ocr_pdf(path: Path, max_pages: int, dpi: int = 200) -> tuple[str, int]:
+OCR_PAGE_TIMEOUT = 180
+OCR_MAX_TIMEOUTS = 3
+
+
+def ocr_pdf(path: Path, max_pages: int, dpi: int = 200, notes: list[str] | None = None) -> tuple[str, int]:
     global _LANGS
     if _LANGS is None:
         _LANGS = _ocr_langs()
@@ -527,7 +531,7 @@ def ocr_pdf(path: Path, max_pages: int, dpi: int = 200) -> tuple[str, int]:
         return "", 0
     _check_time()
     with OCR_SLOTS, tempfile.TemporaryDirectory() as td:
-        parts = []
+        parts, timeouts = [], 0
         for page in range(1, max_pages + 1):  # page by page, so the deadline is checked between pages
             _check_time()
             subprocess.run(["pdftoppm", "-r", str(dpi), "-gray", "-png", "-f", str(page), "-l", str(page),
@@ -535,8 +539,20 @@ def ocr_pdf(path: Path, max_pages: int, dpi: int = 200) -> tuple[str, int]:
             imgs = sorted(Path(td).glob("p*.png"))
             if not imgs:
                 break
-            parts.append(_run(["tesseract", str(imgs[0]), "-", "-l", _LANGS, "--psm", "3"], 180))
-            imgs[0].unlink()
+            try:
+                parts.append(_run(["tesseract", str(imgs[0]), "-", "-l", _LANGS, "--psm", "3"], OCR_PAGE_TIMEOUT))
+            except subprocess.TimeoutExpired:
+                # 1-Jan: one dense page (SSERC's 16 MB scans) ran tesseract past 180 s and the whole document
+                # failed as a crash, four times over, then was given up. A page that times out is left blank
+                # and the rest of the document is still read; after OCR_MAX_TIMEOUTS such pages OCR stops.
+                parts.append("")
+                timeouts += 1
+                if notes is not None:
+                    notes.append(f"OCR timed out on page {page}")
+                if timeouts >= OCR_MAX_TIMEOUTS:
+                    break
+            finally:
+                imgs[0].unlink(missing_ok=True)
         return "\f".join(parts), len(parts)
 
 
@@ -547,9 +563,10 @@ def extract_text(path: Path, kind: str, ocr: bool = True, ocr_max_pages: int = 4
         dense = len(re.sub(r"\s", "", text)) / max(pages, 1)
         t = Text(text, pages)
         if dense < 80 and ocr:  # scanned or image-only order
-            otext, n = ocr_pdf(path, min(pages or ocr_max_pages, ocr_max_pages))
+            onotes: list[str] = []
+            otext, n = ocr_pdf(path, min(pages or ocr_max_pages, ocr_max_pages), notes=onotes)
             if len(otext.strip()) > len(text.strip()):
-                t = Text(otext, pages, ocr=True, ocr_pages=n)
+                t = Text(otext, pages, ocr=True, ocr_pages=n, notes=onotes)
                 if pages > n:
                     t.notes.append(f"OCR stopped at page {n} of {pages}")
         return t

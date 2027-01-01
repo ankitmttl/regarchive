@@ -751,6 +751,25 @@ def requeue_backslash_urls(arc: Archive) -> int:
     return n
 
 
+def requeue_ocr_timeouts(arc: Archive) -> int:
+    """Files failed as a crash because one page ran tesseract past its timeout (1-Jan: 3 SSERC scans, given
+    up after 4 attempts) go back in the queue: such a page is now left blank and the rest is read.
+    Returns how many were re-queued."""
+    n = 0
+    for rec in list(arc.records.values()):
+        err = rec.get("error") or ""
+        if rec.get("status") != FAILED or not err.startswith("crash: TimeoutExpired") or "tesseract" not in err:
+            continue
+        rec.update(status=PENDING, attempts=0)
+        for k in ("error", "retryable", "last_try"):
+            rec.pop(k, None)
+        arc.upsert(rec)
+        n += 1
+    if n:
+        log.info("re-queued %d documents failed by an OCR page timeout", n)
+    return n
+
+
 def requeue_robots_lifted(arc: Archive, f: Fetcher) -> int:
     """Files failed as `robots` go back in the queue when their host's robots.txt now allows them (31-Dec:
     the 12:55 policy read aptel.gov.in's 403 robots.txt as disallow-all and failed 2,000 queued orders; also
@@ -1074,6 +1093,7 @@ def run(commissions: list[Commission], arc: Archive, f: Fetcher, store, opt: Opt
     requeue_require_changed(arc, commissions)
     requeue_backslash_urls(arc)
     requeue_robots_lifted(arc, f)
+    requeue_ocr_timeouts(arc)
     dedupe_alias_pending(arc)
     recheck_erchub_html(arc)
     to_crawl = commissions
