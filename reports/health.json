@@ -713,15 +713,15 @@
    "flags": [
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 2846,
    "lag_days_median": 5,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
    "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_ok": 80,
    "processed": 0,
    "quality": {
     "with_date": 95,

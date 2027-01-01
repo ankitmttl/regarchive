@@ -1,12 +1,12 @@
 {
- "run": "2027-01-01 20:21 UTC",
+ "run": "2027-01-01 21:04 UTC",
  "commissions": {
   "kserc": {
-   "mode": null,
-   "pages_ok": 0,
+   "mode": "shallow",
+   "pages_ok": 43,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 1554,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -31,11 +31,11 @@
    "listing_gaps": []
   },
   "sserc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 78,
+   "pages_failed": 2,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 170,
    "new": 0,
    "processed": 0,
    "ocr": 0,
