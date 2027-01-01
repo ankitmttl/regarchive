@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01 09:22 UTC",
+ "run": "2027-01-01 10:05 UTC",
  "commissions": {
   "hperc": {
    "mode": null,
@@ -59,7 +59,7 @@
     "with_petition": 40,
     "with_text": 97
    },
-   "lag_days_median": 237,
+   "lag_days_median": 247,
    "listing_gaps": []
   }
  }

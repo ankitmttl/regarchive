@@ -10,7 +10,7 @@
 | apserc | shallow | 72/0 | 0 | 95 (24 OCR) | 457 | 0 | 2026-11-11 | 89/10/97 | 258 | listing shows 11 rows, 0 links captured; listing shows 12 rows, 0 links captured |
 | apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/40/97 | 258 | ok |
 | apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-11 | 89/40/97 | 258 | ok |
-| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-17 | 89/40/97 | 237 | ok |
+| apserc | – | 0/0 | 0 | 0 (0 OCR) | 457 | 0 | 2026-11-17 | 89/40/97 | 247 | ok |
 | aptel | deep | 191/6 | 14 | 408 (46 OCR) | 936 | 28520 | 2026-12-21 | 96/59/99 | 163 | seeds unverified; listing shows 15 rows, 14 links captured; listing shows 12 rows, 0 links captured; listing shows 15 rows, 14 links captured; listing shows 15 rows, 14 links captured; TLS fallback used 893× |
 | aptel | – | 0/0 | 0 | 0 (0 OCR) | 38832 | 0 | 2026-12-29 | 100/96/100 | 4 | seeds unverified |
 | aptel | – | 0/0 | 0 | 556 (10 OCR) | 38832 | 0 | 2026-12-29 | 100/96/100 | 4 | seeds unverified; TLS fallback used 569× |
@@ -23,7 +23,7 @@
 | berc | – | 0/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
 | berc | – | 0/0 | 0 | 0 (0 OCR) | 389 | 0 | 2026-12-16 | 93/53/99 | 109 | seeds unverified |
 | cerc | – | 0/0 | 0 | 0 (0 OCR) | 29323 | 0 | 2026-12-31 | 97/85/100 | 184 | ok |
-| cerc | – | 0/0 | 0 | 0 (0 OCR) | 29326 | 0 | 2027-01-01 | 97/85/100 | 9 | ok |
+| cerc | – | 0/0 | 0 | 0 (0 OCR) | 29326 | 0 | 2027-01-05 | 97/85/100 | 9 | ok |
 | cerc | – | 0/0 | 0 | 160 (23 OCR) | 29323 | 0 | 2026-12-31 | 97/85/100 | 184 | ok |
 | cserc | shallow | 70/10 | 388 | 7 (3 OCR) | 1607 | 3 | 2026-12-31 | 96/69/99 | 195 | seeds unverified |
 | cserc | – | 0/0 | 0 | 0 (0 OCR) | 1699 | 0 | 2026-12-31 | 98/72/99 | 224 | seeds unverified |
