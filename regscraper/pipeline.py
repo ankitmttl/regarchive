@@ -563,7 +563,8 @@ def reparse_stale(arc: Archive) -> int:
     """Re-derive a missing order date or petition list from the archived text when the parser has improved
     since the record was made (parsed_v < PARSER_VERSION). Values already found are kept. Returns how many
     records gained something. Since v9 an order date is also corrected when the head labels another date as
-    the order's own ("Date of Order: …")."""
+    the order's own ("Date of Order: …"); since v10 also when it
+    is before the head's labelled hearing date ("Date of Hearing : …")."""
     gained = 0
     for rec in list(arc.records.values()):
         if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
@@ -572,12 +573,18 @@ def reparse_stale(arc: Archive) -> int:
         rec["parsed_v"] = ex.PARSER_VERSION
         relabel = rec.get("kind") == "judgment"  # APTEL notices were labelled judgments before v3
         text = None
-        if rec.get("order_date") and old_v < 9:
+        if rec.get("order_date") and old_v < 10:
             # v9: the head's own "Date of Order: …" label beats a hearing date or cited order picked up before
+            # (v10: also "10th of January, 2020"); v10: a document is never dated before its labelled hearing date
             text = arc.read_text(rec)
             own = ex.own_date(text[:6000], latest=_date_cap(rec))
-            if own and own.isoformat() != rec["order_date"]:
-                rec["order_date"] = own.isoformat()
+            fix = own
+            if not own:
+                heard = ex.hearing_date(text[:6000], latest=_date_cap(rec))
+                if heard and heard.isoformat() > rec["order_date"]:
+                    fix = heard
+            if fix and fix.isoformat() != rec["order_date"]:
+                rec["order_date"] = fix.isoformat()
                 gained += 1
                 if rec.get("petitions") and not relabel:
                     arc.upsert({k: v for k, v in rec.items() if v is not None})

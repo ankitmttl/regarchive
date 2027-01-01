@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 9
+PARSER_VERSION = 10
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -86,7 +86,7 @@ CERC_TYPES = {
 NUM_DATE = re.compile(r"\b(\d{1,2})(?:[.-]| ?/ ?)(\d{1,2})(?:[.-]| ?/ ?)((?:19|20)\d{2})\b")
 ISO_DATE = re.compile(r"\b((?:19|20)\d{2})-(\d{2})-(\d{2})\b")
 WORD_DATE = re.compile(
-    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:day\s+of\s+)?([A-Za-z]{3,9}|" + _HINDI_MON + r")[,.]?\s+((?:19|20)\d{2})\b"
+    r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:(?:day\s+)?of\s+)?([A-Za-z]{3,9}|" + _HINDI_MON + r")[,.]?\s+((?:19|20)\d{2})\b"
     r"|\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+((?:19|20)\d{2})\b"
 )
 # Month and year only ("August 2024", "December, 2026", "अगस्त, 2025"): a last resort when no full date is
@@ -124,6 +124,25 @@ def own_date(head: str, latest: dt.date | None = None) -> dt.date | None:
         if after:
             return after[0]
     return None
+
+
+# The hearing date set out as a label in the head ("Date of Hearing : 4.8.2026", CERC/DERC ROPs and orders). An order
+# or record of proceedings is never dated before its own hearing (1-Jan, v10: 5,000 CERC ROPs were dated by the PPA or
+# letter their subject line cites – "Agreement dated 17.11.2021" – which comes before the hearing label).
+HEARING_LABEL = re.compile(
+    r"(?:^|(?<=[\n(|]))[ \t]*(?:date\s+of\s+(?:the\s+)?(?:final\s+)?hearing|hearing\s+date|heard\s+on)\s*[:\-–]", re.I | re.M)
+
+
+def hearing_date(head: str, latest: dt.date | None = None) -> dt.date | None:
+    """The latest date on the head's first "Date of Hearing:" label line, else None."""
+    latest = latest or dt.date.today() + dt.timedelta(days=7)
+    head = head.translate(_DEVANAGARI_DIGITS)
+    m = HEARING_LABEL.search(head)
+    if not m:
+        return None
+    line = head[m.end():].split("\n", 1)[0][:120]
+    ds = [d for _, d in find_dates(line) if d <= latest]
+    return max(ds) if ds else None
 
 
 def _mk(y: int, m: int, d: int) -> dt.date | None:
@@ -168,11 +187,14 @@ def order_date(head: str, latest: dt.date | None = None) -> dt.date | None:
     own = own_date(head, latest)
     if own:
         return own
+    best = dates[0][1]
     for cue in ORDER_DATE_CUE.finditer(head):
         after = [d for pos, d in dates if cue.end() <= pos <= cue.end() + 40]
         if after:
-            return after[0]
-    return dates[0][1]
+            best = after[0]
+            break
+    heard = hearing_date(head, latest)
+    return heard if heard and heard > best else best
 
 
 # The signature block that closes an order: "Place: Kohima  Date: 22.07.2026", "Dated: 14th March, 2023".

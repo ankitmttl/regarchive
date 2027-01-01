@@ -7,6 +7,7 @@ It undercounts the true total (the last petitions of a year may never be cited) 
 little; it never needs a list from the commission."""
 from __future__ import annotations
 
+import datetime as dt
 import re
 from collections import defaultdict
 
@@ -72,7 +73,12 @@ def completeness(recs: list[dict], years: range, appellate: bool = False, runnin
     for r in recs:
         if r.get("status") != DONE:
             continue
-        keys = list(dict.fromkeys(k for k in (_key(p, appellate, alias) for p in r.get("petitions") or []) if k))
+        # a petition numbered in a year after the document was found cannot exist (1-Jan: MPERC's listing row
+        # "Petition No 22 of 2027" for P.No. 22/2017 and a TGERC "O.P. No. 27 of 2027" misprint made a 2027 column
+        # of 22 and 27 petitions on 1 January)
+        cap = int((r.get("discovered") or "")[:4] or 0) or dt.date.today().year
+        keys = list(dict.fromkeys(k for k in (_key(p, appellate, alias) for p in r.get("petitions") or [])
+                                  if k and k[1] <= cap))
         for s, y, n in keys:
             seen[(s, y)].add(n)
         # the document's own case: its first petition, or any petition of the year it was issued (or the year
