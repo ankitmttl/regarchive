@@ -701,6 +701,10 @@ def backfill_copies(arc: Archive, f: Fetcher, store, deadline: float, codes: set
             log.info("copy backfill: %s: %s", rec["url"], e.kind)
             if e.kind == "out_of_time":
                 break
+            if e.kind in ("robots", "robots_unavailable"):
+                # the site's robots.txt disallows (or holds) us now: nothing was fetched, so nothing is counted
+                # or rewritten (NERC's 44 owed copies rewrote the index every slice); retried once it allows
+                continue
             rec["copy_fails"] = rec.get("copy_fails", 0) + 1
             arc.upsert(rec)
             continue
