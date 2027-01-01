@@ -16,7 +16,7 @@ from urllib.parse import unquote, urlsplit
 
 from . import extract as ex
 from .config import Commission, Seed
-from .crawl import CrawlReport, crawl, official_site_down, page_key
+from .crawl import CrawlReport, crawl, normalise, official_site_down, page_key
 from .fetch import Fetcher, FetchError
 from .store import DONE, DUPLICATE, FAILED, NOT_DOC, OLD, PENDING, Archive, doc_id
 
@@ -81,6 +81,7 @@ def discovered_year(url: str, anchor: str, context: str) -> int | None:
 #   productive  listing pages that yielded documents  -> re-crawled first in every shallow run
 #   seed_fails  consecutive failures per configured seed; at RETIRE_AFTER the seed is retired
 #   render      "always" once a site has needed the headless browser
+#   absent      year pages ({year} seeds) that answered 404/410 -> left out of shallow crawls, tried again when deep
 LEARNED_MAX = 60
 RETIRE_AFTER = 3
 
@@ -97,6 +98,14 @@ def learned_seeds(st: dict, configured: set[str]) -> list[str]:
     prod = st.get("productive", {})
     ranked = sorted(prod, key=lambda u: (prod[u].get("last", ""), prod[u].get("docs", 0)), reverse=True)
     return [u for u in ranked if u not in configured][:LEARNED_MAX]
+
+
+def absent_year_seeds(st: dict, today: dt.date) -> set[str]:
+    """Year pages known not to exist, to leave out of a shallow crawl (1-Jan: CERC spent 26 of its 80 shallow pages
+    every slice on recent_orders2003-2015 / sch_2003-2018, all 404). This year's and last year's pages are always
+    tried: they may appear any day. A deep crawl tries every year again and forgets those that now load."""
+    recent = (str(today.year), str(today.year - 1))
+    return {u for u in st.get("absent", {}) if not any(y in u for y in recent)}
 
 
 def harvested_pages(st: dict) -> set[str]:
@@ -124,6 +133,13 @@ def learn_after_crawl(c: Commission, rep: CrawlReport, st: dict, now: dt.datetim
         del prod[page]
     if rep.pages_ok == 0 or official_site_down(rep):
         return  # whole site down or geo-blocked: not the seeds' fault, learn nothing
+    absent = st.setdefault("absent", {})
+    for u in rep.optional_absent:
+        absent.setdefault(u, today)
+    for u in [u for u in absent if u in rep.visited]:
+        del absent[u]
+    if not absent:
+        del st["absent"]
     # a learned page that is now gone (APTEL's dated cause lists, list-finals-court-i-08122026) is forgotten
     # at once instead of failing every crawl for 30 days
     for x in rep.seeds_failed:
@@ -231,7 +247,9 @@ def crawl_all(commissions: list[Commission], arc: Archive, f: Fetcher, opt: Opti
                         deadline=deadline, skip_pages=harvested_pages(st))
         else:
             # shallow: configured seeds plus every page that has produced documents before
-            seeds = c.seeds + [Seed(u, 1, c.hosts) for u in learned_seeds(st, {s.url for s in c.seeds})]
+            absent = absent_year_seeds(st, now.date())   # year pages that answered 404: tried again when deep
+            seeds = [s for s in c.seeds if not (s.optional and normalise(s.url) in absent)]
+            seeds += [Seed(u, 1, c.hosts) for u in learned_seeds(st, {s.url for s in c.seeds})]
             # last year's listings (or a date form's last two months) still gain late orders; older ones wait for deep
             forms = [s for s in c.form_seeds if s.recent]
             rep = crawl(c, f, max_pages=SHALLOW_PAGES + len(cases) + len(forms), max_depth=1,

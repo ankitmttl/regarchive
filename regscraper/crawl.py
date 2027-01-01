@@ -66,6 +66,7 @@ class CrawlReport:
     leaves_skipped: int = 0    # item pages not fetched because they yielded their document before
     robots_docs: Counter = field(default_factory=Counter)  # host -> linked documents its robots.txt disallows
     robots_held_hosts: set = field(default_factory=set)   # hosts whose robots.txt is erroring (files wait queued)
+    optional_absent: list = field(default_factory=list)   # year seeds that answered 404/410 (the page does not exist)
 
 
 def _robots_ok(f, url: str, rep: "CrawlReport | None" = None) -> bool:
@@ -296,6 +297,8 @@ def crawl(c: Commission, f: Fetcher, max_pages: int | None = None, max_depth: in
             rep.errors[e.kind] += 1
             if url in seed_urls:
                 rep.seeds_failed.append(f"{url} ({e.kind})")
+            elif depth == 0 and seed.optional and e.kind in ("http_404", "http_410"):
+                rep.optional_absent.append(url)
             continue
 
         if "html" not in resp.content_type and not resp.body.lstrip()[:15].lower().startswith((b"<!doctype", b"<html")):
