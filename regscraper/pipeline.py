@@ -438,6 +438,7 @@ def ingest(rec: dict, body: bytes, final_url: str, content_type: str, arc: Archi
         head = t.text[:6000]
         od = ex.doc_date(t.text, rec.get("context", "") + " " + rec.get("anchor", ""), year_hint=rec.get("year_hint"))
         pets = ex.petitions_for(head, rec.get("context", ""), text=t.text)
+        od = ex.petition_floor(od, pets, rec["url"])
         rec.update(
             pages=t.pages, ocr=t.ocr or None, ocr_pages=t.ocr_pages or None, notes=t.notes or None,
             text_chars=len(t.text), order_date=od.isoformat() if od else None,
@@ -604,11 +605,15 @@ def reparse_stale(arc: Archive) -> int:
                     gained += 1
                 arc.upsert({k: v for k, v in rec.items() if v is not None})
                 continue
-        if rec.get("order_date") and old_v < 11:
+        if rec.get("order_date") and old_v < 13 and not (text is None and ("schedule" in meta or "cause" in meta)
+                                                          and ex.schedule_date(arc.read_text(rec))):
             # v9: the head's own "Date of Order: …" label beats a hearing date or cited order picked up before
             # (v10: also "10th of January, 2020"); v10: a document is never dated before its labelled hearing date
             # (v11: the label after "/" in bilingual heads, "4 .11.2026", "23rd August , 2026", and a hearing label
             # up to HEARING_SPAN characters in)
+            # (v13: a form feed counts as a line start, the hearing label up to 40k characters in, a letter-spaced
+            # own date, and a document of a petition is never dated before the petition's year when its file name
+            # carries a date from then on)
             text = arc.read_text(rec)
             own = ex.own_date(text[:6000], latest=_date_cap(rec))
             fix = own
@@ -616,6 +621,10 @@ def reparse_stale(arc: Archive) -> int:
                 heard = ex.hearing_date(text[:ex.HEARING_SPAN], latest=_date_cap(rec))
                 if heard and heard.isoformat() > rec["order_date"]:
                     fix = heard
+            floored = ex.petition_floor(fix or dt.date.fromisoformat(rec["order_date"]), rec.get("petitions") or [],
+                                        rec.get("url", ""), latest=_date_cap(rec))
+            if floored and floored.isoformat() != rec["order_date"]:
+                fix = floored
             if fix and fix.isoformat() != rec["order_date"]:
                 rec["order_date"] = fix.isoformat()
                 gained += 1

@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 12
+PARSER_VERSION = 13
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -110,7 +110,7 @@ ORDER_DATE_CUE = re.compile(
 # text (a cited order) never counts.
 _OWN = r"date\s+of\s+(?:the\s+)?(?:order(?:\s*sheet)?|judg(?:e)?ment|decision|pronouncement)"
 OWN_DATE_CUE = re.compile(
-    r"(?:(?:^|(?<=[\n(|/]))[ \t]*(?:" + _OWN + r")\b\s*[:\-–.]?"
+    r"(?:(?:^|(?<=[\n\f(|/]))[ \t]*(?:" + _OWN + r")\b\s*[:\-–.]?"
     r"|\b(?:" + _OWN + r"|(?:decided|pronounced|delivered)\s+on)\b\s*[:\-–])\s*(?:the\s+)?",
     re.I | re.M)
 
@@ -124,14 +124,31 @@ def own_date(head: str, latest: dt.date | None = None) -> dt.date | None:
         after = [d for pos, d in dates if cue.end() <= pos <= cue.end() + 3]
         if after:
             return after[0]
+        spaced = _despaced_date(head[cue.end():cue.end() + 80].split("\n", 1)[0], latest)
+        if spaced:
+            return spaced
     return None
+
+
+# A date typeset letter by letter ("Date of Order: 3 r d M a r c h , 2025", CERC 312/AT/2024, v13): read with the
+# spaces taken out, only right after an own-date label.
+_SPACED_DATE = re.compile(r"(\d{1,2})(?:st|nd|rd|th)?(?:of)?([A-Za-z]{3,9})[,.]?((?:19|20)\d{2})")
+
+
+def _despaced_date(line: str, latest: dt.date) -> dt.date | None:
+    m = _SPACED_DATE.match(re.sub(r"\s+", "", line))
+    if not m:
+        return None
+    mi = MONTHS.get(m.group(2)[:3].lower())
+    d = _mk(int(m.group(3)), mi, int(m.group(1))) if mi else None
+    return d if d and d <= latest else None
 
 
 # The hearing date set out as a label in the head ("Date of Hearing : 4.8.2026", CERC/DERC ROPs and orders). An order
 # or record of proceedings is never dated before its own hearing (1-Jan, v10: 5,000 CERC ROPs were dated by the PPA or
 # letter their subject line cites – "Agreement dated 17.11.2021" – which comes before the hearing label).
 HEARING_LABEL = re.compile(
-    r"(?:^|(?<=[\n(|]))[ \t]*(?:date\s+of\s+(?:the\s+)?(?:final\s+)?hearing|hearing\s+date|heard\s+on)\s*[:\-–]", re.I | re.M)
+    r"(?:^|(?<=[\n\f(|]))[ \t]*(?:date\s+of\s+(?:the\s+)?(?:final\s+)?hearing|hearing\s+date|heard\s+on)\s*[:\-–]", re.I | re.M)
 
 
 def hearing_date(head: str, latest: dt.date | None = None) -> dt.date | None:
@@ -221,8 +238,8 @@ def signed_date(text: str, latest: dt.date | None = None, year_hint: int | None 
 
 # How far into the text a "Date of Hearing :" label is looked for. A CERC record of proceedings that covers several
 # petitions sets out each one's subject (citing PPAs "dated 1.5.2024") before the single hearing label, 6–12k
-# characters in (188/MP/2026 and Anr., v11).
-HEARING_SPAN = 16000
+# characters in (188/MP/2026 and Anr., v11); one covering 30 petitions puts it 23k in (202/MP/2023 and Ors., v13).
+HEARING_SPAN = 40000
 
 
 # A hearing schedule / cause list for a month ("Advance Hearing Schedule for the month of September, 2026",
@@ -273,6 +290,40 @@ def doc_date(text: str, listing: str, latest: dt.date | None = None,
     """Order date: the opening pages first, then the listing row, then the closing signature block."""
     return (head_date(text, latest=latest) or order_date(listing, latest=latest)
             or signed_date(text, latest=latest, year_hint=year_hint))
+
+
+# A date in the file name: "202-MP-2023_200126.pdf" (ddmmyy, CERC RoPs), "322-TD-2026 (IE-24.7.2026).pdf" (CERC
+# newspaper notices).
+_URL_DDMMYY = re.compile(r"[_-](\d{2})(\d{2})(\d{2})(?:[_-]?\d)?\.(?:pdf|docx?)$", re.I)
+
+
+def url_date(url: str, latest: dt.date | None = None) -> dt.date | None:
+    """The date a link's file name carries, else None."""
+    from urllib.parse import unquote
+    latest = latest or dt.date.today() + dt.timedelta(days=7)
+    name = unquote(url.rsplit("/", 1)[-1])
+    ds = [d for _, d in find_dates(name) if d <= latest]
+    if ds:
+        return ds[-1]
+    m = _URL_DDMMYY.search(name)
+    if m:
+        d = _mk(2000 + int(m.group(3)), int(m.group(2)), int(m.group(1)))
+        if d and d <= latest:
+            return d
+    return None
+
+
+def petition_floor(od: dt.date | None, pets: list[str], url: str, latest: dt.date | None = None) -> dt.date | None:
+    """A document of a petition is never dated before the petition's year: when the text gave an earlier date (a
+    PPA or letter its subject cites, OCR that misread the year), a date the file name carries from that year on
+    is taken instead (v13). Otherwise `od` unchanged."""
+    if not od or not pets:
+        return od
+    years = [int(m.group(1)) for m in (re.search(r"((?:19|20)\d{2})$", p) for p in pets) if m]
+    if not years or od.year >= min(years):
+        return od
+    ud = url_date(url, latest)
+    return ud if ud and ud.year >= min(years) else od
 
 
 def month_year(text: str, latest: dt.date) -> dt.date | None:
