@@ -1,19 +1,17 @@
 {
- "run": "2027-01-01 21:48 UTC",
+ "run": "2027-01-01 22:31 UTC",
  "commissions": {
   "oerc": {
-   "mode": "shallow",
-   "pages_ok": 127,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1292,
-   "new": 42,
-   "processed": 38,
+   "found_this_run": 0,
+   "new": 0,
+   "processed": 0,
    "ocr": 0,
-   "failed": 1,
-   "errors": {
-    "fetch:http_404": 1
-   },
+   "failed": 0,
+   "errors": {},
    "archive": {
     "done": 1297,
     "failed": 43,
