@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2027-01-01 05:33 UTC · 211 events, 27 on your watchlist_
+_Updated 2027-01-01 06:17 UTC · 211 events, 27 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -119,15 +119,15 @@ _Updated 2027-01-01 05:33 UTC · 211 events, 27 on your watchlist_
 | 2027-01-12 |  | CERC | CERC hearing 326/MP/2026 | [source](https://cercind.gov.in/2026/ROP/326-MP-2026_171126.pdf) |
 | 2027-01-12 |  | CERC | CERC hearing 445/MP/2026 | [source](https://cercind.gov.in/2026/ROP/445-MP-2026_231026.pdf) |
 | 2027-01-12 |  | CERC | CERC hearing 205/MP/2026 | [source](https://cercind.gov.in/2026/ROP/205-MP-2026_061126.pdf) |
+| 2027-01-12 |  | DERC | DERC hearing PETITION 45/2021 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No%2045_2021_0.pdf) |
+| 2027-01-12 |  | DERC | DERC hearing PETITION 40/2023 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2040_2023.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 29/2020 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No%2029_2020.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 21/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Peitition%20No.21_2026_0.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 24/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Peitition%20No.%2024_2026_0.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 40/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Peitition%20No.40%20of%202026_0.pdf) |
+| 2027-01-12 |  | DERC | DERC hearing PETITION 58/2025 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2058_2025.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 47/2020 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%20%2047_2020.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 45/2020 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2045_2020.pdf) |
-| 2027-01-12 |  | DERC | DERC hearing PETITION 58/2025 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2058_2025.pdf) |
-| 2027-01-12 |  | DERC | DERC hearing PETITION 40/2023 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2040_2023.pdf) |
-| 2027-01-12 |  | DERC | DERC hearing PETITION 45/2021 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No%2045_2021_0.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 27/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Peitition%20No.27_2026_0.pdf) |
 | 2027-01-12 |  | DERC | DERC hearing PETITION 22/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in_R%20Petition%20No.%2022_2026.pdf) |
 | 2027-01-12 |  | TNERC | TNERC hearing MP 12/2026 | [source](https://www.tnerc.tn.gov.in/Orders/files/DO-15122026161220261518.pdf) |
@@ -205,15 +205,15 @@ _Updated 2027-01-01 05:33 UTC · 211 events, 27 on your watchlist_
 | 2027-01-27 |  | CERC | CERC hearing 846/MP/2025 | [source](https://cercind.gov.in/2026/ROP/846-MP-2025_251126.pdf) |
 | 2027-01-27 |  | CERC | CERC hearing 608/MP/2026 | [source](https://cercind.gov.in/2026/ROP/608-MP-2026_171126.pdf) |
 | 2027-01-27 | 11:30 | BERC | BERC hearing CASE 2/2023 | [source](https://berc.co.in/images/pdf/daily-orders/2026/DO-CN_63-2026_DT-24122026.pdf) |
+| 2027-01-28 |  | DERC | DERC hearing PETITION 21/2023 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2021_2023.pdf) |
 | 2027-01-28 |  | DERC | DERC hearing PETITION 34/2025 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2034_2025_TPDDL_0.pdf) |
-| 2027-01-28 |  | DERC | DERC hearing PETITION 25/2021 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2025_2021.pdf) |
-| 2027-01-28 |  | DERC | DERC hearing PETITION 51/2025 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.51_2025_1.pdf) |
-| 2027-01-28 |  | DERC | DERC hearing REVIEWPETITION 57/2024 | [source](https://www.derc.gov.in/sites/default/files/ROP%20Order%20in%20Review%20Petition%20No_57_2024_1.pdf) |
-| 2027-01-28 |  | DERC | DERC hearing PETITION 59/2024 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No%2059_2024_0.pdf) |
 | 2027-01-28 |  | DERC | DERC hearing PETITION 58/2024 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No%2058_2024_0.pdf) |
 | 2027-01-28 |  | DERC | DERC hearing REVIEWPETITION 80/2025 | [source](https://www.derc.gov.in/sites/default/files/8.%20ROP%20in%20R.%20Petition%20No%2080_2025_0.pdf) |
-| 2027-01-28 |  | DERC | DERC hearing PETITION 21/2023 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2021_2023.pdf) |
+| 2027-01-28 |  | DERC | DERC hearing REVIEWPETITION 57/2024 | [source](https://www.derc.gov.in/sites/default/files/ROP%20Order%20in%20Review%20Petition%20No_57_2024_1.pdf) |
+| 2027-01-28 |  | DERC | DERC hearing PETITION 25/2021 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.%2025_2021.pdf) |
+| 2027-01-28 |  | DERC | DERC hearing PETITION 51/2025 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No.51_2025_1.pdf) |
 | 2027-01-28 |  | DERC | DERC hearing PETITION 44/2026 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Peitition%20No.%2044_2026.pdf) |
+| 2027-01-28 |  | DERC | DERC hearing PETITION 59/2024 | [source](https://www.derc.gov.in/sites/default/files/ROP%20in%20Petition%20No%2059_2024_0.pdf) |
 | 2027-01-28 |  | UPERC | UPERC hearing PETITION 2255/2025 | [source](https://www.uperc.org/App_File/Pt-no-2255-59of2025BEPL-08-12-2026-PDF1213202684540PM.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing FILING 281/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
