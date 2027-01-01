@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01 17:27 UTC",
+ "run": "2027-01-01 18:11 UTC",
  "commissions": {
   "aptel": {
    "mode": null,
@@ -26,7 +26,7 @@
    ],
    "quality": {
     "with_date": 100,
-    "with_petition": 96,
+    "with_petition": 97,
     "with_text": 100
    },
    "lag_days_median": 4,
@@ -58,7 +58,7 @@
    ],
    "quality": {
     "with_date": 94,
-    "with_petition": 35,
+    "with_petition": 36,
     "with_text": 100
    },
    "lag_days_median": null,

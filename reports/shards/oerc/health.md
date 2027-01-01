@@ -1,5 +1,5 @@
-# Scraper health – 2027-01-01 17:27 UTC
+# Scraper health – 2027-01-01 18:10 UTC
 
 | Commission | Crawl | Pages ok/failed | New docs | Processed | Archived | Queue | Latest order | Parsed % date/petition/text | Lag days | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| oerc | – | 0/0 | 0 | 0 (0 OCR) | 1259 | 0 | 2026-12-31 | 95/63/98 | 148 | seeds unverified |
+| oerc | – | 0/0 | 0 | 0 (0 OCR) | 1259 | 0 | 2026-12-31 | 95/65/98 | 148 | seeds unverified |

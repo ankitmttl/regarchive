@@ -839,7 +839,7 @@
    "processed": 0,
    "quality": {
     "with_date": 95,
-    "with_petition": 63,
+    "with_petition": 65,
     "with_text": 98
    },
    "queue": 0,
@@ -1060,7 +1060,7 @@
    "processed": 0,
    "quality": {
     "with_date": 97,
-    "with_petition": 38,
+    "with_petition": 39,
     "with_text": 99
    },
    "queue": 0,

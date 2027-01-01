@@ -1,5 +1,5 @@
 {
- "run": "2027-01-01 17:27 UTC",
+ "run": "2027-01-01 18:10 UTC",
  "commissions": {
   "oerc": {
    "mode": null,
@@ -27,7 +27,7 @@
    ],
    "quality": {
     "with_date": 95,
-    "with_petition": 63,
+    "with_petition": 65,
     "with_text": 98
    },
    "lag_days_median": 148,
