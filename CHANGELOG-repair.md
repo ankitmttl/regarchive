@@ -248,3 +248,8 @@ Expect after the next deep crawls: APTEL 2020–26 coverage from 1–6 % to most
   - Nothing failed: no new documents, no newly failed records (APTEL and CERC 40 records each, OERC 16 of the new 2023 case orders re-written, all done); every hosted queue 0; completeness unchanged.
   - Nothing to fix; Step 4 unchanged – remaining sources need the India runner.
   - Next: check the v19 re-parse (HPERC lag/latest-order figures); CSERC back; BERC 2022–25 and OERC 2022 wait for the 3-Jan deep crawl; Mac runners back (Ankit) → India slice picks up Tata Power, MSEDCL and MSPGCL; HVPNL, MSETCL, Rajasthan/Haryana e-Gazettes from the India runner.
+- **2-Jan 07:24–07:32 UTC, after hosted slices 53255871685 and 53260254468** (both success, all 12 shards within budget; queue/backfill slices with shallow crawls of GERC, DERC/NERC, CSERC (skipped as down); 53255871685 the first on v19). India: no slice since 52986694484 (31-Dec 15:34 UTC) – the Mac runners still take no jobs. Step 0: code identical in both repos.
+  - Previous repair took effect: v19 – every hosted archive at parsed_v 19; HPERC latest order 2026-12-30, lag 167 → 4 days; OERC 2022 27 → 28 of 115.
+  - Nothing failed: no record changed status in either slice (APTEL and CERC 40 records each re-written, all done); every hosted queue 0. CSERC skipped as down (known outage, learned pages kept); JERC-MM host held (robots.txt not answering); NERC robots – unchanged.
+  - Nothing to fix; Step 4 unchanged – remaining sources need the India runner.
+  - Next: CSERC back; BERC 2022–25 and OERC 2022 wait for the 3-Jan deep crawl; Mac runners back (Ankit) → India slice picks up Tata Power, MSEDCL and MSPGCL; HVPNL, MSETCL, Rajasthan/Haryana e-Gazettes from the India runner.
