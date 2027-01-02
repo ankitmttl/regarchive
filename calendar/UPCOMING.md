@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2027-01-02 05:43 UTC · 492 events, 132 on your watchlist_
+_Updated 2027-01-02 06:27 UTC · 493 events, 132 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |
@@ -613,6 +613,7 @@ _Updated 2027-01-02 05:43 UTC · 492 events, 132 on your watchlist_
 | 2027-01-28 | 10:30 | CERC | CERC hearing IA 198/2026: Central Electricity Regulatory Commission (Connectivity and General Network Access to the inte | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-28 | 10:30 | CERC | CERC hearing 150/MP/2026: ERAPL Petition under Section 79 of the Electricity Act, 2003 seeking Change in Law compensatio ⚠ rescheduled | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
 | 2027-01-28 | 10:30 | CERC | CERC hearing 41/GT/2026: JPL Petition for approval of tariff for period 1.4.2024 to 31.3.2029 in respect of 1 x 600 MW S | [source](https://cercind.gov.in/2027/hearing_schedule/AV-JANV.pdf) |
+| 2027-01-28 | 11:00 | HPERC | HPERC hearing FILING 279/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int279-26.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing FILING 281/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
 | 2027-01-28 | 11:30 | CSERC | CSERC public hearing | [source](https://cserc.gov.in/Welcome/news_list_download/./upload_news/1798712779.pdf/2/467/8/0) |

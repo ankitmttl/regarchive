@@ -1,5 +1,5 @@
 {
- "run": "2027-01-02 05:02 UTC",
+ "run": "2027-01-02 05:47 UTC",
  "commissions": {
   "derc": {
    "mode": null,
@@ -33,8 +33,8 @@
   },
   "nerc": {
    "mode": "shallow",
-   "pages_ok": 65,
-   "pages_failed": 14,
+   "pages_ok": 64,
+   "pages_failed": 15,
    "rendered": 0,
    "found_this_run": 65,
    "new": 0,
@@ -52,6 +52,7 @@
    "latest_order": "2026-09-17",
    "seeds_failed": [
     "https://www.nerc.org.in (robots)",
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=NERC (timeout)",
     "https://www.nerc.org.in/regulations/regulation-final.html (robots)",
     "https://www.nerc.org.in/petition.html (robots)",
     "https://www.nerc.org.in/rules/minutes.html (robots)",
@@ -66,8 +67,8 @@
     "https://www.nerc.org.in/rules/cgrf-ombudsman.html (robots)"
    ],
    "flags": [
-    "all pages failed (robots\u00d713, http_404\u00d71)",
-    "13 seed(s) failed",
+    "site unreachable (robots\u00d713, timeout\u00d71, http_404\u00d71) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "14 seed(s) failed",
     "blocked by robots.txt (User-agent: * / Disallow: /) \u2013 needs the site's permission, not a code fix",
     "seeds unverified",
     "only 66% have an order date \u2013 improve date parsing",

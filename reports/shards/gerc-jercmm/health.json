@@ -1,5 +1,5 @@
 {
- "run": "2027-01-02 05:03 UTC",
+ "run": "2027-01-02 05:46 UTC",
  "commissions": {
   "gerc": {
    "mode": null,
@@ -32,8 +32,8 @@
   },
   "jercmm": {
    "mode": "shallow",
-   "pages_ok": 1,
-   "pages_failed": 22,
+   "pages_ok": 0,
+   "pages_failed": 23,
    "rendered": 0,
    "found_this_run": 0,
    "new": 0,
@@ -49,6 +49,7 @@
    "latest_order": "2026-12-18",
    "seeds_failed": [
     "https://mnerc.mn.gov.in (robots_unavailable)",
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JERC-M%26M (timeout)",
     "https://mnerc.mn.gov.in/regulations/ (robots_unavailable)",
     "https://mnerc.mn.gov.in/electricity-supply-code-regulations-2013/ (robots_unavailable)",
     "https://mnerc.mn.gov.in/annual-report/ (robots_unavailable)",
@@ -72,8 +73,8 @@
     "https://mnerc.mn.gov.in/tariff-order-mspcl/ (robots_unavailable)"
    ],
    "flags": [
-    "all pages failed (robots_unavailable\u00d722)",
-    "22 seed(s) failed",
+    "site unreachable (robots_unavailable\u00d722, timeout\u00d71) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
+    "23 seed(s) failed",
     "robots.txt not answering, host held (mnerc.mn.gov.in: robots.txt unreachable (timeout) since 2026-12-31 \u2013 held (RFC 9309: assume disallow); retried each slice, taken as absent from 2027-01-30 if it never answers)",
     "seeds unverified"
    ],

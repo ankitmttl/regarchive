@@ -31,6 +31,7 @@
 | 2027-01-06 | 11:00 | HPERC | HPERC hearing PETITION 123/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int123-26.pdf) |
 | 2027-01-06 | 11:00 | HPERC | HPERC hearing REVIEWPETITION 85/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/intrp85-26.pdf) |
 | 2027-01-06 | 11:00 | HPERC | HPERC hearing REVIEWPETITION 60/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int60-26.pdf) |
+| 2027-01-28 | 11:00 | HPERC | HPERC hearing FILING 279/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int279-26.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing FILING 281/2026 | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
 | 2027-01-28 | 11:00 | HPERC | HPERC hearing | [source](https://hperc.org/wp-content/uploads/2026/12/int281-26.pdf) |
 | 2027-02-02 |  | HPERC | HPERC comments due | [source](https://hperc.org/wp-content/uploads/2026/12/pnKutehr.pdf) |

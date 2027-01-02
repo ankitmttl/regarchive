@@ -1,12 +1,12 @@
 {
- "run": "2027-01-02 05:03 UTC",
+ "run": "2027-01-02 05:46 UTC",
  "commissions": {
   "cserc": {
    "mode": "skipped_down",
-   "pages_ok": 1,
-   "pages_failed": 0,
+   "pages_ok": 0,
+   "pages_failed": 1,
    "rendered": 0,
-   "found_this_run": 100,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -24,6 +24,7 @@
     "https://cserc.gov.in (site_down)"
    ],
    "flags": [
+    "site unreachable (timeout\u00d71, site_down\u00d71) \u2013 possible geo-block: mark `proxy: true` in commissions.yaml",
     "1 seed(s) failed",
     "seeds unverified"
    ],
