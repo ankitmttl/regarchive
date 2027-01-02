@@ -32,6 +32,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "100/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "100/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -43,6 +47,10 @@
   "100/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "101/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "101/2024": {
    "order": false,
@@ -56,6 +64,10 @@
    "order": true,
    "seen": "2026-12-30"
   },
+  "102/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "102/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -67,6 +79,10 @@
   "102/2026": {
    "order": true,
    "seen": "2026-12-30"
+  },
+  "103/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "103/2024": {
    "order": true,
@@ -80,6 +96,10 @@
    "order": true,
    "seen": "2026-12-30"
   },
+  "104/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "104/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -91,6 +111,10 @@
   "104/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "105/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "105/2024": {
    "order": true,
@@ -104,6 +128,10 @@
    "order": false,
    "seen": "2026-12-30"
   },
+  "106/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "106/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -115,6 +143,10 @@
   "106/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "107/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "107/2024": {
    "order": false,
@@ -128,6 +160,10 @@
    "order": false,
    "seen": "2026-12-30"
   },
+  "108/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "108/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -139,6 +175,10 @@
   "108/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "109/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "109/2024": {
    "order": true,
@@ -168,6 +208,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "110/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "110/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -179,6 +223,10 @@
   "110/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "111/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "111/2024": {
    "order": true,
@@ -192,6 +240,10 @@
    "order": true,
    "seen": "2026-12-30"
   },
+  "112/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "112/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -204,6 +256,10 @@
    "order": true,
    "seen": "2026-12-30"
   },
+  "113/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "113/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -215,6 +271,10 @@
   "113/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "114/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "114/2024": {
    "order": true,
@@ -1424,6 +1484,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "55/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "55/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1439,6 +1503,10 @@
   "55/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "56/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "56/2024": {
    "order": true,
@@ -1456,6 +1524,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "57/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "57/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1472,6 +1544,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "58/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "58/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1487,6 +1563,10 @@
   "58/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "59/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "59/2024": {
    "order": true,
@@ -1520,6 +1600,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "60/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "60/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1535,6 +1619,10 @@
   "60/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "61/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "61/2024": {
    "order": true,
@@ -1552,6 +1640,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "62/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "62/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1567,6 +1659,10 @@
   "62/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "63/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "63/2024": {
    "order": true,
@@ -1584,6 +1680,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "64/2023": {
+   "order": false,
+   "seen": "2027-01-02"
+  },
   "64/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1599,6 +1699,10 @@
   "64/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "65/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "65/2024": {
    "order": true,
@@ -1616,6 +1720,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "66/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "66/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1631,6 +1739,10 @@
   "66/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "67/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "67/2024": {
    "order": true,
@@ -1648,6 +1760,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "68/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "68/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1663,6 +1779,10 @@
   "68/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "69/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "69/2024": {
    "order": true,
@@ -1696,6 +1816,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "70/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "70/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1711,6 +1835,10 @@
   "70/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "71/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "71/2024": {
    "order": true,
@@ -1728,6 +1856,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "72/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "72/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1743,6 +1875,10 @@
   "72/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "73/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "73/2024": {
    "order": true,
@@ -1760,6 +1896,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "74/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "74/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1775,6 +1915,10 @@
   "74/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "75/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "75/2024": {
    "order": true,
@@ -1792,6 +1936,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "76/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "76/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1807,6 +1955,10 @@
   "76/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "77/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "77/2024": {
    "order": true,
@@ -1824,6 +1976,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "78/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "78/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1839,6 +1995,10 @@
   "78/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "79/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "79/2024": {
    "order": true,
@@ -1872,6 +2032,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "80/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "80/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1887,6 +2051,10 @@
   "80/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "81/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "81/2024": {
    "order": true,
@@ -1904,6 +2072,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "82/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "82/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -1919,6 +2091,10 @@
   "82/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "83/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "83/2024": {
    "order": true,
@@ -1936,6 +2112,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "84/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "84/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -1951,6 +2131,10 @@
   "84/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "85/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "85/2024": {
    "order": false,
@@ -1968,6 +2152,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "86/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "86/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -1983,6 +2171,10 @@
   "86/2027": {
    "order": false,
    "seen": "2027-01-01"
+  },
+  "87/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "87/2024": {
    "order": false,
@@ -2000,6 +2192,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "88/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "88/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -2011,6 +2207,10 @@
   "88/2026": {
    "order": true,
    "seen": "2026-12-30"
+  },
+  "89/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "89/2024": {
    "order": false,
@@ -2040,6 +2240,10 @@
    "order": false,
    "seen": "2027-01-01"
   },
+  "90/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "90/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -2051,6 +2255,10 @@
   "90/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "91/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "91/2024": {
    "order": false,
@@ -2064,6 +2272,10 @@
    "order": true,
    "seen": "2026-12-30"
   },
+  "92/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "92/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -2075,6 +2287,10 @@
   "92/2026": {
    "order": true,
    "seen": "2026-12-30"
+  },
+  "93/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "93/2024": {
    "order": true,
@@ -2088,6 +2304,10 @@
    "order": true,
    "seen": "2026-12-30"
   },
+  "94/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "94/2024": {
    "order": true,
    "seen": "2027-01-01"
@@ -2099,6 +2319,10 @@
   "94/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "95/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "95/2024": {
    "order": false,
@@ -2112,6 +2336,10 @@
    "order": false,
    "seen": "2026-12-30"
   },
+  "96/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "96/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -2123,6 +2351,10 @@
   "96/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "97/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "97/2024": {
    "order": false,
@@ -2136,6 +2368,10 @@
    "order": false,
    "seen": "2026-12-30"
   },
+  "98/2023": {
+   "order": true,
+   "seen": "2027-01-02"
+  },
   "98/2024": {
    "order": false,
    "seen": "2027-01-01"
@@ -2147,6 +2383,10 @@
   "98/2026": {
    "order": false,
    "seen": "2026-12-30"
+  },
+  "99/2023": {
+   "order": true,
+   "seen": "2027-01-02"
   },
   "99/2024": {
    "order": false,
@@ -2162,188 +2402,188 @@
   }
  },
  "last_attempt": "2026-12-29T20:01:13.235931+00:00",
- "last_crawl": "2027-01-01T21:48:52.057308+00:00",
+ "last_crawl": "2027-01-02T04:20:07.098055+00:00",
  "last_deep": "2026-12-27T13:36:51.622712+00:00",
  "productive": {
   "https://orierc.org/": {
    "docs": 37,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/AnnualReport.aspx": {
    "docs": 23,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/CGRF_Distribution_Licensee_Obligation.aspx": {
    "docs": 7,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Central.aspx": {
    "docs": 4,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/DiscussionPaper.aspx": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Distribution_Retail_Supply.aspx": {
    "docs": 21,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/DraftRegulations.aspx": {
    "docs": 6,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/FormatsandGuildelines.aspx": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/GovtRules.aspx": {
    "docs": 3,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/LICENCES.aspx": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Performance_Review.aspx": {
    "docs": 161,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Performance_of_Discoms.aspx": {
    "docs": 21,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/PressRelease.aspx": {
    "docs": 4,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/ProceduralRegulations.aspx": {
    "docs": 17,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/ReadMore_NewsEvents.aspx": {
    "docs": 4,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/RenewableEnergy.aspx": {
    "docs": 8,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/RepealedCGRFDistributionLicenseeObligation.aspx": {
    "docs": 9,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/RepealedLicensing.aspx": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/RepealedTariffRegulations.aspx": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/State_Advisory_Committee.aspx": {
    "docs": 13,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/TariffRegulations.aspx": {
    "docs": 17,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_GRIDCO.aspx": {
    "docs": 18,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_OHPC.aspx": {
    "docs": 16,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_OPGC.aspx": {
    "docs": 8,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_OPTCL.aspx": {
    "docs": 17,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_P_FY_26_27.aspx": {
    "docs": 94,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_P_FY_27_28.aspx": {
    "docs": 39,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_SLDC.aspx": {
    "docs": 15,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_p_FY_21_22.aspx": {
    "docs": 77,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_p_FY_22_23.aspx": {
    "docs": 96,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_p_FY_23_24.aspx": {
    "docs": 102,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_p_FY_24_25.aspx": {
    "docs": 87,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/Tariff_p_FY_25_26.aspx": {
    "docs": 107,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/daily_cause_list.aspx": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/licenses.aspx": {
    "docs": 6,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://orierc.org/public_notice.aspx": {
    "docs": 51,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/DiscussionPaper.aspx": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/DraftRegulations.aspx": {
    "docs": 20,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/GRF/": {
    "docs": 1,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/Tariff_GRIDCO.aspx": {
    "docs": 23,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/Tariff_OHPC.aspx": {
    "docs": 21,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/Tariff_OPGC.aspx": {
    "docs": 11,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/Tariff_OPTCL.aspx": {
    "docs": 21,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/Tariff_P_FY_27_28.aspx": {
    "docs": 39,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://www.orierc.org/Tariff_SLDC.aspx": {
    "docs": 19,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   }
  },
  "seed_fails": {
