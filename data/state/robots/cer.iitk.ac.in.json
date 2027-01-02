@@ -1,5 +1,7 @@
 {
  "checked": "2026-12-31",
+ "error": "robots.txt unreachable (timeout)",
  "kind": "rules",
- "text": "User-agent: *\nDisallow: /OnlineLearningTool\nDisallow: /OnlineLearningTool/cbp14\nDisallow: /OnlineLearningTool/grpp3\n\nSitemap: https://cer.iitk.ac.in/sitemap.xml\n"
+ "text": "User-agent: *\nDisallow: /OnlineLearningTool\nDisallow: /OnlineLearningTool/cbp14\nDisallow: /OnlineLearningTool/grpp3\n\nSitemap: https://cer.iitk.ac.in/sitemap.xml\n",
+ "undefined_since": "2027-01-02"
 }

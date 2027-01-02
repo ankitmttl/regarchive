@@ -1,27 +1,32 @@
 {
- "run": "2027-01-02 10:08 UTC",
+ "run": "2027-01-02 10:52 UTC",
  "commissions": {
   "gerc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 79,
+   "pages_failed": 1,
    "rendered": 0,
-   "found_this_run": 0,
-   "new": 0,
-   "processed": 0,
+   "found_this_run": 944,
+   "new": 1,
+   "processed": 1,
    "ocr": 0,
    "failed": 0,
    "errors": {},
    "archive": {
-    "done": 1376,
+    "done": 1377,
     "duplicate": 66,
     "skipped_old": 32,
     "not_a_document": 80
    },
    "queue": 0,
    "latest_order": "2026-12-31",
-   "seeds_failed": [],
-   "flags": [],
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=GERC (timeout)"
+   ],
+   "flags": [
+    "1 seed(s) failed",
+    "TLS fallback used 81\u00d7"
+   ],
    "quality": {
     "with_date": 93,
     "with_petition": 48,

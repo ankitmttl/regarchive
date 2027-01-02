@@ -1,12 +1,12 @@
 {
- "run": "2027-01-02 10:08 UTC",
+ "run": "2027-01-02 10:52 UTC",
  "commissions": {
   "jserc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 63,
+   "pages_failed": 17,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 3494,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -20,8 +20,11 @@
    },
    "queue": 0,
    "latest_order": "2026-12-14",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JSERC (timeout)"
+   ],
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {

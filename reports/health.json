@@ -527,17 +527,18 @@
    "errors": {},
    "failed": 0,
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1609,
    "lag_days_median": 5,
    "latest_order": "2026-12-23",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 4,
+   "pages_ok": 76,
    "processed": 0,
    "quality": {
     "with_date": 96,
@@ -546,7 +547,9 @@
    },
    "queue": 0,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JERC-UTs (timeout)"
+   ]
   },
   "jserc": {
    "archive": {
@@ -558,17 +561,18 @@
    "errors": {},
    "failed": 0,
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 3494,
    "lag_days_median": 62,
    "latest_order": "2026-12-14",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 17,
+   "pages_ok": 63,
    "processed": 0,
    "quality": {
     "with_date": 100,
@@ -577,7 +581,9 @@
    },
    "queue": 0,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=JSERC (timeout)"
+   ]
   },
   "kerc": {
    "archive": {
@@ -715,18 +721,17 @@
    "errors": {},
    "failed": 0,
    "flags": [
-    "1 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 2846,
+   "found_this_run": 0,
    "lag_days_median": 5,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": "shallow",
+   "mode": null,
    "new": 0,
    "ocr": 0,
-   "pages_failed": 1,
-   "pages_ok": 79,
+   "pages_failed": 0,
+   "pages_ok": 0,
    "processed": 0,
    "quality": {
     "with_date": 95,
@@ -735,9 +740,7 @@
    },
    "queue": 0,
    "rendered": 0,
-   "seeds_failed": [
-    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=MPERC (timeout)"
-   ]
+   "seeds_failed": []
   },
   "mserc": {
    "archive": {
@@ -823,8 +826,8 @@
   },
   "oerc": {
    "archive": {
-    "done": 1353,
-    "duplicate": 359,
+    "done": 1397,
+    "duplicate": 367,
     "failed": 43,
     "not_a_document": 2,
     "skipped_old": 2
@@ -832,26 +835,29 @@
    "errors": {},
    "failed": 0,
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 1303,
    "lag_days_median": 148,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
-   "new": 0,
+   "mode": "shallow",
+   "new": 52,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
-   "processed": 0,
+   "pages_failed": 1,
+   "pages_ok": 123,
+   "processed": 44,
    "quality": {
     "with_date": 95,
-    "with_petition": 67,
+    "with_petition": 68,
     "with_text": 98
    },
    "queue": 0,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=OERC (timeout)"
+   ]
   },
   "pserc": {
    "archive": {
@@ -1053,17 +1059,18 @@
    "errors": {},
    "failed": 0,
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 2251,
    "lag_days_median": 212,
    "latest_order": "2026-12-29",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 1,
+   "pages_ok": 79,
    "processed": 0,
    "quality": {
     "with_date": 97,
@@ -1072,7 +1079,9 @@
    },
    "queue": 0,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=UERC (timeout)"
+   ]
   },
   "uperc": {
    "archive": {

@@ -1,12 +1,12 @@
 {
- "run": "2027-01-02 10:08 UTC",
+ "run": "2027-01-02 10:53 UTC",
  "commissions": {
   "derc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 78,
+   "pages_failed": 2,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 1320,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -21,8 +21,12 @@
    },
    "queue": 0,
    "latest_order": "2026-12-31",
-   "seeds_failed": [],
-   "flags": [],
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=DERC (timeout)"
+   ],
+   "flags": [
+    "1 seed(s) failed"
+   ],
    "quality": {
     "with_date": 94,
     "with_petition": 57,
