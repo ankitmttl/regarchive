@@ -228,3 +228,7 @@ Expect after the next deep crawls: APTEL 2020–26 coverage from 1–6 % to most
   - Nothing failed: no new records, no newly failed records; every hosted queue 0. CSERC skipped as down (known outage, learned pages kept); JERC-MM host held (robots.txt not answering); NERC robots – unchanged.
   - Nothing to fix; Step 4 unchanged – remaining sources need the India runner.
   - Next: CSERC back; BERC 2022–25 and OERC 2022–23 wait for the 3-Jan deep crawl; Mac runners back (Ankit) → India slice picks up Tata Power, MSEDCL and MSPGCL; HVPNL, MSETCL, Rajasthan/Haryana e-Gazettes from the India runner.
+- **2-Jan 02:24–02:35 UTC, after hosted slice 53229158662** (success, all 12 shards within budget; queue/backfill slice, no crawls but CSERC/NERC/JERC-MM; on v18). India: no slice since 52986694484 (31-Dec 15:34 UTC); 18 regscraper runs (test etc.) still queued – the Mac runners take no jobs. Step 0: code identical in both repos.
+  - Nothing failed: no new records, no newly failed records (APTEL and CERC 40 records each re-written, all done); every hosted queue 0; completeness unchanged. CSERC skipped as down (known outage, learned pages kept); JERC-MM host held (robots.txt not answering); NERC robots – unchanged.
+  - Nothing to fix; Step 4 unchanged – remaining sources need the India runner.
+  - Next: CSERC back; BERC 2022–25 and OERC 2022–23 wait for the 3-Jan deep crawl; Mac runners back (Ankit) → India slice picks up Tata Power, MSEDCL and MSPGCL; HVPNL, MSETCL, Rajasthan/Haryana e-Gazettes from the India runner.
