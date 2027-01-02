@@ -26,7 +26,7 @@
 | cerc | – | 0/0 | 0 | 0 (0 OCR) | 29337 | 0 | 2027-01-05 | 98/85/100 | 9 | ok |
 | cerc | – | 0/0 | 0 | 160 (23 OCR) | 29323 | 0 | 2026-12-31 | 97/85/100 | 184 | ok |
 | cserc | shallow | 70/10 | 388 | 7 (3 OCR) | 1607 | 3 | 2026-12-31 | 96/69/99 | 195 | seeds unverified |
-| cserc | skipped_down | 1/0 | 0 | 0 (0 OCR) | 1699 | 0 | 2026-12-31 | 98/72/99 | 224 | 1 seed(s) failed; seeds unverified |
+| cserc | skipped_down | 1/0 | 0 | 0 (0 OCR) | 1699 | 0 | 2026-12-31 | 98/72/99 | 105 | 1 seed(s) failed; seeds unverified |
 | derc | shallow | 80/0 | 0 | 0 (0 OCR) | 3294 | 0 | 2026-12-24 | 94/56/99 | 160 | ok |
 | derc | shallow | 80/0 | 0 | 0 (0 OCR) | 3294 | 0 | 2026-12-24 | 94/56/99 | 160 | ok |
 | derc | shallow | 80/0 | 0 | 592 (156 OCR) | 3294 | 1 | 2026-12-24 | 94/56/99 | 160 | listing shows 10 rows, 9 links captured |
@@ -47,7 +47,7 @@
 | hperc | shallow | 52/1 | 0 | 763 (16 OCR) | 4393 | 0 | 2026-12-23 | 99/79/100 | 167 | seeds unverified; listing shows 1218 rows, 902 links captured; listing shows 13 rows, 0 links captured; listing shows 13 rows, 0 links captured; listing shows 27 rows, 0 links captured |
 | hperc | – | 0/0 | 0 | 0 (0 OCR) | 4397 | 0 | 2026-12-30 | 99/80/100 | 1 | seeds unverified |
 | hperc | – | 0/0 | 0 | 0 (0 OCR) | 4397 | 0 | 2026-12-30 | 99/80/100 | 167 | seeds unverified |
-| hperc | – | 0/0 | 0 | 0 (0 OCR) | 4398 | 0 | 2026-12-30 | 99/80/100 | 1 | seeds unverified |
+| hperc | – | 0/0 | 0 | 0 (0 OCR) | 4398 | 0 | 2026-12-30 | 99/80/100 | 4 | seeds unverified |
 | jercjk | deep | 1/2 | 0 | 0 (0 OCR) | 0 | 0 | – | – | – | site unreachable (connect×2) – possible geo-block: mark `proxy: true` in commissions.yaml; 2 seed(s) failed; seeds unverified |
 | jercjk | shallow | 0/3 | 0 | 0 (0 OCR) | 0 | 0 | – | – | – | site unreachable (connect×2, timeout×1) – possible geo-block: mark `proxy: true` in commissions.yaml; 3 seed(s) failed; seeds unverified |
 | jercjk | shallow | 1/10 | 0 | 0 (0 OCR) | 16 | 119 | 2026-08-17 | 100/44/100 | 343 | all pages failed (robots×10); 10 seed(s) failed; seeds unverified |

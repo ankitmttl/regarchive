@@ -206,7 +206,7 @@
     "seeds unverified"
    ],
    "found_this_run": 100,
-   "lag_days_median": 224,
+   "lag_days_median": 105,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
    "mode": "skipped_down",
