@@ -1,5 +1,5 @@
 # Upcoming regulatory dates (next 30 days)
-_Updated 2027-01-02 04:59 UTC · 492 events, 132 on your watchlist_
+_Updated 2027-01-02 05:43 UTC · 492 events, 132 on your watchlist_
 
 ## On your watchlist
 | Date | Time | Body | What | Source |

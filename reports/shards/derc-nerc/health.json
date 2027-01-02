@@ -1,12 +1,12 @@
 {
- "run": "2027-01-02 04:19 UTC",
+ "run": "2027-01-02 05:02 UTC",
  "commissions": {
   "derc": {
-   "mode": "shallow",
-   "pages_ok": 79,
-   "pages_failed": 1,
+   "mode": null,
+   "pages_ok": 0,
+   "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1423,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,

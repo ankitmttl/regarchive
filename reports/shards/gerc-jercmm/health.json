@@ -1,12 +1,12 @@
 {
- "run": "2027-01-02 04:20 UTC",
+ "run": "2027-01-02 05:03 UTC",
  "commissions": {
   "gerc": {
-   "mode": "shallow",
-   "pages_ok": 80,
+   "mode": null,
+   "pages_ok": 0,
    "pages_failed": 0,
    "rendered": 0,
-   "found_this_run": 1047,
+   "found_this_run": 0,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -21,9 +21,7 @@
    "queue": 0,
    "latest_order": "2026-12-31",
    "seeds_failed": [],
-   "flags": [
-    "TLS fallback used 80\u00d7"
-   ],
+   "flags": [],
    "quality": {
     "with_date": 93,
     "with_petition": 48,
