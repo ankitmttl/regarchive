@@ -28,7 +28,7 @@ HINDI_MONTHS = {
 _HINDI_MON = "|".join(sorted(HINDI_MONTHS, key=len, reverse=True))
 _DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
 # bump when date/petition parsing changes, so already-archived records get re-parsed once
-PARSER_VERSION = 18
+PARSER_VERSION = 19
 
 # CERC-style petition numbers: 563/TT/2025, 17/RP/2024
 CERC_PET = re.compile(r"\b(\d{1,4})\s*/\s*([A-Z]{2,4})\s*/\s*((?:19|20)\d{2})\b")
@@ -229,6 +229,30 @@ def find_dates(text: str) -> list[tuple[int, dt.date]]:
     return sorted(out)
 
 
+# A daily order's caption (2-Jan, v19; OERC, HPERC): the case number on a line of its own, and the date of the sitting on
+# the next line, bare – "Case No. 62/2023\n 25.07.2023", "Petition No. 138 of 2026\n29.09.2026", "IA No. 286 of 2026 in
+# Petition No.207 of 2026\n17.12.2026". The body then cites the order it executes ("execution of order dated
+# 30.12.2014 passed by the Appellate Authority") or an earlier daily order ("discrepancies pointed out vide order dated
+# 16.09.2026"), and the "order dated" cue took that date: OERC's Case 62/2023 was dated 2014, 139 HPERC daily orders
+# weeks early. Only in the first 1,500 characters, only a bare date line right under such a number line.
+CAPTION = re.compile(
+    r"^[ \t]*(?:Case|Petition|Filing|O\.\s?P\.?|Appeal|Review\s+Petition|R\.\s?P\.?|I\.\s?A\.?|IA|M\.\s?A\.?|"
+    r"Suo[- ]?Mot[ou]\s+Petition)\s*Nos?\.?\s*[:.\-]?\s*\d[\d\s/,&of-]*?(?:(?:and|to)\s+[\d/\s-]+?)?"
+    r"(?:19|20)\d{2}(?:\s*-\s*\d{2})?[ \t]*\n(?:[ \t]*\n){0,2}[ \t]*(?:Dated?\s*[:.\-]?\s*)?"
+    r"(\d{1,2}[./-]\d{1,2}[./-](?:19|20)\d{2})[ \t]*$",
+    re.I | re.M)
+
+
+def caption_date(head: str, latest: dt.date | None = None) -> dt.date | None:
+    """The sitting's date set out bare under the case number of a daily order's caption, else None."""
+    latest = latest or dt.date.today() + dt.timedelta(days=7)
+    m = CAPTION.search(head[:1500])
+    if not m:
+        return None
+    ds = [d for _, d in find_dates(m.group(1)) if d <= latest]
+    return ds[0] if ds else None
+
+
 def order_date(head: str, latest: dt.date | None = None) -> dt.date | None:
     """Best guess at the order's date from the first part of its text (never in the future)."""
     latest = latest or dt.date.today() + dt.timedelta(days=7)
@@ -236,7 +260,7 @@ def order_date(head: str, latest: dt.date | None = None) -> dt.date | None:
     dates = [(p, d) for p, d in find_dates(head) if d <= latest]
     if not dates:
         return month_year(head, latest)
-    own = own_date(head, latest)
+    own = own_date(head, latest) or caption_date(head, latest)
     if own:
         return own
     best = dates[0][1]
@@ -312,7 +336,7 @@ def head_date(text: str, latest: dt.date | None = None) -> dt.date | None:
         return sched
     head = text[:6000]
     od = order_date(head, latest=latest)
-    if od and not own_date(head, latest=latest):
+    if od and not own_date(head, latest=latest) and not caption_date(head, latest=latest):
         heard = hearing_date(text[:HEARING_SPAN], latest=latest)
         if heard and heard > od:
             od = heard

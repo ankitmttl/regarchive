@@ -590,7 +590,8 @@ def reparse_stale(arc: Archive) -> int:
     is before the head's labelled hearing date ("Date of Hearing : …"); since v12 a month's hearing schedule is
     dated by its first hearing in that month; since v15 an undated record is dated by an own-date label further in or
     its file name's date (within a year of the listing's year); since v16 a list or range of case numbers in the
-    head is read; since v17 SSERC's "P-02/Adj/2023", "P-01/MYT/PDS/2023" case numbers are read."""
+    head is read; since v17 SSERC's "P-02/Adj/2023", "P-01/MYT/PDS/2023" case numbers are read; since v19 a daily order's
+    caption date ("Case No. 62/2023" / "25.07.2023") corrects an order date taken from a cited order."""
     gained = 0
     for rec in list(arc.records.values()):
         if rec.get("status") != DONE or rec.get("parsed_v", 1) >= ex.PARSER_VERSION:
@@ -600,6 +601,14 @@ def reparse_stale(arc: Archive) -> int:
         relabel = rec.get("kind") == "judgment"  # APTEL notices were labelled judgments before v3
         text = None
         meta = " ".join(str(rec.get(k) or "") for k in ("url", "title", "anchor", "context")).lower()
+        if rec.get("order_date") and old_v < 19:
+            # v19: a daily order's caption date ("Case No. 62/2023\n 25.07.2023") beats a cited "order dated …"
+            text = arc.read_text(rec)
+            capd = ex.caption_date(text[:1500], latest=_date_cap(rec))
+            if capd and capd.isoformat() != rec["order_date"]:
+                rec["order_date"] = capd.isoformat()
+                gained += 1
+                arc.upsert({k: v for k, v in rec.items() if v is not None})
         if rec.get("order_date") and old_v < 12 and ("schedule" in meta or "cause" in meta):
             # v12: a month's hearing schedule is dated by its first hearing date in that month, not by a PPA or
             # letter its table cites (only records whose link or title names a schedule/cause list are re-read)
