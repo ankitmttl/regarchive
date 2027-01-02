@@ -1,12 +1,12 @@
 {
- "run": "2027-01-02 09:24 UTC",
+ "run": "2027-01-02 10:08 UTC",
  "commissions": {
   "kserc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 43,
+   "pages_failed": 1,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 1973,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -18,8 +18,11 @@
    },
    "queue": 0,
    "latest_order": "2026-12-28",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=KSERC (timeout)"
+   ],
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {
@@ -31,11 +34,11 @@
    "listing_gaps": []
   },
   "sserc": {
-   "mode": null,
-   "pages_ok": 0,
-   "pages_failed": 0,
+   "mode": "shallow",
+   "pages_ok": 77,
+   "pages_failed": 3,
    "rendered": 0,
-   "found_this_run": 0,
+   "found_this_run": 170,
    "new": 0,
    "processed": 0,
    "ocr": 0,
@@ -48,8 +51,11 @@
    },
    "queue": 0,
    "latest_order": "2026-09-28",
-   "seeds_failed": [],
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=SSERC (timeout)"
+   ],
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
    "quality": {

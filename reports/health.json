@@ -715,17 +715,18 @@
    "errors": {},
    "failed": 0,
    "flags": [
+    "1 seed(s) failed",
     "seeds unverified"
    ],
-   "found_this_run": 0,
+   "found_this_run": 2846,
    "lag_days_median": 5,
    "latest_order": "2026-12-31",
    "listing_gaps": [],
-   "mode": null,
+   "mode": "shallow",
    "new": 0,
    "ocr": 0,
-   "pages_failed": 0,
-   "pages_ok": 0,
+   "pages_failed": 1,
+   "pages_ok": 79,
    "processed": 0,
    "quality": {
     "with_date": 95,
@@ -734,7 +735,9 @@
    },
    "queue": 0,
    "rendered": 0,
-   "seeds_failed": []
+   "seeds_failed": [
+    "https://cer.iitk.ac.in/ERC_Hub/ercs?erc=MPERC (timeout)"
+   ]
   },
   "mserc": {
    "archive": {

@@ -1,6 +1,6 @@
 {
  "last_attempt": "2027-01-01T07:06:38.510709+00:00",
- "last_crawl": "2027-01-02T03:37:24.333475+00:00",
+ "last_crawl": "2027-01-02T10:08:59.033116+00:00",
  "last_deep": "2026-12-27T13:36:54.673873+00:00",
  "productive": {
   "https://erckerala.org/": {
@@ -9,7 +9,7 @@
   },
   "https://erckerala.org/acts": {
    "docs": 1,
-   "last": "2026-12-30"
+   "last": "2027-01-02"
   },
   "https://erckerala.org/archives": {
    "docs": 320,
@@ -32,8 +32,8 @@
    "last": "2027-01-02"
   },
   "https://erckerala.org/petitionpage": {
-   "docs": 134,
-   "last": "2026-12-29"
+   "docs": 168,
+   "last": "2027-01-02"
   },
   "https://erckerala.org/policies": {
    "docs": 1,
@@ -48,8 +48,8 @@
    "last": "2027-01-02"
   },
   "https://erckerala.org/regulationspage": {
-   "docs": 27,
-   "last": "2027-01-01"
+   "docs": 241,
+   "last": "2027-01-02"
   },
   "https://erckerala.org/reports": {
    "docs": 40,
@@ -61,11 +61,11 @@
   },
   "https://erckerala.org/state_coordination": {
    "docs": 3,
-   "last": "2026-12-30"
+   "last": "2027-01-02"
   },
   "https://erckerala.org/stateadvisory": {
    "docs": 4,
-   "last": "2026-12-30"
+   "last": "2027-01-02"
   }
  },
  "render": "always",
