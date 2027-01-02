@@ -1,11 +1,11 @@
 {
  "last_attempt": "2027-01-01T07:06:38.510709+00:00",
- "last_crawl": "2027-01-01T21:05:20.250780+00:00",
+ "last_crawl": "2027-01-02T03:37:24.333475+00:00",
  "last_deep": "2026-12-27T13:36:54.673873+00:00",
  "productive": {
   "https://erckerala.org/": {
    "docs": 1158,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://erckerala.org/acts": {
    "docs": 1,
@@ -13,7 +13,7 @@
   },
   "https://erckerala.org/archives": {
    "docs": 320,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://erckerala.org/faqpage": {
    "docs": 2,
@@ -29,7 +29,7 @@
   },
   "https://erckerala.org/other_documents": {
    "docs": 49,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://erckerala.org/petitionpage": {
    "docs": 134,
@@ -45,7 +45,7 @@
   },
   "https://erckerala.org/quotations": {
    "docs": 29,
-   "last": "2027-01-01"
+   "last": "2027-01-02"
   },
   "https://erckerala.org/regulationspage": {
    "docs": 27,
